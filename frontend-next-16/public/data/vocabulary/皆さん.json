@@ -1,0 +1,102 @@
+{
+  "word": "皆さん",
+  "reading": "みなさん",
+  "english": "everyone (polite)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_皆さん.mp3",
+  "jmdict": {
+    "original": "皆さん",
+    "hiragana": "みなさん",
+    "englishTranslations": [
+      "everyone (polite)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "皆",
+      "meanings": [
+        "all",
+        "everything"
+      ],
+      "onReadings": [
+        "カイ"
+      ],
+      "kunReadings": [
+        "みな",
+        "みんな"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "皆さん、おはようございます。",
+      "romaji": "Minasan, ohayou gozaimasu.",
+      "english": "Good morning, everyone."
+    }
+  ],
+  "synonyms": {
+    "word": "皆さん",
+    "meaning": "everyone (polite)",
+    "readings": [
+      "みなさん"
+    ],
+    "children": [
+      {
+        "word": "みんな",
+        "readings": [
+          "みんな"
+        ],
+        "meaning": "everyone",
+        "usage": "Casual",
+        "children": []
+      },
+      {
+        "word": "皆様",
+        "readings": [
+          "みなさま"
+        ],
+        "meaning": "everyone",
+        "usage": "Very polite, in announcements",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "皆さん",
+    "meaning": "everyone (polite)",
+    "readings": [
+      "みなさん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "皆さん",
+    "meaning": "everyone (polite)",
+    "readings": [
+      "みなさん"
+    ],
+    "children": [
+      {
+        "word": "皆さん、こんにちは",
+        "readings": [
+          "みなさん、こんにちは"
+        ],
+        "meaning": "hello, everyone",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:15:08.344Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

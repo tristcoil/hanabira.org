@@ -1,0 +1,108 @@
+{
+  "word": "傘",
+  "reading": "かさ",
+  "english": "umbrella",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_傘.mp3",
+  "jmdict": {
+    "original": "傘",
+    "hiragana": "かさ",
+    "englishTranslations": [
+      "umbrella"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "傘",
+      "meanings": [
+        "umbrella"
+      ],
+      "onReadings": [
+        "サン"
+      ],
+      "kunReadings": [
+        "かさ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は雨が降るので、傘を持って行きます。",
+      "romaji": "Kyou wa ame ga furu node, kasa o motte ikimasu.",
+      "english": "It's going to rain today, so I'll take an umbrella."
+    }
+  ],
+  "synonyms": {
+    "word": "傘",
+    "meaning": "umbrella",
+    "readings": [
+      "かさ"
+    ],
+    "children": [
+      {
+        "word": "日傘",
+        "readings": [
+          "ひがさ"
+        ],
+        "meaning": "parasol",
+        "usage": "For shade from the sun",
+        "children": []
+      },
+      {
+        "word": "レインコート",
+        "readings": [
+          "レインコート"
+        ],
+        "meaning": "raincoat",
+        "usage": "Worn instead of carrying an umbrella",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "傘",
+    "meaning": "umbrella",
+    "readings": [
+      "かさ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "傘",
+    "meaning": "umbrella",
+    "readings": [
+      "かさ"
+    ],
+    "children": [
+      {
+        "word": "傘をさす",
+        "readings": [
+          "かさをさす"
+        ],
+        "meaning": "to open (hold up) an umbrella",
+        "children": []
+      },
+      {
+        "word": "傘を持って行く",
+        "readings": [
+          "かさをもっていく"
+        ],
+        "meaning": "to take an umbrella",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:21:19.481Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

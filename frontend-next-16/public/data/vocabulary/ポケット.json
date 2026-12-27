@@ -1,0 +1,82 @@
+{
+  "word": "ポケット",
+  "reading": "ポケット",
+  "english": "pocket",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ポケット.mp3",
+  "jmdict": {
+    "original": "ポケット",
+    "hiragana": "ポケット",
+    "englishTranslations": [
+      "pocket"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私のポケットには財布と鍵が入っています。",
+      "romaji": "Watashi no poketto ni wa saifu to kagi ga haitteimasu.",
+      "english": "My pocket has my wallet and keys in it."
+    }
+  ],
+  "synonyms": {
+    "word": "ポケット",
+    "meaning": "pocket",
+    "readings": [
+      "ポケット"
+    ],
+    "children": [
+      {
+        "word": "かばん",
+        "readings": [
+          "かばん"
+        ],
+        "meaning": "bag",
+        "usage": "Carried separately, not part of your clothes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ポケット",
+    "meaning": "pocket",
+    "readings": [
+      "ポケット"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ポケット",
+    "meaning": "pocket",
+    "readings": [
+      "ポケット"
+    ],
+    "children": [
+      {
+        "word": "ポケットに入れる",
+        "readings": [
+          "ポケットにいれる"
+        ],
+        "meaning": "to put in your pocket",
+        "children": []
+      },
+      {
+        "word": "ポケットから出す",
+        "readings": [
+          "ポケットからだす"
+        ],
+        "meaning": "to take out of your pocket",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:53:00.059Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

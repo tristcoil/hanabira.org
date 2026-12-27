@@ -1,0 +1,108 @@
+{
+  "word": "肉",
+  "reading": "にく",
+  "english": "meat",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_肉.mp3",
+  "jmdict": {
+    "original": "肉",
+    "hiragana": "にく",
+    "englishTranslations": [
+      "meat"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "肉",
+      "meanings": [
+        "meat"
+      ],
+      "onReadings": [
+        "ニク"
+      ],
+      "kunReadings": [
+        "しし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は夕食に肉を焼いて食べました。",
+      "romaji": "Watashi wa yuushoku ni niku o yaite tabemashita.",
+      "english": "I grilled and ate meat for dinner."
+    }
+  ],
+  "synonyms": {
+    "word": "肉",
+    "meaning": "meat",
+    "readings": [
+      "にく"
+    ],
+    "children": [
+      {
+        "word": "魚",
+        "readings": [
+          "さかな"
+        ],
+        "meaning": "fish",
+        "usage": "Fish rather than meat",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "肉",
+    "meaning": "meat",
+    "readings": [
+      "にく"
+    ],
+    "children": [
+      {
+        "word": "野菜",
+        "readings": [
+          "やさい"
+        ],
+        "meaning": "vegetables",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "肉",
+    "meaning": "meat",
+    "readings": [
+      "にく"
+    ],
+    "children": [
+      {
+        "word": "肉を焼く",
+        "readings": [
+          "にくをやく"
+        ],
+        "meaning": "to grill meat",
+        "children": []
+      },
+      {
+        "word": "肉料理",
+        "readings": [
+          "にくりょうり"
+        ],
+        "meaning": "meat dishes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:49:38.547Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

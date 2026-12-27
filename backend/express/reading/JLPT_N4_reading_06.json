@@ -1,0 +1,169 @@
+{
+  "key": "jlpt_n4_reading_06",
+  "title": "Catching a Cold",
+  "titleRomaji": "Kaze wo Hiita Toki",
+  "titleJp": "かぜをひいたとき",
+  "p_tag": "jlpt_n4",
+  "s_tag": "health",
+  "shortDescription": "An elementary story about being sick with a cold. Practices 〜そうです (looks/seems), 〜たほうがいい (should), 〜てくれる (favor for me), and 〜ようにする.",
+  "shortDescriptionRomaji": "Kaze wo hiite, byouin e iku hanashi desu.",
+  "shortDescriptionJp": "かぜをひいて、病院へ行く話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_06/jlpt_n4_reading_06_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_06/jlpt_n4_reading_06_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_06/jlpt_n4_reading_06_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_06/jlpt_n4_reading_06_en_full.mp3",
+  "japaneseText": [
+    "先週、私はひどいかぜをひきました。朝起きたとき、のどがとても痛かったです。熱もあって、体がだるかったです。顔色が悪そうだと、母に言われました。",
+    "母は「早く病院に行ったほうがいい」と言いました。私は午前中に、近くの病院へ行きました。お医者さんは、薬をくれました。「三日間、ゆっくり休んでください」と言われました。",
+    "家に帰って、薬を飲んで、すぐに寝ました。たくさん寝たので、次の日は少し元気になりました。友達がメッセージを送ってくれて、うれしかったです。",
+    "三日後、かぜはすっかり治りました。健康がいちばん大切だと思いました。これからは、手をよく洗うようにします。"
+  ],
+  "romanizedText": [
+    "Senshuu, watashi wa hidoi kaze wo hikimashita. Asa okita toki, nodo ga totemo itakatta desu. Netsu mo atte, karada ga darukatta desu. Kaoiro ga warusou da to, haha ni iwaremashita.",
+    "Haha wa 'hayaku byouin ni itta hou ga ii' to iimashita. Watashi wa gozenchuu ni, chikaku no byouin e ikimashita. Oishasan wa, kusuri wo kuremashita. 'Mikkakan, yukkuri yasunde kudasai' to iwaremashita.",
+    "Ie ni kaette, kusuri wo nonde, sugu ni nemashita. Takusan neta node, tsugi no hi wa sukoshi genki ni narimashita. Tomodachi ga messeeji wo okutte kurete, ureshikatta desu.",
+    "Mikka go, kaze wa sukkari naorimashita. Kenkou ga ichiban taisetsu da to omoimashita. Korekara wa, te wo yoku arau you ni shimasu."
+  ],
+  "englishTranslation": [
+    "Last week, I caught a bad cold. When I woke up in the morning, my throat hurt a lot. I also had a fever, and my body felt heavy. My mother told me I looked pale.",
+    "My mother said, 'You should go to the hospital soon.' I went to a nearby hospital in the morning. The doctor gave me medicine. I was told, 'Please rest well for three days.'",
+    "I went home, took the medicine, and went to sleep right away. Because I slept a lot, I felt a little better the next day. My friend sent me a message, which made me happy.",
+    "Three days later, the cold was completely cured. I thought that health is the most important thing. From now on, I will make sure to wash my hands well."
+  ],
+  "readingVocabulary": [
+    "かぜ (かぜ) - Kaze - A cold (illness)",
+    "のど (のど) - Nodo - Throat",
+    "熱 (ねつ) - Netsu - Fever",
+    "病院 (びょういん) - Byouin - Hospital",
+    "医者 (いしゃ) - Isha - Doctor",
+    "薬 (くすり) - Kusuri - Medicine",
+    "休みます (やすみます) - Yasumimasu - To rest",
+    "治ります (なおります) - Naorimasu - To be cured, get better",
+    "健康 (けんこう) - Kenkou - Health",
+    "元気 (げんき) - Genki - Well, healthy, lively"
+  ],
+  "readingVocabularyEn": [
+    "a cold (かぜ) - I caught a bad cold. A common illness with sneezing and a sore throat.",
+    "throat (のど) - My throat hurt a lot. The front part of the neck.",
+    "fever (熱) - I had a fever. A high body temperature when sick.",
+    "hospital (病院) - I went to the hospital. A place where doctors treat patients.",
+    "doctor (医者) - The doctor gave me medicine. A person who treats sick people.",
+    "medicine (薬) - I took the medicine. Something you take to get better.",
+    "to rest (休みます) - Please rest for three days. To stop activity and relax.",
+    "to be cured (治ります) - The cold was cured. To recover from an illness.",
+    "health (健康) - Health is the most important. The state of being well.",
+    "well (元気) - The next day I felt better. Healthy and full of energy."
+  ],
+  "readingGrammar": [
+    "〜そうです - sou desu - Means 'looks/seems' from appearance. Example: 顔色が悪そうです (You look pale).",
+    "〜たほうがいい - ta hou ga ii - Gives advice ('should, had better'). Example: 病院に行ったほうがいい (You should go to the hospital).",
+    "〜てくれます - te kuremasu - Someone does a favor for me. Example: 薬をくれました (They gave me medicine).",
+    "〜ので - node - Gives a reason ('because'). Example: たくさん寝たので、元気になりました (Because I slept a lot, I got better).",
+    "〜ようにします - you ni shimasu - Making an effort or habit. Example: 手をよく洗うようにします (I will make sure to wash my hands)."
+  ],
+  "readingGrammarEn": [
+    "'You look pale' - 顔色が悪そうです - Using 〜そう to describe appearance.",
+    "'You should go to the hospital' - 病院に行ったほうがいい - Using 〜たほうがいい to give advice.",
+    "'My friend sent me a message' - メッセージを送ってくれました - Using 〜てくれる for a favor done for me."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "先週、私はひどいかぜをひきました。",
+      "romanization": "Senshuu, watashi wa hidoi kaze wo hikimashita.",
+      "translation": "Last week, I caught a bad cold.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_01.mp3"
+    },
+    {
+      "japanese": "朝起きたとき、のどがとても痛かったです。",
+      "romanization": "Asa okita toki, nodo ga totemo itakatta desu.",
+      "translation": "When I woke up in the morning, my throat hurt a lot.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_02.mp3"
+    },
+    {
+      "japanese": "熱もあって、体がだるかったです。",
+      "romanization": "Netsu mo atte, karada ga darukatta desu.",
+      "translation": "I also had a fever, and my body felt heavy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_03.mp3"
+    },
+    {
+      "japanese": "顔色が悪そうだと、母に言われました。",
+      "romanization": "Kaoiro ga warusou da to, haha ni iwaremashita.",
+      "translation": "My mother told me I looked pale.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_04.mp3"
+    },
+    {
+      "japanese": "母は「早く病院に行ったほうがいい」と言いました。",
+      "romanization": "Haha wa 'hayaku byouin ni itta hou ga ii' to iimashita.",
+      "translation": "My mother said, 'You should go to the hospital soon.'",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_05.mp3"
+    },
+    {
+      "japanese": "私は午前中に、近くの病院へ行きました。",
+      "romanization": "Watashi wa gozenchuu ni, chikaku no byouin e ikimashita.",
+      "translation": "I went to a nearby hospital in the morning.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_06.mp3"
+    },
+    {
+      "japanese": "お医者さんは、薬をくれました。",
+      "romanization": "Oishasan wa, kusuri wo kuremashita.",
+      "translation": "The doctor gave me medicine.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_07.mp3"
+    },
+    {
+      "japanese": "「三日間、ゆっくり休んでください」と言われました。",
+      "romanization": "'Mikkakan, yukkuri yasunde kudasai' to iwaremashita.",
+      "translation": "I was told, 'Please rest well for three days.'",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_08.mp3"
+    },
+    {
+      "japanese": "家に帰って、薬を飲んで、すぐに寝ました。",
+      "romanization": "Ie ni kaette, kusuri wo nonde, sugu ni nemashita.",
+      "translation": "I went home, took the medicine, and went to sleep right away.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_09.mp3"
+    },
+    {
+      "japanese": "たくさん寝たので、次の日は少し元気になりました。",
+      "romanization": "Takusan neta node, tsugi no hi wa sukoshi genki ni narimashita.",
+      "translation": "Because I slept a lot, I felt a little better the next day.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_10.mp3"
+    },
+    {
+      "japanese": "友達がメッセージを送ってくれて、うれしかったです。",
+      "romanization": "Tomodachi ga messeeji wo okutte kurete, ureshikatta desu.",
+      "translation": "My friend sent me a message, which made me happy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_11.mp3"
+    },
+    {
+      "japanese": "三日後、かぜはすっかり治りました。",
+      "romanization": "Mikka go, kaze wa sukkari naorimashita.",
+      "translation": "Three days later, the cold was completely cured.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_12.mp3"
+    },
+    {
+      "japanese": "健康がいちばん大切だと思いました。",
+      "romanization": "Kenkou ga ichiban taisetsu da to omoimashita.",
+      "translation": "I thought that health is the most important thing.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_13.mp3"
+    },
+    {
+      "japanese": "これからは、手をよく洗うようにします。",
+      "romanization": "Korekara wa, te wo yoku arau you ni shimasu.",
+      "translation": "From now on, I will make sure to wash my hands well.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_06/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_06/r_en_14.mp3"
+    }
+  ]
+}

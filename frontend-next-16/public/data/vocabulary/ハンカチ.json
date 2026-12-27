@@ -1,0 +1,83 @@
+{
+  "word": "ハンカチ",
+  "reading": "ハンカチ",
+  "english": "handkerchief",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ハンカチ.mp3",
+  "jmdict": {
+    "original": "ハンカチ",
+    "hiragana": "ハンカチ",
+    "englishTranslations": [
+      "handkerchief"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はハンカチで汗を拭いています。",
+      "romaji": "Kare wa hankachi de ase o fuiteimasu.",
+      "english": "He is wiping his sweat with a handkerchief."
+    }
+  ],
+  "synonyms": {
+    "word": "ハンカチ",
+    "meaning": "handkerchief",
+    "readings": [
+      "ハンカチ"
+    ],
+    "children": [
+      {
+        "word": "タオル",
+        "readings": [
+          "タオル"
+        ],
+        "meaning": "towel",
+        "usage": "Larger, for drying off",
+        "children": []
+      },
+      {
+        "word": "ティッシュ",
+        "readings": [
+          "ティッシュ"
+        ],
+        "meaning": "tissue",
+        "usage": "Paper, thrown away after use",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ハンカチ",
+    "meaning": "handkerchief",
+    "readings": [
+      "ハンカチ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ハンカチ",
+    "meaning": "handkerchief",
+    "readings": [
+      "ハンカチ"
+    ],
+    "children": [
+      {
+        "word": "ハンカチで拭く",
+        "readings": [
+          "ハンカチでふく"
+        ],
+        "meaning": "to wipe with a handkerchief",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:07:40.143Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,241 @@
+{
+  "word": "押す",
+  "reading": "おす",
+  "english": "to push",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_押す.mp3",
+  "jmdict": {
+    "original": "押す",
+    "hiragana": "おす",
+    "englishTranslations": [
+      "to push",
+      "to press (a button)",
+      "to stamp (a seal)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "押",
+      "meanings": [
+        "push",
+        "stop",
+        "check",
+        "subdue",
+        "attach",
+        "seize",
+        "weight",
+        "shove",
+        "press",
+        "seal",
+        "do in spite of"
+      ],
+      "onReadings": [
+        "オウ"
+      ],
+      "kunReadings": [
+        "お.す",
+        "お.し-",
+        "お.っ-",
+        "お.さえる",
+        "おさ.える"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "ドアを押して入りますか？",
+      "romaji": "Doa o oshite hairimasu ka?",
+      "english": "Do you push the door to enter?"
+    }
+  ],
+  "synonyms": {
+    "word": "押す",
+    "meaning": "to push",
+    "readings": [
+      "おす"
+    ],
+    "children": [
+      {
+        "word": "押さえる",
+        "readings": [
+          "おさえる"
+        ],
+        "meaning": "to hold down",
+        "usage": "Holding in place, not pushing away",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "押す",
+    "meaning": "to push",
+    "readings": [
+      "おす"
+    ],
+    "children": [
+      {
+        "word": "引く",
+        "readings": [
+          "ひく"
+        ],
+        "meaning": "to pull",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "押す",
+    "readings": [
+      "おす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "押します",
+        "readings": [
+          "おします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "押しました",
+            "readings": [
+              "おしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "押しません",
+            "readings": [
+              "おしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "押しませんでした",
+            "readings": [
+              "おしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "押す",
+        "readings": [
+          "おす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "押した",
+            "readings": [
+              "おした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "押さない",
+            "readings": [
+              "おさない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "押さなかった",
+            "readings": [
+              "おさなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "押して",
+        "readings": [
+          "おして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "押している",
+            "readings": [
+              "おしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "押せる",
+        "readings": [
+          "おせる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "押そう",
+        "readings": [
+          "おそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "押せば",
+        "readings": [
+          "おせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "押す",
+    "meaning": "to push",
+    "readings": [
+      "おす"
+    ],
+    "children": [
+      {
+        "word": "ボタンを押す",
+        "readings": [
+          "ボタンをおす"
+        ],
+        "meaning": "to press a button",
+        "children": []
+      },
+      {
+        "word": "ドアを押す",
+        "readings": [
+          "ドアをおす"
+        ],
+        "meaning": "to push the door",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:51:21.310Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

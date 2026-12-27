@@ -1,0 +1,112 @@
+{
+  "word": "箱",
+  "reading": "はこ",
+  "english": "box, case",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_箱.mp3",
+  "jmdict": {
+    "original": "箱",
+    "hiragana": "はこ",
+    "englishTranslations": [
+      "box, case"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "箱",
+      "meanings": [
+        "box",
+        "chest",
+        "case",
+        "bin",
+        "railway car"
+      ],
+      "onReadings": [
+        "ソウ"
+      ],
+      "kunReadings": [
+        "はこ"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "箱の中にりんごが入っています。",
+      "romaji": "Hako no naka ni ringo ga haitte imasu.",
+      "english": "There are apples in the box."
+    }
+  ],
+  "synonyms": {
+    "word": "箱",
+    "meaning": "box, case",
+    "readings": [
+      "はこ"
+    ],
+    "children": [
+      {
+        "word": "ケース",
+        "readings": [
+          "ケース"
+        ],
+        "meaning": "case",
+        "usage": "A case for a specific item",
+        "children": []
+      },
+      {
+        "word": "袋",
+        "readings": [
+          "ふくろ"
+        ],
+        "meaning": "bag",
+        "usage": "Soft, not rigid",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "箱",
+    "meaning": "box, case",
+    "readings": [
+      "はこ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "箱",
+    "meaning": "box, case",
+    "readings": [
+      "はこ"
+    ],
+    "children": [
+      {
+        "word": "箱に入れる",
+        "readings": [
+          "はこにいれる"
+        ],
+        "meaning": "to put in a box",
+        "children": []
+      },
+      {
+        "word": "箱を開ける",
+        "readings": [
+          "はこをあける"
+        ],
+        "meaning": "to open a box",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:04:44.566Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

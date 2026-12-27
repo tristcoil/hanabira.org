@@ -1,0 +1,126 @@
+{
+  "word": "洋服",
+  "reading": "ようふく",
+  "english": "(Western-style) clothes",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_洋服.mp3",
+  "jmdict": {
+    "original": "洋服",
+    "hiragana": "ようふく",
+    "englishTranslations": [
+      "(Western-style) clothes"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "洋",
+      "meanings": [
+        "ocean",
+        "sea",
+        "foreign",
+        "Western style"
+      ],
+      "onReadings": [
+        "ヨウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "服",
+      "meanings": [
+        "clothing",
+        "admit",
+        "obey",
+        "discharge"
+      ],
+      "onReadings": [
+        "フク"
+      ],
+      "kunReadings": [],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しい洋服を買うために出かけた。",
+      "romaji": "Kare wa atarashii youfuku o kau tame ni dekaketa.",
+      "english": "He went out to buy new clothes."
+    }
+  ],
+  "synonyms": {
+    "word": "洋服",
+    "meaning": "(Western-style) clothes",
+    "readings": [
+      "ようふく"
+    ],
+    "children": [
+      {
+        "word": "服",
+        "readings": [
+          "ふく"
+        ],
+        "meaning": "clothes",
+        "usage": "The everyday word",
+        "children": []
+      },
+      {
+        "word": "着物",
+        "readings": [
+          "きもの"
+        ],
+        "meaning": "kimono",
+        "usage": "Traditional Japanese clothes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "洋服",
+    "meaning": "(Western-style) clothes",
+    "readings": [
+      "ようふく"
+    ],
+    "children": [
+      {
+        "word": "和服",
+        "readings": [
+          "わふく"
+        ],
+        "meaning": "Japanese-style clothes",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "洋服",
+    "meaning": "(Western-style) clothes",
+    "readings": [
+      "ようふく"
+    ],
+    "children": [
+      {
+        "word": "洋服を買う",
+        "readings": [
+          "ようふくをかう"
+        ],
+        "meaning": "to buy clothes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:36:31.920Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

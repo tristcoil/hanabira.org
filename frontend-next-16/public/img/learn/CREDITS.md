@@ -1,0 +1,53 @@
+# Guided lessons (learn) section image credits
+
+- unit-1-1-greetings.jpg - Photo by urusy on Unsplash (https://unsplash.com/photos/CYvT2pcPl94). Unsplash License.
+- unit-1-2-objects.jpg - Photo by Yosuke Ota on Unsplash (https://unsplash.com/photos/TeNtfZuCWe8). Unsplash License.
+- unit-1-3-food.jpg - Photo by PJH on Unsplash (https://unsplash.com/photos/SLgkv8j16Gk). Unsplash License.
+- unit-1-4-places.jpg - Photo by Se. Tsuchiya on Unsplash (https://unsplash.com/photos/XP77927UGxE). Unsplash License.
+- unit-1-5-family.jpg - Photo by Kouji Tsuru on Unsplash (https://unsplash.com/photos/UywEPCtElwE). Unsplash License.
+- unit-1-6-numbers.jpg - Photo by Syadza Salsabyla on Unsplash (https://unsplash.com/photos/4Rx8Dowsmj0). Unsplash License.
+- unit-1-7-adjectives.jpg - Photo by CHEN HENG on Unsplash (https://unsplash.com/photos/A7nzdUmxF-g). Unsplash License.
+- unit-1-8-shopping.jpg - Photo by Seyed Arshia Nezamodiny on Unsplash (https://unsplash.com/photos/UUsntUOFL6w). Unsplash License.
+- unit-1-9-invitations.jpg - Photo by Tsuyoshi Kozu on Unsplash (https://unsplash.com/photos/e83LLtsQ--Q). Unsplash License.
+- unit-1-10-teform.jpg - Photo by Darien Attridge on Unsplash (https://unsplash.com/photos/RUpzD039cfk). Unsplash License.
+- unit-1-11-dailylife.jpg - Photo by Steve Mullins on Unsplash (https://unsplash.com/photos/JU2PyA3VNbE). Unsplash License.
+- unit-1-12-review.jpg - Photo by PJH on Unsplash (https://unsplash.com/photos/8ji4VL7Iu1E). Unsplash License.
+- unit-2-1-pointing.jpg - Photo by Marek Piwnicki on Unsplash (https://unsplash.com/photos/xBY7eHYuMTA). Unsplash License.
+- unit-2-2-questions.jpg - Photo by Diego Retamal on Unsplash (https://unsplash.com/photos/Dmko4LCIuFs). Unsplash License.
+- unit-2-3-howisit.jpg - Photo by Perry Merrity II on Unsplash (https://unsplash.com/photos/2T6D_DTitYE). Unsplash License.
+- unit-2-4-existence.jpg - Photo by PJH on Unsplash (https://unsplash.com/photos/6cYpAMu20Zk). Unsplash License.
+- unit-2-5-gocome.jpg - Photo by Data Lore on Unsplash (https://unsplash.com/photos/AK4CmRvIIDM). Unsplash License.
+- unit-2-6-checkpoint1.jpg - Photo by Anne Laure P on Unsplash (https://unsplash.com/photos/c2Lz0XJ15_s). Unsplash License.
+- unit-2-7-frequency.jpg - Photo by Kouji Tsuru on Unsplash (https://unsplash.com/photos/W5_Vv_z6OGE). Unsplash License.
+- unit-2-8-notyet.jpg - Photo by TOMOKO UJI on Unsplash (https://unsplash.com/photos/eriuKJwcdjI). Unsplash License.
+- unit-2-9-degrees.jpg - Photo by Willian Justen de Vasconcellos on Unsplash (https://unsplash.com/photos/VlUhDNwLuis). Unsplash License.
+- unit-2-10-somebody.jpg - Photo by Joris Beugels on Unsplash (https://unsplash.com/photos/5HcW-tLNl3s). Unsplash License.
+- unit-2-11-anywhere.jpg - Photo by PJH on Unsplash (https://unsplash.com/photos/s5Tm07BwA-s). Unsplash License.
+- unit-2-12-nowhere.jpg - Photo by Masaaki Komori on Unsplash (https://unsplash.com/photos/cmHbQ8RSlZM). Unsplash License.
+- unit-2-13-connectors.jpg - Photo by Umair Dingmar on Unsplash (https://unsplash.com/photos/B2etn3jiSRw). Unsplash License.
+- unit-2-14-but.jpg - Photo by Samuel Berner on Unsplash (https://unsplash.com/photos/IdW3BkyMCbU). Unsplash License.
+- unit-2-15-wellthen.jpg - Photo by Takashi Sakamoto on Unsplash (https://unsplash.com/photos/rxbAIooPigQ). Unsplash License.
+- unit-2-16-compare.jpg - Photo by Fancy Crave on Unsplash (https://unsplash.com/photos/rru97vw7x7I). Unsplash License.
+- unit-2-17-change.jpg - Photo by Xianyu hao on Unsplash (https://unsplash.com/photos/YKVLhmbz81w). Unsplash License.
+- unit-2-18-becoming.jpg - Photo by Se. Tsuchiya on Unsplash (https://unsplash.com/photos/4DSIiHk6zSU). Unsplash License.
+- unit-2-19-beforeafter.jpg - Photo by Takashi Miyazaki on Unsplash (https://unsplash.com/photos/5hU6jeKtFOc). Unsplash License.
+- unit-2-20-toki.jpg - Photo by Buddy AN on Unsplash (https://unsplash.com/photos/Zz4GlBSskFQ). Unsplash License.
+- unit-2-21-koto.jpg - Photo by Niketh Vellanki on Unsplash (https://unsplash.com/photos/vJqSAasmCEY). Unsplash License.
+- unit-2-22-giving.jpg - Photo by Yosuke Ota on Unsplash (https://unsplash.com/photos/g3GmbZw10Cw). Unsplash License.
+- unit-2-23-exam.jpg - Photo by Kenneth Li on Unsplash (https://unsplash.com/photos/sq15NflsDTc). Unsplash License.
+- unit-4-1-experience.jpg - Photo by Shino Nakamura on Unsplash (https://unsplash.com/photos/pJo37y5bb7I). Unsplash License.
+- unit-4-2-tryit.jpg - Photo by Henry Lim on Unsplash (https://unsplash.com/photos/lE_WxCJo7cA). Unsplash License.
+- unit-4-3-plans.jpg - Photo by Tsuyoshi Kozu on Unsplash (https://unsplash.com/photos/nnNEoU0aD5g). Unsplash License.
+- unit-4-4-easyhard.jpg - Photo by Kouji Tsuru on Unsplash (https://unsplash.com/photos/iEJ19X4TIAE). Unsplash License.
+- unit-4-5-because.jpg - Photo by Red Shuheart on Unsplash (https://unsplash.com/photos/hQOct36DUSY). Unsplash License.
+- unit-4-6-maybe.jpg - Photo by Marek Okon on Unsplash (https://unsplash.com/photos/mxRY8fvSwh0). Unsplash License.
+- unit-4-7-checkpoint.jpg - Photo by Sharosh Rajasekher on Unsplash (https://unsplash.com/photos/OpqWb-qzSCQ). Unsplash License.
+- unit-4-8-must.jpg - Photo by Yosuke Ota on Unsplash (https://unsplash.com/photos/d-3fXYJqYMM). Unsplash License.
+- unit-4-9-donthaveto.jpg - Photo by Ray Wyman Jr on Unsplash (https://unsplash.com/photos/WGMIlXUyQdc). Unsplash License.
+- unit-4-10-potential.jpg - Photo by Earl Wilcox on Unsplash (https://unsplash.com/photos/iUbsw_VOkbM). Unsplash License.
+- unit-4-11-while.jpg - Photo by Leongsan on Unsplash (https://unsplash.com/photos/iBOBZtaGIlg). Unsplash License.
+- unit-4-12-favors.jpg - Photo by Sergey N on Unsplash (https://unsplash.com/photos/DJ5qKbxrEHQ). Unsplash License.
+- unit-4-13-requests.jpg - Photo by Gavin on Unsplash (https://unsplash.com/photos/qmkIylJ4M5E). Unsplash License.
+- unit-4-14-seems.jpg - Photo by KIBOCK DO on Unsplash (https://unsplash.com/photos/kReXNqP_ToU). Unsplash License.
+- unit-4-15-exam.jpg - Photo by Marek Piwnicki on Unsplash (https://unsplash.com/photos/VfEKcu0b0xA). Unsplash License.
+- stage-ja-kana.jpg - Photo by Jen Hsuan Chen on Unsplash (https://unsplash.com/photos/UL_0f8N3mOg). Unsplash License.

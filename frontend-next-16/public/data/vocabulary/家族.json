@@ -1,0 +1,130 @@
+{
+  "word": "家族",
+  "reading": "かぞく",
+  "english": "family",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_家族.mp3",
+  "jmdict": {
+    "original": "家族",
+    "hiragana": "かぞく",
+    "englishTranslations": [
+      "family"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "家",
+      "meanings": [
+        "house",
+        "home",
+        "family",
+        "professional",
+        "expert",
+        "performer"
+      ],
+      "onReadings": [
+        "カ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "いえ",
+        "や",
+        "うち"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "族",
+      "meanings": [
+        "tribe",
+        "family"
+      ],
+      "onReadings": [
+        "ゾク"
+      ],
+      "kunReadings": [],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の家族は毎週日曜日に集まります。",
+      "romaji": "Watashi no kazoku wa maishuu nichiyoubi ni atsumarimasu.",
+      "english": "My family gathers every Sunday."
+    }
+  ],
+  "synonyms": {
+    "word": "家族",
+    "meaning": "family",
+    "readings": [
+      "かぞく"
+    ],
+    "children": [
+      {
+        "word": "家庭",
+        "readings": [
+          "かてい"
+        ],
+        "meaning": "home, household",
+        "usage": "Home life rather than the people",
+        "children": []
+      },
+      {
+        "word": "親戚",
+        "readings": [
+          "しんせき"
+        ],
+        "meaning": "relatives",
+        "usage": "Extended family",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "家族",
+    "meaning": "family",
+    "readings": [
+      "かぞく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "家族",
+    "meaning": "family",
+    "readings": [
+      "かぞく"
+    ],
+    "children": [
+      {
+        "word": "家族と住む",
+        "readings": [
+          "かぞくとすむ"
+        ],
+        "meaning": "to live with one's family",
+        "children": []
+      },
+      {
+        "word": "家族旅行",
+        "readings": [
+          "かぞくりょこう"
+        ],
+        "meaning": "a family trip",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:24:01.427Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

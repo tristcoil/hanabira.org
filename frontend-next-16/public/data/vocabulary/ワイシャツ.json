@@ -1,0 +1,83 @@
+{
+  "word": "ワイシャツ",
+  "reading": "ワイシャツ",
+  "english": "dress shirt, business shirt",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ワイシャツ.mp3",
+  "jmdict": {
+    "original": "ワイシャツ",
+    "hiragana": "ワイシャツ",
+    "englishTranslations": [
+      "dress shirt, business shirt"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は新しいワイシャツを買いました。",
+      "romaji": "Kare wa atarashii waishatsu o kaimashita.",
+      "english": "He bought a new dress shirt."
+    }
+  ],
+  "synonyms": {
+    "word": "ワイシャツ",
+    "meaning": "dress shirt, business shirt",
+    "readings": [
+      "ワイシャツ"
+    ],
+    "children": [
+      {
+        "word": "シャツ",
+        "readings": [
+          "シャツ"
+        ],
+        "meaning": "shirt",
+        "usage": "Any shirt",
+        "children": []
+      },
+      {
+        "word": "ブラウス",
+        "readings": [
+          "ブラウス"
+        ],
+        "meaning": "blouse",
+        "usage": "A women's shirt",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ワイシャツ",
+    "meaning": "dress shirt, business shirt",
+    "readings": [
+      "ワイシャツ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ワイシャツ",
+    "meaning": "dress shirt, business shirt",
+    "readings": [
+      "ワイシャツ"
+    ],
+    "children": [
+      {
+        "word": "ワイシャツを着る",
+        "readings": [
+          "ワイシャツをきる"
+        ],
+        "meaning": "to put on a dress shirt",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:51:24.073Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

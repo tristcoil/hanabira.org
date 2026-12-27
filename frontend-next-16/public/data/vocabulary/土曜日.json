@@ -1,0 +1,129 @@
+{
+  "word": "土曜日",
+  "reading": "どようび",
+  "english": "Saturday",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_土曜日.mp3",
+  "jmdict": {
+    "original": "土曜日",
+    "hiragana": "どようび",
+    "englishTranslations": [
+      "Saturday"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "土",
+      "meanings": [
+        "soil",
+        "earth",
+        "ground",
+        "Turkey"
+      ],
+      "onReadings": [
+        "ド",
+        "ト"
+      ],
+      "kunReadings": [
+        "つち"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "曜",
+      "meanings": [
+        "weekday"
+      ],
+      "onReadings": [
+        "ヨウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "18",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "土曜日には友達と映画を見に行きます。",
+      "romaji": "Doyoubi ni wa tomodachi to eiga o mi ni ikimasu.",
+      "english": "On Saturday, I will go to see a movie with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "土曜日",
+    "meaning": "Saturday",
+    "readings": [
+      "どようび"
+    ],
+    "children": [
+      {
+        "word": "週末",
+        "readings": [
+          "しゅうまつ"
+        ],
+        "meaning": "weekend",
+        "usage": "Saturday and Sunday",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "土曜日",
+    "meaning": "Saturday",
+    "readings": [
+      "どようび"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "土曜日",
+    "meaning": "Saturday",
+    "readings": [
+      "どようび"
+    ],
+    "children": [
+      {
+        "word": "土曜日の朝",
+        "readings": [
+          "どようびのあさ"
+        ],
+        "meaning": "Saturday morning",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:33:30.559Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

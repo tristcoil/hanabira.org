@@ -1,0 +1,127 @@
+{
+  "word": "背広",
+  "reading": "せびろ",
+  "english": "business suit",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_背広.mp3",
+  "jmdict": {
+    "original": "背広",
+    "hiragana": "せびろ",
+    "englishTranslations": [
+      "business suit"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "背",
+      "meanings": [
+        "stature",
+        "height",
+        "back",
+        "behind",
+        "disobey",
+        "defy",
+        "go back on",
+        "rebel"
+      ],
+      "onReadings": [
+        "ハイ"
+      ],
+      "kunReadings": [
+        "せ",
+        "せい",
+        "そむ.く",
+        "そむ.ける"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "広",
+      "meanings": [
+        "wide",
+        "broad",
+        "spacious"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "ひろ.い",
+        "ひろ.まる",
+        "ひろ.める",
+        "ひろ.がる",
+        "ひろ.げる"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は仕事のために新しい背広を買いました。",
+      "romaji": "Kare wa shigoto no tame ni atarashii sebiro o kaimashita.",
+      "english": "He bought a new suit for work."
+    },
+    {
+      "japanese": "彼は新しい背広を着て、会議に参加した。",
+      "romaji": "Kare wa atarashii se bura o kite, kaigi ni sanka shita.",
+      "english": "He wore a new suit and attended the meeting."
+    }
+  ],
+  "synonyms": {
+    "word": "背広",
+    "meaning": "business suit",
+    "readings": [
+      "せびろ"
+    ],
+    "children": [
+      {
+        "word": "スーツ",
+        "readings": [
+          "スーツ"
+        ],
+        "meaning": "suit",
+        "usage": "The everyday word today",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "背広",
+    "meaning": "business suit",
+    "readings": [
+      "せびろ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "背広",
+    "meaning": "business suit",
+    "readings": [
+      "せびろ"
+    ],
+    "children": [
+      {
+        "word": "背広を着る",
+        "readings": [
+          "せびろをきる"
+        ],
+        "meaning": "to wear a suit",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:22:32.161Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

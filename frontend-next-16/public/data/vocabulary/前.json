@@ -1,0 +1,127 @@
+{
+  "word": "前",
+  "reading": "まえ",
+  "english": "in front of",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_前.mp3",
+  "jmdict": {
+    "original": "前",
+    "hiragana": "まえ",
+    "englishTranslations": [
+      "in front of",
+      "before, ago"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "前",
+      "meanings": [
+        "in front",
+        "before"
+      ],
+      "onReadings": [
+        "ゼン"
+      ],
+      "kunReadings": [
+        "まえ",
+        "-まえ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "机の前に座って、彼は本を読み始めた。",
+      "romaji": "Tsukue no mae ni suwatte, kare wa hon o yomi hajimeta.",
+      "english": "He sat in front of the desk and started reading a book."
+    }
+  ],
+  "synonyms": {
+    "word": "前",
+    "meaning": "in front of",
+    "readings": [
+      "まえ"
+    ],
+    "children": [
+      {
+        "word": "先",
+        "readings": [
+          "さき"
+        ],
+        "meaning": "ahead, first",
+        "usage": "Stresses order",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "前",
+    "meaning": "in front of",
+    "readings": [
+      "まえ"
+    ],
+    "children": [
+      {
+        "word": "後ろ",
+        "readings": [
+          "うしろ"
+        ],
+        "meaning": "behind",
+        "children": []
+      },
+      {
+        "word": "後",
+        "readings": [
+          "あと"
+        ],
+        "meaning": "after",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "前",
+    "meaning": "in front of",
+    "readings": [
+      "まえ"
+    ],
+    "children": [
+      {
+        "word": "駅の前",
+        "readings": [
+          "えきのまえ"
+        ],
+        "meaning": "in front of the station",
+        "children": []
+      },
+      {
+        "word": "三年前",
+        "readings": [
+          "さんねんまえ"
+        ],
+        "meaning": "three years ago",
+        "children": []
+      },
+      {
+        "word": "食べる前に",
+        "readings": [
+          "たべるまえに"
+        ],
+        "meaning": "before eating",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:01:28.585Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

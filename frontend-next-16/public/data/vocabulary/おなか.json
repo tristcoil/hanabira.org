@@ -1,0 +1,99 @@
+{
+  "word": "おなか",
+  "reading": "おなか",
+  "english": "stomach, belly",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_おなか.mp3",
+  "jmdict": {
+    "original": "お腹",
+    "hiragana": "おなか",
+    "englishTranslations": [
+      "stomach, belly"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "おなかがすいたので、昼ごはんを食べます。",
+      "romaji": "Onaka ga suita node, hiru gohan o tabemasu.",
+      "english": "I am hungry, so I will eat lunch."
+    }
+  ],
+  "synonyms": {
+    "word": "おなか",
+    "meaning": "stomach, belly",
+    "readings": [
+      "おなか"
+    ],
+    "children": [
+      {
+        "word": "腹",
+        "readings": [
+          "はら"
+        ],
+        "meaning": "belly",
+        "usage": "Blunt, masculine version",
+        "children": []
+      },
+      {
+        "word": "胃",
+        "readings": [
+          "い"
+        ],
+        "meaning": "stomach (the organ)",
+        "usage": "The organ itself, in medical talk",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "おなか",
+    "meaning": "stomach, belly",
+    "readings": [
+      "おなか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "おなか",
+    "meaning": "stomach, belly",
+    "readings": [
+      "おなか"
+    ],
+    "children": [
+      {
+        "word": "おなかがすく",
+        "readings": [
+          "おなかがすく"
+        ],
+        "meaning": "to get hungry",
+        "children": []
+      },
+      {
+        "word": "おなかがいっぱい",
+        "readings": [
+          "おなかがいっぱい"
+        ],
+        "meaning": "full (after eating)",
+        "children": []
+      },
+      {
+        "word": "おなかが痛い",
+        "readings": [
+          "おなかがいたい"
+        ],
+        "meaning": "to have a stomachache",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:57:44.992Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

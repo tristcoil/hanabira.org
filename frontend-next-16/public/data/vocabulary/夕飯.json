@@ -1,0 +1,124 @@
+{
+  "word": "夕飯",
+  "reading": "ゆうはん",
+  "english": "dinner, evening meal",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_夕飯.mp3",
+  "jmdict": {
+    "original": "夕飯",
+    "hiragana": "ゆうはん",
+    "englishTranslations": [
+      "dinner, evening meal"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "夕",
+      "meanings": [
+        "evening"
+      ],
+      "onReadings": [
+        "セキ"
+      ],
+      "kunReadings": [
+        "ゆう"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "3",
+      "grade": "1"
+    },
+    {
+      "character": "飯",
+      "meanings": [
+        "meal",
+        "boiled rice"
+      ],
+      "onReadings": [
+        "ハン"
+      ],
+      "kunReadings": [
+        "めし"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今晩の夕飯はカレーライスにします。",
+      "romaji": "Konban no yūhan wa karē raisu ni shimasu.",
+      "english": "For dinner tonight, I'm making curry rice."
+    }
+  ],
+  "synonyms": {
+    "word": "夕飯",
+    "meaning": "dinner, evening meal",
+    "readings": [
+      "ゆうはん"
+    ],
+    "children": [
+      {
+        "word": "晩ご飯",
+        "readings": [
+          "ばんごはん"
+        ],
+        "meaning": "dinner",
+        "usage": "Everyday word",
+        "children": []
+      },
+      {
+        "word": "夕食",
+        "readings": [
+          "ゆうしょく"
+        ],
+        "meaning": "dinner",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "夕飯",
+    "meaning": "dinner, evening meal",
+    "readings": [
+      "ゆうはん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "夕飯",
+    "meaning": "dinner, evening meal",
+    "readings": [
+      "ゆうはん"
+    ],
+    "children": [
+      {
+        "word": "夕飯を作る",
+        "readings": [
+          "ゆうはんをつくる"
+        ],
+        "meaning": "to make dinner",
+        "children": []
+      },
+      {
+        "word": "夕飯を食べる",
+        "readings": [
+          "ゆうはんをたべる"
+        ],
+        "meaning": "to eat dinner",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:32:53.609Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

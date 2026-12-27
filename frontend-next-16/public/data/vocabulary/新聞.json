@@ -1,0 +1,130 @@
+{
+  "word": "新聞",
+  "reading": "しんぶん",
+  "english": "newspaper",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_新聞.mp3",
+  "jmdict": {
+    "original": "新聞",
+    "hiragana": "しんぶん",
+    "englishTranslations": [
+      "newspaper"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "新",
+      "meanings": [
+        "new"
+      ],
+      "onReadings": [
+        "シン"
+      ],
+      "kunReadings": [
+        "あたら.しい",
+        "あら.た",
+        "あら-",
+        "にい-"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "聞",
+      "meanings": [
+        "hear",
+        "ask",
+        "listen"
+      ],
+      "onReadings": [
+        "ブン",
+        "モン"
+      ],
+      "kunReadings": [
+        "き.く",
+        "き.こえる"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝新聞を読んでから、仕事に行きます。",
+      "romaji": "Maiasa shinbun o yonde kara, shigoto ni ikimasu.",
+      "english": "I read the newspaper every morning before going to work."
+    }
+  ],
+  "synonyms": {
+    "word": "新聞",
+    "meaning": "newspaper",
+    "readings": [
+      "しんぶん"
+    ],
+    "children": [
+      {
+        "word": "雑誌",
+        "readings": [
+          "ざっし"
+        ],
+        "meaning": "magazine",
+        "usage": "Published weekly or monthly",
+        "children": []
+      },
+      {
+        "word": "ニュース",
+        "readings": [
+          "ニュース"
+        ],
+        "meaning": "news",
+        "usage": "The news itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "新聞",
+    "meaning": "newspaper",
+    "readings": [
+      "しんぶん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "新聞",
+    "meaning": "newspaper",
+    "readings": [
+      "しんぶん"
+    ],
+    "children": [
+      {
+        "word": "新聞を読む",
+        "readings": [
+          "しんぶんをよむ"
+        ],
+        "meaning": "to read the newspaper",
+        "children": []
+      },
+      {
+        "word": "新聞社",
+        "readings": [
+          "しんぶんしゃ"
+        ],
+        "meaning": "newspaper company",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:08:20.208Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

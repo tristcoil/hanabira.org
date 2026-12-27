@@ -1,0 +1,144 @@
+{
+  "word": "下手",
+  "reading": "へた",
+  "english": "unskillful, bad at",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_下手.mp3",
+  "jmdict": {
+    "original": "下手",
+    "hiragana": "へた",
+    "englishTranslations": [
+      "unskillful, bad at"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "下",
+      "meanings": [
+        "below",
+        "down",
+        "descend",
+        "give",
+        "low",
+        "inferior"
+      ],
+      "onReadings": [
+        "カ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "した",
+        "しも",
+        "もと",
+        "さ.げる",
+        "さ.がる",
+        "くだ.る",
+        "くだ.り",
+        "くだ.す",
+        "-くだ.す",
+        "くだ.さる",
+        "お.ろす",
+        "お.りる"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "手",
+      "meanings": [
+        "hand"
+      ],
+      "onReadings": [
+        "シュ",
+        "ズ"
+      ],
+      "kunReadings": [
+        "て",
+        "て-",
+        "-て",
+        "た-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はピアノが下手ですが、一生懸命です。",
+      "romaji": "Kare wa piano ga heta desu ga, isshokenmei desu.",
+      "english": "He is bad at playing the piano, but he tries hard."
+    }
+  ],
+  "synonyms": {
+    "word": "下手",
+    "meaning": "unskillful, bad at",
+    "readings": [
+      "へた"
+    ],
+    "children": [
+      {
+        "word": "苦手",
+        "readings": [
+          "にがて"
+        ],
+        "meaning": "not good at, dislike",
+        "usage": "What you find hard; 下手 judges skill",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "下手",
+    "meaning": "unskillful, bad at",
+    "readings": [
+      "へた"
+    ],
+    "children": [
+      {
+        "word": "上手",
+        "readings": [
+          "じょうず"
+        ],
+        "meaning": "skillful",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "下手",
+    "meaning": "unskillful, bad at",
+    "readings": [
+      "へた"
+    ],
+    "children": [
+      {
+        "word": "歌が下手",
+        "readings": [
+          "うたがへた"
+        ],
+        "meaning": "bad at singing",
+        "children": []
+      },
+      {
+        "word": "下手な字",
+        "readings": [
+          "へたなじ"
+        ],
+        "meaning": "poor handwriting",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:45:57.113Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

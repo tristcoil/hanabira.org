@@ -1,0 +1,112 @@
+{
+  "word": "大きな",
+  "reading": "おおきな",
+  "english": "big, large, great",
+  "wordType": "Pre-noun adjectival",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大きな.mp3",
+  "jmdict": {
+    "original": "大きな",
+    "hiragana": "おおきな",
+    "englishTranslations": [
+      "big, large, great"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は大きな犬を飼っています。",
+      "romaji": "Kare wa ookina inu o katteimasu.",
+      "english": "He has a big dog."
+    }
+  ],
+  "synonyms": {
+    "word": "大きな",
+    "meaning": "big, large, great",
+    "readings": [
+      "おおきな"
+    ],
+    "children": [
+      {
+        "word": "大きい",
+        "readings": [
+          "おおきい"
+        ],
+        "meaning": "big",
+        "usage": "Can end a sentence; 大きな only goes before a noun",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大きな",
+    "meaning": "big, large, great",
+    "readings": [
+      "おおきな"
+    ],
+    "children": [
+      {
+        "word": "小さな",
+        "readings": [
+          "ちいさな"
+        ],
+        "meaning": "small, little",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "大きな",
+    "meaning": "big, large, great",
+    "readings": [
+      "おおきな"
+    ],
+    "children": [
+      {
+        "word": "大きな問題",
+        "readings": [
+          "おおきなもんだい"
+        ],
+        "meaning": "a big problem",
+        "children": []
+      },
+      {
+        "word": "大きな声",
+        "readings": [
+          "おおきなこえ"
+        ],
+        "meaning": "a loud voice",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:42:45.441Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

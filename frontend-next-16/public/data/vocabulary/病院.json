@@ -1,0 +1,129 @@
+{
+  "word": "病院",
+  "reading": "びょういん",
+  "english": "hospital, clinic",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_病院.mp3",
+  "jmdict": {
+    "original": "病院",
+    "hiragana": "びょういん",
+    "englishTranslations": [
+      "hospital, clinic"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "病",
+      "meanings": [
+        "ill",
+        "sick"
+      ],
+      "onReadings": [
+        "ビョウ",
+        "ヘイ"
+      ],
+      "kunReadings": [
+        "や.む",
+        "-や.み",
+        "やまい"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "院",
+      "meanings": [
+        "Inst.",
+        "institution",
+        "temple",
+        "mansion",
+        "school"
+      ],
+      "onReadings": [
+        "イン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は病院で検査を受ける予定です。",
+      "romaji": "Kare wa byouin de kensa o ukeru yotei desu.",
+      "english": "He is scheduled to undergo an examination at the hospital."
+    }
+  ],
+  "synonyms": {
+    "word": "病院",
+    "meaning": "hospital, clinic",
+    "readings": [
+      "びょういん"
+    ],
+    "children": [
+      {
+        "word": "医者",
+        "readings": [
+          "いしゃ"
+        ],
+        "meaning": "doctor",
+        "usage": "The person, not the place",
+        "children": []
+      },
+      {
+        "word": "薬局",
+        "readings": [
+          "やっきょく"
+        ],
+        "meaning": "pharmacy",
+        "usage": "Where you get medicine",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "病院",
+    "meaning": "hospital, clinic",
+    "readings": [
+      "びょういん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "病院",
+    "meaning": "hospital, clinic",
+    "readings": [
+      "びょういん"
+    ],
+    "children": [
+      {
+        "word": "病院に行く",
+        "readings": [
+          "びょういんにいく"
+        ],
+        "meaning": "to go to the hospital",
+        "children": []
+      },
+      {
+        "word": "入院する",
+        "readings": [
+          "にゅういんする"
+        ],
+        "meaning": "to be hospitalized",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:32:08.983Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

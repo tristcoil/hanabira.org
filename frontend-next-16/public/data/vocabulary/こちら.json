@@ -1,0 +1,107 @@
+{
+  "word": "こちら",
+  "reading": "こちら",
+  "english": "this way, this direction",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_こちら.mp3",
+  "jmdict": {
+    "original": "こちら",
+    "hiragana": "こちら",
+    "englishTranslations": [
+      "this way, this direction",
+      "this person (polite introduction)",
+      "we, our side"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "こちらにお越しください、案内しますから。",
+      "romaji": "Kochira ni okoshi kudasai, annai shimasu kara.",
+      "english": "Please come this way, I will guide you."
+    },
+    {
+      "japanese": "こちらは私の友達の家です。",
+      "romaji": "Kochira wa watashi no tomodachi no ie desu.",
+      "english": "This is my friend's house."
+    }
+  ],
+  "synonyms": {
+    "word": "こちら",
+    "meaning": "this way, this direction",
+    "readings": [
+      "こちら"
+    ],
+    "children": [
+      {
+        "word": "こっち",
+        "readings": [
+          "こっち"
+        ],
+        "meaning": "this way",
+        "usage": "Casual form of こちら",
+        "children": []
+      },
+      {
+        "word": "ここ",
+        "readings": [
+          "ここ"
+        ],
+        "meaning": "here",
+        "usage": "Names the place; こちら is politer",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "こちら",
+    "meaning": "this way, this direction",
+    "readings": [
+      "こちら"
+    ],
+    "children": [
+      {
+        "word": "あちら",
+        "readings": [
+          "あちら"
+        ],
+        "meaning": "that way",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "こちら",
+    "meaning": "this way, this direction",
+    "readings": [
+      "こちら"
+    ],
+    "children": [
+      {
+        "word": "こちらへどうぞ",
+        "readings": [
+          "こちらへどうぞ"
+        ],
+        "meaning": "this way, please",
+        "children": []
+      },
+      {
+        "word": "こちらは田中さんです",
+        "readings": [
+          "こちらはたなかさんです"
+        ],
+        "meaning": "this is Mr./Ms. Tanaka",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:23:43.222Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

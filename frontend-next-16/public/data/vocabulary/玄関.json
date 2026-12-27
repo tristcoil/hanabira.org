@@ -1,0 +1,136 @@
+{
+  "word": "玄関",
+  "reading": "げんかん",
+  "english": "entrance hall, front door (of a house)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_玄関.mp3",
+  "jmdict": {
+    "original": "玄関",
+    "hiragana": "げんかん",
+    "englishTranslations": [
+      "entrance hall, front door (of a house)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "玄",
+      "meanings": [
+        "mysterious",
+        "occultness",
+        "black",
+        "deep",
+        "profound"
+      ],
+      "onReadings": [
+        "ゲン"
+      ],
+      "kunReadings": [
+        "くろ",
+        "くろ.い"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "1",
+      "grade": "8"
+    },
+    {
+      "character": "関",
+      "meanings": [
+        "connection",
+        "barrier",
+        "gateway",
+        "involve",
+        "concerning"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [
+        "せき",
+        "-ぜき",
+        "かか.わる",
+        "からくり",
+        "かんぬき"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "玄関の靴をそろえておくのが大切です。",
+      "romaji": "Genkan no kutsu o soroete oku no ga taisetsu desu.",
+      "english": "It's important to line up the shoes at the entrance."
+    }
+  ],
+  "synonyms": {
+    "word": "玄関",
+    "meaning": "entrance hall, front door (of a house)",
+    "readings": [
+      "げんかん"
+    ],
+    "children": [
+      {
+        "word": "入口",
+        "readings": [
+          "いりぐち"
+        ],
+        "meaning": "entrance",
+        "usage": "Any entrance, e.g. of a shop",
+        "children": []
+      },
+      {
+        "word": "ドア",
+        "readings": [
+          "ドア"
+        ],
+        "meaning": "door",
+        "usage": "The door itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "玄関",
+    "meaning": "entrance hall, front door (of a house)",
+    "readings": [
+      "げんかん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "玄関",
+    "meaning": "entrance hall, front door (of a house)",
+    "readings": [
+      "げんかん"
+    ],
+    "children": [
+      {
+        "word": "玄関で靴を脱ぐ",
+        "readings": [
+          "げんかんでくつをぬぐ"
+        ],
+        "meaning": "to take off your shoes at the entrance",
+        "children": []
+      },
+      {
+        "word": "玄関のドア",
+        "readings": [
+          "げんかんのドア"
+        ],
+        "meaning": "the front door",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:12:40.379Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,234 @@
+{
+  "word": "返す",
+  "reading": "かえす",
+  "english": "to return, to give back",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_返す.mp3",
+  "jmdict": {
+    "original": "返す",
+    "hiragana": "かえす",
+    "englishTranslations": [
+      "to return, to give back"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "返",
+      "meanings": [
+        "return",
+        "answer",
+        "fade",
+        "repay"
+      ],
+      "onReadings": [
+        "ヘン"
+      ],
+      "kunReadings": [
+        "かえ.す",
+        "-かえ.す",
+        "かえ.る",
+        "-かえ.る"
+      ],
+      "strokeCount": [
+        "7",
+        "6"
+      ],
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は借りた本を図書館に返すつもりです。",
+      "romaji": "Kare wa karita hon o toshokan ni kaesu tsumori desu.",
+      "english": "He plans to return the borrowed book to the library."
+    }
+  ],
+  "synonyms": {
+    "word": "返す",
+    "meaning": "to return, to give back",
+    "readings": [
+      "かえす"
+    ],
+    "children": [
+      {
+        "word": "戻す",
+        "readings": [
+          "もどす"
+        ],
+        "meaning": "to put back",
+        "usage": "Putting something back where it was",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "返す",
+    "meaning": "to return, to give back",
+    "readings": [
+      "かえす"
+    ],
+    "children": [
+      {
+        "word": "借りる",
+        "readings": [
+          "かりる"
+        ],
+        "meaning": "to borrow",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "返す",
+    "readings": [
+      "かえす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "返します",
+        "readings": [
+          "かえします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "返しました",
+            "readings": [
+              "かえしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "返しません",
+            "readings": [
+              "かえしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "返しませんでした",
+            "readings": [
+              "かえしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "返す",
+        "readings": [
+          "かえす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "返した",
+            "readings": [
+              "かえした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "返さない",
+            "readings": [
+              "かえさない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "返さなかった",
+            "readings": [
+              "かえさなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "返して",
+        "readings": [
+          "かえして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "返している",
+            "readings": [
+              "かえしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "返せる",
+        "readings": [
+          "かえせる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "返そう",
+        "readings": [
+          "かえそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "返せば",
+        "readings": [
+          "かえせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "返す",
+    "meaning": "to return, to give back",
+    "readings": [
+      "かえす"
+    ],
+    "children": [
+      {
+        "word": "本を返す",
+        "readings": [
+          "ほんをかえす"
+        ],
+        "meaning": "to return a book",
+        "children": []
+      },
+      {
+        "word": "お金を返す",
+        "readings": [
+          "おかねをかえす"
+        ],
+        "meaning": "to pay back money",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:15:31.048Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

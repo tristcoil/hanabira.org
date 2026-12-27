@@ -1,0 +1,300 @@
+/* Reading-surface presentation for the EPUB reader.
+   Everything is scoped under .epub-surface so it never leaks to the rest of the
+   app (or to the shared text-parser page). */
+
+.epub-surface {
+  transition: background-color 0.2s ease, color 0.2s ease;
+}
+
+/* ---- Reading themes ---- */
+
+/* Auto: follow the app's dark/light mode via Tailwind - no background or color
+   override so word-status colours from the MeCab/Ichiran engines show through. */
+.epub-surface.theme-auto {
+  /* inherits bg-white / dark:bg-[#3b4252] from the parent card */
+}
+
+/* Explicit themes set their own paper colour independent of the app mode.
+   Each theme below pairs a `background-color` (the paper) with a forced text
+   colour (the `… *` block further down) so the surface stays legible whatever
+   the app's light/dark mode is. To add a theme: add a swatch to READER_THEMES
+   in features/epub/store.ts and a matching pair here. */
+.epub-surface.theme-light { background-color: #fbfaf8; color: #33312e; }
+.epub-surface.theme-sepia { background-color: #f4ecd8; color: #5b4636; }
+.epub-surface.theme-night { background-color: #1f2430; color: #c8cdd6; }
+.epub-surface.theme-nord { background-color: #2e3440; color: #d8dee9; }
+.epub-surface.theme-tokyo { background-color: #1a1b26; color: #a9b1d6; }
+.epub-surface.theme-dracula { background-color: #282a36; color: #f8f8f2; }
+.epub-surface.theme-mocha { background-color: #1e1e2e; color: #cdd6f4; }
+.epub-surface.theme-latte { background-color: #eff1f5; color: #4c4f69; }
+.epub-surface.theme-gruvbox { background-color: #282828; color: #ebdbb2; }
+.epub-surface.theme-rosepine { background-color: #191724; color: #e0def4; }
+.epub-surface.theme-solarized { background-color: #fdf6e3; color: #586e75; }
+
+/* Let the theme background show through the parser's own card chrome. */
+.epub-surface .text-parser-container > div {
+  background: transparent !important;
+  box-shadow: none !important;
+}
+
+/* Explicit themes may conflict with the app's Tailwind dark: variants
+   (e.g. sepia theme in dark mode → dark text on a warm background).
+   Force a single readable colour so the surface stays legible.
+   theme-auto is intentionally excluded: Tailwind dark: classes handle it and
+   word-status colours must remain visible. */
+.epub-surface.theme-light .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-light .epub-furigana,
+.epub-surface.theme-light .epub-furigana * { color: #33312e !important; }
+.epub-surface.theme-sepia .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-sepia .epub-furigana,
+.epub-surface.theme-sepia .epub-furigana * { color: #5b4636 !important; }
+.epub-surface.theme-night .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-night .epub-furigana,
+.epub-surface.theme-night .epub-furigana * { color: #c8cdd6 !important; }
+.epub-surface.theme-nord .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-nord .epub-furigana,
+.epub-surface.theme-nord .epub-furigana * { color: #d8dee9 !important; }
+.epub-surface.theme-tokyo .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-tokyo .epub-furigana,
+.epub-surface.theme-tokyo .epub-furigana * { color: #a9b1d6 !important; }
+.epub-surface.theme-dracula .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-dracula .epub-furigana,
+.epub-surface.theme-dracula .epub-furigana * { color: #f8f8f2 !important; }
+.epub-surface.theme-mocha .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-mocha .epub-furigana,
+.epub-surface.theme-mocha .epub-furigana * { color: #cdd6f4 !important; }
+.epub-surface.theme-latte .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-latte .epub-furigana,
+.epub-surface.theme-latte .epub-furigana * { color: #4c4f69 !important; }
+.epub-surface.theme-gruvbox .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-gruvbox .epub-furigana,
+.epub-surface.theme-gruvbox .epub-furigana * { color: #ebdbb2 !important; }
+.epub-surface.theme-rosepine .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-rosepine .epub-furigana,
+.epub-surface.theme-rosepine .epub-furigana * { color: #e0def4 !important; }
+.epub-surface.theme-solarized .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.theme-solarized .epub-furigana,
+.epub-surface.theme-solarized .epub-furigana * { color: #586e75 !important; }
+
+/* ---- Typography ---- */
+.epub-surface.font-mincho .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.font-mincho .epub-furigana,
+.epub-surface.font-mincho .epub-furigana * {
+  font-family: "Hiragino Mincho ProN", "Yu Mincho", "YuMincho", "Noto Serif JP",
+    "MS Mincho", serif !important;
+}
+.epub-surface.font-gothic .text-parser-container :not(.fixed):not(.fixed *),
+.epub-surface.font-gothic .epub-furigana,
+.epub-surface.font-gothic .epub-furigana * {
+  font-family: "Hiragino Kaku Gothic ProN", "Yu Gothic", "YuGothic",
+    "Noto Sans JP", "Meiryo", sans-serif !important;
+}
+
+.epub-surface.leading-normal .text-parser-container,
+.epub-surface.leading-normal .epub-furigana { line-height: 1.8 !important; }
+.epub-surface.leading-relaxed .text-parser-container,
+.epub-surface.leading-relaxed .epub-furigana { line-height: 2.2 !important; }
+.epub-surface.leading-loose .text-parser-container,
+.epub-surface.leading-loose .epub-furigana { line-height: 2.7 !important; }
+
+/* Font size for the plain furigana view (the parser view uses .font-* classes). */
+.epub-surface.size-small .epub-furigana { font-size: 16px; }
+.epub-surface.size-medium .epub-furigana { font-size: 18px; }
+.epub-surface.size-large .epub-furigana { font-size: 22px; }
+.epub-surface.size-xlarge .epub-furigana { font-size: 26px; }
+
+/* ---- Flowing prose: drop the per-sentence "pill" cards, left-align ----
+   :not(.fixed) keeps the parser's floating overlays (quick-look word popup,
+   its backdrop, the right-click status menu) out of this - they are also
+   direct grandchildren and would otherwise lose their solid background. */
+.epub-surface.prose-flow .text-parser-container > div > div:not(.fixed) {
+  background: transparent !important;
+  justify-content: flex-start !important;
+  border-radius: 0 !important;
+  margin-bottom: 0.35em !important;
+}
+
+/* ---- Plain furigana reading mode ---- */
+.epub-furigana {
+  line-height: 2.2;
+  text-align: justify;
+}
+.epub-furigana p {
+  margin: 0 0 1em;
+  text-indent: 1em;
+}
+.epub-furigana ruby rt {
+  font-size: 0.55em;
+  /* Recede the reading so the eye reads kanji first, furigana only when needed. */
+  opacity: 0.6;
+  font-weight: 400;
+  -webkit-user-select: none;
+  user-select: none;
+}
+
+/* ---- Reading sheet: column measure + paper proportions ----
+   width-a4 is the default: 794px ≈ an A4 sheet at 96dpi, a comfortable
+   line length for Japanese prose. In paged layout the sheet also keeps
+   A4 proportions (1:1.414) so short pages don't collapse. */
+.epub-sheet {
+  width: 100%;
+  margin-inline: auto;
+}
+.epub-sheet.width-a4 { max-width: 794px; }
+.epub-sheet.width-wide { max-width: 1080px; }
+.epub-sheet.width-full { max-width: 1400px; }
+
+.epub-sheet-paged {
+  aspect-ratio: 210 / 297; /* grows beyond the ratio when content is taller */
+  height: auto;
+}
+
+/* ---- Inline illustrations (light-novel insert art, covers) ---- */
+.epub-illustration {
+  margin: 1.25em auto;
+  text-align: center;
+}
+.epub-illustration img {
+  display: inline-block;
+  max-width: 100%;
+  max-height: 78vh;
+  width: auto;
+  height: auto;
+  object-fit: contain;
+  border-radius: 8px;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.12);
+}
+
+/* ---- Continuous scroll: divider between auto-appended chapters ---- */
+.epub-chapter-divider {
+  display: flex;
+  align-items: center;
+  gap: 1em;
+  margin: 2.5em 0 2em;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+  font-size: 12px;
+  letter-spacing: 0.08em;
+  opacity: 0.55;
+}
+.epub-chapter-divider::before,
+.epub-chapter-divider::after {
+  content: "";
+  flex: 1;
+  border-top: 1px solid currentColor;
+  opacity: 0.35;
+}
+.epub-chapter-divider span {
+  max-width: 70%;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+
+/* ---- Page-turn micro-interaction ---- */
+@keyframes epubPageIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.epub-page-enter {
+  animation: epubPageIn 0.28s ease;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .epub-page-enter { animation: none; }
+  .epub-surface { transition: none; }
+}
+
+/* Hide furigana readings until requested (per-reader toggle). */
+.epub-furigana.hide-rt ruby rt {
+  visibility: hidden;
+}
+
+/* ---- Vertical text (tategaki) - applies to the plain reading mode ---- */
+.epub-furigana.vertical {
+  writing-mode: vertical-rl;
+  text-orientation: upright;
+  height: 70vh;
+  overflow-x: auto;
+  overflow-y: hidden;
+  text-align: start;
+  padding: 0.5em 0.25em;
+}
+.epub-furigana.vertical p {
+  text-indent: 1em;
+  margin: 0 0 0 1em;
+}
+
+/* TTS: highlight the sentence currently being read aloud. */
+.epub-furigana .tts-active {
+  background: rgba(136, 192, 208, 0.28);
+  border-radius: 3px;
+}
+
+/* ===================================================================
+   Neutralise text-parser.css .dark !important overrides.
+   Those rules target broad Tailwind utility classes and were written
+   for the standalone parser page. Inside .epub-surface the epub theme
+   and Tailwind dark: variants should control colours / backgrounds.
+   Specificity: parser rules are scoped as .dark .text-parser-page …
+   (0,3,0), so .epub-surface is doubled here (≥ 0,4,0) to beat them
+   without depending on stylesheet order.
+   =================================================================== */
+
+/* text-parser.css: .dark .text-parser-page .text-parser-container
+   { background:#2e3440 !important } - this creates a visibly darker box
+   inside the epub card (#3b4252). Inside epub-surface the parent card /
+   epub theme sets the background. */
+.dark .epub-surface.epub-surface .text-parser-container {
+  background-color: transparent !important;
+  color: inherit !important;
+}
+
+/* The parser's own root card (.bg-gray-50 .dark:bg-nord1 .shadow-lg) must stay
+   transparent so the reading-theme paper shows through. text-parser.css's
+   `.dark .text-parser-page .bg-gray-50 { background:#3b4252 !important }` would
+   otherwise paint a solid box on top of the theme. */
+.dark .epub-surface.epub-surface .text-parser-container > div {
+  background-color: transparent !important;
+  box-shadow: none !important;
+}
+
+/* text-parser.css: .dark .text-parser-page p { color:#e5e9f0 !important }
+   Tramples paragraph colours in the furigana view and conflicts with
+   the epub theme. Let the surface theme / Tailwind dark: class decide.
+   Overlay paragraphs (quick-look popup) are excluded: inheriting the reading
+   theme's ink there can leave dark-on-dark text on the popup card. */
+.dark .epub-surface.epub-surface p:not(.fixed p) {
+  color: inherit !important;
+}
+
+/* Floating overlays (quick-look word popup, its backdrop, the right-click
+   status menu) render above the paper, not on it - they keep their own UI
+   styling. The reading-surface overrides above exclude .fixed subtrees;
+   these two resets stop the paper's font/leading from *inheriting* in. */
+.epub-surface .text-parser-container .fixed {
+  line-height: 1.5;
+  font-family: ui-sans-serif, system-ui, sans-serif;
+}
+
+/* ---- Desktop gutter tap zones (paged mode): click the margins to turn ---- */
+.epub-tap-zone {
+  position: absolute;
+  top: 0;
+  bottom: 0;
+  /* Matches the reading surface's lg horizontal padding (px-10) so the zones
+     cover only the empty gutter, never clickable words. */
+  width: 2.5rem;
+  z-index: 10;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.15s ease;
+  cursor: pointer;
+}
+.epub-tap-zone:hover,
+.epub-tap-zone:focus-visible {
+  opacity: 0.5;
+}
+.epub-tap-zone:disabled {
+  visibility: hidden;
+}

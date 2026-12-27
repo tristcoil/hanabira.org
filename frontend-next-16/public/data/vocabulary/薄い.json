@@ -1,0 +1,128 @@
+{
+  "word": "薄い",
+  "reading": "うすい",
+  "english": "thin",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_薄い.mp3",
+  "jmdict": {
+    "original": "薄い",
+    "hiragana": "うすい",
+    "englishTranslations": [
+      "thin",
+      "weak (drink), light (color)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "薄",
+      "meanings": [
+        "dilute",
+        "thin",
+        "weak (tea)",
+        "pampas grass"
+      ],
+      "onReadings": [
+        "ハク"
+      ],
+      "kunReadings": [
+        "うす.い",
+        "うす-",
+        "-うす",
+        "うす.める",
+        "うす.まる",
+        "うす.らぐ",
+        "うす.ら-",
+        "うす.れる",
+        "すすき"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "このシャツは薄いので、夏にぴったりです。",
+      "romaji": "Kono shatsu wa usui node, natsu ni pittari desu.",
+      "english": "This shirt is thin, so it's perfect for summer."
+    }
+  ],
+  "synonyms": {
+    "word": "薄い",
+    "meaning": "thin",
+    "readings": [
+      "うすい"
+    ],
+    "children": [
+      {
+        "word": "細い",
+        "readings": [
+          "ほそい"
+        ],
+        "meaning": "thin, slender",
+        "usage": "For long thin things",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "薄い",
+    "meaning": "thin",
+    "readings": [
+      "うすい"
+    ],
+    "children": [
+      {
+        "word": "厚い",
+        "readings": [
+          "あつい"
+        ],
+        "meaning": "thick",
+        "children": []
+      },
+      {
+        "word": "濃い",
+        "readings": [
+          "こい"
+        ],
+        "meaning": "strong, dark",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "薄い",
+    "meaning": "thin",
+    "readings": [
+      "うすい"
+    ],
+    "children": [
+      {
+        "word": "薄い本",
+        "readings": [
+          "うすいほん"
+        ],
+        "meaning": "a thin book",
+        "children": []
+      },
+      {
+        "word": "薄いコーヒー",
+        "readings": [
+          "うすいコーヒー"
+        ],
+        "meaning": "weak coffee",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:29:17.268Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

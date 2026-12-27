@@ -1,0 +1,114 @@
+{
+  "word": "足",
+  "reading": "あし",
+  "english": "foot, leg",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_足.mp3",
+  "jmdict": {
+    "original": "足",
+    "hiragana": "あし",
+    "englishTranslations": [
+      "foot, leg"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "足",
+      "meanings": [
+        "leg",
+        "foot",
+        "be sufficient",
+        "counter for pairs of footwear"
+      ],
+      "onReadings": [
+        "ソク"
+      ],
+      "kunReadings": [
+        "あし",
+        "た.りる",
+        "た.る",
+        "た.す"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は足が痛くて歩けません。",
+      "romaji": "Kare wa ashi ga itakute arukemasen.",
+      "english": "He can't walk because his foot hurts."
+    }
+  ],
+  "synonyms": {
+    "word": "足",
+    "meaning": "foot, leg",
+    "readings": [
+      "あし"
+    ],
+    "children": [
+      {
+        "word": "脚",
+        "readings": [
+          "あし"
+        ],
+        "meaning": "leg",
+        "usage": "Same reading, for the leg specifically",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "足",
+    "meaning": "foot, leg",
+    "readings": [
+      "あし"
+    ],
+    "children": [
+      {
+        "word": "手",
+        "readings": [
+          "て"
+        ],
+        "meaning": "hand",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "足",
+    "meaning": "foot, leg",
+    "readings": [
+      "あし"
+    ],
+    "children": [
+      {
+        "word": "足が痛い",
+        "readings": [
+          "あしがいたい"
+        ],
+        "meaning": "one's feet hurt",
+        "children": []
+      },
+      {
+        "word": "足が速い",
+        "readings": [
+          "あしがはやい"
+        ],
+        "meaning": "to be a fast runner",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:49:42.550Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,228 @@
+{
+  "word": "貸す",
+  "reading": "かす",
+  "english": "to lend",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_貸す.mp3",
+  "jmdict": {
+    "original": "貸す",
+    "hiragana": "かす",
+    "englishTranslations": [
+      "to lend",
+      "to rent out"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "貸",
+      "meanings": [
+        "lend"
+      ],
+      "onReadings": [
+        "タイ"
+      ],
+      "kunReadings": [
+        "か.す",
+        "か.し-",
+        "かし-"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は友達に本を貸しました。",
+      "romaji": "Watashi wa tomodachi ni hon o Kashimashita.",
+      "english": "I lent a book to my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "貸す",
+    "meaning": "to lend",
+    "readings": [
+      "かす"
+    ],
+    "children": [
+      {
+        "word": "あげる",
+        "readings": [
+          "あげる"
+        ],
+        "meaning": "to give",
+        "usage": "Giving it for good, not lending",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "貸す",
+    "meaning": "to lend",
+    "readings": [
+      "かす"
+    ],
+    "children": [
+      {
+        "word": "借りる",
+        "readings": [
+          "かりる"
+        ],
+        "meaning": "to borrow",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "貸す",
+    "readings": [
+      "かす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "貸します",
+        "readings": [
+          "かします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "貸しました",
+            "readings": [
+              "かしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "貸しません",
+            "readings": [
+              "かしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "貸しませんでした",
+            "readings": [
+              "かしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "貸す",
+        "readings": [
+          "かす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "貸した",
+            "readings": [
+              "かした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "貸さない",
+            "readings": [
+              "かさない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "貸さなかった",
+            "readings": [
+              "かさなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "貸して",
+        "readings": [
+          "かして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "貸している",
+            "readings": [
+              "かしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "貸せる",
+        "readings": [
+          "かせる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "貸そう",
+        "readings": [
+          "かそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "貸せば",
+        "readings": [
+          "かせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "貸す",
+    "meaning": "to lend",
+    "readings": [
+      "かす"
+    ],
+    "children": [
+      {
+        "word": "本を貸す",
+        "readings": [
+          "ほんをかす"
+        ],
+        "meaning": "to lend a book",
+        "children": []
+      },
+      {
+        "word": "お金を貸す",
+        "readings": [
+          "おかねをかす"
+        ],
+        "meaning": "to lend money",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:22:09.502Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

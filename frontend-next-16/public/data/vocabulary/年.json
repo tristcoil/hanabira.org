@@ -1,0 +1,101 @@
+{
+  "word": "年",
+  "reading": "とし",
+  "english": "year",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_年.mp3",
+  "jmdict": {
+    "original": "年",
+    "hiragana": "とし",
+    "englishTranslations": [
+      "year",
+      "age"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "新しい年が始まりました。",
+      "romaji": "Atarashii toshi ga hajimarimashita.",
+      "english": "A new year has begun."
+    }
+  ],
+  "synonyms": {
+    "word": "年",
+    "meaning": "year",
+    "readings": [
+      "とし"
+    ],
+    "children": [
+      {
+        "word": "年齢",
+        "readings": [
+          "ねんれい"
+        ],
+        "meaning": "age",
+        "usage": "Formal, on forms",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "年",
+    "meaning": "year",
+    "readings": [
+      "とし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "年",
+    "meaning": "year",
+    "readings": [
+      "とし"
+    ],
+    "children": [
+      {
+        "word": "年を取る",
+        "readings": [
+          "としをとる"
+        ],
+        "meaning": "to get older",
+        "children": []
+      },
+      {
+        "word": "新しい年",
+        "readings": [
+          "あたらしいとし"
+        ],
+        "meaning": "the new year",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:27:08.639Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

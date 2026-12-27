@@ -1,0 +1,112 @@
+{
+  "word": "弱い",
+  "reading": "よわい",
+  "english": "weak",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_弱い.mp3",
+  "jmdict": {
+    "original": "弱い",
+    "hiragana": "よわい",
+    "englishTranslations": [
+      "weak"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "弱",
+      "meanings": [
+        "weak",
+        "frail"
+      ],
+      "onReadings": [
+        "ジャク"
+      ],
+      "kunReadings": [
+        "よわ.い",
+        "よわ.る",
+        "よわ.まる",
+        "よわ.める"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "妹は体が弱いです。",
+      "romaji": "Imouto wa karada ga yowai desu.",
+      "english": "My younger sister isn't very strong physically."
+    }
+  ],
+  "synonyms": {
+    "word": "弱い",
+    "meaning": "weak",
+    "readings": [
+      "よわい"
+    ],
+    "children": [
+      {
+        "word": "苦手",
+        "readings": [
+          "にがて"
+        ],
+        "meaning": "not good at",
+        "usage": "Weak at a subject or skill",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "弱い",
+    "meaning": "weak",
+    "readings": [
+      "よわい"
+    ],
+    "children": [
+      {
+        "word": "強い",
+        "readings": [
+          "つよい"
+        ],
+        "meaning": "strong",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "弱い",
+    "meaning": "weak",
+    "readings": [
+      "よわい"
+    ],
+    "children": [
+      {
+        "word": "体が弱い",
+        "readings": [
+          "からだがよわい"
+        ],
+        "meaning": "to have a weak constitution",
+        "children": []
+      },
+      {
+        "word": "お酒に弱い",
+        "readings": [
+          "おさけによわい"
+        ],
+        "meaning": "to get drunk easily",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:41:30.431Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,93 @@
+{
+  "word": "おばあさん",
+  "reading": "おばあさん",
+  "english": "grandmother",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_おばあさん.mp3",
+  "jmdict": {
+    "original": "お祖母さん",
+    "hiragana": "おばあさん",
+    "englishTranslations": [
+      "grandmother",
+      "elderly woman"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "おばあさんが公園で花を育てています。",
+      "romaji": "Obaasaan ga kouen de hana o sodateています。",
+      "english": "The grandmother is growing flowers in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "おばあさん",
+    "meaning": "grandmother",
+    "readings": [
+      "おばあさん"
+    ],
+    "children": [
+      {
+        "word": "祖母",
+        "readings": [
+          "そぼ"
+        ],
+        "meaning": "(my) grandmother",
+        "usage": "For your own grandmother, when talking to others",
+        "children": []
+      },
+      {
+        "word": "おばさん",
+        "readings": [
+          "おばさん"
+        ],
+        "meaning": "aunt, middle-aged woman",
+        "usage": "Short vowel: aunt, not grandmother",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "おばあさん",
+    "meaning": "grandmother",
+    "readings": [
+      "おばあさん"
+    ],
+    "children": [
+      {
+        "word": "おじいさん",
+        "readings": [
+          "おじいさん"
+        ],
+        "meaning": "grandfather",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "おばあさん",
+    "meaning": "grandmother",
+    "readings": [
+      "おばあさん"
+    ],
+    "children": [
+      {
+        "word": "おばあさんの家",
+        "readings": [
+          "おばあさんのいえ"
+        ],
+        "meaning": "grandmother's house",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:59:05.877Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

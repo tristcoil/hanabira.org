@@ -1,0 +1,241 @@
+{
+  "word": "作る",
+  "reading": "つくる",
+  "english": "to make, to create",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_作る.mp3",
+  "jmdict": {
+    "original": "作る",
+    "hiragana": "つくる",
+    "englishTranslations": [
+      "to make, to create",
+      "to cook, to prepare"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "作",
+      "meanings": [
+        "make",
+        "production",
+        "prepare",
+        "build"
+      ],
+      "onReadings": [
+        "サク",
+        "サ"
+      ],
+      "kunReadings": [
+        "つく.る",
+        "つく.り",
+        "-づく.り"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、私は朝ごはんを作ります。",
+      "romaji": "Maiasa, watashi wa asagohan o tsukurimasu.",
+      "english": "Every morning, I make breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "作る",
+    "meaning": "to make, to create",
+    "readings": [
+      "つくる"
+    ],
+    "children": [
+      {
+        "word": "造る",
+        "readings": [
+          "つくる"
+        ],
+        "meaning": "to build, to brew",
+        "usage": "Large-scale building or brewing",
+        "children": []
+      },
+      {
+        "word": "料理する",
+        "readings": [
+          "りょうりする"
+        ],
+        "meaning": "to cook",
+        "usage": "Only for cooking",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "作る",
+    "meaning": "to make, to create",
+    "readings": [
+      "つくる"
+    ],
+    "children": [
+      {
+        "word": "壊す",
+        "readings": [
+          "こわす"
+        ],
+        "meaning": "to break, to destroy",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "作る",
+    "readings": [
+      "つくる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "作ります",
+        "readings": [
+          "つくります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "作りました",
+            "readings": [
+              "つくりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "作りません",
+            "readings": [
+              "つくりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "作りませんでした",
+            "readings": [
+              "つくりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "作る",
+        "readings": [
+          "つくる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "作った",
+            "readings": [
+              "つくった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "作らない",
+            "readings": [
+              "つくらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "作らなかった",
+            "readings": [
+              "つくらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "作って",
+        "readings": [
+          "つくって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "作っている",
+            "readings": [
+              "つくっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "作れる",
+        "readings": [
+          "つくれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "作ろう",
+        "readings": [
+          "つくろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "作れば",
+        "readings": [
+          "つくれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "作る",
+    "meaning": "to make, to create",
+    "readings": [
+      "つくる"
+    ],
+    "children": [
+      {
+        "word": "料理を作る",
+        "readings": [
+          "りょうりをつくる"
+        ],
+        "meaning": "to cook a meal",
+        "children": []
+      },
+      {
+        "word": "友達を作る",
+        "readings": [
+          "ともだちをつくる"
+        ],
+        "meaning": "to make friends",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:02:35.743Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

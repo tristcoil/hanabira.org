@@ -1,0 +1,121 @@
+{
+  "word": "暗い",
+  "reading": "くらい",
+  "english": "dark",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_暗い.mp3",
+  "jmdict": {
+    "original": "暗い",
+    "hiragana": "くらい",
+    "englishTranslations": [
+      "dark",
+      "gloomy"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "暗",
+      "meanings": [
+        "darkness",
+        "disappear",
+        "shade",
+        "informal",
+        "grow dark",
+        "be blinded"
+      ],
+      "onReadings": [
+        "アン"
+      ],
+      "kunReadings": [
+        "くら.い",
+        "くら.む",
+        "くれ.る"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夜になると、外はとても暗いです。",
+      "romaji": "Yoru ni naru to, soto wa totemo kurai desu.",
+      "english": "When night falls, it gets very dark outside."
+    },
+    {
+      "japanese": "部屋が暗いので、明かりをつけてください。",
+      "romaji": "Heya ga kurai node, akari o tsukete kudasai.",
+      "english": "The room is dark, so please turn on the light."
+    }
+  ],
+  "synonyms": {
+    "word": "暗い",
+    "meaning": "dark",
+    "readings": [
+      "くらい"
+    ],
+    "children": [
+      {
+        "word": "薄暗い",
+        "readings": [
+          "うすぐらい"
+        ],
+        "meaning": "dim",
+        "usage": "Only a little dark",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "暗い",
+    "meaning": "dark",
+    "readings": [
+      "くらい"
+    ],
+    "children": [
+      {
+        "word": "明るい",
+        "readings": [
+          "あかるい"
+        ],
+        "meaning": "bright",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "暗い",
+    "meaning": "dark",
+    "readings": [
+      "くらい"
+    ],
+    "children": [
+      {
+        "word": "暗い部屋",
+        "readings": [
+          "くらいへや"
+        ],
+        "meaning": "a dark room",
+        "children": []
+      },
+      {
+        "word": "暗くなる",
+        "readings": [
+          "くらくなる"
+        ],
+        "meaning": "to get dark",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:03:32.554Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

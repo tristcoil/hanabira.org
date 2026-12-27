@@ -1,0 +1,123 @@
+{
+  "word": "靴下",
+  "reading": "くつした",
+  "english": "socks",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_靴下.mp3",
+  "jmdict": {
+    "original": "靴下",
+    "hiragana": "くつした",
+    "englishTranslations": [
+      "socks"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "靴",
+      "meanings": [
+        "shoes"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "くつ"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "下",
+      "meanings": [
+        "below",
+        "down",
+        "descend",
+        "give",
+        "low",
+        "inferior"
+      ],
+      "onReadings": [
+        "カ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "した",
+        "しも",
+        "もと",
+        "さ.げる",
+        "さ.がる",
+        "くだ.る",
+        "くだ.り",
+        "くだ.す",
+        "-くだ.す",
+        "くだ.さる",
+        "お.ろす",
+        "お.りる"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "新しい靴下を買って、履いてみました。",
+      "romaji": "Atarashii kutsushita o katte, haite mimashita.",
+      "english": "I bought new socks and tried them on."
+    }
+  ],
+  "synonyms": {
+    "word": "靴下",
+    "meaning": "socks",
+    "readings": [
+      "くつした"
+    ],
+    "children": [
+      {
+        "word": "ストッキング",
+        "readings": [
+          "ストッキング"
+        ],
+        "meaning": "stockings",
+        "usage": "Thin, often for women",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "靴下",
+    "meaning": "socks",
+    "readings": [
+      "くつした"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "靴下",
+    "meaning": "socks",
+    "readings": [
+      "くつした"
+    ],
+    "children": [
+      {
+        "word": "靴下をはく",
+        "readings": [
+          "くつしたをはく"
+        ],
+        "meaning": "to put on socks",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:00:32.519Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

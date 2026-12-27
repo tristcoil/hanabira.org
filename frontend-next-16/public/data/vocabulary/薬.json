@@ -1,0 +1,103 @@
+{
+  "word": "薬",
+  "reading": "くすり",
+  "english": "medicine, drug",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_薬.mp3",
+  "jmdict": {
+    "original": "薬",
+    "hiragana": "くすり",
+    "englishTranslations": [
+      "medicine, drug"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "薬",
+      "meanings": [
+        "medicine",
+        "chemical",
+        "enamel",
+        "gunpowder",
+        "benefit"
+      ],
+      "onReadings": [
+        "ヤク"
+      ],
+      "kunReadings": [
+        "くすり"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、薬を飲んで健康を守ります。",
+      "romaji": "Maiasa, kusuri o nonde kenkou o mamorimasu.",
+      "english": "Every morning, I take medicine to protect my health."
+    }
+  ],
+  "synonyms": {
+    "word": "薬",
+    "meaning": "medicine, drug",
+    "readings": [
+      "くすり"
+    ],
+    "children": [
+      {
+        "word": "薬局",
+        "readings": [
+          "やっきょく"
+        ],
+        "meaning": "pharmacy",
+        "usage": "Where you buy medicine",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "薬",
+    "meaning": "medicine, drug",
+    "readings": [
+      "くすり"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "薬",
+    "meaning": "medicine, drug",
+    "readings": [
+      "くすり"
+    ],
+    "children": [
+      {
+        "word": "薬を飲む",
+        "readings": [
+          "くすりをのむ"
+        ],
+        "meaning": "to take medicine",
+        "children": []
+      },
+      {
+        "word": "風邪薬",
+        "readings": [
+          "かぜぐすり"
+        ],
+        "meaning": "cold medicine",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:56:38.719Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

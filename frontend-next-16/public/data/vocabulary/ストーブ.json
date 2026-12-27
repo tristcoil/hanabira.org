@@ -1,0 +1,91 @@
+{
+  "word": "ストーブ",
+  "reading": "ストーブ",
+  "english": "(room) heater, stove",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ストーブ.mp3",
+  "jmdict": {
+    "original": "ストーブ",
+    "hiragana": "ストーブ",
+    "englishTranslations": [
+      "(room) heater, stove"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "冬にストーブを使って暖かくしています。",
+      "romaji": "Fuyu ni sutōbu o tsukatte atatakaku shiteimasu.",
+      "english": "I use the stove to keep warm in winter."
+    }
+  ],
+  "synonyms": {
+    "word": "ストーブ",
+    "meaning": "(room) heater, stove",
+    "readings": [
+      "ストーブ"
+    ],
+    "children": [
+      {
+        "word": "暖房",
+        "readings": [
+          "だんぼう"
+        ],
+        "meaning": "heating",
+        "usage": "Heating in general",
+        "children": []
+      },
+      {
+        "word": "エアコン",
+        "readings": [
+          "エアコン"
+        ],
+        "meaning": "air conditioner",
+        "usage": "Heats or cools the room",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ストーブ",
+    "meaning": "(room) heater, stove",
+    "readings": [
+      "ストーブ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ストーブ",
+    "meaning": "(room) heater, stove",
+    "readings": [
+      "ストーブ"
+    ],
+    "children": [
+      {
+        "word": "ストーブをつける",
+        "readings": [
+          "ストーブをつける"
+        ],
+        "meaning": "to turn on the heater",
+        "children": []
+      },
+      {
+        "word": "ストーブを消す",
+        "readings": [
+          "ストーブをけす"
+        ],
+        "meaning": "to turn off the heater",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:14:25.319Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

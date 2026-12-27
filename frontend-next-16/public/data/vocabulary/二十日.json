@@ -1,0 +1,136 @@
+{
+  "word": "二十日",
+  "reading": "はつか",
+  "english": "the twentieth day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_二十日.mp3",
+  "jmdict": {
+    "original": "二十日",
+    "hiragana": "はつか",
+    "englishTranslations": [
+      "the twentieth day of the month",
+      "twenty days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "二",
+      "meanings": [
+        "two",
+        "two radical (no. 7)"
+      ],
+      "onReadings": [
+        "ニ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "ふた",
+        "ふた.つ",
+        "ふたたび"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "十",
+      "meanings": [
+        "ten"
+      ],
+      "onReadings": [
+        "ジュウ",
+        "ジッ",
+        "ジュッ"
+      ],
+      "kunReadings": [
+        "とお",
+        "と",
+        "そ"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の誕生日は二十日だから、パーティーを計画しています。",
+      "romaji": "Kare no tanjoubi wa hatsuka dakara, paatii o keikaku shiteimasu.",
+      "english": "His birthday is on the twentieth, so we are planning a party."
+    }
+  ],
+  "synonyms": {
+    "word": "二十日",
+    "meaning": "the twentieth day of the month",
+    "readings": [
+      "はつか"
+    ],
+    "children": [
+      {
+        "word": "二十日間",
+        "readings": [
+          "はつかかん"
+        ],
+        "meaning": "for twenty days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "二十日",
+    "meaning": "the twentieth day of the month",
+    "readings": [
+      "はつか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "二十日",
+    "meaning": "the twentieth day of the month",
+    "readings": [
+      "はつか"
+    ],
+    "children": [
+      {
+        "word": "五月二十日",
+        "readings": [
+          "ごがつはつか"
+        ],
+        "meaning": "May 20th",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:12:38.107Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

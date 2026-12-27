@@ -1,0 +1,108 @@
+{
+  "word": "塩",
+  "reading": "しお",
+  "english": "salt",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_塩.mp3",
+  "jmdict": {
+    "original": "塩",
+    "hiragana": "しお",
+    "englishTranslations": [
+      "salt"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "塩",
+      "meanings": [
+        "salt"
+      ],
+      "onReadings": [
+        "エン"
+      ],
+      "kunReadings": [
+        "しお"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "料理に塩を加えると、味が引き立ちます。",
+      "romaji": "Ryouri ni shio o kuwaeru to, aji ga hikitachimasu.",
+      "english": "Adding salt to the dish enhances its flavor."
+    }
+  ],
+  "synonyms": {
+    "word": "塩",
+    "meaning": "salt",
+    "readings": [
+      "しお"
+    ],
+    "children": [
+      {
+        "word": "しょうゆ",
+        "readings": [
+          "しょうゆ"
+        ],
+        "meaning": "soy sauce",
+        "usage": "Another salty seasoning",
+        "children": []
+      },
+      {
+        "word": "砂糖",
+        "readings": [
+          "さとう"
+        ],
+        "meaning": "sugar",
+        "usage": "Sweet, not salty",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "塩",
+    "meaning": "salt",
+    "readings": [
+      "しお"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "塩",
+    "meaning": "salt",
+    "readings": [
+      "しお"
+    ],
+    "children": [
+      {
+        "word": "塩を入れる",
+        "readings": [
+          "しおをいれる"
+        ],
+        "meaning": "to add salt",
+        "children": []
+      },
+      {
+        "word": "塩辛い",
+        "readings": [
+          "しおからい"
+        ],
+        "meaning": "salty",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:44:50.750Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

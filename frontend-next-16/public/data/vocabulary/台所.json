@@ -1,0 +1,115 @@
+{
+  "word": "台所",
+  "reading": "だいどころ",
+  "english": "kitchen",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_台所.mp3",
+  "jmdict": {
+    "original": "台所",
+    "hiragana": "だいどころ",
+    "englishTranslations": [
+      "kitchen"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "台",
+      "meanings": [
+        "pedestal",
+        "a stand",
+        "counter for machines and vehicles"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "うてな",
+        "われ",
+        "つかさ"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "所",
+      "meanings": [
+        "place",
+        "extent"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "ところ",
+        "-ところ",
+        "どころ",
+        "とこ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "台所で夕食の準備をしています。",
+      "romaji": "Daidokoro de yuushoku no junbi o shiteimasu.",
+      "english": "I am preparing dinner in the kitchen."
+    }
+  ],
+  "synonyms": {
+    "word": "台所",
+    "meaning": "kitchen",
+    "readings": [
+      "だいどころ"
+    ],
+    "children": [
+      {
+        "word": "キッチン",
+        "readings": [
+          "キッチン"
+        ],
+        "meaning": "kitchen",
+        "usage": "Loanword, often a modern kitchen",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "台所",
+    "meaning": "kitchen",
+    "readings": [
+      "だいどころ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "台所",
+    "meaning": "kitchen",
+    "readings": [
+      "だいどころ"
+    ],
+    "children": [
+      {
+        "word": "台所で料理する",
+        "readings": [
+          "だいどころでりょうりする"
+        ],
+        "meaning": "to cook in the kitchen",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:39:23.574Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "word": "ええ",
+  "reading": "ええ",
+  "english": "yes (soft, conversational)",
+  "wordType": "Interjection",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ええ.mp3",
+  "jmdict": {
+    "original": "ええ",
+    "hiragana": "ええ",
+    "englishTranslations": [
+      "yes (soft, conversational)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "ええ、明日友達と映画に行きます。",
+      "romaji": "Ee, ashita tomodachi to eiga ni ikimasu.",
+      "english": "Yes, I will go to the movies with my friend tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "ええ",
+    "meaning": "yes (soft, conversational)",
+    "readings": [
+      "ええ"
+    ],
+    "children": [
+      {
+        "word": "はい",
+        "readings": [
+          "はい"
+        ],
+        "meaning": "yes",
+        "usage": "More formal and clear than ええ",
+        "children": []
+      },
+      {
+        "word": "うん",
+        "readings": [
+          "うん"
+        ],
+        "meaning": "yeah",
+        "usage": "Casual, with friends",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ええ",
+    "meaning": "yes (soft, conversational)",
+    "readings": [
+      "ええ"
+    ],
+    "children": [
+      {
+        "word": "いいえ",
+        "readings": [
+          "いいえ"
+        ],
+        "meaning": "no",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "ええ",
+    "meaning": "yes (soft, conversational)",
+    "readings": [
+      "ええ"
+    ],
+    "children": [
+      {
+        "word": "ええ、そうです",
+        "readings": [
+          "ええ、そうです"
+        ],
+        "meaning": "yes, that's right",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:38:14.140Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

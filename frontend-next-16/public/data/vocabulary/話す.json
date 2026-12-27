@@ -1,0 +1,241 @@
+{
+  "word": "話す",
+  "reading": "はなす",
+  "english": "to speak, to talk",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_話す.mp3",
+  "jmdict": {
+    "original": "話す",
+    "hiragana": "はなす",
+    "englishTranslations": [
+      "to speak, to talk"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "話",
+      "meanings": [
+        "tale",
+        "talk"
+      ],
+      "onReadings": [
+        "ワ"
+      ],
+      "kunReadings": [
+        "はな.す",
+        "はなし"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼と日本語を話すのはとても楽しいです。",
+      "romaji": "Kare to nihongo o hanasu no wa totemo tanoshii desu.",
+      "english": "Talking in Japanese with him is very fun."
+    },
+    {
+      "japanese": "私は毎日友達と日本語を話します。",
+      "romaji": "Watashi wa mainichi tomodachi to nihongo o hanashimasu.",
+      "english": "I speak Japanese with my friends every day."
+    }
+  ],
+  "synonyms": {
+    "word": "話す",
+    "meaning": "to speak, to talk",
+    "readings": [
+      "はなす"
+    ],
+    "children": [
+      {
+        "word": "言う",
+        "readings": [
+          "いう"
+        ],
+        "meaning": "to say",
+        "usage": "Saying a specific thing",
+        "children": []
+      },
+      {
+        "word": "しゃべる",
+        "readings": [
+          "しゃべる"
+        ],
+        "meaning": "to chat",
+        "usage": "Casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "話す",
+    "meaning": "to speak, to talk",
+    "readings": [
+      "はなす"
+    ],
+    "children": [
+      {
+        "word": "聞く",
+        "readings": [
+          "きく"
+        ],
+        "meaning": "to listen",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "話す",
+    "readings": [
+      "はなす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "話します",
+        "readings": [
+          "はなします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "話しました",
+            "readings": [
+              "はなしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "話しません",
+            "readings": [
+              "はなしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "話しませんでした",
+            "readings": [
+              "はなしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "話す",
+        "readings": [
+          "はなす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "話した",
+            "readings": [
+              "はなした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "話さない",
+            "readings": [
+              "はなさない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "話さなかった",
+            "readings": [
+              "はなさなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "話して",
+        "readings": [
+          "はなして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "話している",
+            "readings": [
+              "はなしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "話せる",
+        "readings": [
+          "はなせる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "話そう",
+        "readings": [
+          "はなそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "話せば",
+        "readings": [
+          "はなせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "話す",
+    "meaning": "to speak, to talk",
+    "readings": [
+      "はなす"
+    ],
+    "children": [
+      {
+        "word": "日本語を話す",
+        "readings": [
+          "にほんごをはなす"
+        ],
+        "meaning": "to speak Japanese",
+        "children": []
+      },
+      {
+        "word": "友達と話す",
+        "readings": [
+          "ともだちとはなす"
+        ],
+        "meaning": "to talk with a friend",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:15:25.708Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

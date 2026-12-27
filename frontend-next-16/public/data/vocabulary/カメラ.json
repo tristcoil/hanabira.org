@@ -1,0 +1,82 @@
+{
+  "word": "カメラ",
+  "reading": "カメラ",
+  "english": "camera",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_カメラ.mp3",
+  "jmdict": {
+    "original": "カメラ",
+    "hiragana": "カメラ",
+    "englishTranslations": [
+      "camera"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は新しいカメラで写真を撮りました。",
+      "romaji": "Kare wa atarashii kamera de shashin o torimashita.",
+      "english": "He took pictures with his new camera."
+    }
+  ],
+  "synonyms": {
+    "word": "カメラ",
+    "meaning": "camera",
+    "readings": [
+      "カメラ"
+    ],
+    "children": [
+      {
+        "word": "写真",
+        "readings": [
+          "しゃしん"
+        ],
+        "meaning": "photo",
+        "usage": "The picture, not the device",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "カメラ",
+    "meaning": "camera",
+    "readings": [
+      "カメラ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "カメラ",
+    "meaning": "camera",
+    "readings": [
+      "カメラ"
+    ],
+    "children": [
+      {
+        "word": "カメラで撮る",
+        "readings": [
+          "カメラでとる"
+        ],
+        "meaning": "to take (a photo) with a camera",
+        "children": []
+      },
+      {
+        "word": "デジタルカメラ",
+        "readings": [
+          "デジタルカメラ"
+        ],
+        "meaning": "digital camera",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:29:46.948Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

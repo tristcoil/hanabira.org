@@ -1,0 +1,140 @@
+{
+  "word": "掃除",
+  "reading": "そうじ",
+  "english": "cleaning",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_掃除.mp3",
+  "jmdict": {
+    "original": "掃除",
+    "hiragana": "そうじ",
+    "englishTranslations": [
+      "cleaning"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "掃",
+      "meanings": [
+        "sweep",
+        "brush"
+      ],
+      "onReadings": [
+        "ソウ",
+        "シュ"
+      ],
+      "kunReadings": [
+        "は.く"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "除",
+      "meanings": [
+        "exclude",
+        "division (x/3)",
+        "remove",
+        "abolish",
+        "cancel",
+        "except"
+      ],
+      "onReadings": [
+        "ジョ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "のぞ.く",
+        "-よ.け"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎週末に家の掃除をしています。",
+      "romaji": "Maishūmatsu ni ie no sōji o shiteimasu.",
+      "english": "I clean the house every weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "掃除",
+    "meaning": "cleaning",
+    "readings": [
+      "そうじ"
+    ],
+    "children": [
+      {
+        "word": "片付け",
+        "readings": [
+          "かたづけ"
+        ],
+        "meaning": "tidying up",
+        "usage": "Putting things away, not cleaning dirt",
+        "children": []
+      },
+      {
+        "word": "洗濯",
+        "readings": [
+          "せんたく"
+        ],
+        "meaning": "laundry",
+        "usage": "Washing clothes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "掃除",
+    "meaning": "cleaning",
+    "readings": [
+      "そうじ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "掃除",
+    "meaning": "cleaning",
+    "readings": [
+      "そうじ"
+    ],
+    "children": [
+      {
+        "word": "掃除する",
+        "readings": [
+          "そうじする"
+        ],
+        "meaning": "to clean",
+        "children": []
+      },
+      {
+        "word": "部屋の掃除",
+        "readings": [
+          "へやのそうじ"
+        ],
+        "meaning": "cleaning the room",
+        "children": []
+      },
+      {
+        "word": "掃除機",
+        "readings": [
+          "そうじき"
+        ],
+        "meaning": "vacuum cleaner",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:28:29.611Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

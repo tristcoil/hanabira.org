@@ -1,0 +1,83 @@
+{
+  "word": "ちょうど",
+  "reading": "ちょうど",
+  "english": "exactly, just",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ちょうど.mp3",
+  "jmdict": {
+    "original": "丁度",
+    "hiragana": "ちょうど",
+    "englishTranslations": [
+      "exactly, just",
+      "just now"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "ちょうど今、友達が家に来ました。",
+      "romaji": "Choudo ima, tomodachi ga ie ni kimashita.",
+      "english": "Just now, a friend came to my house."
+    }
+  ],
+  "synonyms": {
+    "word": "ちょうど",
+    "meaning": "exactly, just",
+    "readings": [
+      "ちょうど"
+    ],
+    "children": [
+      {
+        "word": "ぴったり",
+        "readings": [
+          "ぴったり"
+        ],
+        "meaning": "exactly, perfectly",
+        "usage": "Fits perfectly; ちょうど is exactly or just",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ちょうど",
+    "meaning": "exactly, just",
+    "readings": [
+      "ちょうど"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ちょうど",
+    "meaning": "exactly, just",
+    "readings": [
+      "ちょうど"
+    ],
+    "children": [
+      {
+        "word": "ちょうどいい",
+        "readings": [
+          "ちょうどいい"
+        ],
+        "meaning": "just right",
+        "children": []
+      },
+      {
+        "word": "三時ちょうど",
+        "readings": [
+          "さんじちょうど"
+        ],
+        "meaning": "three o'clock sharp",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:57:14.938Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

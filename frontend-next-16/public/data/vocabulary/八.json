@@ -1,0 +1,104 @@
+{
+  "word": "八",
+  "reading": "はち",
+  "english": "eight",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_八.mp3",
+  "jmdict": {
+    "original": "八",
+    "hiragana": "はち",
+    "englishTranslations": [
+      "eight"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "八",
+      "meanings": [
+        "eight",
+        "eight radical (no. 12)"
+      ],
+      "onReadings": [
+        "ハチ",
+        "ハツ"
+      ],
+      "kunReadings": [
+        "や",
+        "や.つ",
+        "やっ.つ",
+        "よう"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は八時に友達と待ち合わせをします。",
+      "romaji": "Kare wa hachi-ji ni tomodachi to machiawase o shimasu.",
+      "english": "He will meet his friends at eight o'clock."
+    }
+  ],
+  "synonyms": {
+    "word": "八",
+    "meaning": "eight",
+    "readings": [
+      "はち"
+    ],
+    "children": [
+      {
+        "word": "八つ",
+        "readings": [
+          "やっつ"
+        ],
+        "meaning": "eight (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "八",
+    "meaning": "eight",
+    "readings": [
+      "はち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "八",
+    "meaning": "eight",
+    "readings": [
+      "はち"
+    ],
+    "children": [
+      {
+        "word": "八時",
+        "readings": [
+          "はちじ"
+        ],
+        "meaning": "eight o'clock",
+        "children": []
+      },
+      {
+        "word": "八月",
+        "readings": [
+          "はちがつ"
+        ],
+        "meaning": "August",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:12:04.968Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

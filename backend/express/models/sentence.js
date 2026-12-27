@@ -19,6 +19,9 @@ const sentenceSchema = new Schema({
     sentence_audio: String,
     sentence_picture: String,
     key: { type: String, required: true },
+    // Dictionary forms written by flask/scripts/tokenize_sentence_bank.py -
+    // the i+1 engine and Flow read them through /e-api/v1/sentence-bank.
+    words: [String],
 });
 
 

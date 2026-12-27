@@ -1,0 +1,83 @@
+{
+  "word": "フォーク",
+  "reading": "フォーク",
+  "english": "fork",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_フォーク.mp3",
+  "jmdict": {
+    "original": "フォーク",
+    "hiragana": "フォーク",
+    "englishTranslations": [
+      "fork"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "サラダを食べるとき、フォークを使います。",
+      "romaji": "Sarada o taberu toki, fo-ku o tsukaimasu.",
+      "english": "I use a fork when eating salad."
+    }
+  ],
+  "synonyms": {
+    "word": "フォーク",
+    "meaning": "fork",
+    "readings": [
+      "フォーク"
+    ],
+    "children": [
+      {
+        "word": "ナイフ",
+        "readings": [
+          "ナイフ"
+        ],
+        "meaning": "knife",
+        "usage": "Used together with a fork",
+        "children": []
+      },
+      {
+        "word": "スプーン",
+        "readings": [
+          "スプーン"
+        ],
+        "meaning": "spoon",
+        "usage": "Another utensil",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "フォーク",
+    "meaning": "fork",
+    "readings": [
+      "フォーク"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "フォーク",
+    "meaning": "fork",
+    "readings": [
+      "フォーク"
+    ],
+    "children": [
+      {
+        "word": "フォークで食べる",
+        "readings": [
+          "フォークでたべる"
+        ],
+        "meaning": "to eat with a fork",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:37:03.172Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

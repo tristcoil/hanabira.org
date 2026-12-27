@@ -1,0 +1,116 @@
+{
+  "word": "辺",
+  "reading": "へん",
+  "english": "area, vicinity (around here)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_辺.mp3",
+  "jmdict": {
+    "original": "辺",
+    "hiragana": "へん",
+    "englishTranslations": [
+      "area, vicinity (around here)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "辺",
+      "meanings": [
+        "environs",
+        "boundary",
+        "border",
+        "vicinity"
+      ],
+      "onReadings": [
+        "ヘン"
+      ],
+      "kunReadings": [
+        "あた.り",
+        "ほと.り",
+        "-べ"
+      ],
+      "strokeCount": [
+        "5",
+        "4"
+      ],
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この辺に銀行はありますか。",
+      "romaji": "Kono hen ni ginkou wa arimasu ka.",
+      "english": "Is there a bank around here?"
+    }
+  ],
+  "synonyms": {
+    "word": "辺",
+    "meaning": "area, vicinity (around here)",
+    "readings": [
+      "へん"
+    ],
+    "children": [
+      {
+        "word": "近く",
+        "readings": [
+          "ちかく"
+        ],
+        "meaning": "nearby",
+        "usage": "Close to a place",
+        "children": []
+      },
+      {
+        "word": "あたり",
+        "readings": [
+          "あたり"
+        ],
+        "meaning": "around, vicinity",
+        "usage": "Very similar; あたり is a little more common",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "辺",
+    "meaning": "area, vicinity (around here)",
+    "readings": [
+      "へん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "辺",
+    "meaning": "area, vicinity (around here)",
+    "readings": [
+      "へん"
+    ],
+    "children": [
+      {
+        "word": "この辺",
+        "readings": [
+          "このへん"
+        ],
+        "meaning": "around here",
+        "children": []
+      },
+      {
+        "word": "この辺り",
+        "readings": [
+          "このあたり"
+        ],
+        "meaning": "around here",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:48:41.664Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

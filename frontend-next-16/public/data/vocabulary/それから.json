@@ -1,0 +1,75 @@
+{
+  "word": "それから",
+  "reading": "それから",
+  "english": "and then, after that",
+  "wordType": "Conjunction",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_それから.mp3",
+  "jmdict": {
+    "original": "それから",
+    "hiragana": "それから",
+    "englishTranslations": [
+      "and then, after that",
+      "since then"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "それから、私たちは公園に行きました。",
+      "romaji": "Sore kara, watashitachi wa kouen ni ikimashita.",
+      "english": "After that, we went to the park."
+    }
+  ],
+  "synonyms": {
+    "word": "それから",
+    "meaning": "and then, after that",
+    "readings": [
+      "それから"
+    ],
+    "children": [
+      {
+        "word": "そして",
+        "readings": [
+          "そして"
+        ],
+        "meaning": "and, and then",
+        "usage": "Simply adds; それから stresses the order",
+        "children": []
+      },
+      {
+        "word": "その後",
+        "readings": [
+          "そのあと"
+        ],
+        "meaning": "after that",
+        "usage": "Stresses time passing",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "それから",
+    "meaning": "and then, after that",
+    "readings": [
+      "それから"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "それから",
+    "meaning": "and then, after that",
+    "readings": [
+      "それから"
+    ],
+    "children": []
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:34:50.800Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

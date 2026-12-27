@@ -1,0 +1,125 @@
+{
+  "word": "有名",
+  "reading": "ゆうめい",
+  "english": "famous, well-known",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_有名.mp3",
+  "jmdict": {
+    "original": "有名",
+    "hiragana": "ゆうめい",
+    "englishTranslations": [
+      "famous, well-known"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "有",
+      "meanings": [
+        "possess",
+        "have",
+        "exist",
+        "happen",
+        "occur",
+        "approx"
+      ],
+      "onReadings": [
+        "ユウ",
+        "ウ"
+      ],
+      "kunReadings": [
+        "あ.る"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "名",
+      "meanings": [
+        "name",
+        "noted",
+        "distinguished",
+        "reputation"
+      ],
+      "onReadings": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kunReadings": [
+        "な",
+        "-な"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は日本で非常に有名な俳優です。",
+      "romaji": "Kare wa Nihon de hijō ni yūmei na haiyū desu.",
+      "english": "He is a very famous actor in Japan."
+    }
+  ],
+  "synonyms": {
+    "word": "有名",
+    "meaning": "famous, well-known",
+    "readings": [
+      "ゆうめい"
+    ],
+    "children": [
+      {
+        "word": "人気",
+        "readings": [
+          "にんき"
+        ],
+        "meaning": "popular",
+        "usage": "Liked by many; 有名 is known by many",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "有名",
+    "meaning": "famous, well-known",
+    "readings": [
+      "ゆうめい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "有名",
+    "meaning": "famous, well-known",
+    "readings": [
+      "ゆうめい"
+    ],
+    "children": [
+      {
+        "word": "有名な人",
+        "readings": [
+          "ゆうめいなひと"
+        ],
+        "meaning": "a famous person",
+        "children": []
+      },
+      {
+        "word": "有名になる",
+        "readings": [
+          "ゆうめいになる"
+        ],
+        "meaning": "to become famous",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:34:27.216Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

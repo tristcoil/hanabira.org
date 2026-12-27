@@ -1,0 +1,106 @@
+{
+  "word": "痛い",
+  "reading": "いたい",
+  "english": "painful, sore",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_痛い.mp3",
+  "jmdict": {
+    "original": "痛い",
+    "hiragana": "いたい",
+    "englishTranslations": [
+      "painful, sore",
+      "ouch!"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "痛",
+      "meanings": [
+        "pain",
+        "hurt",
+        "damage",
+        "bruise"
+      ],
+      "onReadings": [
+        "ツウ"
+      ],
+      "kunReadings": [
+        "いた.い",
+        "いた.む",
+        "いた.ましい",
+        "いた.める"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "転んで膝が痛いです。",
+      "romaji": "Koronde hiza ga itai desu.",
+      "english": "I fell and my knee hurts."
+    }
+  ],
+  "synonyms": {
+    "word": "痛い",
+    "meaning": "painful, sore",
+    "readings": [
+      "いたい"
+    ],
+    "children": [
+      {
+        "word": "苦しい",
+        "readings": [
+          "くるしい"
+        ],
+        "meaning": "painful, hard to bear",
+        "usage": "Suffering, e.g. breathing hard",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "痛い",
+    "meaning": "painful, sore",
+    "readings": [
+      "いたい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "痛い",
+    "meaning": "painful, sore",
+    "readings": [
+      "いたい"
+    ],
+    "children": [
+      {
+        "word": "頭が痛い",
+        "readings": [
+          "あたまがいたい"
+        ],
+        "meaning": "to have a headache",
+        "children": []
+      },
+      {
+        "word": "お腹が痛い",
+        "readings": [
+          "おなかがいたい"
+        ],
+        "meaning": "to have a stomachache",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:14:45.236Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

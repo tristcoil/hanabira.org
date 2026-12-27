@@ -1,0 +1,230 @@
+{
+  "word": "閉める",
+  "reading": "しめる",
+  "english": "to close, to shut (something)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_閉める.mp3",
+  "jmdict": {
+    "original": "閉める",
+    "hiragana": "しめる",
+    "englishTranslations": [
+      "to close, to shut (something)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "閉",
+      "meanings": [
+        "closed",
+        "shut"
+      ],
+      "onReadings": [
+        "ヘイ"
+      ],
+      "kunReadings": [
+        "と.じる",
+        "と.ざす",
+        "し.める",
+        "し.まる",
+        "た.てる"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "ドアを閉める前に、確認してください。",
+      "romaji": "Doa o shimeru mae ni, kakunin shite kudasai.",
+      "english": "Please check before you close the door."
+    }
+  ],
+  "synonyms": {
+    "word": "閉める",
+    "meaning": "to close, to shut (something)",
+    "readings": [
+      "しめる"
+    ],
+    "children": [
+      {
+        "word": "閉まる",
+        "readings": [
+          "しまる"
+        ],
+        "meaning": "to close",
+        "usage": "Intransitive: something closes by itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "閉める",
+    "meaning": "to close, to shut (something)",
+    "readings": [
+      "しめる"
+    ],
+    "children": [
+      {
+        "word": "開ける",
+        "readings": [
+          "あける"
+        ],
+        "meaning": "to open",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "閉める",
+    "readings": [
+      "しめる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "閉めます",
+        "readings": [
+          "しめます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "閉めました",
+            "readings": [
+              "しめました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "閉めません",
+            "readings": [
+              "しめません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "閉めませんでした",
+            "readings": [
+              "しめませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "閉める",
+        "readings": [
+          "しめる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "閉めた",
+            "readings": [
+              "しめた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "閉めない",
+            "readings": [
+              "しめない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "閉めなかった",
+            "readings": [
+              "しめなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "閉めて",
+        "readings": [
+          "しめて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "閉めている",
+            "readings": [
+              "しめている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "閉められる",
+        "readings": [
+          "しめられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "閉めよう",
+        "readings": [
+          "しめよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "閉めれば",
+        "readings": [
+          "しめれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "閉める",
+    "meaning": "to close, to shut (something)",
+    "readings": [
+      "しめる"
+    ],
+    "children": [
+      {
+        "word": "ドアを閉める",
+        "readings": [
+          "ドアをしめる"
+        ],
+        "meaning": "to close the door",
+        "children": []
+      },
+      {
+        "word": "窓を閉める",
+        "readings": [
+          "まどをしめる"
+        ],
+        "meaning": "to close the window",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:55:52.876Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

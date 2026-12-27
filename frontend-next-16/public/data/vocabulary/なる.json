@@ -1,0 +1,208 @@
+{
+  "word": "なる",
+  "reading": "なる",
+  "english": "to become",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_なる.mp3",
+  "jmdict": {
+    "original": "なる",
+    "hiragana": "なる",
+    "englishTranslations": [
+      "to become",
+      "to be (a time, an amount)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は先生になりたいと言っています。",
+      "romaji": "Kare wa sensei ni naritai to itteimasu.",
+      "english": "He says he wants to become a teacher."
+    }
+  ],
+  "synonyms": {
+    "word": "なる",
+    "meaning": "to become",
+    "readings": [
+      "なる"
+    ],
+    "children": [
+      {
+        "word": "変わる",
+        "readings": [
+          "かわる"
+        ],
+        "meaning": "to change",
+        "usage": "Changing; なる is becoming something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "なる",
+    "meaning": "to become",
+    "readings": [
+      "なる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "なる",
+    "readings": [
+      "なる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "なります",
+        "readings": [
+          "なります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "なりました",
+            "readings": [
+              "なりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "なりません",
+            "readings": [
+              "なりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "なりませんでした",
+            "readings": [
+              "なりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "なる",
+        "readings": [
+          "なる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "なった",
+            "readings": [
+              "なった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "ならない",
+            "readings": [
+              "ならない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "ならなかった",
+            "readings": [
+              "ならなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "なって",
+        "readings": [
+          "なって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "なっている",
+            "readings": [
+              "なっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "なれる",
+        "readings": [
+          "なれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "なろう",
+        "readings": [
+          "なろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "なれば",
+        "readings": [
+          "なれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "なる",
+    "meaning": "to become",
+    "readings": [
+      "なる"
+    ],
+    "children": [
+      {
+        "word": "先生になる",
+        "readings": [
+          "せんせいになる"
+        ],
+        "meaning": "to become a teacher",
+        "children": []
+      },
+      {
+        "word": "寒くなる",
+        "readings": [
+          "さむくなる"
+        ],
+        "meaning": "to get cold",
+        "children": []
+      },
+      {
+        "word": "春になる",
+        "readings": [
+          "はるになる"
+        ],
+        "meaning": "spring comes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:06:24.145Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

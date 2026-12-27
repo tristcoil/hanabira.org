@@ -1,0 +1,109 @@
+{
+  "word": "秋",
+  "reading": "あき",
+  "english": "autumn, fall",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_秋.mp3",
+  "jmdict": {
+    "original": "秋",
+    "hiragana": "あき",
+    "englishTranslations": [
+      "autumn, fall"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "秋",
+      "meanings": [
+        "autumn"
+      ],
+      "onReadings": [
+        "シュウ"
+      ],
+      "kunReadings": [
+        "あき",
+        "とき"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "秋は紅葉が美しい季節です。",
+      "romaji": "Aki wa kouyou ga utsukushii kisetsu desu.",
+      "english": "Autumn is a season when the leaves are beautiful."
+    }
+  ],
+  "synonyms": {
+    "word": "秋",
+    "meaning": "autumn, fall",
+    "readings": [
+      "あき"
+    ],
+    "children": [
+      {
+        "word": "紅葉",
+        "readings": [
+          "こうよう"
+        ],
+        "meaning": "autumn leaves",
+        "usage": "The red and yellow leaves of autumn",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "秋",
+    "meaning": "autumn, fall",
+    "readings": [
+      "あき"
+    ],
+    "children": [
+      {
+        "word": "春",
+        "readings": [
+          "はる"
+        ],
+        "meaning": "spring",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "秋",
+    "meaning": "autumn, fall",
+    "readings": [
+      "あき"
+    ],
+    "children": [
+      {
+        "word": "秋になる",
+        "readings": [
+          "あきになる"
+        ],
+        "meaning": "autumn comes",
+        "children": []
+      },
+      {
+        "word": "秋の空",
+        "readings": [
+          "あきのそら"
+        ],
+        "meaning": "the autumn sky",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:48:07.222Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

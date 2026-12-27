@@ -1,0 +1,170 @@
+.grammar-card {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  width: 100%;
+  max-width: 2000px;
+  height: auto;
+  border: none;
+  border-radius: 0;
+  box-shadow: none;
+  background-color: #f9fafb;
+  overflow: hidden;
+  margin: 0;
+  padding: 0;
+}
+
+.dark .grammar-card {
+  background-color: #3b4252;
+  color: #d8dee9;
+}
+
+.grammar-card__title {
+  font-size: 22px;
+  font-weight: 700;
+  text-align: center;
+  margin-bottom: 20px;
+  margin-top: 16px;
+}
+
+.dark .grammar-card__title {
+  color: #eceff4;
+}
+
+.grammar-card__grid {
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-gap: 16px;
+  width: 100%;
+  padding: 0 20px 20px 20px;
+}
+
+.grammar-card__explanation,
+.grammar-card__formation,
+.grammar-card__example {
+  font-size: 15px;
+  text-align: left;
+  line-height: 1.6;
+  margin-bottom: 4px;
+}
+
+.dark .grammar-card__explanation,
+.dark .grammar-card__formation,
+.dark .grammar-card__example {
+  color: #d8dee9;
+}
+
+.grammar-card__example {
+  border-top: 1px solid #e5e7eb;
+  padding-top: 10px;
+}
+
+.dark .grammar-card__example {
+  border-top-color: #4c566a;
+}
+
+.grammar-card__example-jp {
+  font-size: 18px;
+  font-weight: normal;
+  text-align: left;
+  margin-bottom: 6px;
+  line-height: 1.7;
+  letter-spacing: 0.04em;
+  display: flex;
+  align-items: baseline;
+  gap: 6px;
+  font-family: "Hiragino Kaku Gothic Pro", "Yu Gothic", sans-serif;
+}
+
+.dark .grammar-card__example-jp {
+  color: #eceff4;
+}
+
+.grammar-card__example-romaji,
+.grammar-card__example-en {
+  font-size: 14px;
+  font-style: italic;
+  text-align: left;
+  margin-bottom: 4px;
+}
+
+.dark .grammar-card__example-romaji,
+.dark .grammar-card__example-en {
+  color: #81a1c1;
+}
+
+.grammar-card__examples {
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 14px;
+  width: 100%;
+}
+
+.grammar-card__audio-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 28px;
+  height: 28px;
+  border-radius: 50%;
+  background-color: #eff6ff;
+  color: #3b82f6;
+  border: none;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 150ms ease;
+}
+
+.grammar-card__audio-btn:hover {
+  background-color: #dbeafe;
+}
+
+.dark .grammar-card__audio-btn {
+  background-color: rgba(136, 192, 208, 0.15);
+  color: #88c0d0;
+}
+
+.dark .grammar-card__audio-btn:hover {
+  background-color: rgba(136, 192, 208, 0.25);
+}
+
+/* Media query for mobile devices */
+@media (max-width: 768px) {
+  .grammar-card__grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Media query for larger devices */
+@media (min-width: 769px) and (max-width: 1199px) {
+  .grammar-card__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Media query for extra-large devices */
+@media (min-width: 1200px) {
+  .grammar-card__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  .grammar-card__examples {
+    grid-template-columns: 1fr 1fr;
+  }
+}
+
+/* Furigana (ruby) styling */
+.grammar-card__example-jp ruby {
+  ruby-align: center;
+}
+
+.grammar-card__example-jp rt {
+  font-size: 0.55em;
+  font-weight: 400;
+  color: #6b7280;
+  letter-spacing: 0.02em;
+}
+
+.dark .grammar-card__example-jp rt {
+  color: #81a1c1;
+}

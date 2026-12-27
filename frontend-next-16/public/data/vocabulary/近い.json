@@ -1,0 +1,115 @@
+{
+  "word": "近い",
+  "reading": "ちかい",
+  "english": "near, close",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_近い.mp3",
+  "jmdict": {
+    "original": "近い",
+    "hiragana": "ちかい",
+    "englishTranslations": [
+      "near, close"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "近",
+      "meanings": [
+        "near",
+        "early",
+        "akin",
+        "tantamount"
+      ],
+      "onReadings": [
+        "キン",
+        "コン"
+      ],
+      "kunReadings": [
+        "ちか.い"
+      ],
+      "strokeCount": [
+        "7",
+        "6"
+      ],
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "図書館はここから近いので行きましょう。",
+      "romaji": "Toshokan wa koko kara chikai node ikimashou.",
+      "english": "The library is close from here, so let's go."
+    }
+  ],
+  "synonyms": {
+    "word": "近い",
+    "meaning": "near, close",
+    "readings": [
+      "ちかい"
+    ],
+    "children": [
+      {
+        "word": "近く",
+        "readings": [
+          "ちかく"
+        ],
+        "meaning": "nearby",
+        "usage": "The noun: the area near something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "近い",
+    "meaning": "near, close",
+    "readings": [
+      "ちかい"
+    ],
+    "children": [
+      {
+        "word": "遠い",
+        "readings": [
+          "とおい"
+        ],
+        "meaning": "far",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "近い",
+    "meaning": "near, close",
+    "readings": [
+      "ちかい"
+    ],
+    "children": [
+      {
+        "word": "駅に近い",
+        "readings": [
+          "えきにちかい"
+        ],
+        "meaning": "close to the station",
+        "children": []
+      },
+      {
+        "word": "近い将来",
+        "readings": [
+          "ちかいしょうらい"
+        ],
+        "meaning": "the near future",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:52:39.064Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,238 @@
+{
+  "word": "頼む",
+  "reading": "たのむ",
+  "english": "to ask (for a favor), to request",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_頼む.mp3",
+  "jmdict": {
+    "original": "頼む",
+    "hiragana": "たのむ",
+    "englishTranslations": [
+      "to ask (for a favor), to request",
+      "to order (food)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "頼",
+      "meanings": [
+        "trust",
+        "request"
+      ],
+      "onReadings": [
+        "ライ"
+      ],
+      "kunReadings": [
+        "たの.む",
+        "たの.もしい",
+        "たよ.る"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達に手伝いを頼みました。",
+      "romaji": "Tomodachi ni tetsudai o tanomimashita.",
+      "english": "I asked a friend for help."
+    }
+  ],
+  "synonyms": {
+    "word": "頼む",
+    "meaning": "to ask (for a favor), to request",
+    "readings": [
+      "たのむ"
+    ],
+    "children": [
+      {
+        "word": "お願いする",
+        "readings": [
+          "おねがいする"
+        ],
+        "meaning": "to ask a favor",
+        "usage": "Polite way to request",
+        "children": []
+      },
+      {
+        "word": "注文する",
+        "readings": [
+          "ちゅうもんする"
+        ],
+        "meaning": "to order",
+        "usage": "Only for ordering",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "頼む",
+    "meaning": "to ask (for a favor), to request",
+    "readings": [
+      "たのむ"
+    ],
+    "children": [
+      {
+        "word": "断る",
+        "readings": [
+          "ことわる"
+        ],
+        "meaning": "to refuse",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "頼む",
+    "readings": [
+      "たのむ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "頼みます",
+        "readings": [
+          "たのみます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "頼みました",
+            "readings": [
+              "たのみました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "頼みません",
+            "readings": [
+              "たのみません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "頼みませんでした",
+            "readings": [
+              "たのみませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "頼む",
+        "readings": [
+          "たのむ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "頼んだ",
+            "readings": [
+              "たのんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "頼まない",
+            "readings": [
+              "たのまない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "頼まなかった",
+            "readings": [
+              "たのまなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "頼んで",
+        "readings": [
+          "たのんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "頼んでいる",
+            "readings": [
+              "たのんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "頼める",
+        "readings": [
+          "たのめる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "頼もう",
+        "readings": [
+          "たのもう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "頼めば",
+        "readings": [
+          "たのめば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "頼む",
+    "meaning": "to ask (for a favor), to request",
+    "readings": [
+      "たのむ"
+    ],
+    "children": [
+      {
+        "word": "手伝いを頼む",
+        "readings": [
+          "てつだいをたのむ"
+        ],
+        "meaning": "to ask for help",
+        "children": []
+      },
+      {
+        "word": "コーヒーを頼む",
+        "readings": [
+          "コーヒーをたのむ"
+        ],
+        "meaning": "to order coffee",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:45:36.559Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

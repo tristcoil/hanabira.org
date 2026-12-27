@@ -1,0 +1,134 @@
+{
+  "word": "蒸し暑い",
+  "reading": "むしあつい",
+  "english": "hot and humid, muggy",
+  "wordType": "Adjective",
+  "jlptLevel": "N3",
+  "subTag": "i-adjective",
+  "audioUrl": "/d-api/v1/audio/v_%E8%92%B8%E3%81%97%E6%9A%91%E3%81%84.mp3",
+  "jmdict": {
+    "original": "蒸し暑い",
+    "hiragana": "むしあつい",
+    "englishTranslations": [
+      "hot and humid, muggy"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "蒸",
+      "meanings": [
+        "steam",
+        "heat",
+        "sultry",
+        "foment",
+        "get musty"
+      ],
+      "onReadings": [
+        "ジョウ",
+        "セイ"
+      ],
+      "kunReadings": [
+        "む.す",
+        "む.れる",
+        "む.らす"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "暑",
+      "meanings": [
+        "sultry",
+        "hot",
+        "summer heat"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "あつ.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は蒸し暑いので、エアコンをつけましょう。",
+      "romaji": "Kyou wa mushiatsui node, eakon o tsukemashou.",
+      "english": "It's humid today, so let's turn on the air conditioner."
+    },
+    {
+      "japanese": "日本の夏は蒸し暑くて大変です。",
+      "romaji": "Nihon no natsu wa mushiatsukute taihen desu.",
+      "english": "Japanese summers are hot and humid, which is tough."
+    },
+    {
+      "japanese": "蒸し暑い日が続いています。",
+      "romaji": "Mushiatsui hi ga tsuzuite imasu.",
+      "english": "The hot and humid days continue."
+    }
+  ],
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:07:32.708Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "synonyms": {
+    "word": "蒸し暑い",
+    "meaning": "hot and humid, muggy",
+    "readings": [
+      "むしあつい"
+    ],
+    "children": [
+      {
+        "word": "暑い",
+        "readings": [
+          "あつい"
+        ],
+        "meaning": "hot",
+        "usage": "Hot, not necessarily humid",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "蒸し暑い",
+    "meaning": "hot and humid, muggy",
+    "readings": [
+      "むしあつい"
+    ],
+    "children": [
+      {
+        "word": "蒸し暑い夏",
+        "readings": [
+          "むしあついなつ"
+        ],
+        "meaning": "a muggy summer",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "蒸し暑い",
+    "meaning": "hot and humid, muggy",
+    "readings": [
+      "むしあつい"
+    ],
+    "children": [
+      {
+        "word": "涼しい",
+        "readings": [
+          "すずしい"
+        ],
+        "meaning": "cool",
+        "children": []
+      }
+    ]
+  }
+}

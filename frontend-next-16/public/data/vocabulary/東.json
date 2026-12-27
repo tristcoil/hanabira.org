@@ -1,0 +1,108 @@
+{
+  "word": "東",
+  "reading": "ひがし",
+  "english": "east",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_東.mp3",
+  "jmdict": {
+    "original": "東",
+    "hiragana": "ひがし",
+    "englishTranslations": [
+      "east"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "東",
+      "meanings": [
+        "east"
+      ],
+      "onReadings": [
+        "トウ"
+      ],
+      "kunReadings": [
+        "ひがし"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は東の方向に行きます。",
+      "romaji": "Watashi wa higashi no hokō ni ikimasu.",
+      "english": "I will go in the eastern direction."
+    }
+  ],
+  "synonyms": {
+    "word": "東",
+    "meaning": "east",
+    "readings": [
+      "ひがし"
+    ],
+    "children": [
+      {
+        "word": "東口",
+        "readings": [
+          "ひがしぐち"
+        ],
+        "meaning": "east exit",
+        "usage": "The east exit of a station",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "東",
+    "meaning": "east",
+    "readings": [
+      "ひがし"
+    ],
+    "children": [
+      {
+        "word": "西",
+        "readings": [
+          "にし"
+        ],
+        "meaning": "west",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "東",
+    "meaning": "east",
+    "readings": [
+      "ひがし"
+    ],
+    "children": [
+      {
+        "word": "東京",
+        "readings": [
+          "とうきょう"
+        ],
+        "meaning": "Tokyo (lit. eastern capital)",
+        "children": []
+      },
+      {
+        "word": "東の空",
+        "readings": [
+          "ひがしのそら"
+        ],
+        "meaning": "the eastern sky",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:24:01.882Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

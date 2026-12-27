@@ -1,0 +1,92 @@
+{
+  "word": "つまらない",
+  "reading": "つまらない",
+  "english": "boring, dull",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_つまらない.mp3",
+  "jmdict": {
+    "original": "詰まらない",
+    "hiragana": "つまらない",
+    "englishTranslations": [
+      "boring, dull",
+      "trivial"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この映画はつまらないと思います。",
+      "romaji": "kono eiga wa tsumaranai to omoimasu.",
+      "english": "I think this movie is boring."
+    }
+  ],
+  "synonyms": {
+    "word": "つまらない",
+    "meaning": "boring, dull",
+    "readings": [
+      "つまらない"
+    ],
+    "children": [
+      {
+        "word": "たいくつ",
+        "readings": [
+          "たいくつ"
+        ],
+        "meaning": "bored, tedious",
+        "usage": "How you feel; つまらない judges the thing",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "つまらない",
+    "meaning": "boring, dull",
+    "readings": [
+      "つまらない"
+    ],
+    "children": [
+      {
+        "word": "おもしろい",
+        "readings": [
+          "おもしろい"
+        ],
+        "meaning": "interesting",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "つまらない",
+    "meaning": "boring, dull",
+    "readings": [
+      "つまらない"
+    ],
+    "children": [
+      {
+        "word": "つまらない映画",
+        "readings": [
+          "つまらないえいが"
+        ],
+        "meaning": "a boring movie",
+        "children": []
+      },
+      {
+        "word": "つまらないものですが",
+        "readings": [
+          "つまらないものですが"
+        ],
+        "meaning": "it's only something small (said when giving a gift)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:04:54.484Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

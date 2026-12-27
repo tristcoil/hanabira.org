@@ -1,0 +1,91 @@
+{
+  "word": "メートル",
+  "reading": "メートル",
+  "english": "meter (unit of length)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_メートル.mp3",
+  "jmdict": {
+    "original": "メートル",
+    "hiragana": "メートル",
+    "englishTranslations": [
+      "meter (unit of length)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "駅まで五百メートルです。",
+      "romaji": "Eki made gohyaku meetoru desu.",
+      "english": "It is 500 meters to the station."
+    }
+  ],
+  "synonyms": {
+    "word": "メートル",
+    "meaning": "meter (unit of length)",
+    "readings": [
+      "メートル"
+    ],
+    "children": [
+      {
+        "word": "センチ",
+        "readings": [
+          "センチ"
+        ],
+        "meaning": "centimeter",
+        "usage": "A hundredth of a meter",
+        "children": []
+      },
+      {
+        "word": "キロ",
+        "readings": [
+          "キロ"
+        ],
+        "meaning": "kilometer (short for キロメートル)",
+        "usage": "A thousand meters",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "メートル",
+    "meaning": "meter (unit of length)",
+    "readings": [
+      "メートル"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "メートル",
+    "meaning": "meter (unit of length)",
+    "readings": [
+      "メートル"
+    ],
+    "children": [
+      {
+        "word": "百メートル",
+        "readings": [
+          "ひゃくメートル"
+        ],
+        "meaning": "100 meters",
+        "children": []
+      },
+      {
+        "word": "何メートル",
+        "readings": [
+          "なんメートル"
+        ],
+        "meaning": "how many meters",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:21:47.909Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

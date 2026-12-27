@@ -1,0 +1,228 @@
+{
+  "word": "祈る",
+  "reading": "いのる",
+  "english": "to pray",
+  "wordType": "Verb",
+  "jlptLevel": "N3",
+  "subTag": "verbs-1",
+  "audioUrl": "/d-api/v1/audio/v_%E7%A5%88%E3%82%8B.mp3",
+  "jmdict": {
+    "original": "祈る",
+    "hiragana": "いのる",
+    "englishTranslations": [
+      "to pray",
+      "to wish (for)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "祈",
+      "meanings": [
+        "pray",
+        "wish"
+      ],
+      "onReadings": [
+        "キ"
+      ],
+      "kunReadings": [
+        "いの.る"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友人の成功を祈るメッセージを送った。",
+      "romaji": "Yuujin no seikou o inoru messeeji o okutta.",
+      "english": "I sent a message to pray for my friend's success."
+    },
+    {
+      "japanese": "幸運を祈るためにお参りに行った。",
+      "romaji": "Kouun o inoru tame ni o-mairi ni itta.",
+      "english": "I went to pray for good luck."
+    },
+    {
+      "japanese": "彼女は試験に合格するように毎晩祈っていました。",
+      "romaji": "Kanojo wa shiken ni goukaku suru you ni maiban inotte imashita.",
+      "english": "She prayed every night to pass the exam."
+    }
+  ],
+  "synonyms": {
+    "word": "祈る",
+    "meaning": "to pray",
+    "readings": [
+      "いのる"
+    ],
+    "children": [
+      {
+        "word": "願う",
+        "readings": [
+          "ねがう"
+        ],
+        "meaning": "to wish, to hope",
+        "usage": "Wishing for something to happen",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "祈る",
+    "readings": [
+      "いのる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "祈ります",
+        "readings": [
+          "いのります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "祈りました",
+            "readings": [
+              "いのりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "祈りません",
+            "readings": [
+              "いのりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "祈りませんでした",
+            "readings": [
+              "いのりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "祈る",
+        "readings": [
+          "いのる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "祈った",
+            "readings": [
+              "いのった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "祈らない",
+            "readings": [
+              "いのらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "祈らなかった",
+            "readings": [
+              "いのらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "祈って",
+        "readings": [
+          "いのって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "祈っている",
+            "readings": [
+              "いのっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "祈れる",
+        "readings": [
+          "いのれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "祈ろう",
+        "readings": [
+          "いのろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "祈れば",
+        "readings": [
+          "いのれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:07:09.967Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  },
+  "collocations": {
+    "word": "祈る",
+    "meaning": "to pray",
+    "readings": [
+      "いのる"
+    ],
+    "children": [
+      {
+        "word": "成功を祈る",
+        "readings": [
+          "せいこうをいのる"
+        ],
+        "meaning": "to wish someone success",
+        "children": []
+      },
+      {
+        "word": "神様に祈る",
+        "readings": [
+          "かみさまにいのる"
+        ],
+        "meaning": "to pray to God",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "祈る",
+    "meaning": "to pray",
+    "readings": [
+      "いのる"
+    ],
+    "children": []
+  }
+}

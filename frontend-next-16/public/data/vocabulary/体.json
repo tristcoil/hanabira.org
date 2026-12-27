@@ -1,0 +1,132 @@
+{
+  "word": "体",
+  "reading": "からだ",
+  "english": "body",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_体.mp3",
+  "jmdict": {
+    "original": "体",
+    "hiragana": "からだ",
+    "englishTranslations": [
+      "body",
+      "health"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "体",
+      "meanings": [
+        "body",
+        "substance",
+        "object",
+        "reality",
+        "counter for images"
+      ],
+      "onReadings": [
+        "タイ",
+        "テイ"
+      ],
+      "kunReadings": [
+        "からだ",
+        "かたち"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日運動して、体を健康に保っています。",
+      "romaji": "Mainichi undou shite, karada o kenkou ni tamotteimasu.",
+      "english": "I exercise every day to keep my body healthy."
+    }
+  ],
+  "synonyms": {
+    "word": "体",
+    "meaning": "body",
+    "readings": [
+      "からだ"
+    ],
+    "children": [
+      {
+        "word": "身体",
+        "readings": [
+          "しんたい"
+        ],
+        "meaning": "body",
+        "usage": "Formal and medical",
+        "children": []
+      },
+      {
+        "word": "健康",
+        "readings": [
+          "けんこう"
+        ],
+        "meaning": "health",
+        "usage": "Health, not the body itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "体",
+    "meaning": "body",
+    "readings": [
+      "からだ"
+    ],
+    "children": [
+      {
+        "word": "心",
+        "readings": [
+          "こころ"
+        ],
+        "meaning": "mind, heart",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "体",
+    "meaning": "body",
+    "readings": [
+      "からだ"
+    ],
+    "children": [
+      {
+        "word": "体にいい",
+        "readings": [
+          "からだにいい"
+        ],
+        "meaning": "good for your health",
+        "children": []
+      },
+      {
+        "word": "体を洗う",
+        "readings": [
+          "からだをあらう"
+        ],
+        "meaning": "to wash yourself",
+        "children": []
+      },
+      {
+        "word": "体が弱い",
+        "readings": [
+          "からだがよわい"
+        ],
+        "meaning": "to have a weak constitution",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:32:12.168Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

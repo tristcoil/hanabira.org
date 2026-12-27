@@ -1,0 +1,120 @@
+{
+  "word": "地図",
+  "reading": "ちず",
+  "english": "map",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_地図.mp3",
+  "jmdict": {
+    "original": "地図",
+    "hiragana": "ちず",
+    "englishTranslations": [
+      "map"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "地",
+      "meanings": [
+        "ground",
+        "earth"
+      ],
+      "onReadings": [
+        "チ",
+        "ジ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "図",
+      "meanings": [
+        "map",
+        "drawing",
+        "plan",
+        "extraordinary",
+        "audacious"
+      ],
+      "onReadings": [
+        "ズ",
+        "ト"
+      ],
+      "kunReadings": [
+        "え",
+        "はか.る"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "旅行の前に地図を確認しておく必要があります。",
+      "romaji": "Ryokou no mae ni chizu o kakunin shite oku hitsuyou ga arimasu.",
+      "english": "You need to check the map before the trip."
+    }
+  ],
+  "synonyms": {
+    "word": "地図",
+    "meaning": "map",
+    "readings": [
+      "ちず"
+    ],
+    "children": [
+      {
+        "word": "道順",
+        "readings": [
+          "みちじゅん"
+        ],
+        "meaning": "directions, route",
+        "usage": "How to get somewhere",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "地図",
+    "meaning": "map",
+    "readings": [
+      "ちず"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "地図",
+    "meaning": "map",
+    "readings": [
+      "ちず"
+    ],
+    "children": [
+      {
+        "word": "地図を見る",
+        "readings": [
+          "ちずをみる"
+        ],
+        "meaning": "to look at a map",
+        "children": []
+      },
+      {
+        "word": "地図を書く",
+        "readings": [
+          "ちずをかく"
+        ],
+        "meaning": "to draw a map",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:55:22.445Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

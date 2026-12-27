@@ -1,0 +1,91 @@
+{
+  "word": "スリッパ",
+  "reading": "スリッパ",
+  "english": "slippers",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_スリッパ.mp3",
+  "jmdict": {
+    "original": "スリッパ",
+    "hiragana": "スリッパ",
+    "englishTranslations": [
+      "slippers"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "家の中ではスリッパを履くことが好きです。",
+      "romaji": "Ie no naka dewa surippa o haku koto ga suki desu.",
+      "english": "I like to wear slippers inside the house."
+    }
+  ],
+  "synonyms": {
+    "word": "スリッパ",
+    "meaning": "slippers",
+    "readings": [
+      "スリッパ"
+    ],
+    "children": [
+      {
+        "word": "くつ",
+        "readings": [
+          "くつ"
+        ],
+        "meaning": "shoes",
+        "usage": "Worn outside; slippers are for indoors",
+        "children": []
+      },
+      {
+        "word": "サンダル",
+        "readings": [
+          "サンダル"
+        ],
+        "meaning": "sandals",
+        "usage": "Open shoes for outside",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "スリッパ",
+    "meaning": "slippers",
+    "readings": [
+      "スリッパ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "スリッパ",
+    "meaning": "slippers",
+    "readings": [
+      "スリッパ"
+    ],
+    "children": [
+      {
+        "word": "スリッパをはく",
+        "readings": [
+          "スリッパをはく"
+        ],
+        "meaning": "to put on slippers",
+        "children": []
+      },
+      {
+        "word": "スリッパに履き替える",
+        "readings": [
+          "スリッパにはきかえる"
+        ],
+        "meaning": "to change into slippers",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:17:56.608Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

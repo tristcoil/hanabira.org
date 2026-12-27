@@ -1,0 +1,116 @@
+{
+  "word": "家",
+  "reading": "いえ",
+  "english": "house, home",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_家.mp3",
+  "jmdict": {
+    "original": "家",
+    "hiragana": "いえ",
+    "englishTranslations": [
+      "house, home"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "家",
+      "meanings": [
+        "house",
+        "home",
+        "family",
+        "professional",
+        "expert",
+        "performer"
+      ],
+      "onReadings": [
+        "カ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "いえ",
+        "や",
+        "うち"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の家は公園の近くにあります。",
+      "romaji": "Watashi no ie wa kouen no chikaku ni arimasu.",
+      "english": "My house is near the park."
+    }
+  ],
+  "synonyms": {
+    "word": "家",
+    "meaning": "house, home",
+    "readings": [
+      "いえ"
+    ],
+    "children": [
+      {
+        "word": "うち",
+        "readings": [
+          "うち"
+        ],
+        "meaning": "home, my place",
+        "usage": "Warmer, 'home'; 家 is also the building",
+        "children": []
+      },
+      {
+        "word": "住まい",
+        "readings": [
+          "すまい"
+        ],
+        "meaning": "residence",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "家",
+    "meaning": "house, home",
+    "readings": [
+      "いえ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "家",
+    "meaning": "house, home",
+    "readings": [
+      "いえ"
+    ],
+    "children": [
+      {
+        "word": "家に帰る",
+        "readings": [
+          "いえにかえる"
+        ],
+        "meaning": "to go home",
+        "children": []
+      },
+      {
+        "word": "家を出る",
+        "readings": [
+          "いえをでる"
+        ],
+        "meaning": "to leave home",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:08:45.782Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

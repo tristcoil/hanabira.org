@@ -1,0 +1,152 @@
+{
+  "key": "jlpt_n5_reading_06",
+  "title": "The Four Seasons",
+  "titleRomaji": "Kisetsu to Tenki",
+  "titleJp": "季節と天気",
+  "p_tag": "jlpt_n5",
+  "s_tag": "nature",
+  "shortDescription": "A beginner story about Japan's four seasons and their weather. Practices 〜があります, 一番 (the most), and weather and nature vocabulary.",
+  "shortDescriptionRomaji": "Nihon no yottsu no kisetsu to tenki ni tsuite no hanashi desu.",
+  "shortDescriptionJp": "日本の四つの季節と天気についての話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_06/jlpt_n5_reading_06_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_06/jlpt_n5_reading_06_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_06/jlpt_n5_reading_06_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_06/jlpt_n5_reading_06_en_full.mp3",
+  "japaneseText": [
+    "日本には四つの季節があります。春は、あたたかいです。桜の花がたくさんさきます。私は春が一番好きです。",
+    "夏はとても暑いです。海で泳ぐ人が多いです。秋は涼しくて、気持ちがいいです。山の木が赤や黄色になります。",
+    "冬は寒いです。北の方では、雪がたくさんふります。私は冬に温かいスープを飲みます。どの季節も、すばらしいです。"
+  ],
+  "romanizedText": [
+    "Nihon ni wa yottsu no kisetsu ga arimasu. Haru wa, atatakai desu. Sakura no hana ga takusan sakimasu. Watashi wa haru ga ichiban suki desu.",
+    "Natsu wa totemo atsui desu. Umi de oyogu hito ga ooi desu. Aki wa suzushikute, kimochi ga ii desu. Yama no ki ga aka ya kiiro ni narimasu.",
+    "Fuyu wa samui desu. Kita no hou de wa, yuki ga takusan furimasu. Watashi wa fuyu ni atatakai suupu wo nomimasu. Dono kisetsu mo, subarashii desu."
+  ],
+  "englishTranslation": [
+    "Japan has four seasons. Spring is warm. Many cherry blossoms bloom. I like spring the most.",
+    "Summer is very hot. Many people swim in the sea. Autumn is cool and pleasant. The mountain trees turn red and yellow.",
+    "Winter is cold. In the north, a lot of snow falls. In winter, I drink warm soup. Every season is wonderful."
+  ],
+  "readingVocabulary": [
+    "季節 (きせつ) - Kisetsu - Season",
+    "春 (はる) - Haru - Spring",
+    "夏 (なつ) - Natsu - Summer",
+    "秋 (あき) - Aki - Autumn",
+    "冬 (ふゆ) - Fuyu - Winter",
+    "暑い (あつい) - Atsui - Hot (weather)",
+    "寒い (さむい) - Samui - Cold (weather)",
+    "雪 (ゆき) - Yuki - Snow",
+    "海 (うみ) - Umi - Sea",
+    "山 (やま) - Yama - Mountain"
+  ],
+  "readingVocabularyEn": [
+    "season (季節) - Japan has four seasons. A part of the year with its own weather.",
+    "spring (春) - Spring is warm. The season after winter.",
+    "summer (夏) - Summer is very hot. The hottest season.",
+    "autumn (秋) - Autumn is cool. The season after summer.",
+    "winter (冬) - Winter is cold. The coldest season.",
+    "hot (暑い) - Summer is very hot. Having a high temperature.",
+    "cold (寒い) - Winter is cold. Having a low temperature.",
+    "snow (雪) - A lot of snow falls in the north. White flakes that fall in winter.",
+    "sea (海) - Many people swim in the sea. A large body of salt water.",
+    "mountain (山) - The mountain trees turn red. A very high hill."
+  ],
+  "readingGrammar": [
+    "〜があります - ga arimasu - States that something exists. Example: 四つの季節があります (There are four seasons).",
+    "一番 - ichiban - Means 'the most' or 'number one'. Example: 春が一番好きです (I like spring the most).",
+    "〜くて - kute - Connects i-adjectives. Example: 涼しくて、気持ちがいいです (It is cool and pleasant).",
+    "〜や〜 - ya - Lists examples ('and, among others'). Example: 赤や黄色 (red and yellow, etc.).",
+    "〜も - mo - With a question word means 'every'. Example: どの季節も (every season)."
+  ],
+  "readingGrammarEn": [
+    "'There are four seasons' - 四つの季節があります - Using 〜があります to say something exists.",
+    "'I like spring the most' - 春が一番好きです - Using 一番 to mark the top preference.",
+    "'Red and yellow' - 赤や黄色 - Using 〜や to give non-exhaustive examples."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "日本には四つの季節があります。",
+      "romanization": "Nihon ni wa yottsu no kisetsu ga arimasu.",
+      "translation": "Japan has four seasons.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_01.mp3"
+    },
+    {
+      "japanese": "春は、あたたかいです。",
+      "romanization": "Haru wa, atatakai desu.",
+      "translation": "Spring is warm.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_02.mp3"
+    },
+    {
+      "japanese": "桜の花がたくさんさきます。",
+      "romanization": "Sakura no hana ga takusan sakimasu.",
+      "translation": "Many cherry blossoms bloom.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_03.mp3"
+    },
+    {
+      "japanese": "私は春が一番好きです。",
+      "romanization": "Watashi wa haru ga ichiban suki desu.",
+      "translation": "I like spring the most.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_04.mp3"
+    },
+    {
+      "japanese": "夏はとても暑いです。",
+      "romanization": "Natsu wa totemo atsui desu.",
+      "translation": "Summer is very hot.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_05.mp3"
+    },
+    {
+      "japanese": "海で泳ぐ人が多いです。",
+      "romanization": "Umi de oyogu hito ga ooi desu.",
+      "translation": "Many people swim in the sea.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_06.mp3"
+    },
+    {
+      "japanese": "秋は涼しくて、気持ちがいいです。",
+      "romanization": "Aki wa suzushikute, kimochi ga ii desu.",
+      "translation": "Autumn is cool and pleasant.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_07.mp3"
+    },
+    {
+      "japanese": "山の木が赤や黄色になります。",
+      "romanization": "Yama no ki ga aka ya kiiro ni narimasu.",
+      "translation": "The mountain trees turn red and yellow.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_08.mp3"
+    },
+    {
+      "japanese": "冬は寒いです。",
+      "romanization": "Fuyu wa samui desu.",
+      "translation": "Winter is cold.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_09.mp3"
+    },
+    {
+      "japanese": "北の方では、雪がたくさんふります。",
+      "romanization": "Kita no hou de wa, yuki ga takusan furimasu.",
+      "translation": "In the north, a lot of snow falls.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_10.mp3"
+    },
+    {
+      "japanese": "私は冬に温かいスープを飲みます。",
+      "romanization": "Watashi wa fuyu ni atatakai suupu wo nomimasu.",
+      "translation": "In winter, I drink warm soup.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_11.mp3"
+    },
+    {
+      "japanese": "どの季節も、すばらしいです。",
+      "romanization": "Dono kisetsu mo, subarashii desu.",
+      "translation": "Every season is wonderful.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_06/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_06/r_en_12.mp3"
+    }
+  ]
+}

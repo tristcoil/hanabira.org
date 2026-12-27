@@ -1,0 +1,92 @@
+{
+  "word": "いつも",
+  "reading": "いつも",
+  "english": "always",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いつも.mp3",
+  "jmdict": {
+    "original": "何時も",
+    "hiragana": "いつも",
+    "englishTranslations": [
+      "always",
+      "usually"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私はいつも朝ごはんを食べます。",
+      "romaji": "Watashi wa itsumo asagohan o tabemasu.",
+      "english": "I always eat breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "いつも",
+    "meaning": "always",
+    "readings": [
+      "いつも"
+    ],
+    "children": [
+      {
+        "word": "毎日",
+        "readings": [
+          "まいにち"
+        ],
+        "meaning": "every day",
+        "usage": "Counts days; いつも means always or usually",
+        "children": []
+      },
+      {
+        "word": "よく",
+        "readings": [
+          "よく"
+        ],
+        "meaning": "often",
+        "usage": "Frequent, but not always",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いつも",
+    "meaning": "always",
+    "readings": [
+      "いつも"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "いつも",
+    "meaning": "always",
+    "readings": [
+      "いつも"
+    ],
+    "children": [
+      {
+        "word": "いつものように",
+        "readings": [
+          "いつものように"
+        ],
+        "meaning": "as usual",
+        "children": []
+      },
+      {
+        "word": "いつもの店",
+        "readings": [
+          "いつものみせ"
+        ],
+        "meaning": "the usual shop",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:19:51.386Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

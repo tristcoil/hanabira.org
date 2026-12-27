@@ -1,0 +1,159 @@
+{
+  "word": "生徒",
+  "reading": "せいと",
+  "english": "pupil, student (school)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_生徒.mp3",
+  "jmdict": {
+    "original": "生徒",
+    "hiragana": "せいと",
+    "englishTranslations": [
+      "pupil, student (school)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "生",
+      "meanings": [
+        "life",
+        "genuine",
+        "birth"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "い.きる",
+        "い.かす",
+        "い.ける",
+        "う.まれる",
+        "うま.れる",
+        "う.まれ",
+        "うまれ",
+        "う.む",
+        "お.う",
+        "は.える",
+        "は.やす",
+        "き",
+        "なま",
+        "なま-",
+        "な.る",
+        "な.す",
+        "む.す",
+        "-う"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "徒",
+      "meanings": [
+        "on foot",
+        "junior",
+        "emptiness",
+        "vanity",
+        "futility",
+        "uselessness",
+        "ephemeral thing",
+        "gang",
+        "set",
+        "party",
+        "people"
+      ],
+      "onReadings": [
+        "ト"
+      ],
+      "kunReadings": [
+        "いたずら",
+        "あだ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "クラスには二十人の生徒がいます。",
+      "romaji": "Kurasu ni wa nijuu-nin no seito ga imasu.",
+      "english": "There are twenty students in the class."
+    },
+    {
+      "japanese": "彼は優秀な生徒として知られています。",
+      "romaji": "Kare wa yūshū na seito toshite shirawareteimasu.",
+      "english": "He is known as an excellent student."
+    }
+  ],
+  "synonyms": {
+    "word": "生徒",
+    "meaning": "pupil, student (school)",
+    "readings": [
+      "せいと"
+    ],
+    "children": [
+      {
+        "word": "学生",
+        "readings": [
+          "がくせい"
+        ],
+        "meaning": "student",
+        "usage": "Usually a university student",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "生徒",
+    "meaning": "pupil, student (school)",
+    "readings": [
+      "せいと"
+    ],
+    "children": [
+      {
+        "word": "先生",
+        "readings": [
+          "せんせい"
+        ],
+        "meaning": "teacher",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "生徒",
+    "meaning": "pupil, student (school)",
+    "readings": [
+      "せいと"
+    ],
+    "children": [
+      {
+        "word": "クラスの生徒",
+        "readings": [
+          "クラスのせいと"
+        ],
+        "meaning": "students in the class",
+        "children": []
+      },
+      {
+        "word": "生徒会",
+        "readings": [
+          "せいとかい"
+        ],
+        "meaning": "student council",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:20:45.915Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

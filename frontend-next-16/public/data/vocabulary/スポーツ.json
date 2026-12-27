@@ -1,0 +1,82 @@
+{
+  "word": "スポーツ",
+  "reading": "スポーツ",
+  "english": "sport, sports",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_スポーツ.mp3",
+  "jmdict": {
+    "original": "スポーツ",
+    "hiragana": "スポーツ",
+    "englishTranslations": [
+      "sport, sports"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝、私は公園でスポーツをします。",
+      "romaji": "Maiasa, watashi wa kouen de supōtsu o shimasu.",
+      "english": "Every morning, I do sports in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "スポーツ",
+    "meaning": "sport, sports",
+    "readings": [
+      "スポーツ"
+    ],
+    "children": [
+      {
+        "word": "運動",
+        "readings": [
+          "うんどう"
+        ],
+        "meaning": "exercise",
+        "usage": "Physical activity in general",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "スポーツ",
+    "meaning": "sport, sports",
+    "readings": [
+      "スポーツ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "スポーツ",
+    "meaning": "sport, sports",
+    "readings": [
+      "スポーツ"
+    ],
+    "children": [
+      {
+        "word": "スポーツをする",
+        "readings": [
+          "スポーツをする"
+        ],
+        "meaning": "to play sports",
+        "children": []
+      },
+      {
+        "word": "スポーツが好き",
+        "readings": [
+          "スポーツがすき"
+        ],
+        "meaning": "to like sports",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:15:45.228Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

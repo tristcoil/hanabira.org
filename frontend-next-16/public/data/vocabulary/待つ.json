@@ -1,0 +1,226 @@
+{
+  "word": "待つ",
+  "reading": "まつ",
+  "english": "to wait",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_待つ.mp3",
+  "jmdict": {
+    "original": "待つ",
+    "hiragana": "まつ",
+    "englishTranslations": [
+      "to wait"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "待",
+      "meanings": [
+        "wait",
+        "depend on"
+      ],
+      "onReadings": [
+        "タイ"
+      ],
+      "kunReadings": [
+        "ま.つ",
+        "-ま.ち"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "駅で友達を待っています。",
+      "romaji": "Eki de tomodachi o matte imasu.",
+      "english": "I'm waiting for my friend at the station."
+    }
+  ],
+  "synonyms": {
+    "word": "待つ",
+    "meaning": "to wait",
+    "readings": [
+      "まつ"
+    ],
+    "children": [
+      {
+        "word": "待ち合わせる",
+        "readings": [
+          "まちあわせる"
+        ],
+        "meaning": "to meet up",
+        "usage": "Waiting at an arranged meeting place",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "待つ",
+    "meaning": "to wait",
+    "readings": [
+      "まつ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "待つ",
+    "readings": [
+      "まつ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "待ちます",
+        "readings": [
+          "まちます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "待ちました",
+            "readings": [
+              "まちました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "待ちません",
+            "readings": [
+              "まちません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "待ちませんでした",
+            "readings": [
+              "まちませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "待つ",
+        "readings": [
+          "まつ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "待った",
+            "readings": [
+              "まった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "待たない",
+            "readings": [
+              "またない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "待たなかった",
+            "readings": [
+              "またなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "待って",
+        "readings": [
+          "まって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "待っている",
+            "readings": [
+              "まっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "待てる",
+        "readings": [
+          "まてる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "待とう",
+        "readings": [
+          "まとう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "待てば",
+        "readings": [
+          "まてば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "待つ",
+    "meaning": "to wait",
+    "readings": [
+      "まつ"
+    ],
+    "children": [
+      {
+        "word": "友達を待つ",
+        "readings": [
+          "ともだちをまつ"
+        ],
+        "meaning": "to wait for a friend",
+        "children": []
+      },
+      {
+        "word": "ちょっと待って",
+        "readings": [
+          "ちょっとまって"
+        ],
+        "meaning": "wait a moment",
+        "children": []
+      },
+      {
+        "word": "バスを待つ",
+        "readings": [
+          "バスをまつ"
+        ],
+        "meaning": "to wait for the bus",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:05:13.396Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

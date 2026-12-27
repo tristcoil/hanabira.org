@@ -1,0 +1,229 @@
+{
+  "word": "歩く",
+  "reading": "あるく",
+  "english": "to walk",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_歩く.mp3",
+  "jmdict": {
+    "original": "歩く",
+    "hiragana": "あるく",
+    "englishTranslations": [
+      "to walk"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "歩",
+      "meanings": [
+        "walk",
+        "counter for steps"
+      ],
+      "onReadings": [
+        "ホ",
+        "ブ",
+        "フ"
+      ],
+      "kunReadings": [
+        "ある.く",
+        "あゆ.む"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、公園で友達と歩くのが好きです。",
+      "romaji": "Mayonasa, kouen de tomodachi to aruku no ga suki desu.",
+      "english": "I like to walk in the park with my friends every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "歩く",
+    "meaning": "to walk",
+    "readings": [
+      "あるく"
+    ],
+    "children": [
+      {
+        "word": "散歩する",
+        "readings": [
+          "さんぽする"
+        ],
+        "meaning": "to take a walk",
+        "usage": "Walking for pleasure",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "歩く",
+    "meaning": "to walk",
+    "readings": [
+      "あるく"
+    ],
+    "children": [
+      {
+        "word": "走る",
+        "readings": [
+          "はしる"
+        ],
+        "meaning": "to run",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "歩く",
+    "readings": [
+      "あるく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "歩きます",
+        "readings": [
+          "あるきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "歩きました",
+            "readings": [
+              "あるきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "歩きません",
+            "readings": [
+              "あるきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "歩きませんでした",
+            "readings": [
+              "あるきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "歩く",
+        "readings": [
+          "あるく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "歩いた",
+            "readings": [
+              "あるいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "歩かない",
+            "readings": [
+              "あるかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "歩かなかった",
+            "readings": [
+              "あるかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "歩いて",
+        "readings": [
+          "あるいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "歩いている",
+            "readings": [
+              "あるいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "歩ける",
+        "readings": [
+          "あるける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "歩こう",
+        "readings": [
+          "あるこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "歩けば",
+        "readings": [
+          "あるけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "歩く",
+    "meaning": "to walk",
+    "readings": [
+      "あるく"
+    ],
+    "children": [
+      {
+        "word": "駅まで歩く",
+        "readings": [
+          "えきまであるく"
+        ],
+        "meaning": "to walk to the station",
+        "children": []
+      },
+      {
+        "word": "歩いて行く",
+        "readings": [
+          "あるいていく"
+        ],
+        "meaning": "to go on foot",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:05:09.693Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

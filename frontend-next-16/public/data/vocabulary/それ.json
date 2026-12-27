@@ -1,0 +1,101 @@
+{
+  "word": "それ",
+  "reading": "それ",
+  "english": "that, that one (near the listener)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_それ.mp3",
+  "jmdict": {
+    "original": "それ",
+    "hiragana": "それ",
+    "englishTranslations": [
+      "that, that one (near the listener)",
+      "it"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "それは本当に面白い話だと思います。",
+      "romaji": "Sore wa hontou ni omoshiroi hanashi da to omoimasu.",
+      "english": "I think that is really an interesting story."
+    }
+  ],
+  "synonyms": {
+    "word": "それ",
+    "meaning": "that, that one (near the listener)",
+    "readings": [
+      "それ"
+    ],
+    "children": [
+      {
+        "word": "あれ",
+        "readings": [
+          "あれ"
+        ],
+        "meaning": "that over there",
+        "usage": "Away from both speaker and listener",
+        "children": []
+      },
+      {
+        "word": "その",
+        "readings": [
+          "その"
+        ],
+        "meaning": "that ~",
+        "usage": "Needs a noun after it",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "それ",
+    "meaning": "that, that one (near the listener)",
+    "readings": [
+      "それ"
+    ],
+    "children": [
+      {
+        "word": "これ",
+        "readings": [
+          "これ"
+        ],
+        "meaning": "this",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "それ",
+    "meaning": "that, that one (near the listener)",
+    "readings": [
+      "それ"
+    ],
+    "children": [
+      {
+        "word": "それは何ですか",
+        "readings": [
+          "それはなんですか"
+        ],
+        "meaning": "what is that?",
+        "children": []
+      },
+      {
+        "word": "それでいい",
+        "readings": [
+          "それでいい"
+        ],
+        "meaning": "that's fine",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:34:21.051Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

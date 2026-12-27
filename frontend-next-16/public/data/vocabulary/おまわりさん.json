@@ -1,0 +1,83 @@
+{
+  "word": "おまわりさん",
+  "reading": "おまわりさん",
+  "english": "police officer (friendly term)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_おまわりさん.mp3",
+  "jmdict": {
+    "original": "お巡りさん",
+    "hiragana": "おまわりさん",
+    "englishTranslations": [
+      "police officer (friendly term)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "おまわりさんが事故現場に急いで向かいました。",
+      "romaji": "Omawarisan ga jiko genba ni isoide mukaimashita.",
+      "english": "The police officer hurried to the accident scene."
+    }
+  ],
+  "synonyms": {
+    "word": "おまわりさん",
+    "meaning": "police officer (friendly term)",
+    "readings": [
+      "おまわりさん"
+    ],
+    "children": [
+      {
+        "word": "警察官",
+        "readings": [
+          "けいさつかん"
+        ],
+        "meaning": "police officer",
+        "usage": "Formal job title",
+        "children": []
+      },
+      {
+        "word": "警官",
+        "readings": [
+          "けいかん"
+        ],
+        "meaning": "police officer",
+        "usage": "Short form of 警察官",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "おまわりさん",
+    "meaning": "police officer (friendly term)",
+    "readings": [
+      "おまわりさん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "おまわりさん",
+    "meaning": "police officer (friendly term)",
+    "readings": [
+      "おまわりさん"
+    ],
+    "children": [
+      {
+        "word": "おまわりさんに聞く",
+        "readings": [
+          "おまわりさんにきく"
+        ],
+        "meaning": "to ask a police officer",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:00:20.268Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "word": "持つ",
+  "reading": "もつ",
+  "english": "to hold, to carry",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_持つ.mp3",
+  "jmdict": {
+    "original": "持つ",
+    "hiragana": "もつ",
+    "englishTranslations": [
+      "to hold, to carry",
+      "to have, to own"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "持",
+      "meanings": [
+        "hold",
+        "have"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "も.つ",
+        "-も.ち",
+        "も.てる"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しいカメラを持っています。",
+      "romaji": "Kare wa atarashii kamera o motteimasu.",
+      "english": "He has a new camera."
+    }
+  ],
+  "synonyms": {
+    "word": "持つ",
+    "meaning": "to hold, to carry",
+    "readings": [
+      "もつ"
+    ],
+    "children": [
+      {
+        "word": "持っていく",
+        "readings": [
+          "もっていく"
+        ],
+        "meaning": "to take (with you)",
+        "usage": "Carrying something to another place",
+        "children": []
+      },
+      {
+        "word": "持ってくる",
+        "readings": [
+          "もってくる"
+        ],
+        "meaning": "to bring",
+        "usage": "Carrying something here",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "持つ",
+    "meaning": "to hold, to carry",
+    "readings": [
+      "もつ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "持つ",
+    "readings": [
+      "もつ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "持ちます",
+        "readings": [
+          "もちます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "持ちました",
+            "readings": [
+              "もちました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "持ちません",
+            "readings": [
+              "もちません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "持ちませんでした",
+            "readings": [
+              "もちませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "持つ",
+        "readings": [
+          "もつ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "持った",
+            "readings": [
+              "もった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "持たない",
+            "readings": [
+              "もたない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "持たなかった",
+            "readings": [
+              "もたなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "持って",
+        "readings": [
+          "もって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "持っている",
+            "readings": [
+              "もっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "持てる",
+        "readings": [
+          "もてる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "持とう",
+        "readings": [
+          "もとう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "持てば",
+        "readings": [
+          "もてば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "持つ",
+    "meaning": "to hold, to carry",
+    "readings": [
+      "もつ"
+    ],
+    "children": [
+      {
+        "word": "かばんを持つ",
+        "readings": [
+          "かばんをもつ"
+        ],
+        "meaning": "to carry a bag",
+        "children": []
+      },
+      {
+        "word": "車を持っている",
+        "readings": [
+          "くるまをもっている"
+        ],
+        "meaning": "to own a car",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:24:35.541Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

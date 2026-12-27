@@ -1,0 +1,250 @@
+{
+  "word": "取る",
+  "reading": "とる",
+  "english": "to take, to pick up",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_取る.mp3",
+  "jmdict": {
+    "original": "取る",
+    "hiragana": "とる",
+    "englishTranslations": [
+      "to take, to pick up",
+      "to pass (something to someone)",
+      "to get (a grade, a license)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "取",
+      "meanings": [
+        "take",
+        "fetch",
+        "take up"
+      ],
+      "onReadings": [
+        "シュ"
+      ],
+      "kunReadings": [
+        "と.る",
+        "と.り",
+        "と.り-",
+        "とり",
+        "-ど.り"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "すみません、塩を取ってください。",
+      "romaji": "Sumimasen, shio o totte kudasai.",
+      "english": "Excuse me, could you pass the salt?"
+    }
+  ],
+  "synonyms": {
+    "word": "取る",
+    "meaning": "to take, to pick up",
+    "readings": [
+      "とる"
+    ],
+    "children": [
+      {
+        "word": "持つ",
+        "readings": [
+          "もつ"
+        ],
+        "meaning": "to hold, to have",
+        "usage": "Holding; 取る is picking up or taking",
+        "children": []
+      },
+      {
+        "word": "もらう",
+        "readings": [
+          "もらう"
+        ],
+        "meaning": "to receive",
+        "usage": "Being given something",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "取る",
+    "readings": [
+      "とる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "取ります",
+        "readings": [
+          "とります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "取りました",
+            "readings": [
+              "とりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "取りません",
+            "readings": [
+              "とりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "取りませんでした",
+            "readings": [
+              "とりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "取る",
+        "readings": [
+          "とる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "取った",
+            "readings": [
+              "とった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "取らない",
+            "readings": [
+              "とらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "取らなかった",
+            "readings": [
+              "とらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "取って",
+        "readings": [
+          "とって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "取っている",
+            "readings": [
+              "とっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "取れる",
+        "readings": [
+          "とれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "取ろう",
+        "readings": [
+          "とろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "取れば",
+        "readings": [
+          "とれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "取る",
+    "meaning": "to take, to pick up",
+    "readings": [
+      "とる"
+    ],
+    "children": [
+      {
+        "word": "資格を取る",
+        "readings": [
+          "しかくをとる"
+        ],
+        "meaning": "to get a qualification",
+        "children": []
+      },
+      {
+        "word": "休みを取る",
+        "readings": [
+          "やすみをとる"
+        ],
+        "meaning": "to take time off",
+        "children": []
+      },
+      {
+        "word": "塩を取る",
+        "readings": [
+          "しおをとる"
+        ],
+        "meaning": "to pass the salt",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:06:24.107Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  },
+  "antonyms": {
+    "word": "取る",
+    "meaning": "to take, to pick up",
+    "readings": [
+      "とる"
+    ],
+    "children": [
+      {
+        "word": "置く",
+        "readings": [
+          "おく"
+        ],
+        "meaning": "to put down",
+        "children": []
+      }
+    ]
+  }
+}

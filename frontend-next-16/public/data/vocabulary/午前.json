@@ -1,0 +1,128 @@
+{
+  "word": "午前",
+  "reading": "ごぜん",
+  "english": "morning, a.m.",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_午前.mp3",
+  "jmdict": {
+    "original": "午前",
+    "hiragana": "ごぜん",
+    "englishTranslations": [
+      "morning, a.m."
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "午",
+      "meanings": [
+        "noon",
+        "sign of the horse",
+        "11AM-1PM",
+        "seventh sign of Chinese zodiac"
+      ],
+      "onReadings": [
+        "ゴ"
+      ],
+      "kunReadings": [
+        "うま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "前",
+      "meanings": [
+        "in front",
+        "before"
+      ],
+      "onReadings": [
+        "ゼン"
+      ],
+      "kunReadings": [
+        "まえ",
+        "-まえ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は午前中に仕事をします。",
+      "romaji": "Watashi wa gozenchuu ni shigoto o shimasu.",
+      "english": "I work in the morning."
+    }
+  ],
+  "synonyms": {
+    "word": "午前",
+    "meaning": "morning, a.m.",
+    "readings": [
+      "ごぜん"
+    ],
+    "children": [
+      {
+        "word": "朝",
+        "readings": [
+          "あさ"
+        ],
+        "meaning": "morning",
+        "usage": "Everyday word; 午前 is used with clock times",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "午前",
+    "meaning": "morning, a.m.",
+    "readings": [
+      "ごぜん"
+    ],
+    "children": [
+      {
+        "word": "午後",
+        "readings": [
+          "ごご"
+        ],
+        "meaning": "afternoon, p.m.",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "午前",
+    "meaning": "morning, a.m.",
+    "readings": [
+      "ごぜん"
+    ],
+    "children": [
+      {
+        "word": "午前中",
+        "readings": [
+          "ごぜんちゅう"
+        ],
+        "meaning": "during the morning",
+        "children": []
+      },
+      {
+        "word": "午前十時",
+        "readings": [
+          "ごぜんじゅうじ"
+        ],
+        "meaning": "10 a.m.",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:22:07.141Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "word": "鳴く",
+  "reading": "なく",
+  "english": "to make an animal sound (sing, chirp, bark, meow)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_鳴く.mp3",
+  "jmdict": {
+    "original": "鳴く",
+    "hiragana": "なく",
+    "englishTranslations": [
+      "to make an animal sound (sing, chirp, bark, meow)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "鳴",
+      "meanings": [
+        "chirp",
+        "cry",
+        "bark",
+        "sound",
+        "ring",
+        "echo",
+        "honk"
+      ],
+      "onReadings": [
+        "メイ"
+      ],
+      "kunReadings": [
+        "な.く",
+        "な.る",
+        "な.らす"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夜の虫が静かに鳴いています。",
+      "romaji": "Yoru no mushi ga shizuka ni naiteimasu.",
+      "english": "The insects are quietly chirping at night."
+    }
+  ],
+  "synonyms": {
+    "word": "鳴く",
+    "meaning": "to make an animal sound (sing, chirp, bark, meow)",
+    "readings": [
+      "なく"
+    ],
+    "children": [
+      {
+        "word": "泣く",
+        "readings": [
+          "なく"
+        ],
+        "meaning": "to cry",
+        "usage": "Same sound: 泣く is people crying",
+        "children": []
+      },
+      {
+        "word": "ほえる",
+        "readings": [
+          "ほえる"
+        ],
+        "meaning": "to bark, to roar",
+        "usage": "A dog barking or a lion roaring",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "鳴く",
+    "meaning": "to make an animal sound (sing, chirp, bark, meow)",
+    "readings": [
+      "なく"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "鳴く",
+    "readings": [
+      "なく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "鳴きます",
+        "readings": [
+          "なきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "鳴きました",
+            "readings": [
+              "なきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "鳴きません",
+            "readings": [
+              "なきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "鳴きませんでした",
+            "readings": [
+              "なきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "鳴く",
+        "readings": [
+          "なく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "鳴いた",
+            "readings": [
+              "ないた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "鳴かない",
+            "readings": [
+              "なかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "鳴かなかった",
+            "readings": [
+              "なかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "鳴いて",
+        "readings": [
+          "ないて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "鳴いている",
+            "readings": [
+              "ないている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "鳴けば",
+        "readings": [
+          "なけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "鳴く",
+    "meaning": "to make an animal sound (sing, chirp, bark, meow)",
+    "readings": [
+      "なく"
+    ],
+    "children": [
+      {
+        "word": "鳥が鳴く",
+        "readings": [
+          "とりがなく"
+        ],
+        "meaning": "birds sing",
+        "children": []
+      },
+      {
+        "word": "猫が鳴く",
+        "readings": [
+          "ねこがなく"
+        ],
+        "meaning": "a cat meows",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:39:39.566Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

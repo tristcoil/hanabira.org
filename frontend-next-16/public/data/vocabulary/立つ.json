@@ -1,0 +1,239 @@
+{
+  "word": "立つ",
+  "reading": "たつ",
+  "english": "to stand, to stand up",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_立つ.mp3",
+  "jmdict": {
+    "original": "立つ",
+    "hiragana": "たつ",
+    "englishTranslations": [
+      "to stand, to stand up"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "立",
+      "meanings": [
+        "stand up",
+        "rise",
+        "set up",
+        "erect"
+      ],
+      "onReadings": [
+        "リツ",
+        "リュウ",
+        "リットル"
+      ],
+      "kunReadings": [
+        "た.つ",
+        "-た.つ",
+        "た.ち-",
+        "た.てる",
+        "-た.てる",
+        "た.て-",
+        "たて-",
+        "-た.て",
+        "-だ.て",
+        "-だ.てる"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "先生が教室の前に立っています。",
+      "romaji": "Sensei ga kyoushitsu no mae ni tatte imasu.",
+      "english": "The teacher is standing at the front of the classroom."
+    }
+  ],
+  "synonyms": {
+    "word": "立つ",
+    "meaning": "to stand, to stand up",
+    "readings": [
+      "たつ"
+    ],
+    "children": [
+      {
+        "word": "起きる",
+        "readings": [
+          "おきる"
+        ],
+        "meaning": "to get up (from bed)",
+        "usage": "Getting out of bed",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "立つ",
+    "meaning": "to stand, to stand up",
+    "readings": [
+      "たつ"
+    ],
+    "children": [
+      {
+        "word": "座る",
+        "readings": [
+          "すわる"
+        ],
+        "meaning": "to sit",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "立つ",
+    "readings": [
+      "たつ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "立ちます",
+        "readings": [
+          "たちます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "立ちました",
+            "readings": [
+              "たちました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "立ちません",
+            "readings": [
+              "たちません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "立ちませんでした",
+            "readings": [
+              "たちませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "立つ",
+        "readings": [
+          "たつ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "立った",
+            "readings": [
+              "たった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "立たない",
+            "readings": [
+              "たたない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "立たなかった",
+            "readings": [
+              "たたなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "立って",
+        "readings": [
+          "たって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "立っている",
+            "readings": [
+              "たっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "立てる",
+        "readings": [
+          "たてる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "立とう",
+        "readings": [
+          "たとう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "立てば",
+        "readings": [
+          "たてば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "立つ",
+    "meaning": "to stand, to stand up",
+    "readings": [
+      "たつ"
+    ],
+    "children": [
+      {
+        "word": "立ってください",
+        "readings": [
+          "たってください"
+        ],
+        "meaning": "please stand up",
+        "children": []
+      },
+      {
+        "word": "役に立つ",
+        "readings": [
+          "やくにたつ"
+        ],
+        "meaning": "to be useful",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:43:14.041Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

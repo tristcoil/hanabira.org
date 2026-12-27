@@ -1,0 +1,101 @@
+{
+  "word": "はい",
+  "reading": "はい",
+  "english": "yes",
+  "wordType": "Interjection",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_はい.mp3",
+  "jmdict": {
+    "original": "はい",
+    "hiragana": "はい",
+    "englishTranslations": [
+      "yes",
+      "here (answering a roll call)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "はい、私は明日行く予定です。",
+      "romaji": "Hai, watashi wa ashita iku yotei desu.",
+      "english": "Yes, I plan to go tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "はい",
+    "meaning": "yes",
+    "readings": [
+      "はい"
+    ],
+    "children": [
+      {
+        "word": "ええ",
+        "readings": [
+          "ええ"
+        ],
+        "meaning": "yes",
+        "usage": "Softer, conversational",
+        "children": []
+      },
+      {
+        "word": "うん",
+        "readings": [
+          "うん"
+        ],
+        "meaning": "yeah",
+        "usage": "Casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "はい",
+    "meaning": "yes",
+    "readings": [
+      "はい"
+    ],
+    "children": [
+      {
+        "word": "いいえ",
+        "readings": [
+          "いいえ"
+        ],
+        "meaning": "no",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "はい",
+    "meaning": "yes",
+    "readings": [
+      "はい"
+    ],
+    "children": [
+      {
+        "word": "はい、そうです",
+        "readings": [
+          "はい、そうです"
+        ],
+        "meaning": "yes, that's right",
+        "children": []
+      },
+      {
+        "word": "はい、どうぞ",
+        "readings": [
+          "はい、どうぞ"
+        ],
+        "meaning": "here you are",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:01:01.119Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

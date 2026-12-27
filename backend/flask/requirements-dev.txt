@@ -1,0 +1,6 @@
+# Test dependencies (not installed in the container image).
+#   python3 -m venv .venv && .venv/bin/pip install -r requirements-dev.txt
+#   .venv/bin/pytest -q tests
+-r requirements.txt
+pytest
+mongomock

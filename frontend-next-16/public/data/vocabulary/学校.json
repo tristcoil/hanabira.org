@@ -1,0 +1,128 @@
+{
+  "word": "学校",
+  "reading": "がっこう",
+  "english": "school",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_学校.mp3",
+  "jmdict": {
+    "original": "学校",
+    "hiragana": "がっこう",
+    "englishTranslations": [
+      "school"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "学",
+      "meanings": [
+        "study",
+        "learning",
+        "science"
+      ],
+      "onReadings": [
+        "ガク"
+      ],
+      "kunReadings": [
+        "まな.ぶ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "校",
+      "meanings": [
+        "exam",
+        "school",
+        "printing",
+        "proof",
+        "correction"
+      ],
+      "onReadings": [
+        "コウ",
+        "キョウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎日学校に行きます。",
+      "romaji": "Watashi wa mainichi gakkou ni ikimasu.",
+      "english": "I go to school every day."
+    }
+  ],
+  "synonyms": {
+    "word": "学校",
+    "meaning": "school",
+    "readings": [
+      "がっこう"
+    ],
+    "children": [
+      {
+        "word": "小学校",
+        "readings": [
+          "しょうがっこう"
+        ],
+        "meaning": "elementary school",
+        "usage": "Ages 6 to 12",
+        "children": []
+      },
+      {
+        "word": "大学",
+        "readings": [
+          "だいがく"
+        ],
+        "meaning": "university",
+        "usage": "Higher education",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "学校",
+    "meaning": "school",
+    "readings": [
+      "がっこう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "学校",
+    "meaning": "school",
+    "readings": [
+      "がっこう"
+    ],
+    "children": [
+      {
+        "word": "学校に行く",
+        "readings": [
+          "がっこうにいく"
+        ],
+        "meaning": "to go to school",
+        "children": []
+      },
+      {
+        "word": "学校が終わる",
+        "readings": [
+          "がっこうがおわる"
+        ],
+        "meaning": "school is over",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:25:20.907Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

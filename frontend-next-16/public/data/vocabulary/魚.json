@@ -1,0 +1,119 @@
+{
+  "word": "魚",
+  "reading": "さかな",
+  "english": "fish",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_魚.mp3",
+  "jmdict": {
+    "original": "魚",
+    "hiragana": "さかな",
+    "englishTranslations": [
+      "fish"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "魚",
+      "meanings": [
+        "fish"
+      ],
+      "onReadings": [
+        "ギョ"
+      ],
+      "kunReadings": [
+        "うお",
+        "さかな",
+        "-ざかな"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎朝新鮮な魚を市場で買います。",
+      "romaji": "Watashi wa mai asa shinsen na sakana o shijou de kaimasu.",
+      "english": "I buy fresh fish at the market every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "魚",
+    "meaning": "fish",
+    "readings": [
+      "さかな"
+    ],
+    "children": [
+      {
+        "word": "刺身",
+        "readings": [
+          "さしみ"
+        ],
+        "meaning": "sashimi",
+        "usage": "Sliced raw fish",
+        "children": []
+      },
+      {
+        "word": "魚屋",
+        "readings": [
+          "さかなや"
+        ],
+        "meaning": "fish shop",
+        "usage": "Where fish is sold",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "魚",
+    "meaning": "fish",
+    "readings": [
+      "さかな"
+    ],
+    "children": [
+      {
+        "word": "肉",
+        "readings": [
+          "にく"
+        ],
+        "meaning": "meat",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "魚",
+    "meaning": "fish",
+    "readings": [
+      "さかな"
+    ],
+    "children": [
+      {
+        "word": "魚を焼く",
+        "readings": [
+          "さかなをやく"
+        ],
+        "meaning": "to grill fish",
+        "children": []
+      },
+      {
+        "word": "魚を釣る",
+        "readings": [
+          "さかなをつる"
+        ],
+        "meaning": "to catch fish",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:36:09.833Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

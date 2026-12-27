@@ -1,0 +1,253 @@
+{
+  "word": "見る 観る",
+  "reading": "みる",
+  "english": "to see, to look, to watch",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_見る 観る.mp3",
+  "jmdict": {
+    "original": "見る",
+    "hiragana": "みる",
+    "englishTranslations": [
+      "to see, to look, to watch"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "見",
+      "meanings": [
+        "see",
+        "hopes",
+        "chances",
+        "idea",
+        "opinion",
+        "look at",
+        "visible"
+      ],
+      "onReadings": [
+        "ケン"
+      ],
+      "kunReadings": [
+        "み.る",
+        "み.える",
+        "み.せる"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "観",
+      "meanings": [
+        "outlook",
+        "look",
+        "appearance",
+        "condition",
+        "view"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [
+        "み.る",
+        "しめ.す"
+      ],
+      "strokeCount": "18",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今夜映画を観る予定です。",
+      "romaji": "Kon'ya eiga o miru yotei desu.",
+      "english": "I plan to watch a movie tonight."
+    }
+  ],
+  "synonyms": {
+    "word": "見る 観る",
+    "meaning": "to see, to look, to watch",
+    "readings": [
+      "みる"
+    ],
+    "children": [
+      {
+        "word": "観る",
+        "readings": [
+          "みる"
+        ],
+        "meaning": "to watch (films, shows)",
+        "usage": "Same word; the kanji 観る is used for watching shows",
+        "children": []
+      },
+      {
+        "word": "見える",
+        "readings": [
+          "みえる"
+        ],
+        "meaning": "to be visible, can see",
+        "usage": "Something comes into view",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "見る 観る",
+    "meaning": "to see, to look, to watch",
+    "readings": [
+      "みる"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "見る 観る",
+    "meaning": "to see, to look, to watch",
+    "readings": [
+      "みる"
+    ],
+    "children": [
+      {
+        "word": "テレビを見る",
+        "readings": [
+          "テレビをみる"
+        ],
+        "meaning": "to watch TV",
+        "children": []
+      },
+      {
+        "word": "映画を観る",
+        "readings": [
+          "えいがをみる"
+        ],
+        "meaning": "to watch a movie",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:08:50.133Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  },
+  "conjugation": {
+    "word": "見る",
+    "readings": [
+      "みる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "見ます",
+        "readings": [
+          "みます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "見ました",
+            "readings": [
+              "みました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "見ません",
+            "readings": [
+              "みません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "見ませんでした",
+            "readings": [
+              "みませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "見る",
+        "readings": [
+          "みる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "見た",
+            "readings": [
+              "みた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "見ない",
+            "readings": [
+              "みない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "見なかった",
+            "readings": [
+              "みなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "見て",
+        "readings": [
+          "みて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "見ている",
+            "readings": [
+              "みている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "見られる",
+        "readings": [
+          "みられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "見よう",
+        "readings": [
+          "みよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "見れば",
+        "readings": [
+          "みれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  }
+}

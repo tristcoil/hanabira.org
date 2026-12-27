@@ -1,0 +1,130 @@
+{
+  "word": "大人",
+  "reading": "おとな",
+  "english": "adult, grown-up",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大人.mp3",
+  "jmdict": {
+    "original": "大人",
+    "hiragana": "おとな",
+    "englishTranslations": [
+      "adult, grown-up"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "人",
+      "meanings": [
+        "person"
+      ],
+      "onReadings": [
+        "ジン",
+        "ニン"
+      ],
+      "kunReadings": [
+        "ひと",
+        "-り",
+        "-と"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はとても責任感のある大人です。",
+      "romaji": "Kare wa totemo sekinin kan no aru otona desu.",
+      "english": "He is a very responsible adult."
+    }
+  ],
+  "synonyms": {
+    "word": "大人",
+    "meaning": "adult, grown-up",
+    "readings": [
+      "おとな"
+    ],
+    "children": [
+      {
+        "word": "成人",
+        "readings": [
+          "せいじん"
+        ],
+        "meaning": "adult",
+        "usage": "Formal, legal adulthood",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大人",
+    "meaning": "adult, grown-up",
+    "readings": [
+      "おとな"
+    ],
+    "children": [
+      {
+        "word": "子供",
+        "readings": [
+          "こども"
+        ],
+        "meaning": "child",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "大人",
+    "meaning": "adult, grown-up",
+    "readings": [
+      "おとな"
+    ],
+    "children": [
+      {
+        "word": "大人になる",
+        "readings": [
+          "おとなになる"
+        ],
+        "meaning": "to grow up",
+        "children": []
+      },
+      {
+        "word": "大人一枚",
+        "readings": [
+          "おとないちまい"
+        ],
+        "meaning": "one adult ticket",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:57:13.249Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

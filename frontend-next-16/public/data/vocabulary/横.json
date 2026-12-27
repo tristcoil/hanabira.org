@@ -1,0 +1,125 @@
+{
+  "word": "横",
+  "reading": "よこ",
+  "english": "side, beside",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_横.mp3",
+  "jmdict": {
+    "original": "横",
+    "hiragana": "よこ",
+    "englishTranslations": [
+      "side, beside",
+      "width",
+      "horizontal"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "横",
+      "meanings": [
+        "sideways",
+        "side",
+        "horizontal",
+        "width",
+        "woof",
+        "unreasonable",
+        "perverse"
+      ],
+      "onReadings": [
+        "オウ"
+      ],
+      "kunReadings": [
+        "よこ"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は横に座っている友達に話しかけた。",
+      "romaji": "Kare wa yoko ni suwatte iru tomodachi ni hanashikaketa.",
+      "english": "He spoke to the friend sitting next to him."
+    }
+  ],
+  "synonyms": {
+    "word": "横",
+    "meaning": "side, beside",
+    "readings": [
+      "よこ"
+    ],
+    "children": [
+      {
+        "word": "隣",
+        "readings": [
+          "となり"
+        ],
+        "meaning": "next to",
+        "usage": "The very next one: next door, the next seat",
+        "children": []
+      },
+      {
+        "word": "そば",
+        "readings": [
+          "そば"
+        ],
+        "meaning": "near, beside",
+        "usage": "Close by",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "横",
+    "meaning": "side, beside",
+    "readings": [
+      "よこ"
+    ],
+    "children": [
+      {
+        "word": "縦",
+        "readings": [
+          "たて"
+        ],
+        "meaning": "length, vertical",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "横",
+    "meaning": "side, beside",
+    "readings": [
+      "よこ"
+    ],
+    "children": [
+      {
+        "word": "駅の横",
+        "readings": [
+          "えきのよこ"
+        ],
+        "meaning": "beside the station",
+        "children": []
+      },
+      {
+        "word": "横になる",
+        "readings": [
+          "よこになる"
+        ],
+        "meaning": "to lie down",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:37:38.810Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "word": "病気",
+  "reading": "びょうき",
+  "english": "illness, disease",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_病気.mp3",
+  "jmdict": {
+    "original": "病気",
+    "hiragana": "びょうき",
+    "englishTranslations": [
+      "illness, disease",
+      "sick"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "病",
+      "meanings": [
+        "ill",
+        "sick"
+      ],
+      "onReadings": [
+        "ビョウ",
+        "ヘイ"
+      ],
+      "kunReadings": [
+        "や.む",
+        "-や.み",
+        "やまい"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "気",
+      "meanings": [
+        "spirit",
+        "mind",
+        "air",
+        "atmosphere",
+        "mood"
+      ],
+      "onReadings": [
+        "キ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "き"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は最近、病気で学校を休んでいます。",
+      "romaji": "Kare wa saikin, byouki de gakkou o yasundeimasu.",
+      "english": "He has been absent from school lately due to illness."
+    }
+  ],
+  "synonyms": {
+    "word": "病気",
+    "meaning": "illness, disease",
+    "readings": [
+      "びょうき"
+    ],
+    "children": [
+      {
+        "word": "風邪",
+        "readings": [
+          "かぜ"
+        ],
+        "meaning": "a cold",
+        "usage": "A common cold",
+        "children": []
+      },
+      {
+        "word": "けが",
+        "readings": [
+          "けが"
+        ],
+        "meaning": "injury",
+        "usage": "An injury rather than an illness",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "病気",
+    "meaning": "illness, disease",
+    "readings": [
+      "びょうき"
+    ],
+    "children": [
+      {
+        "word": "元気",
+        "readings": [
+          "げんき"
+        ],
+        "meaning": "healthy",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "病気",
+    "meaning": "illness, disease",
+    "readings": [
+      "びょうき"
+    ],
+    "children": [
+      {
+        "word": "病気になる",
+        "readings": [
+          "びょうきになる"
+        ],
+        "meaning": "to get sick",
+        "children": []
+      },
+      {
+        "word": "病気が治る",
+        "readings": [
+          "びょうきがなおる"
+        ],
+        "meaning": "to recover from an illness",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:32:43.361Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

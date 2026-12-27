@@ -1,0 +1,119 @@
+{
+  "word": "人",
+  "reading": "ひと",
+  "english": "person, people",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_人.mp3",
+  "jmdict": {
+    "original": "人",
+    "hiragana": "ひと",
+    "englishTranslations": [
+      "person, people"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "人",
+      "meanings": [
+        "person"
+      ],
+      "onReadings": [
+        "ジン",
+        "ニン"
+      ],
+      "kunReadings": [
+        "ひと",
+        "-り",
+        "-と"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はとても優しい人です。",
+      "romaji": "Kare wa totemo yasashii hito desu.",
+      "english": "He is a very kind person."
+    }
+  ],
+  "synonyms": {
+    "word": "人",
+    "meaning": "person, people",
+    "readings": [
+      "ひと"
+    ],
+    "children": [
+      {
+        "word": "方",
+        "readings": [
+          "かた"
+        ],
+        "meaning": "person (polite)",
+        "usage": "Respectful word for a person",
+        "children": []
+      },
+      {
+        "word": "人間",
+        "readings": [
+          "にんげん"
+        ],
+        "meaning": "human being",
+        "usage": "The species; formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "人",
+    "meaning": "person, people",
+    "readings": [
+      "ひと"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "人",
+    "meaning": "person, people",
+    "readings": [
+      "ひと"
+    ],
+    "children": [
+      {
+        "word": "日本人",
+        "readings": [
+          "にほんじん"
+        ],
+        "meaning": "Japanese person",
+        "children": []
+      },
+      {
+        "word": "あの人",
+        "readings": [
+          "あのひと"
+        ],
+        "meaning": "that person",
+        "children": []
+      },
+      {
+        "word": "いい人",
+        "readings": [
+          "いいひと"
+        ],
+        "meaning": "a nice person",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:28:32.505Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

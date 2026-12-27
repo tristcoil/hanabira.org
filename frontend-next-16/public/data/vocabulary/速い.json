@@ -1,0 +1,115 @@
+{
+  "word": "速い",
+  "reading": "はやい",
+  "english": "fast, quick (speed)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_速い.mp3",
+  "jmdict": {
+    "original": "速い",
+    "hiragana": "はやい",
+    "englishTranslations": [
+      "fast, quick (speed)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "速",
+      "meanings": [
+        "quick",
+        "fast"
+      ],
+      "onReadings": [
+        "ソク"
+      ],
+      "kunReadings": [
+        "はや.い",
+        "はや-",
+        "はや.める",
+        "すみ.やか"
+      ],
+      "strokeCount": [
+        "10",
+        "9"
+      ],
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の車はとても速いので、いつも先に行く。",
+      "romaji": "Kare no kuruma wa totemo hayai node, itsumo saki ni iku.",
+      "english": "His car is very fast, so it always goes ahead."
+    }
+  ],
+  "synonyms": {
+    "word": "速い",
+    "meaning": "fast, quick (speed)",
+    "readings": [
+      "はやい"
+    ],
+    "children": [
+      {
+        "word": "早い",
+        "readings": [
+          "はやい"
+        ],
+        "meaning": "early",
+        "usage": "Same sound, different kanji: 早い is about time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "速い",
+    "meaning": "fast, quick (speed)",
+    "readings": [
+      "はやい"
+    ],
+    "children": [
+      {
+        "word": "遅い",
+        "readings": [
+          "おそい"
+        ],
+        "meaning": "slow",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "速い",
+    "meaning": "fast, quick (speed)",
+    "readings": [
+      "はやい"
+    ],
+    "children": [
+      {
+        "word": "速い車",
+        "readings": [
+          "はやいくるま"
+        ],
+        "meaning": "a fast car",
+        "children": []
+      },
+      {
+        "word": "足が速い",
+        "readings": [
+          "あしがはやい"
+        ],
+        "meaning": "to be a fast runner",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:16:35.305Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

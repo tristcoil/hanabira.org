@@ -1,0 +1,126 @@
+{
+  "word": "今月",
+  "reading": "こんげつ",
+  "english": "this month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_今月.mp3",
+  "jmdict": {
+    "original": "今月",
+    "hiragana": "こんげつ",
+    "englishTranslations": [
+      "this month"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "今",
+      "meanings": [
+        "now"
+      ],
+      "onReadings": [
+        "コン",
+        "キン"
+      ],
+      "kunReadings": [
+        "いま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "月",
+      "meanings": [
+        "month",
+        "moon"
+      ],
+      "onReadings": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunReadings": [
+        "つき"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今月、友達と一緒に旅行に行きます。",
+      "romaji": "Kongetsu, tomodachi to issho ni ryokou ni ikimasu.",
+      "english": "This month, I'm going on a trip with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "今月",
+    "meaning": "this month",
+    "readings": [
+      "こんげつ"
+    ],
+    "children": [
+      {
+        "word": "来月",
+        "readings": [
+          "らいげつ"
+        ],
+        "meaning": "next month",
+        "usage": "One month ahead",
+        "children": []
+      },
+      {
+        "word": "先月",
+        "readings": [
+          "せんげつ"
+        ],
+        "meaning": "last month",
+        "usage": "One month back",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "今月",
+    "meaning": "this month",
+    "readings": [
+      "こんげつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "今月",
+    "meaning": "this month",
+    "readings": [
+      "こんげつ"
+    ],
+    "children": [
+      {
+        "word": "今月の終わり",
+        "readings": [
+          "こんげつのおわり"
+        ],
+        "meaning": "the end of this month",
+        "children": []
+      },
+      {
+        "word": "今月中に",
+        "readings": [
+          "こんげつちゅうに"
+        ],
+        "meaning": "within this month",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:31:38.581Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

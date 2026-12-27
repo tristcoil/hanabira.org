@@ -1,0 +1,218 @@
+{
+  "word": "歌う",
+  "reading": "うたう",
+  "english": "to sing",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_歌う.mp3",
+  "jmdict": {
+    "original": "歌う",
+    "hiragana": "うたう",
+    "englishTranslations": [
+      "to sing"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "歌",
+      "meanings": [
+        "song",
+        "sing"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "うた",
+        "うた.う"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女はいつも歌うことが大好きです。",
+      "romaji": "Kanojo wa itsumo utau koto ga daisuki desu.",
+      "english": "She always loves to sing."
+    }
+  ],
+  "synonyms": {
+    "word": "歌う",
+    "meaning": "to sing",
+    "readings": [
+      "うたう"
+    ],
+    "children": [
+      {
+        "word": "カラオケ",
+        "readings": [
+          "カラオケ"
+        ],
+        "meaning": "karaoke",
+        "usage": "Singing to recorded music",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "歌う",
+    "meaning": "to sing",
+    "readings": [
+      "うたう"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "歌う",
+    "readings": [
+      "うたう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "歌います",
+        "readings": [
+          "うたいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "歌いました",
+            "readings": [
+              "うたいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "歌いません",
+            "readings": [
+              "うたいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "歌いませんでした",
+            "readings": [
+              "うたいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "歌う",
+        "readings": [
+          "うたう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "歌った",
+            "readings": [
+              "うたった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "歌わない",
+            "readings": [
+              "うたわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "歌わなかった",
+            "readings": [
+              "うたわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "歌って",
+        "readings": [
+          "うたって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "歌っている",
+            "readings": [
+              "うたっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "歌える",
+        "readings": [
+          "うたえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "歌おう",
+        "readings": [
+          "うたおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "歌えば",
+        "readings": [
+          "うたえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "歌う",
+    "meaning": "to sing",
+    "readings": [
+      "うたう"
+    ],
+    "children": [
+      {
+        "word": "歌を歌う",
+        "readings": [
+          "うたをうたう"
+        ],
+        "meaning": "to sing a song",
+        "children": []
+      },
+      {
+        "word": "大きな声で歌う",
+        "readings": [
+          "おおきなこえでうたう"
+        ],
+        "meaning": "to sing loudly",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:31:04.252Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

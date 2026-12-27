@@ -1,0 +1,99 @@
+{
+  "word": "どこ",
+  "reading": "どこ",
+  "english": "where",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どこ.mp3",
+  "jmdict": {
+    "original": "何処",
+    "hiragana": "どこ",
+    "englishTranslations": [
+      "where"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はどこに行ったのか分からない。",
+      "romaji": "Kare wa doko ni itta no ka wakaranai.",
+      "english": "I don't know where he went."
+    }
+  ],
+  "synonyms": {
+    "word": "どこ",
+    "meaning": "where",
+    "readings": [
+      "どこ"
+    ],
+    "children": [
+      {
+        "word": "どちら",
+        "readings": [
+          "どちら"
+        ],
+        "meaning": "where, which way (polite)",
+        "usage": "Politer form",
+        "children": []
+      },
+      {
+        "word": "どっち",
+        "readings": [
+          "どっち"
+        ],
+        "meaning": "which way (casual)",
+        "usage": "Casual, points a direction",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どこ",
+    "meaning": "where",
+    "readings": [
+      "どこ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どこ",
+    "meaning": "where",
+    "readings": [
+      "どこ"
+    ],
+    "children": [
+      {
+        "word": "どこですか",
+        "readings": [
+          "どこですか"
+        ],
+        "meaning": "where is it?",
+        "children": []
+      },
+      {
+        "word": "どこへ行く",
+        "readings": [
+          "どこへいく"
+        ],
+        "meaning": "where are you going?",
+        "children": []
+      },
+      {
+        "word": "どこでも",
+        "readings": [
+          "どこでも"
+        ],
+        "meaning": "anywhere",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:26:02.488Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

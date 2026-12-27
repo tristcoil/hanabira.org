@@ -1,0 +1,124 @@
+{
+  "word": "家庭",
+  "reading": "かてい",
+  "english": "home, household, family",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_家庭.mp3",
+  "jmdict": {
+    "original": "家庭",
+    "hiragana": "かてい",
+    "englishTranslations": [
+      "home, household, family"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "家",
+      "meanings": [
+        "house",
+        "home",
+        "family",
+        "professional",
+        "expert",
+        "performer"
+      ],
+      "onReadings": [
+        "カ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "いえ",
+        "や",
+        "うち"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "庭",
+      "meanings": [
+        "courtyard",
+        "garden",
+        "yard"
+      ],
+      "onReadings": [
+        "テイ"
+      ],
+      "kunReadings": [
+        "にわ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の家庭はとても温かいです。",
+      "romaji": "Watashi no katei wa totemo atatakai desu.",
+      "english": "My family is very warm and loving."
+    }
+  ],
+  "synonyms": {
+    "word": "家庭",
+    "meaning": "home, household, family",
+    "readings": [
+      "かてい"
+    ],
+    "children": [
+      {
+        "word": "家族",
+        "readings": [
+          "かぞく"
+        ],
+        "meaning": "family",
+        "usage": "The people; 家庭 is the home life they share",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "家庭",
+    "meaning": "home, household, family",
+    "readings": [
+      "かてい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "家庭",
+    "meaning": "home, household, family",
+    "readings": [
+      "かてい"
+    ],
+    "children": [
+      {
+        "word": "家庭料理",
+        "readings": [
+          "かていりょうり"
+        ],
+        "meaning": "home cooking",
+        "children": []
+      },
+      {
+        "word": "家庭を持つ",
+        "readings": [
+          "かていをもつ"
+        ],
+        "meaning": "to have a family of one's own",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:26:37.504Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

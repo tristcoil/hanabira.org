@@ -1,0 +1,133 @@
+{
+  "word": "食べ物",
+  "reading": "たべもの",
+  "english": "food",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_食べ物.mp3",
+  "jmdict": {
+    "original": "食べ物",
+    "hiragana": "たべもの",
+    "englishTranslations": [
+      "food"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "食",
+      "meanings": [
+        "eat",
+        "food"
+      ],
+      "onReadings": [
+        "ショク",
+        "ジキ"
+      ],
+      "kunReadings": [
+        "く.う",
+        "く.らう",
+        "た.べる",
+        "は.む"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は美味しい食べ物を作るのが得意です。",
+      "romaji": "Kare wa oishii tabemono o tsukuru no ga tokui desu.",
+      "english": "He is good at making delicious food."
+    }
+  ],
+  "synonyms": {
+    "word": "食べ物",
+    "meaning": "food",
+    "readings": [
+      "たべもの"
+    ],
+    "children": [
+      {
+        "word": "料理",
+        "readings": [
+          "りょうり"
+        ],
+        "meaning": "dish, cooking",
+        "usage": "Prepared food",
+        "children": []
+      },
+      {
+        "word": "食事",
+        "readings": [
+          "しょくじ"
+        ],
+        "meaning": "meal",
+        "usage": "A meal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "食べ物",
+    "meaning": "food",
+    "readings": [
+      "たべもの"
+    ],
+    "children": [
+      {
+        "word": "飲み物",
+        "readings": [
+          "のみもの"
+        ],
+        "meaning": "drink",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "食べ物",
+    "meaning": "food",
+    "readings": [
+      "たべもの"
+    ],
+    "children": [
+      {
+        "word": "好きな食べ物",
+        "readings": [
+          "すきなたべもの"
+        ],
+        "meaning": "favorite food",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:47:27.651Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,235 @@
+{
+  "word": "洗う",
+  "reading": "あらう",
+  "english": "to wash",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_洗う.mp3",
+  "jmdict": {
+    "original": "洗う",
+    "hiragana": "あらう",
+    "englishTranslations": [
+      "to wash"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "洗",
+      "meanings": [
+        "wash",
+        "inquire into",
+        "probe"
+      ],
+      "onReadings": [
+        "セン"
+      ],
+      "kunReadings": [
+        "あら.う"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "食べる前に手を洗います。",
+      "romaji": "Taberu mae ni te o araimasu.",
+      "english": "I wash my hands before eating."
+    }
+  ],
+  "synonyms": {
+    "word": "洗う",
+    "meaning": "to wash",
+    "readings": [
+      "あらう"
+    ],
+    "children": [
+      {
+        "word": "洗濯する",
+        "readings": [
+          "せんたくする"
+        ],
+        "meaning": "to do the laundry",
+        "usage": "Only for clothes",
+        "children": []
+      },
+      {
+        "word": "磨く",
+        "readings": [
+          "みがく"
+        ],
+        "meaning": "to brush, to polish",
+        "usage": "For teeth and shoes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "洗う",
+    "meaning": "to wash",
+    "readings": [
+      "あらう"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "洗う",
+    "readings": [
+      "あらう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "洗います",
+        "readings": [
+          "あらいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "洗いました",
+            "readings": [
+              "あらいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "洗いません",
+            "readings": [
+              "あらいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "洗いませんでした",
+            "readings": [
+              "あらいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "洗う",
+        "readings": [
+          "あらう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "洗った",
+            "readings": [
+              "あらった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "洗わない",
+            "readings": [
+              "あらわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "洗わなかった",
+            "readings": [
+              "あらわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "洗って",
+        "readings": [
+          "あらって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "洗っている",
+            "readings": [
+              "あらっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "洗える",
+        "readings": [
+          "あらえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "洗おう",
+        "readings": [
+          "あらおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "洗えば",
+        "readings": [
+          "あらえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "洗う",
+    "meaning": "to wash",
+    "readings": [
+      "あらう"
+    ],
+    "children": [
+      {
+        "word": "手を洗う",
+        "readings": [
+          "てをあらう"
+        ],
+        "meaning": "to wash your hands",
+        "children": []
+      },
+      {
+        "word": "顔を洗う",
+        "readings": [
+          "かおをあらう"
+        ],
+        "meaning": "to wash your face",
+        "children": []
+      },
+      {
+        "word": "お皿を洗う",
+        "readings": [
+          "おさらをあらう"
+        ],
+        "meaning": "to wash the dishes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:03:21.789Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

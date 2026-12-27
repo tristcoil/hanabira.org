@@ -1,0 +1,209 @@
+{
+  "word": "降る",
+  "reading": "ふる",
+  "english": "to fall (rain, snow)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_降る.mp3",
+  "jmdict": {
+    "original": "降る",
+    "hiragana": "ふる",
+    "englishTranslations": [
+      "to fall (rain, snow)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "降",
+      "meanings": [
+        "descend",
+        "precipitate",
+        "fall",
+        "surrender"
+      ],
+      "onReadings": [
+        "コウ",
+        "ゴ"
+      ],
+      "kunReadings": [
+        "お.りる",
+        "お.ろす",
+        "ふ.る",
+        "ふ.り",
+        "くだ.る",
+        "くだ.す"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は雪が降るので、外に出たくない。",
+      "romaji": "Kyou wa yuki ga furu node, soto ni detakunai.",
+      "english": "It will snow today, so I don't want to go outside."
+    }
+  ],
+  "synonyms": {
+    "word": "降る",
+    "meaning": "to fall (rain, snow)",
+    "readings": [
+      "ふる"
+    ],
+    "children": [
+      {
+        "word": "やむ",
+        "readings": [
+          "やむ"
+        ],
+        "meaning": "to stop (rain)",
+        "usage": "The opposite moment: rain stopping",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "降る",
+    "meaning": "to fall (rain, snow)",
+    "readings": [
+      "ふる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "降る",
+    "readings": [
+      "ふる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "降ります",
+        "readings": [
+          "ふります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "降りました",
+            "readings": [
+              "ふりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "降りません",
+            "readings": [
+              "ふりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "降りませんでした",
+            "readings": [
+              "ふりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "降る",
+        "readings": [
+          "ふる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "降った",
+            "readings": [
+              "ふった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "降らない",
+            "readings": [
+              "ふらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "降らなかった",
+            "readings": [
+              "ふらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "降って",
+        "readings": [
+          "ふって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "降っている",
+            "readings": [
+              "ふっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "降れば",
+        "readings": [
+          "ふれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "降る",
+    "meaning": "to fall (rain, snow)",
+    "readings": [
+      "ふる"
+    ],
+    "children": [
+      {
+        "word": "雨が降る",
+        "readings": [
+          "あめがふる"
+        ],
+        "meaning": "it rains",
+        "children": []
+      },
+      {
+        "word": "雪が降る",
+        "readings": [
+          "ゆきがふる"
+        ],
+        "meaning": "it snows",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:42:51.858Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

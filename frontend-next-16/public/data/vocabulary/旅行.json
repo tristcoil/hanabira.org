@@ -1,0 +1,148 @@
+{
+  "word": "旅行",
+  "reading": "りょこう",
+  "english": "travel, trip",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_旅行.mp3",
+  "jmdict": {
+    "original": "旅行",
+    "hiragana": "りょこう",
+    "englishTranslations": [
+      "travel, trip"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "旅",
+      "meanings": [
+        "trip",
+        "travel"
+      ],
+      "onReadings": [
+        "リョ"
+      ],
+      "kunReadings": [
+        "たび"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "行",
+      "meanings": [
+        "going",
+        "journey",
+        "carry out",
+        "conduct",
+        "act",
+        "line",
+        "row",
+        "bank"
+      ],
+      "onReadings": [
+        "コウ",
+        "ギョウ",
+        "アン"
+      ],
+      "kunReadings": [
+        "い.く",
+        "ゆ.く",
+        "-ゆ.き",
+        "-ゆき",
+        "-い.き",
+        "-いき",
+        "おこな.う",
+        "おこ.なう"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "来月、友達と一緒に旅行に行きます。",
+      "romaji": "Raigetsu, tomodachi to issho ni ryokou ni ikimasu.",
+      "english": "Next month, I will go on a trip with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "旅行",
+    "meaning": "travel, trip",
+    "readings": [
+      "りょこう"
+    ],
+    "children": [
+      {
+        "word": "旅",
+        "readings": [
+          "たび"
+        ],
+        "meaning": "journey",
+        "usage": "Literary, a long journey",
+        "children": []
+      },
+      {
+        "word": "出張",
+        "readings": [
+          "しゅっちょう"
+        ],
+        "meaning": "business trip",
+        "usage": "Travel for work",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "旅行",
+    "meaning": "travel, trip",
+    "readings": [
+      "りょこう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "旅行",
+    "meaning": "travel, trip",
+    "readings": [
+      "りょこう"
+    ],
+    "children": [
+      {
+        "word": "旅行する",
+        "readings": [
+          "りょこうする"
+        ],
+        "meaning": "to travel",
+        "children": []
+      },
+      {
+        "word": "旅行に行く",
+        "readings": [
+          "りょこうにいく"
+        ],
+        "meaning": "to go on a trip",
+        "children": []
+      },
+      {
+        "word": "海外旅行",
+        "readings": [
+          "かいがいりょこう"
+        ],
+        "meaning": "travel abroad",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:47:04.533Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

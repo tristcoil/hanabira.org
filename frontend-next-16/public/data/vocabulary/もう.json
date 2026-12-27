@@ -1,0 +1,106 @@
+{
+  "word": "もう",
+  "reading": "もう",
+  "english": "already",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_もう.mp3",
+  "jmdict": {
+    "original": "もう",
+    "hiragana": "もう",
+    "englishTranslations": [
+      "already",
+      "(not) any more (with a negative)",
+      "another, more (もう一つ)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "宿題はもう終わりました。",
+      "romaji": "Shukudai wa mou owarimashita.",
+      "english": "I have already finished my homework."
+    },
+    {
+      "japanese": "もうすぐ夏休みが始まりますよ。",
+      "romaji": "Mou sugu natsuyasumi ga hajimarimasu yo.",
+      "english": "Summer vacation starts soon."
+    }
+  ],
+  "synonyms": {
+    "word": "もう",
+    "meaning": "already",
+    "readings": [
+      "もう"
+    ],
+    "children": [
+      {
+        "word": "すでに",
+        "readings": [
+          "すでに"
+        ],
+        "meaning": "already",
+        "usage": "Formal and written",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "もう",
+    "meaning": "already",
+    "readings": [
+      "もう"
+    ],
+    "children": [
+      {
+        "word": "まだ",
+        "readings": [
+          "まだ"
+        ],
+        "meaning": "still, not yet",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "もう",
+    "meaning": "already",
+    "readings": [
+      "もう"
+    ],
+    "children": [
+      {
+        "word": "もう終わった",
+        "readings": [
+          "もうおわった"
+        ],
+        "meaning": "it's already over",
+        "children": []
+      },
+      {
+        "word": "もう一つ",
+        "readings": [
+          "もうひとつ"
+        ],
+        "meaning": "one more",
+        "children": []
+      },
+      {
+        "word": "もうすぐ",
+        "readings": [
+          "もうすぐ"
+        ],
+        "meaning": "soon",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:22:53.553Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

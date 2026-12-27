@@ -1,0 +1,116 @@
+{
+  "word": "昨夜",
+  "reading": "ゆうべ",
+  "english": "last night",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_昨夜.mp3",
+  "jmdict": {
+    "original": "昨夜",
+    "hiragana": "ゆうべ",
+    "englishTranslations": [
+      "last night"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "昨",
+      "meanings": [
+        "yesterday",
+        "previous"
+      ],
+      "onReadings": [
+        "サク"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "夜",
+      "meanings": [
+        "night",
+        "evening"
+      ],
+      "onReadings": [
+        "ヤ"
+      ],
+      "kunReadings": [
+        "よ",
+        "よる"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "昨夜、友達と一緒に映画を見ました。",
+      "romaji": "Sakuya, tomodachi to issho ni eiga o mimashita.",
+      "english": "Last night, I watched a movie with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "昨夜",
+    "meaning": "last night",
+    "readings": [
+      "ゆうべ"
+    ],
+    "children": [
+      {
+        "word": "昨晩",
+        "readings": [
+          "さくばん"
+        ],
+        "meaning": "last night",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "昨夜",
+    "meaning": "last night",
+    "readings": [
+      "ゆうべ"
+    ],
+    "children": [
+      {
+        "word": "今晩",
+        "readings": [
+          "こんばん"
+        ],
+        "meaning": "tonight",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "昨夜",
+    "meaning": "last night",
+    "readings": [
+      "ゆうべ"
+    ],
+    "children": [
+      {
+        "word": "昨夜遅く",
+        "readings": [
+          "ゆうべおそく"
+        ],
+        "meaning": "late last night",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:33:53.203Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

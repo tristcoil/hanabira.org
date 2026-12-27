@@ -1,0 +1,120 @@
+{
+  "word": "兄弟",
+  "reading": "きょうだい",
+  "english": "siblings",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_兄弟.mp3",
+  "jmdict": {
+    "original": "兄弟",
+    "hiragana": "きょうだい",
+    "englishTranslations": [
+      "siblings",
+      "brothers"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "兄",
+      "meanings": [
+        "elder brother",
+        "big brother"
+      ],
+      "onReadings": [
+        "ケイ",
+        "キョウ"
+      ],
+      "kunReadings": [
+        "あに"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "弟",
+      "meanings": [
+        "younger brother",
+        "faithful service to elders"
+      ],
+      "onReadings": [
+        "テイ",
+        "ダイ",
+        "デ"
+      ],
+      "kunReadings": [
+        "おとうと"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の兄弟はサッカーがとても上手です。",
+      "romaji": "Kare no kyoudai wa sakkaa ga totemo jouzu desu.",
+      "english": "His brother is very good at soccer."
+    }
+  ],
+  "synonyms": {
+    "word": "兄弟",
+    "meaning": "siblings",
+    "readings": [
+      "きょうだい"
+    ],
+    "children": [
+      {
+        "word": "姉妹",
+        "readings": [
+          "しまい"
+        ],
+        "meaning": "sisters",
+        "usage": "Sisters only",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "兄弟",
+    "meaning": "siblings",
+    "readings": [
+      "きょうだい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "兄弟",
+    "meaning": "siblings",
+    "readings": [
+      "きょうだい"
+    ],
+    "children": [
+      {
+        "word": "兄弟がいる",
+        "readings": [
+          "きょうだいがいる"
+        ],
+        "meaning": "to have siblings",
+        "children": []
+      },
+      {
+        "word": "三人兄弟",
+        "readings": [
+          "さんにんきょうだい"
+        ],
+        "meaning": "three siblings",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:48:46.709Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

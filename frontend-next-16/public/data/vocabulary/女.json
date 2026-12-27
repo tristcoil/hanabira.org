@@ -1,0 +1,121 @@
+{
+  "word": "女",
+  "reading": "おんな",
+  "english": "woman, female",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_女.mp3",
+  "jmdict": {
+    "original": "女",
+    "hiragana": "おんな",
+    "englishTranslations": [
+      "woman, female"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "女",
+      "meanings": [
+        "woman",
+        "female"
+      ],
+      "onReadings": [
+        "ジョ",
+        "ニョ",
+        "ニョウ"
+      ],
+      "kunReadings": [
+        "おんな",
+        "め"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "女の人が駅の前に立っています。",
+      "romaji": "Onna no hito ga eki no mae ni tatte imasu.",
+      "english": "A woman is standing in front of the station."
+    }
+  ],
+  "synonyms": {
+    "word": "女",
+    "meaning": "woman, female",
+    "readings": [
+      "おんな"
+    ],
+    "children": [
+      {
+        "word": "女の人",
+        "readings": [
+          "おんなのひと"
+        ],
+        "meaning": "woman",
+        "usage": "The polite everyday way; 女 alone can sound blunt",
+        "children": []
+      },
+      {
+        "word": "女性",
+        "readings": [
+          "じょせい"
+        ],
+        "meaning": "woman",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "女",
+    "meaning": "woman, female",
+    "readings": [
+      "おんな"
+    ],
+    "children": [
+      {
+        "word": "男",
+        "readings": [
+          "おとこ"
+        ],
+        "meaning": "man",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "女",
+    "meaning": "woman, female",
+    "readings": [
+      "おんな"
+    ],
+    "children": [
+      {
+        "word": "女の人",
+        "readings": [
+          "おんなのひと"
+        ],
+        "meaning": "a woman",
+        "children": []
+      },
+      {
+        "word": "女の子",
+        "readings": [
+          "おんなのこ"
+        ],
+        "meaning": "a girl",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:09:57.573Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "word": "せっけん",
+  "reading": "せっけん",
+  "english": "soap",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_せっけん.mp3",
+  "jmdict": {
+    "original": "石鹸",
+    "hiragana": "せっけん",
+    "englishTranslations": [
+      "soap"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝、せっけんで顔を洗います。",
+      "romaji": "Maiasa, sekken de kao o araimasu.",
+      "english": "Every morning, I wash my face with soap."
+    }
+  ],
+  "synonyms": {
+    "word": "せっけん",
+    "meaning": "soap",
+    "readings": [
+      "せっけん"
+    ],
+    "children": [
+      {
+        "word": "ボディソープ",
+        "readings": [
+          "ボディソープ"
+        ],
+        "meaning": "body wash",
+        "usage": "Liquid soap for the body",
+        "children": []
+      },
+      {
+        "word": "洗剤",
+        "readings": [
+          "せんざい"
+        ],
+        "meaning": "detergent",
+        "usage": "For dishes and laundry, not skin",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "せっけん",
+    "meaning": "soap",
+    "readings": [
+      "せっけん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "せっけん",
+    "meaning": "soap",
+    "readings": [
+      "せっけん"
+    ],
+    "children": [
+      {
+        "word": "せっけんで手を洗う",
+        "readings": [
+          "せっけんでてをあらう"
+        ],
+        "meaning": "to wash your hands with soap",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:21:54.938Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

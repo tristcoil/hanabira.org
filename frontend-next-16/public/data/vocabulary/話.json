@@ -1,0 +1,111 @@
+{
+  "word": "話",
+  "reading": "はなし",
+  "english": "talk, conversation",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_話.mp3",
+  "jmdict": {
+    "original": "話",
+    "hiragana": "はなし",
+    "englishTranslations": [
+      "talk, conversation",
+      "story"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "話",
+      "meanings": [
+        "tale",
+        "talk"
+      ],
+      "onReadings": [
+        "ワ"
+      ],
+      "kunReadings": [
+        "はな.す",
+        "はなし"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日友達と楽しい話をします。",
+      "romaji": "Mainichi tomodachi to tanoshii hanashi o shimasu.",
+      "english": "I have fun conversations with my friends every day."
+    }
+  ],
+  "synonyms": {
+    "word": "話",
+    "meaning": "talk, conversation",
+    "readings": [
+      "はなし"
+    ],
+    "children": [
+      {
+        "word": "会話",
+        "readings": [
+          "かいわ"
+        ],
+        "meaning": "conversation",
+        "usage": "A dialogue",
+        "children": []
+      },
+      {
+        "word": "物語",
+        "readings": [
+          "ものがたり"
+        ],
+        "meaning": "tale, story",
+        "usage": "A narrative story",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "話",
+    "meaning": "talk, conversation",
+    "readings": [
+      "はなし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "話",
+    "meaning": "talk, conversation",
+    "readings": [
+      "はなし"
+    ],
+    "children": [
+      {
+        "word": "話をする",
+        "readings": [
+          "はなしをする"
+        ],
+        "meaning": "to talk",
+        "children": []
+      },
+      {
+        "word": "おもしろい話",
+        "readings": [
+          "おもしろいはなし"
+        ],
+        "meaning": "an interesting story",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:14:31.503Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

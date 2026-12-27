@@ -1,0 +1,6359 @@
+[
+ {
+  "literal": "挨",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "アイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひら.く"
+   }
+  ],
+  "meanings": [
+   "approach",
+   "draw near",
+   "push open"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2258",
+  "unicode": "6328",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "宛",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "エン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あ.てる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "-あて"
+   },
+   {
+    "type": "ja_kun",
+    "value": "-づつ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あたか.も"
+   }
+  ],
+  "meanings": [
+   "address",
+   "just like",
+   "fortunately"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "40"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5b9b",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "闇",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "アン"
+   },
+   {
+    "type": "ja_on",
+    "value": "オン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "やみ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くら.い"
+   }
+  ],
+  "meanings": [
+   "get dark",
+   "gloom",
+   "disorder"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "169"
+   }
+  ],
+  "strokeCount": "17",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1969",
+  "unicode": "95c7",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "椅",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "イ"
+   }
+  ],
+  "meanings": [
+   "chair"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2245",
+  "unicode": "6905",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "畏",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "イ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おそ.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かしこま.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かしこ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かしこ.し"
+   }
+  ],
+  "meanings": [
+   "fear",
+   "majestic",
+   "graciously",
+   "be apprehensive"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "102"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2389",
+  "unicode": "754f",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "萎",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "イ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "な"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しお.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しな.びる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しぼ.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "な.える"
+   }
+  ],
+  "meanings": [
+   "wither",
+   "droop",
+   "lame"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "840e",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "茨",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ジ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いばら"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かや"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くさぶき"
+   }
+  ],
+  "meanings": [
+   "briar",
+   "thorn"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "4",
+  "jlptLevel": null,
+  "frequency": "1203",
+  "unicode": "8328",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "咽",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "イン"
+   },
+   {
+    "type": "ja_on",
+    "value": "エン"
+   },
+   {
+    "type": "ja_on",
+    "value": "エツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "むせ.ぶ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "むせ.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "のど"
+   },
+   {
+    "type": "ja_kun",
+    "value": "の.む"
+   }
+  ],
+  "meanings": [
+   "throat",
+   "choked",
+   "smothered",
+   "stuffy"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "54bd",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "淫",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "イン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひた.す"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ほしいまま"
+   },
+   {
+    "type": "ja_kun",
+    "value": "みだ.ら"
+   },
+   {
+    "type": "ja_kun",
+    "value": "みだ.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "みだり"
+   }
+  ],
+  "meanings": [
+   "lewdness",
+   "licentiousness"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "85"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6deb",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "臼",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キュウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "グ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うす"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うすづ.く"
+   }
+  ],
+  "meanings": [
+   "mortar"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "134"
+   }
+  ],
+  "strokeCount": "6",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2048",
+  "unicode": "81fc",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "餌",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ジ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ニ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "え"
+   },
+   {
+    "type": "ja_kun",
+    "value": "えば"
+   },
+   {
+    "type": "ja_kun",
+    "value": "えさ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もち"
+   }
+  ],
+  "meanings": [
+   "food",
+   "bait",
+   "prey",
+   "tempting profit"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "184"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2277",
+  "unicode": "990c",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "怨",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "エン"
+   },
+   {
+    "type": "ja_on",
+    "value": "オン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ウン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うら.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うらみ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うら.めしい"
+   }
+  ],
+  "meanings": [
+   "grudge",
+   "show resentment",
+   "be jealous"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "61"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2137",
+  "unicode": "6028",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "岡",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おか"
+   }
+  ],
+  "meanings": [
+   "mount",
+   "hill",
+   "knoll"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "46"
+   },
+   {
+    "type": "nelson_c",
+    "value": "13"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "4",
+  "jlptLevel": null,
+  "frequency": "463",
+  "unicode": "5ca1",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "臆",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "オク"
+   },
+   {
+    "type": "ja_on",
+    "value": "ヨク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "むね"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おくする"
+   }
+  ],
+  "meanings": [
+   "timidity",
+   "heart",
+   "mind",
+   "fear",
+   "cowardly"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "17",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "81c6",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "俺",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "エン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おれ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "われ"
+   }
+  ],
+  "meanings": [
+   "I",
+   "myself"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "9"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1946",
+  "unicode": "4ffa",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "可",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カ"
+   },
+   {
+    "type": "ja_on",
+    "value": "コク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "-べ.き"
+   },
+   {
+    "type": "ja_kun",
+    "value": "-べ.し"
+   }
+  ],
+  "meanings": [
+   "can",
+   "passable",
+   "approval"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   },
+   {
+    "type": "nelson_c",
+    "value": "1"
+   }
+  ],
+  "strokeCount": "5",
+  "grade": "5",
+  "jlptLevel": "2",
+  "frequency": "314",
+  "unicode": "53ef",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "苛",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いじ.める"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さいな.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いらだ.つ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "からい"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こまかい"
+   }
+  ],
+  "meanings": [
+   "torment",
+   "scold",
+   "chastise"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "82db",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "牙",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ガ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ゲ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "きば"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は"
+   }
+  ],
+  "meanings": [
+   "tusk",
+   "fang",
+   "tusk radical (no. 92)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "92"
+   }
+  ],
+  "strokeCount": "5",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2067",
+  "unicode": "7259",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "崖",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ガイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ゲ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ギ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "がけ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "きし"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はて"
+   }
+  ],
+  "meanings": [
+   "cliff",
+   "bluff",
+   "precipice"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "46"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5d16",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "蓋",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ガイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "カイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふた"
+   },
+   {
+    "type": "ja_kun",
+    "value": "けだ.し"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おお.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かさ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かこう"
+   }
+  ],
+  "meanings": [
+   "cover",
+   "lid",
+   "flap"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2388",
+  "unicode": "84cb",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "骸",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ガイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "カイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "むくろ"
+   }
+  ],
+  "meanings": [
+   "bone",
+   "body",
+   "corpse"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "188"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "9ab8",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "柿",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かき"
+   }
+  ],
+  "meanings": [
+   "persimmon"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1745",
+  "unicode": "67ff",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "顎",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ガク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あご"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あぎと"
+   }
+  ],
+  "meanings": [
+   "jaw",
+   "chin",
+   "gill"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "181"
+   }
+  ],
+  "strokeCount": "18",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "984e",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "葛",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "カチ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つづら"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くず"
+   }
+  ],
+  "meanings": [
+   "arrowroot",
+   "kudzu"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1547",
+  "unicode": "845b",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "釜",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "フ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かま"
+   }
+  ],
+  "meanings": [
+   "kettle",
+   "cauldron",
+   "iron pot"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "167"
+   },
+   {
+    "type": "nelson_c",
+    "value": "88"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1761",
+  "unicode": "91dc",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "瓦",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ガ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かわら"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ぐらむ"
+   }
+  ],
+  "meanings": [
+   "tile",
+   "gram"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "98"
+   }
+  ],
+  "strokeCount": "5",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1850",
+  "unicode": "74e6",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "韓",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "から"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いげた"
+   }
+  ],
+  "meanings": [
+   "Korea"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "178"
+   }
+  ],
+  "strokeCount": "18",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "445",
+  "unicode": "97d3",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "玩",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ガン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もちあそ.ぶ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もてあそ.ぶ"
+   }
+  ],
+  "meanings": [
+   "play",
+   "take pleasure in",
+   "trifle with",
+   "make sport of"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "96"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2216",
+  "unicode": "73a9",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "畿",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "みやこ"
+   }
+  ],
+  "meanings": [
+   "capital",
+   "suburbs of capital"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "102"
+   },
+   {
+    "type": "nelson_c",
+    "value": "52"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1683",
+  "unicode": "757f",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "僅",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ゴン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わず.か"
+   }
+  ],
+  "meanings": [
+   "a wee bit"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "9"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "50c5",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "巾",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キン"
+   },
+   {
+    "type": "ja_on",
+    "value": "フク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おお.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ちきり"
+   },
+   {
+    "type": "ja_kun",
+    "value": "きれ"
+   }
+  ],
+  "meanings": [
+   "towel",
+   "hanging scroll",
+   "width",
+   "cloth radical (no. 50)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "50"
+   }
+  ],
+  "strokeCount": "3",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5dfe",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "串",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ケン"
+   },
+   {
+    "type": "ja_on",
+    "value": "セン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くし"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つらぬ.く"
+   }
+  ],
+  "meanings": [
+   "spit",
+   "skewer"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "2"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2139",
+  "unicode": "4e32",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "窟",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "クツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "コツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いわや"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いはや"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あな"
+   }
+  ],
+  "meanings": [
+   "cavern"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "116"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "7a9f",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "稽",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ケイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かんが.える"
+   },
+   {
+    "type": "ja_kun",
+    "value": "とど.める"
+   }
+  ],
+  "meanings": [
+   "think",
+   "consider"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "115"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2372",
+  "unicode": "7a3d",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "詣",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ケイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ゲイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "けい.する"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まい.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いた.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もう.でる"
+   }
+  ],
+  "meanings": [
+   "visit a temple",
+   "arrive",
+   "attain"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "149"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8a63",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "隙",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ゲキ"
+   },
+   {
+    "type": "ja_on",
+    "value": "キャク"
+   },
+   {
+    "type": "ja_on",
+    "value": "ケキ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "すき"
+   },
+   {
+    "type": "ja_kun",
+    "value": "す.く"
+   },
+   {
+    "type": "ja_kun",
+    "value": "す.かす"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひま"
+   }
+  ],
+  "meanings": [
+   "crevice",
+   "fissure",
+   "discord",
+   "opportunity",
+   "leisure"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "170"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "9699",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "桁",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "けた"
+   }
+  ],
+  "meanings": [
+   "beam",
+   "girder",
+   "spar",
+   "unit or column (accounting)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6841",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "鍵",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ケン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かぎ"
+   }
+  ],
+  "meanings": [
+   "key"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "167"
+   }
+  ],
+  "strokeCount": "17",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2029",
+  "unicode": "9375",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "舷",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ゲン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふなばた"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふなべり"
+   }
+  ],
+  "meanings": [
+   "gunwale"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "137"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8237",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "股",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "また"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もも"
+   }
+  ],
+  "meanings": [
+   "thigh",
+   "crotch"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2212",
+  "unicode": "80a1",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "乞",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "キツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "キ"
+   },
+   {
+    "type": "ja_on",
+    "value": "キケ"
+   },
+   {
+    "type": "ja_on",
+    "value": "コチ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こ.う"
+   }
+  ],
+  "meanings": [
+   "beg",
+   "invite",
+   "ask"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "5"
+   }
+  ],
+  "strokeCount": "3",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2478",
+  "unicode": "4e5e",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "勾",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かぎ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ま.がる"
+   }
+  ],
+  "meanings": [
+   "be bent",
+   "slope",
+   "capture"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "20"
+   }
+  ],
+  "strokeCount": "4",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "52fe",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "喉",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "のど"
+   }
+  ],
+  "meanings": [
+   "throat",
+   "voice"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2390",
+  "unicode": "5589",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "孝",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "キョウ"
+   }
+  ],
+  "meanings": [
+   "filial piety",
+   "child's respect"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "39"
+   },
+   {
+    "type": "nelson_c",
+    "value": "24"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "6",
+  "jlptLevel": "1",
+  "frequency": "1030",
+  "unicode": "5b5d",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "慌",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あわ.てる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あわ.ただしい"
+   }
+  ],
+  "meanings": [
+   "disconcerted",
+   "be confused",
+   "lose one's head"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "61"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": "1",
+  "frequency": "1826",
+  "unicode": "614c",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "梗",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "キョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふさぐ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "やまにれ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おおむね"
+   }
+  ],
+  "meanings": [
+   "for the most part",
+   "close up",
+   "flower stem"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6897",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "頃",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ケイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "キョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ころ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ごろ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しばら.く"
+   }
+  ],
+  "meanings": [
+   "time",
+   "about",
+   "toward"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "181"
+   },
+   {
+    "type": "nelson_c",
+    "value": "21"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2015",
+  "unicode": "9803",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "痕",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あと"
+   }
+  ],
+  "meanings": [
+   "mark",
+   "foot print"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "104"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1958",
+  "unicode": "75d5",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "挫",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ザ"
+   },
+   {
+    "type": "ja_on",
+    "value": "サ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くじ.く"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くじ.ける"
+   }
+  ],
+  "meanings": [
+   "crush",
+   "break",
+   "sprain",
+   "discourage"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1869",
+  "unicode": "632b",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "塞",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソク"
+   },
+   {
+    "type": "ja_on",
+    "value": "サイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふさ.ぐ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "とりで"
+   },
+   {
+    "type": "ja_kun",
+    "value": "み.ちる"
+   }
+  ],
+  "meanings": [
+   "close",
+   "shut",
+   "cover",
+   "block",
+   "obstruct"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "32"
+   },
+   {
+    "type": "nelson_c",
+    "value": "40"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "585e",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "阪",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ハン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さか"
+   }
+  ],
+  "meanings": [
+   "heights",
+   "slope"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "170"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "4",
+  "jlptLevel": null,
+  "frequency": "503",
+  "unicode": "962a",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "埼",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さき"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さい"
+   },
+   {
+    "type": "ja_kun",
+    "value": "みさき"
+   }
+  ],
+  "meanings": [
+   "cape",
+   "spit",
+   "promontory"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "32"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "4",
+  "jlptLevel": null,
+  "frequency": "971",
+  "unicode": "57fc",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "柵",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "サク"
+   },
+   {
+    "type": "ja_on",
+    "value": "サン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しがら.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しがらみ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "とりで"
+   },
+   {
+    "type": "ja_kun",
+    "value": "やらい"
+   }
+  ],
+  "meanings": [
+   "stockade",
+   "fence",
+   "weir",
+   "entwine around"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "67f5",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "拶",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "サツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "せま.る"
+   }
+  ],
+  "meanings": [
+   "be imminent",
+   "draw close"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "62f6",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "斬",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ザン"
+   },
+   {
+    "type": "ja_on",
+    "value": "サン"
+   },
+   {
+    "type": "ja_on",
+    "value": "セン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ゼン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "き.る"
+   }
+  ],
+  "meanings": [
+   "beheading",
+   "kill",
+   "murder"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "69"
+   },
+   {
+    "type": "nelson_c",
+    "value": "159"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2132",
+  "unicode": "65ac",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "璽",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ジ"
+   }
+  ],
+  "meanings": [
+   "emperor's seal"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "96"
+   },
+   {
+    "type": "nelson_c",
+    "value": "1"
+   }
+  ],
+  "strokeCount": "19",
+  "grade": "8",
+  "jlptLevel": "1",
+  "frequency": null,
+  "unicode": "74bd",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "嫉",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "そね.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ねた.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "にく.む"
+   }
+  ],
+  "meanings": [
+   "jealous",
+   "envy"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "38"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2317",
+  "unicode": "5ac9",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "腫",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シュ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ショウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.れ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.らす"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はれもの"
+   }
+  ],
+  "meanings": [
+   "tumor",
+   "swelling"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2145",
+  "unicode": "816b",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "呪",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ジュ"
+   },
+   {
+    "type": "ja_on",
+    "value": "シュ"
+   },
+   {
+    "type": "ja_on",
+    "value": "シュウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ズ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まじな.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "のろ.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まじな.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "のろ.う"
+   }
+  ],
+  "meanings": [
+   "spell",
+   "curse",
+   "charm",
+   "malediction"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2131",
+  "unicode": "546a",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "寿",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ジュ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ス"
+   },
+   {
+    "type": "ja_on",
+    "value": "シュウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ことぶき"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ことぶ.く"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ことほ.ぐ"
+   }
+  ],
+  "meanings": [
+   "longevity",
+   "congratulations",
+   "one's natural life"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "41"
+   },
+   {
+    "type": "nelson_c",
+    "value": "4"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": "1",
+  "frequency": "1245",
+  "unicode": "5bff",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "蹴",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シュク"
+   },
+   {
+    "type": "ja_on",
+    "value": "シュウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "け.る"
+   }
+  ],
+  "meanings": [
+   "kick"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "157"
+   }
+  ],
+  "strokeCount": "19",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2377",
+  "unicode": "8e74",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "粧",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ショウ"
+   }
+  ],
+  "meanings": [
+   "cosmetics",
+   "adorn (one's person)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "119"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": "1",
+  "frequency": "1545",
+  "unicode": "7ca7",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "丈",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ジョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "たけ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "だけ"
+   }
+  ],
+  "meanings": [
+   "length",
+   "ten shaku",
+   "measure",
+   "Mr.",
+   "Ms.",
+   "height",
+   "stature",
+   "all (one has)",
+   "only",
+   "that's all",
+   "merely"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "1"
+   },
+   {
+    "type": "nelson_c",
+    "value": "4"
+   }
+  ],
+  "strokeCount": "3",
+  "grade": "8",
+  "jlptLevel": "1",
+  "frequency": "1375",
+  "unicode": "4e08",
+  "jlptLevelTanos": "N5"
+ },
+ {
+  "literal": "拭",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ショク"
+   },
+   {
+    "type": "ja_on",
+    "value": "シキ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ぬぐ.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふ.く"
+   }
+  ],
+  "meanings": [
+   "wipe",
+   "mop",
+   "swab"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2421",
+  "unicode": "62ed",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "尻",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しり"
+   }
+  ],
+  "meanings": [
+   "buttocks",
+   "hips",
+   "butt",
+   "rear"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "44"
+   }
+  ],
+  "strokeCount": "5",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1692",
+  "unicode": "5c3b",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "芯",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シン"
+   }
+  ],
+  "meanings": [
+   "wick"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2202",
+  "unicode": "82af",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "身",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "み"
+   }
+  ],
+  "meanings": [
+   "somebody",
+   "person",
+   "one's station in life"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "158"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "3",
+  "jlptLevel": "2",
+  "frequency": "320",
+  "unicode": "8eab",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "腎",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ジン"
+   }
+  ],
+  "meanings": [
+   "kidney"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1755",
+  "unicode": "814e",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "裾",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キョ"
+   },
+   {
+    "type": "ja_on",
+    "value": "コ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "すそ"
+   }
+  ],
+  "meanings": [
+   "cuff",
+   "hem",
+   "foot of mountain"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "145"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2334",
+  "unicode": "88fe",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "凄",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "サイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さむ.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "すご.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "すさ.まじい"
+   }
+  ],
+  "meanings": [
+   "uncanny",
+   "weird",
+   "threatening",
+   "horrible"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "15"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2313",
+  "unicode": "51c4",
+  "jlptLevelTanos": "N4"
+ },
+ {
+  "literal": "醒",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さ.ます"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さ.める"
+   }
+  ],
+  "meanings": [
+   "awake",
+   "be disillusioned",
+   "sober up"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "164"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "9192",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "戚",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソク"
+   },
+   {
+    "type": "ja_on",
+    "value": "セキ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いた.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うれ.える"
+   },
+   {
+    "type": "ja_kun",
+    "value": "みうち"
+   }
+  ],
+  "meanings": [
+   "grieve",
+   "relatives"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "62"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "621a",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "脊",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セキ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "せ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "せい"
+   }
+  ],
+  "meanings": [
+   "stature",
+   "height",
+   "spine"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2299",
+  "unicode": "810a",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "煎",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "せん.じる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "い.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "に.る"
+   }
+  ],
+  "meanings": [
+   "broil",
+   "parch",
+   "roast",
+   "boil"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "86"
+   },
+   {
+    "type": "nelson_c",
+    "value": "12"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2458",
+  "unicode": "714e",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "羨",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セン"
+   },
+   {
+    "type": "ja_on",
+    "value": "エン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うらや.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あまり"
+   }
+  ],
+  "meanings": [
+   "envious",
+   "be jealous",
+   "covet"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "123"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "7fa8",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "腺",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セン"
+   }
+  ],
+  "meanings": [
+   "gland",
+   "(kokuji)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "817a",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "詮",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "せん.ずる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かい"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あき.らか"
+   }
+  ],
+  "meanings": [
+   "discussion",
+   "methods called for",
+   "selection",
+   "result"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "149"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8a6e",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "膳",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ゼン"
+   },
+   {
+    "type": "ja_on",
+    "value": "セン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かしわ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "すす.める"
+   },
+   {
+    "type": "ja_kun",
+    "value": "そな.える"
+   }
+  ],
+  "meanings": [
+   "small low table",
+   "tray"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2120",
+  "unicode": "81b3",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "曽",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ソ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ゾウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かつ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かつて"
+   },
+   {
+    "type": "ja_kun",
+    "value": "すなわち"
+   }
+  ],
+  "meanings": [
+   "formerly",
+   "once",
+   "before",
+   "ever",
+   "never",
+   "ex-"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "73"
+   },
+   {
+    "type": "nelson_c",
+    "value": "72"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1320",
+  "unicode": "66fd",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "狙",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ショ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ねら.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ねら.い"
+   }
+  ],
+  "meanings": [
+   "aim at",
+   "sight",
+   "shadow",
+   "stalk"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "94"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "745",
+  "unicode": "72d9",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "遡",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソ"
+   },
+   {
+    "type": "ja_on",
+    "value": "サク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さかのぼ.る"
+   }
+  ],
+  "meanings": [
+   "go upstream",
+   "retrace the past"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "162"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "9061",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "痩",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "チュウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "シュウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "シュ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "や.せる"
+   }
+  ],
+  "meanings": [
+   "get thin"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "104"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "75e9",
+  "jlptLevelTanos": "N4"
+ },
+ {
+  "literal": "捉",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソク"
+   },
+   {
+    "type": "ja_on",
+    "value": "サク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "とら.える"
+   }
+  ],
+  "meanings": [
+   "catch",
+   "capture"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1976",
+  "unicode": "6349",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "袖",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シュウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "そで"
+   }
+  ],
+  "meanings": [
+   "sleeve",
+   "wing (building)",
+   "extension",
+   "give cold shoulder"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "145"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1960",
+  "unicode": "8896",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "遜",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "したが.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "へりくだ.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ゆず.る"
+   }
+  ],
+  "meanings": [
+   "humble",
+   "modest"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "162"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "905c",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "唾",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ダ"
+   },
+   {
+    "type": "ja_on",
+    "value": "タ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つば"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つばき"
+   }
+  ],
+  "meanings": [
+   "saliva",
+   "sputum"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "553e",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "堆",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "タイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ツイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うずたか.い"
+   }
+  ],
+  "meanings": [
+   "piled high"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "32"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2184",
+  "unicode": "5806",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "戴",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "タイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いただ.く"
+   }
+  ],
+  "meanings": [
+   "be crowned with",
+   "live under (a ruler)",
+   "receive"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "62"
+   },
+   {
+    "type": "nelson_c",
+    "value": "24"
+   }
+  ],
+  "strokeCount": "17",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2332",
+  "unicode": "6234",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "誰",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "スイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "だれ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "たれ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "た"
+   }
+  ],
+  "meanings": [
+   "who",
+   "someone",
+   "somebody"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "149"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1933",
+  "unicode": "8ab0",
+  "jlptLevelTanos": "N5"
+ },
+ {
+  "literal": "綻",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "タン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ほころ.びる"
+   }
+  ],
+  "meanings": [
+   "be rent",
+   "ripped",
+   "unravel",
+   "run",
+   "begin to open",
+   "smile"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "120"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "7dbb",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "酎",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "チュウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "チュ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かも.す"
+   }
+  ],
+  "meanings": [
+   "sake"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "164"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "914e",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "捗",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "チョク"
+   },
+   {
+    "type": "ja_on",
+    "value": "ホ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はかど.る"
+   }
+  ],
+  "meanings": [
+   "make progress"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6357",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "潰",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "エ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つぶ.す"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つぶ.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つい.える"
+   }
+  ],
+  "meanings": [
+   "crush",
+   "smash",
+   "break",
+   "dissipate"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "85"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6f70",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "爪",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つめ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つま-"
+   }
+  ],
+  "meanings": [
+   "claw",
+   "nail",
+   "talon"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "87"
+   }
+  ],
+  "strokeCount": "4",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2025",
+  "unicode": "722a",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "諦",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "テイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "タイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あきら.める"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つまびらか"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まこと"
+   }
+  ],
+  "meanings": [
+   "truth",
+   "clarity",
+   "abandon",
+   "give up"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "149"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2457",
+  "unicode": "8ae6",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "的",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "テキ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まと"
+   }
+  ],
+  "meanings": [
+   "bull's eye",
+   "mark",
+   "target",
+   "object",
+   "adjective ending"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "106"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "4",
+  "jlptLevel": "2",
+  "frequency": "105",
+  "unicode": "7684",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "溺",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "デキ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ジョウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ニョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いばり"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おぼ.れる"
+   }
+  ],
+  "meanings": [
+   "drown",
+   "indulge"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "85"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6eba",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "貼",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "テン"
+   },
+   {
+    "type": "ja_on",
+    "value": "チョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つ.く"
+   }
+  ],
+  "meanings": [
+   "stick",
+   "paste",
+   "apply"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "154"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2444",
+  "unicode": "8cbc",
+  "jlptLevelTanos": "N5"
+ },
+ {
+  "literal": "妬",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ト"
+   },
+   {
+    "type": "ja_on",
+    "value": "ツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ねた.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "そね.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つも.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふさ.ぐ"
+   }
+  ],
+  "meanings": [
+   "jealous",
+   "envy"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "38"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "59ac",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "賭",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ト"
+   },
+   {
+    "type": "ja_kun",
+    "value": "か.ける"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かけ"
+   }
+  ],
+  "meanings": [
+   "gamble",
+   "wager",
+   "bet"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "154"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1989",
+  "unicode": "8ced",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "唐",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "トウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "から"
+   }
+  ],
+  "meanings": [
+   "T'ang",
+   "China",
+   "foreign"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   },
+   {
+    "type": "nelson_c",
+    "value": "53"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": "1",
+  "frequency": "1727",
+  "unicode": "5510",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "栃",
+  "readings": [
+   {
+    "type": "ja_kun",
+    "value": "とち"
+   }
+  ],
+  "meanings": [
+   "horse chestnut",
+   "(kokuji)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "4",
+  "jlptLevel": null,
+  "frequency": "1427",
+  "unicode": "6803",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "頓",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "トン"
+   },
+   {
+    "type": "ja_on",
+    "value": "トツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "にわか.に"
+   },
+   {
+    "type": "ja_kun",
+    "value": "とん.と"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つまず.く"
+   },
+   {
+    "type": "ja_kun",
+    "value": "とみ.に"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ぬかずく"
+   }
+  ],
+  "meanings": [
+   "suddenly",
+   "immediately",
+   "in a hurry",
+   "arrange",
+   "stay in place",
+   "bow",
+   "kowtow"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "181"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "9813",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "謎",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "メイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ベイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "なぞ"
+   }
+  ],
+  "meanings": [
+   "riddle",
+   "puzzle",
+   "enigma",
+   "hint",
+   "tip"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "149"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2021",
+  "unicode": "8b0e",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "鍋",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "なべ"
+   }
+  ],
+  "meanings": [
+   "pot",
+   "pan",
+   "kettle"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "167"
+   }
+  ],
+  "strokeCount": "17",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1810",
+  "unicode": "934b",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "匂",
+  "readings": [
+   {
+    "type": "ja_kun",
+    "value": "にお.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "にお.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "にお.わせる"
+   }
+  ],
+  "meanings": [
+   "fragrant",
+   "stink",
+   "glow",
+   "insinuate",
+   "(kokuji)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "20"
+   }
+  ],
+  "strokeCount": "4",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2213",
+  "unicode": "5302",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "捻",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ネン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ジョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ね.じる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ねじ.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひね.くる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひね.る"
+   }
+  ],
+  "meanings": [
+   "twirl",
+   "twist",
+   "play with"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "637b",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "罵",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "バ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ののし.る"
+   }
+  ],
+  "meanings": [
+   "abuse",
+   "insult"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "122"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2467",
+  "unicode": "7f75",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "箸",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "チョ"
+   },
+   {
+    "type": "ja_on",
+    "value": "チャク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はし"
+   }
+  ],
+  "meanings": [
+   "chopsticks"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "118"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2156",
+  "unicode": "7bb8",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "畑",
+  "readings": [
+   {
+    "type": "ja_kun",
+    "value": "はた"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はたけ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "-ばたけ"
+   }
+  ],
+  "meanings": [
+   "farm",
+   "field",
+   "garden",
+   "one's specialty",
+   "(kokuji)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "102"
+   },
+   {
+    "type": "nelson_c",
+    "value": "86"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "3",
+  "jlptLevel": "2",
+  "frequency": "1176",
+  "unicode": "7551",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "斑",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ハン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まだら"
+   }
+  ],
+  "meanings": [
+   "spot",
+   "blemish",
+   "speck",
+   "patches"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "67"
+   },
+   {
+    "type": "nelson_c",
+    "value": "96"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2165",
+  "unicode": "6591",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "氾",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ハン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひろ.がる"
+   }
+  ],
+  "meanings": [
+   "spread out",
+   "wide"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "85"
+   }
+  ],
+  "strokeCount": "5",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6c3e",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "汎",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ハン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ブ"
+   },
+   {
+    "type": "ja_on",
+    "value": "フウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ホウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ホン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ただよ.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひろ.い"
+   }
+  ],
+  "meanings": [
+   "pan-"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "85"
+   }
+  ],
+  "strokeCount": "6",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2014",
+  "unicode": "6c4e",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "膝",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひざ"
+   }
+  ],
+  "meanings": [
+   "knee",
+   "lap"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2320",
+  "unicode": "819d",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "肘",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "チュウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひじ"
+   }
+  ],
+  "meanings": [
+   "elbow",
+   "arm"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8098",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "阜",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "フ"
+   },
+   {
+    "type": "ja_on",
+    "value": "フウ"
+   }
+  ],
+  "meanings": [
+   "hill",
+   "mound",
+   "left village radical (no. 170)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "170"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "4",
+  "jlptLevel": null,
+  "frequency": "1532",
+  "unicode": "961c",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "分",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ブン"
+   },
+   {
+    "type": "ja_on",
+    "value": "フン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ブ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わ.ける"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わ.け"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わ.かれる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わ.かる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わ.かつ"
+   }
+  ],
+  "meanings": [
+   "part",
+   "minute of time",
+   "segment",
+   "share",
+   "degree",
+   "one's lot",
+   "duty",
+   "understand",
+   "know",
+   "rate",
+   "1%",
+   "chances",
+   "shaku/100"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "18"
+   },
+   {
+    "type": "nelson_c",
+    "value": "12"
+   }
+  ],
+  "strokeCount": "4",
+  "grade": "2",
+  "jlptLevel": "4",
+  "frequency": "24",
+  "unicode": "5206",
+  "jlptLevelTanos": "N5"
+ },
+ {
+  "literal": "蔽",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ヘイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ヘツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "フツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おお.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おお.い"
+   }
+  ],
+  "meanings": [
+   "cover",
+   "shade",
+   "mantle",
+   "capsize",
+   "be ruined"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "853d",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "蔑",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ベツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ないがしろ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "なみ.する"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くらい"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さげす.む"
+   }
+  ],
+  "meanings": [
+   "ignore",
+   "despise",
+   "neglect",
+   "ridicule"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "140"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2483",
+  "unicode": "8511",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "蜂",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ホウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はち"
+   }
+  ],
+  "meanings": [
+   "bee",
+   "wasp",
+   "hornet"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "142"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2223",
+  "unicode": "8702",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "坊",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ボウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ボッ"
+   }
+  ],
+  "meanings": [
+   "boy",
+   "priest's residence",
+   "priest"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "32"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": "2",
+  "frequency": "1832",
+  "unicode": "574a",
+  "jlptLevelTanos": "N4"
+ },
+ {
+  "literal": "貌",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ボウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "バク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かたち"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かたどる"
+   }
+  ],
+  "meanings": [
+   "form",
+   "appearance",
+   "countenance"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "153"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8c8c",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "勃",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ボツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ホツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おこ.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "にわかに"
+   }
+  ],
+  "meanings": [
+   "suddenness",
+   "rise"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "19"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "52c3",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "昧",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "マイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "バイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くら.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "むさぼ.る"
+   }
+  ],
+  "meanings": [
+   "dark",
+   "foolish"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "72"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6627",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "枕",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "チン"
+   },
+   {
+    "type": "ja_on",
+    "value": "シン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まくら"
+   }
+  ],
+  "meanings": [
+   "pillow"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2084",
+  "unicode": "6795",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "蜜",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ミツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ビツ"
+   }
+  ],
+  "meanings": [
+   "honey",
+   "nectar",
+   "molasses"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "142"
+   },
+   {
+    "type": "nelson_c",
+    "value": "40"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2203",
+  "unicode": "871c",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "無",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ム"
+   },
+   {
+    "type": "ja_on",
+    "value": "ブ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "な.い"
+   }
+  ],
+  "meanings": [
+   "nothingness",
+   "none",
+   "ain't",
+   "nothing",
+   "nil",
+   "not"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "86"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "4",
+  "jlptLevel": "2",
+  "frequency": "274",
+  "unicode": "7121",
+  "jlptLevelTanos": "N5"
+ },
+ {
+  "literal": "冥",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "メイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ミョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くら.い"
+   }
+  ],
+  "meanings": [
+   "dark"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "14"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2349",
+  "unicode": "51a5",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "麺",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "メン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ベン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "むぎこ"
+   }
+  ],
+  "meanings": [
+   "noodles",
+   "wheat flour"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "199"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2331",
+  "unicode": "9eba",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "餅",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ヘイ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ヒョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もち"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もちい"
+   }
+  ],
+  "meanings": [
+   "mochi rice cake"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "184"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2152",
+  "unicode": "9905",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "妖",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ヨウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あや.しい"
+   },
+   {
+    "type": "ja_kun",
+    "value": "なま.めく"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わざわ.い"
+   }
+  ],
+  "meanings": [
+   "attractive",
+   "bewitching",
+   "calamity"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "38"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1964",
+  "unicode": "5996",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "沃",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ヨウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ヨク"
+   },
+   {
+    "type": "ja_on",
+    "value": "オク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "そそ.ぐ"
+   }
+  ],
+  "meanings": [
+   "fertility"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "85"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6c83",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "里",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "リ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さと"
+   }
+  ],
+  "meanings": [
+   "ri",
+   "village",
+   "parent's home",
+   "league"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "166"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "2",
+  "jlptLevel": "1",
+  "frequency": "1096",
+  "unicode": "91cc",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "侶",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "リョ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ロ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "とも"
+   }
+  ],
+  "meanings": [
+   "companion",
+   "follower"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "9"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "4fb6",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "賂",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ロ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まいな.い"
+   },
+   {
+    "type": "ja_kun",
+    "value": "まいな.う"
+   }
+  ],
+  "meanings": [
+   "bribe"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "154"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8cc2",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "弄",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ロウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ル"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いじく.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ろう.する"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いじ.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひねく.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "たわむ.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "もてあそ.ぶ"
+   }
+  ],
+  "meanings": [
+   "play with",
+   "tamper",
+   "trifle with"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "55"
+   },
+   {
+    "type": "nelson_c",
+    "value": "96"
+   }
+  ],
+  "strokeCount": "7",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5f04",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "麓",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ロク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふもと"
+   }
+  ],
+  "meanings": [
+   "foot of a mountain"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "198"
+   }
+  ],
+  "strokeCount": "19",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2366",
+  "unicode": "9e93",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "脇",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わき"
+   },
+   {
+    "type": "ja_kun",
+    "value": "わけ"
+   }
+  ],
+  "meanings": [
+   "armpit",
+   "the other way",
+   "another place",
+   "flank",
+   "supporting role"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "130"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "1806",
+  "unicode": "8107",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "丼",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "トン"
+   },
+   {
+    "type": "ja_on",
+    "value": "タン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ショウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "セイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "どんぶり"
+   }
+  ],
+  "meanings": [
+   "bowl",
+   "bowl of food"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "3"
+   },
+   {
+    "type": "nelson_c",
+    "value": "4"
+   }
+  ],
+  "strokeCount": "5",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2088",
+  "unicode": "4e3c",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "傲",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ゴウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おご.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あなど.る"
+   }
+  ],
+  "meanings": [
+   "be proud"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "9"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "50b2",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "刹",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セチ"
+   },
+   {
+    "type": "ja_on",
+    "value": "セツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "サツ"
+   }
+  ],
+  "meanings": [
+   "temple"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "18"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5239",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "哺",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ホ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はぐく.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふく.む"
+   }
+  ],
+  "meanings": [
+   "nurse",
+   "suckle"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2461",
+  "unicode": "54fa",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "喩",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ユ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "たと.える"
+   },
+   {
+    "type": "ja_kun",
+    "value": "さと.す"
+   }
+  ],
+  "meanings": [
+   "metaphor",
+   "compare"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "12",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "55a9",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "嗅",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キュウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "か.ぐ"
+   }
+  ],
+  "meanings": [
+   "smell",
+   "sniff",
+   "scent"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2480",
+  "unicode": "55c5",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "嘲",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "チョウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "トウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あざけ.る"
+   }
+  ],
+  "meanings": [
+   "ridicule",
+   "insult"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5632",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "毀",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こぼ.つ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こわ.す"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こぼ.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こわ.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "そし.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "やぶ.る"
+   }
+  ],
+  "meanings": [
+   "break",
+   "destroy",
+   "censure",
+   "be chipped",
+   "be scratched",
+   "be broken",
+   "be ruined"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "79"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6bc0",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "彙",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "イ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はりねずみ"
+   }
+  ],
+  "meanings": [
+   "same kind",
+   "collect",
+   "classify",
+   "category",
+   "hedgehog"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "58"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5f59",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "恣",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ほしいまま"
+   }
+  ],
+  "meanings": [
+   "selfish",
+   "arbitrary"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "61"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2325",
+  "unicode": "6063",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "惧",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ク"
+   },
+   {
+    "type": "ja_on",
+    "value": "グ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おそ.れる"
+   }
+  ],
+  "meanings": [
+   "fear",
+   "be afraid of",
+   "dread"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "61"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2097",
+  "unicode": "60e7",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "慄",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "リツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふる.える"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おそ.れる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "おのの.く"
+   }
+  ],
+  "meanings": [
+   "fear"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "61"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6144",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "憬",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ケイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あこが.れる"
+   }
+  ],
+  "meanings": [
+   "yearn for",
+   "aspire to",
+   "admire"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "61"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "61ac",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "拉",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ラツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ラ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ロウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "らっ.する"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ひし.ぐ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くだ.く"
+   }
+  ],
+  "meanings": [
+   "Latin",
+   "kidnap",
+   "crush"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "8",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "62c9",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "摯",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "いた.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "つか.む"
+   },
+   {
+    "type": "ja_kun",
+    "value": "にえ"
+   }
+  ],
+  "meanings": [
+   "gift",
+   "seriousness"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "64"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2170",
+  "unicode": "646f",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "曖",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "アイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "くら.い"
+   }
+  ],
+  "meanings": [
+   "dark",
+   "not clear"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "72"
+   }
+  ],
+  "strokeCount": "17",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "66d6",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "楷",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カイ"
+   }
+  ],
+  "meanings": [
+   "square character style",
+   "correctness"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "6977",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "鬱",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ウツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うっ.する"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふさ.ぐ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しげ.る"
+   }
+  ],
+  "meanings": [
+   "gloom",
+   "depression",
+   "melancholy",
+   "luxuriant"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "192"
+   },
+   {
+    "type": "nelson_c",
+    "value": "75"
+   }
+  ],
+  "strokeCount": "29",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "9b31",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "璧",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ヘキ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "たま"
+   }
+  ],
+  "meanings": [
+   "sphere",
+   "ball"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "96"
+   }
+  ],
+  "strokeCount": "18",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "74a7",
+  "jlptLevelTanos": "N1"
+ },
+ {
+  "literal": "瘍",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ヨウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かさ"
+   }
+  ],
+  "meanings": [
+   "swelling",
+   "boil",
+   "tumor"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "104"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "760d",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "箋",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "セン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふだ"
+   }
+  ],
+  "meanings": [
+   "paper",
+   "label",
+   "letter",
+   "composition"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "118"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "7b8b",
+  "jlptLevelTanos": "N2"
+ },
+ {
+  "literal": "籠",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ロウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ル"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かご"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こ.める"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こも.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こ.む"
+   }
+  ],
+  "meanings": [
+   "basket",
+   "devote oneself",
+   "seclude oneself",
+   "cage",
+   "coop",
+   "implied"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "118"
+   }
+  ],
+  "strokeCount": "22",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "7c60",
+  "jlptLevelTanos": "N3"
+ },
+ {
+  "literal": "緻",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "チ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "こまか.い"
+   }
+  ],
+  "meanings": [
+   "fine (i.e. not coarse)"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "120"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2460",
+  "unicode": "7dfb",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "羞",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シュウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はじ.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "すすめ.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.ずかしい"
+   }
+  ],
+  "meanings": [
+   "feel ashamed"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "123"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "7f9e",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "訃",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "フ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しらせ"
+   }
+  ],
+  "meanings": [
+   "obituary"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "149"
+   }
+  ],
+  "strokeCount": "9",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": "2379",
+  "unicode": "8a03",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "諧",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "カイ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "かな.う"
+   },
+   {
+    "type": "ja_kun",
+    "value": "やわ.らぐ"
+   }
+  ],
+  "meanings": [
+   "harmony"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "149"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8ae7",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "貪",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "タン"
+   },
+   {
+    "type": "ja_on",
+    "value": "ドン"
+   },
+   {
+    "type": "ja_on",
+    "value": "トン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "むさぼ.る"
+   }
+  ],
+  "meanings": [
+   "covet",
+   "indulge in"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "154"
+   },
+   {
+    "type": "nelson_c",
+    "value": "9"
+   }
+  ],
+  "strokeCount": "11",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8caa",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "踪",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ソウ"
+   },
+   {
+    "type": "ja_on",
+    "value": "ショウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "あと"
+   }
+  ],
+  "meanings": [
+   "remains",
+   "clue",
+   "footprint"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "157"
+   }
+  ],
+  "strokeCount": "15",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8e2a",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "辣",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ラツ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "から.い"
+   }
+  ],
+  "meanings": [
+   "pungent",
+   "spicy",
+   "harsh",
+   "cruel",
+   "severe"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "160"
+   }
+  ],
+  "strokeCount": "14",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "8fa3",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "錮",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "コ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふさ.ぐ"
+   }
+  ],
+  "meanings": [
+   "confinement",
+   "to tie"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "167"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "932e",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "塡",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "テン"
+   },
+   {
+    "type": "ja_on",
+    "value": "チン"
+   },
+   {
+    "type": "ja_kun",
+    "value": "はま.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "うず.める"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.める"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ふさ.ぐ"
+   }
+  ],
+  "meanings": [
+   "fill in",
+   "fill up",
+   "make good"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "32"
+   }
+  ],
+  "strokeCount": "13",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "5861",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "頰",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "キョウ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ほお"
+   },
+   {
+    "type": "ja_kun",
+    "value": "ほほ"
+   }
+  ],
+  "meanings": [
+   "cheeks",
+   "jaw"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "181"
+   }
+  ],
+  "strokeCount": "16",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "9830",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "𠮟",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "シツ"
+   },
+   {
+    "type": "ja_on",
+    "value": "シチ"
+   },
+   {
+    "type": "ja_on",
+    "value": "カ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "しか.る"
+   }
+  ],
+  "meanings": [
+   "scold",
+   "reprove"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "30"
+   }
+  ],
+  "strokeCount": "5",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "20B9F",
+  "jlptLevelTanos": ""
+ },
+ {
+  "literal": "剝",
+  "readings": [
+   {
+    "type": "ja_on",
+    "value": "ハク"
+   },
+   {
+    "type": "ja_on",
+    "value": "ホク"
+   },
+   {
+    "type": "ja_kun",
+    "value": "へ.ぐ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "へず.る"
+   },
+   {
+    "type": "ja_kun",
+    "value": "む.く"
+   },
+   {
+    "type": "ja_kun",
+    "value": "む.ける"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.がれる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.ぐ"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.げる"
+   },
+   {
+    "type": "ja_kun",
+    "value": "は.がす"
+   }
+  ],
+  "meanings": [
+   "come off",
+   "peel",
+   "fade",
+   "discolor"
+  ],
+  "radicals": [
+   {
+    "type": "classical",
+    "value": "18"
+   }
+  ],
+  "strokeCount": "10",
+  "grade": "8",
+  "jlptLevel": null,
+  "frequency": null,
+  "unicode": "525D",
+  "jlptLevelTanos": ""
+ }
+]

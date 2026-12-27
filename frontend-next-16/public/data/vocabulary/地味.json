@@ -1,0 +1,136 @@
+{
+  "word": "地味",
+  "reading": "じみ",
+  "english": "plain, sober, subdued",
+  "wordType": "Adjective",
+  "jlptLevel": "N3",
+  "subTag": "na-adjective",
+  "audioUrl": "/d-api/v1/audio/v_%E5%9C%B0%E5%91%B3.mp3",
+  "jmdict": {
+    "original": "地味",
+    "hiragana": "じみ",
+    "englishTranslations": [
+      "plain, sober, subdued",
+      "quiet, unremarkable"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "地",
+      "meanings": [
+        "ground",
+        "earth"
+      ],
+      "onReadings": [
+        "チ",
+        "ジ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "味",
+      "meanings": [
+        "flavor",
+        "taste"
+      ],
+      "onReadings": [
+        "ミ"
+      ],
+      "kunReadings": [
+        "あじ",
+        "あじ.わう"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "地味な色の服が好きです。",
+      "romaji": "Jimi na iro no fuku ga suki desu.",
+      "english": "I like clothes in plain colors."
+    },
+    {
+      "japanese": "彼は地味だけど、とても優しい人です。",
+      "romaji": "Kare wa jimi da kedo, totemo yasashii hito desu.",
+      "english": "He's quiet but a very kind person."
+    },
+    {
+      "japanese": "彼女の服装は地味ですが、上品です。",
+      "romaji": "Kanojo no fukusou wa jimi desu ga, jouhin desu.",
+      "english": "Her clothing is plain but elegant."
+    }
+  ],
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:08:17.339Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "synonyms": {
+    "word": "地味",
+    "meaning": "plain, sober, subdued",
+    "readings": [
+      "じみ"
+    ],
+    "children": [
+      {
+        "word": "シンプル",
+        "readings": [
+          "シンプル"
+        ],
+        "meaning": "simple",
+        "usage": "Positive; 地味 can sound a little dull",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "地味",
+    "meaning": "plain, sober, subdued",
+    "readings": [
+      "じみ"
+    ],
+    "children": [
+      {
+        "word": "地味な色",
+        "readings": [
+          "じみないろ"
+        ],
+        "meaning": "a plain color",
+        "children": []
+      },
+      {
+        "word": "地味な服",
+        "readings": [
+          "じみなふく"
+        ],
+        "meaning": "plain clothes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "地味",
+    "meaning": "plain, sober, subdued",
+    "readings": [
+      "じみ"
+    ],
+    "children": [
+      {
+        "word": "派手",
+        "readings": [
+          "はで"
+        ],
+        "meaning": "flashy, showy",
+        "children": []
+      }
+    ]
+  }
+}

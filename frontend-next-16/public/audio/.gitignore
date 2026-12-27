@@ -1,0 +1,14 @@
+vocab/
+sentences/
+grammar/
+japanese/
+jitendex_audio/
+jitendex_audio.tar.gz
+eiken/
+english/
+korean/
+karuta/
+lesson/
+# Generated TTS clips (gTTS/edge-tts) for every feature folder - rebuilt by the
+# feature's audio script and shipped via the Docker build context, never git.
+*.mp3

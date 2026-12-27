@@ -1,17 +1,35 @@
-version: '3.8'
-
 # access local Hanabira app on http://localhost:8888
+#
+# prebuilt images:   docker compose pull && docker compose up -d
+# build it yourself: HANABIRA_IMAGE=hanabira-local in .env, then
+#                    docker compose build && docker compose up -d
+#                    (prerequisites and optional data: README, "Building the images yourself")
+# with manga OCR:    docker compose --profile ocr up -d   (needs ~1 GB more RAM)
+#
+# Your data lives in ./user_db - keep this folder when upgrading.
+# Upgrading:         git pull && docker compose pull && docker compose up -d --remove-orphans
+#
+# Only port 8888 is published, on this machine only. The frontend passes API
+# requests on to the other services over the internal Docker network.
 
 services:
   frontend-next:
     build:
-      context: ./frontend-next
-    image: coil/hanabira.org:frontend-next
+      context: ./frontend-next-16
+      additional_contexts:
+        audio_tools: ./backend/audio-tools
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-frontend-next
     ports:
-      - '127.0.0.1:3000:3000'
+      - '127.0.0.1:8888:3000'
     environment:
       REACT_APP_HOST_IP: 'express-db'
-      GA_MEASUREMENT_ID: '' # Google Analytics measurement ID 
+      FLASK_HOST: 'flask-dynamic-db'
+      LLM_API_BASE: 'http://express-llm:5400'
+      DICTIONARY_SERVICE_URL: 'http://dictionary-db:5200'
+    healthcheck:
+      test: ['CMD', 'wget', '-q', '-O', '/dev/null', 'http://127.0.0.1:3000/api/health']
+      start_period: 60s
+    mem_limit: 768m
     restart: unless-stopped
     networks:
       - hanabira-network
@@ -19,11 +37,15 @@ services:
   express-db:
     build:
       context: ./backend/express
-    image: coil/hanabira.org:express-db
-    ports:
-      - '127.0.0.1:8000:8000'
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-express-db
     environment:
-      REACT_APP_HOST_IP: 'express-db'
+      GLIBC_TUNABLES: 'glibc.pthread.rseq=0' # recommended for MongoDB
+    volumes:
+      - ./ichiran-cache:/app/cache/ichiran
+    healthcheck:
+      test: ['CMD', 'curl', '-fsS', 'http://127.0.0.1:8000/health']
+      start_period: 60s
+    mem_limit: 768m
     restart: unless-stopped
     networks:
       - hanabira-network
@@ -31,11 +53,40 @@ services:
   flask-dynamic-db:
     build:
       context: ./backend/flask
-    image: coil/hanabira.org:flask-dynamic-db
-    ports:
-      - '127.0.0.1:5100:5100'
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-flask-dynamic-db
+    environment:
+      GLIBC_TUNABLES: 'glibc.pthread.rseq=0' # recommended for MongoDB
+      MONGO_CACHE_GB: ${MONGO_CACHE_GB:-0.25}
+      EXPRESS_JLPT_URL: 'http://express-db:8000/e-api/v1/jlpt-lookup'
+      SUBTITLE_TRANSLATOR_URL: 'http://express-llm:5400'
+      DICTIONARY_SERVICE_URL: 'http://dictionary-db:5200'
+      YOUTUBE_PROXY_URL: ${YOUTUBE_PROXY_URL:-} # optional
+      # optional: study reminders by email and browser push
+      APP_BASE_URL: ${APP_BASE_URL:-http://localhost:8888}
+      SMTP_HOST: ${SMTP_HOST:-}
+      SMTP_PORT: ${SMTP_PORT:-587}
+      SMTP_USER: ${SMTP_USER:-}
+      SMTP_PASSWORD: ${SMTP_PASSWORD:-}
+      SMTP_SECURITY: ${SMTP_SECURITY:-starttls}
+      MAIL_FROM: ${MAIL_FROM:-}
+      NOTIFICATIONS_UNSUB_SECRET: ${NOTIFICATIONS_UNSUB_SECRET:-}
+      VAPID_PUBLIC_KEY: ${VAPID_PUBLIC_KEY:-}
+      VAPID_PRIVATE_KEY: ${VAPID_PRIVATE_KEY:-}
     volumes:
       - ./user_db:/data/db
+      - ./subtitles:/app/subtitles
+      - ./user_uploads:/app/user_uploads
+    # its first-boot jobs need these two
+    depends_on:
+      express-db:
+        condition: service_healthy
+      dictionary-db:
+        condition: service_healthy
+    healthcheck:
+      test: ['CMD', 'curl', '-fsS', 'http://127.0.0.1:5100/health']
+      start_period: 600s # the first start on an old ./user_db upgrades it
+    stop_grace_period: 60s # let MongoDB close ./user_db cleanly
+    mem_limit: 1536m
     restart: unless-stopped
     networks:
       - hanabira-network
@@ -43,27 +94,96 @@ services:
   dictionary-db:
     build:
       context: ./backend/dictionary
-    image: coil/hanabira.org:dictionary-db
-    ports:
-      - '127.0.0.1:5200:5200'
-    volumes:
-      - './config_dummy.json:/app/config.json'
+      additional_contexts:
+        jitendex_audio: ./backend/dictionary/jitendex_audio
+        audio_tools: ./backend/audio-tools
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-dictionary-db
+    environment:
+      GLIBC_TUNABLES: 'glibc.pthread.rseq=0' # recommended for MongoDB
+    healthcheck:
+      test: ['CMD', 'curl', '-fsS', 'http://127.0.0.1:5200/health']
+      start_period: 90s
+    mem_limit: 1536m
     restart: unless-stopped
     networks:
       - hanabira-network
 
-  nginx:
-    image: nginx:latest
-    ports:
-      - '127.0.0.1:8888:80'
+  # DeepL / OpenAI features - put your API keys in .env (see .env.example)
+  express-llm:
+    build:
+      context: ./backend/express-llm
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-express-llm
+    environment:
+      FLASK_API_URL: 'http://flask-dynamic-db:5100'
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      DEEPL_API_KEY: ${DEEPL_API_KEY:-}
+      DEEPL_API_URL: ${DEEPL_API_URL:-}
     volumes:
-      - ./nginx.conf:/etc/nginx/conf.d/default.conf:ro
+      # where earlier releases kept the API keys; still read, but use .env instead
+      - ./config_dummy.json:/app/config.json:ro
+      - ./subtitles:/app/subtitles
+      - ./llm_cache:/app/data # saved AI answers, so they are not paid for twice
+    healthcheck:
+      test: ['CMD', 'node', 'healthcheck.js']
+      start_period: 30s
+    mem_limit: 512m
+    restart: unless-stopped
+    networks:
+      - hanabira-network
+
+  # ichiran: Japanese word segmentation
+  ichiran-main:
+    build:
+      context: ./backend/ichiran/image
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-ichiran-main
+    depends_on:
+      - pg
+    healthcheck:
+      test: ['CMD', '/usr/local/bin/ichiran-healthcheck']
+      timeout: 25s
+      start_period: 900s # the first start waits for pg to load its dictionary
+    mem_limit: 1536m
+    restart: unless-stopped
+    networks:
+      - hanabira-network
+
+  # ichiran's dictionary database
+  pg:
+    build:
+      context: ./backend/ichiran/pg
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-pg
+    environment:
+      POSTGRES_PASSWORD: 'password' # not published, only ichiran connects
+      PGDATA: '/var/lib/postgresql/data/pgdata'
+    volumes:
+      - ./docker/pgdata:/var/lib/postgresql/data
+    shm_size: 1gb
+    mem_limit: 768m
+    restart: unless-stopped
+    networks:
+      - hanabira-network
+
+  # manga and light novel OCR - optional, starts only with: --profile ocr
+  mokuro-service:
+    profiles: ['ocr']
+    build:
+      context: ./backend/mokuro
+    image: ${HANABIRA_IMAGE:-coil/hanabira.org}:ce-${HANABIRA_VERSION:-0.10.5}-mokuro-service
+    environment:
+      OMP_NUM_THREADS: '2'
+      MKL_NUM_THREADS: '2'
+    volumes:
+      - mokuro_model_cache:/app/.cache
+    healthcheck:
+      test: ['CMD', 'curl', '-f', 'http://localhost:5700/health']
+      start_period: 300s
+    mem_limit: 2g
     restart: unless-stopped
     networks:
       - hanabira-network
 
 volumes:
-  user_db:
+  mokuro_model_cache:
 
 networks:
   hanabira-network:

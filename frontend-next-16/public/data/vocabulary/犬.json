@@ -1,0 +1,109 @@
+{
+  "word": "犬",
+  "reading": "いぬ",
+  "english": "dog",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_犬.mp3",
+  "jmdict": {
+    "original": "犬",
+    "hiragana": "いぬ",
+    "englishTranslations": [
+      "dog"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "犬",
+      "meanings": [
+        "dog"
+      ],
+      "onReadings": [
+        "ケン"
+      ],
+      "kunReadings": [
+        "いぬ",
+        "いぬ-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の犬は公園で遊ぶのが大好きです。",
+      "romaji": "Watashi no inu wa kouen de asobu no ga daisuki desu.",
+      "english": "My dog loves to play in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "犬",
+    "meaning": "dog",
+    "readings": [
+      "いぬ"
+    ],
+    "children": [
+      {
+        "word": "子犬",
+        "readings": [
+          "こいぬ"
+        ],
+        "meaning": "puppy",
+        "usage": "A young dog",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "犬",
+    "meaning": "dog",
+    "readings": [
+      "いぬ"
+    ],
+    "children": [
+      {
+        "word": "猫",
+        "readings": [
+          "ねこ"
+        ],
+        "meaning": "cat",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "犬",
+    "meaning": "dog",
+    "readings": [
+      "いぬ"
+    ],
+    "children": [
+      {
+        "word": "犬を飼う",
+        "readings": [
+          "いぬをかう"
+        ],
+        "meaning": "to keep a dog",
+        "children": []
+      },
+      {
+        "word": "犬の散歩",
+        "readings": [
+          "いぬのさんぽ"
+        ],
+        "meaning": "walking the dog",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:20:30.145Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

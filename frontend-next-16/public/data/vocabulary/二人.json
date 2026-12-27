@@ -1,0 +1,121 @@
+{
+  "word": "二人",
+  "reading": "ふたり",
+  "english": "two people, a pair, a couple",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_二人.mp3",
+  "jmdict": {
+    "original": "二人",
+    "hiragana": "ふたり",
+    "englishTranslations": [
+      "two people, a pair, a couple"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "二",
+      "meanings": [
+        "two",
+        "two radical (no. 7)"
+      ],
+      "onReadings": [
+        "ニ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "ふた",
+        "ふた.つ",
+        "ふたたび"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "人",
+      "meanings": [
+        "person"
+      ],
+      "onReadings": [
+        "ジン",
+        "ニン"
+      ],
+      "kunReadings": [
+        "ひと",
+        "-り",
+        "-と"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園で二人が一緒に遊んでいます。",
+      "romaji": "Kouen de futari ga issho ni asondeimasu.",
+      "english": "Two people are playing together in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "二人",
+    "meaning": "two people, a pair, a couple",
+    "readings": [
+      "ふたり"
+    ],
+    "children": [
+      {
+        "word": "二名",
+        "readings": [
+          "にめい"
+        ],
+        "meaning": "two people",
+        "usage": "Formal: used in restaurants and bookings",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "二人",
+    "meaning": "two people, a pair, a couple",
+    "readings": [
+      "ふたり"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "二人",
+    "meaning": "two people, a pair, a couple",
+    "readings": [
+      "ふたり"
+    ],
+    "children": [
+      {
+        "word": "二人で",
+        "readings": [
+          "ふたりで"
+        ],
+        "meaning": "the two of us, together",
+        "children": []
+      },
+      {
+        "word": "二人とも",
+        "readings": [
+          "ふたりとも"
+        ],
+        "meaning": "both of them",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:40:31.977Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "word": "あっち",
+  "reading": "あっち",
+  "english": "over there, that way (casual)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あっち.mp3",
+  "jmdict": {
+    "original": "あっち",
+    "hiragana": "あっち",
+    "englishTranslations": [
+      "over there, that way (casual)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あっちで友達と遊びたいです。",
+      "romaji": "Acchi de tomodachi to asobitai desu.",
+      "english": "I want to play with my friends over there."
+    }
+  ],
+  "synonyms": {
+    "word": "あっち",
+    "meaning": "over there, that way (casual)",
+    "readings": [
+      "あっち"
+    ],
+    "children": [
+      {
+        "word": "あちら",
+        "readings": [
+          "あちら"
+        ],
+        "meaning": "that way",
+        "usage": "Polite form of あっち",
+        "children": []
+      },
+      {
+        "word": "あそこ",
+        "readings": [
+          "あそこ"
+        ],
+        "meaning": "over there",
+        "usage": "Names the place rather than the direction",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あっち",
+    "meaning": "over there, that way (casual)",
+    "readings": [
+      "あっち"
+    ],
+    "children": [
+      {
+        "word": "こっち",
+        "readings": [
+          "こっち"
+        ],
+        "meaning": "this way (casual)",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あっち",
+    "meaning": "over there, that way (casual)",
+    "readings": [
+      "あっち"
+    ],
+    "children": [
+      {
+        "word": "あっちへ行く",
+        "readings": [
+          "あっちへいく"
+        ],
+        "meaning": "to go over there",
+        "children": []
+      },
+      {
+        "word": "あっちこっち",
+        "readings": [
+          "あっちこっち"
+        ],
+        "meaning": "here and there, all over",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:54:34.002Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

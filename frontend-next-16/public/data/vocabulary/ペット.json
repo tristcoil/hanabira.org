@@ -1,0 +1,74 @@
+{
+  "word": "ペット",
+  "reading": "ペット",
+  "english": "pet",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ペット.mp3",
+  "jmdict": {
+    "original": "ペット",
+    "hiragana": "ペット",
+    "englishTranslations": [
+      "pet"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私はペットとして犬を飼っています。",
+      "romaji": "Watashi wa petto to shite inu o katteimasu.",
+      "english": "I have a dog as a pet."
+    }
+  ],
+  "synonyms": {
+    "word": "ペット",
+    "meaning": "pet",
+    "readings": [
+      "ペット"
+    ],
+    "children": [
+      {
+        "word": "動物",
+        "readings": [
+          "どうぶつ"
+        ],
+        "meaning": "animal",
+        "usage": "Any animal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ペット",
+    "meaning": "pet",
+    "readings": [
+      "ペット"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ペット",
+    "meaning": "pet",
+    "readings": [
+      "ペット"
+    ],
+    "children": [
+      {
+        "word": "ペットを飼う",
+        "readings": [
+          "ペットをかう"
+        ],
+        "meaning": "to keep a pet",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:47:14.643Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

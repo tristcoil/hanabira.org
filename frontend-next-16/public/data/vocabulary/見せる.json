@@ -1,0 +1,233 @@
+{
+  "word": "見せる",
+  "reading": "みせる",
+  "english": "to show",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_見せる.mp3",
+  "jmdict": {
+    "original": "見せる",
+    "hiragana": "みせる",
+    "englishTranslations": [
+      "to show"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "見",
+      "meanings": [
+        "see",
+        "hopes",
+        "chances",
+        "idea",
+        "opinion",
+        "look at",
+        "visible"
+      ],
+      "onReadings": [
+        "ケン"
+      ],
+      "kunReadings": [
+        "み.る",
+        "み.える",
+        "み.せる"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しいコートをみんなに見せるつもりです。",
+      "romaji": "Kare wa atarashii kooto o minna ni miseru tsumori desu.",
+      "english": "He plans to show everyone his new coat."
+    }
+  ],
+  "synonyms": {
+    "word": "見せる",
+    "meaning": "to show",
+    "readings": [
+      "みせる"
+    ],
+    "children": [
+      {
+        "word": "見る",
+        "readings": [
+          "みる"
+        ],
+        "meaning": "to see, to look",
+        "usage": "You look; 見せる is letting someone look",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "見せる",
+    "meaning": "to show",
+    "readings": [
+      "みせる"
+    ],
+    "children": [
+      {
+        "word": "隠す",
+        "readings": [
+          "かくす"
+        ],
+        "meaning": "to hide",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "見せる",
+    "readings": [
+      "みせる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "見せます",
+        "readings": [
+          "みせます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "見せました",
+            "readings": [
+              "みせました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "見せません",
+            "readings": [
+              "みせません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "見せませんでした",
+            "readings": [
+              "みせませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "見せる",
+        "readings": [
+          "みせる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "見せた",
+            "readings": [
+              "みせた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "見せない",
+            "readings": [
+              "みせない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "見せなかった",
+            "readings": [
+              "みせなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "見せて",
+        "readings": [
+          "みせて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "見せている",
+            "readings": [
+              "みせている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "見せられる",
+        "readings": [
+          "みせられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "見せよう",
+        "readings": [
+          "みせよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "見せれば",
+        "readings": [
+          "みせれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "見せる",
+    "meaning": "to show",
+    "readings": [
+      "みせる"
+    ],
+    "children": [
+      {
+        "word": "写真を見せる",
+        "readings": [
+          "しゃしんをみせる"
+        ],
+        "meaning": "to show a photo",
+        "children": []
+      },
+      {
+        "word": "見せてください",
+        "readings": [
+          "みせてください"
+        ],
+        "meaning": "please show me",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:12:31.243Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

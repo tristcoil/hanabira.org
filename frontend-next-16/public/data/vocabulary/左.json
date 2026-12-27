@@ -1,0 +1,109 @@
+{
+  "word": "左",
+  "reading": "ひだり",
+  "english": "left (side, direction)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_左.mp3",
+  "jmdict": {
+    "original": "左",
+    "hiragana": "ひだり",
+    "englishTranslations": [
+      "left (side, direction)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "左",
+      "meanings": [
+        "left"
+      ],
+      "onReadings": [
+        "サ",
+        "シャ"
+      ],
+      "kunReadings": [
+        "ひだり"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は左に曲がって、次の信号を見ました。",
+      "romaji": "Watashi wa hidari ni magatte, tsugi no shingou o mimashita.",
+      "english": "I turned left and looked at the next traffic light."
+    }
+  ],
+  "synonyms": {
+    "word": "左",
+    "meaning": "left (side, direction)",
+    "readings": [
+      "ひだり"
+    ],
+    "children": [
+      {
+        "word": "左側",
+        "readings": [
+          "ひだりがわ"
+        ],
+        "meaning": "the left side",
+        "usage": "The side, not the direction",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "左",
+    "meaning": "left (side, direction)",
+    "readings": [
+      "ひだり"
+    ],
+    "children": [
+      {
+        "word": "右",
+        "readings": [
+          "みぎ"
+        ],
+        "meaning": "right",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "左",
+    "meaning": "left (side, direction)",
+    "readings": [
+      "ひだり"
+    ],
+    "children": [
+      {
+        "word": "左に曲がる",
+        "readings": [
+          "ひだりにまがる"
+        ],
+        "meaning": "to turn left",
+        "children": []
+      },
+      {
+        "word": "左手",
+        "readings": [
+          "ひだりて"
+        ],
+        "meaning": "left hand",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:27:54.432Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

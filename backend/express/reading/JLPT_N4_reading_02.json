@@ -1,0 +1,162 @@
+{
+  "key": "jlpt_n4_reading_02",
+  "title": "A New Friend",
+  "titleRomaji": "Atarashii Tomodachi",
+  "titleJp": "新しい友達",
+  "p_tag": "jlpt_n4",
+  "s_tag": "school",
+  "shortDescription": "An elementary-level story about making a new friend at school, featuring たい form and casual speech.",
+  "shortDescriptionRomaji": "Gakkou de atarashii tomodachi wo tsukuru hanashi desu.",
+  "shortDescriptionJp": "学校で新しい友達を作る話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_02/jlpt_n4_reading_02_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_02/jlpt_n4_reading_02_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_02/jlpt_n4_reading_02_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_02/jlpt_n4_reading_02_en_full.mp3",
+  "japaneseText": [
+    "今日、クラスに新しい学生が来ました。名前はケンです。アメリカから来ました。日本語はまだ上手ではありませんが、一生懸命勉強しています。",
+    "お昼の時間に、私はケンに話しかけました。「日本の食べ物は好きですか」と聞きました。ケンは「ラーメンが大好きです」と言いました。私もラーメンが好きです。",
+    "放課後、一緒にラーメン屋に行くことにしました。店に着いた時、ケンはとてもうれしそうでした。「日本のラーメンを食べてみたかったんです」と言いました。",
+    "ラーメンを食べながら、たくさん話しました。ケンは日本のアニメが好きで、日本に来たかったそうです。私は英語を習いたいと思っていたので、お互いに教えあうことにしました。"
+  ],
+  "romanizedText": [
+    "Kyou, kurasu ni atarashii gakusei ga kimashita. Namae wa Ken desu. Amerika kara kimashita. Nihongo wa mada jouzu de wa arimasen ga, isshoukenmei benkyou shite imasu.",
+    "Ohiru no jikan ni, watashi wa Ken ni hanashikakemashita. 'Nihon no tabemono wa suki desu ka' to kikimashita. Ken wa 'Raamen ga daisuki desu' to iimashita. Watashi mo raamen ga suki desu.",
+    "Houkago, issho ni raamenya ni iku koto ni shimashita. Mise ni tsuita toki, Ken wa totemo ureshisou deshita. 'Nihon no raamen wo tabete mitakattan desu' to iimashita.",
+    "Raamen wo tabenagara, takusan hanashimashita. Ken wa Nihon no anime ga suki de, Nihon ni kitakatta sou desu. Watashi wa eigo wo naraitai to omotte ita node, otagai ni oshieau koto ni shimashita."
+  ],
+  "englishTranslation": [
+    "Today, a new student came to our class. His name is Ken. He came from America. His Japanese isn't good yet, but he is studying hard.",
+    "During lunch time, I talked to Ken. I asked, 'Do you like Japanese food?' Ken said, 'I love ramen.' I also like ramen.",
+    "After school, we decided to go to a ramen shop together. When we arrived at the shop, Ken looked very happy. He said, 'I wanted to try Japanese ramen.'",
+    "While eating ramen, we talked a lot. Ken likes Japanese anime and apparently wanted to come to Japan. Since I wanted to learn English, we decided to teach each other."
+  ],
+  "readingVocabulary": [
+    "新しい (あたらしい) - Atarashii - New",
+    "一生懸命 (いっしょうけんめい) - Isshoukenmei - With all one's effort, hard",
+    "話しかけました (はなしかけました) - Hanashikakemashita - Talked to, approached",
+    "放課後 (ほうかご) - Houkago - After school",
+    "うれしそう (うれしそう) - Ureshisou - Looks happy",
+    "〜てみたかった - Te mitakatta - Wanted to try",
+    "〜ながら - Nagara - While doing",
+    "お互いに (おたがいに) - Otagai ni - Each other, mutually",
+    "教え合う (おしえあう) - Oshieau - Teach each other",
+    "習いたい (ならいたい) - Naraitai - Want to learn"
+  ],
+  "readingVocabularyEn": [
+    "new (新しい) - A new student came to class. Something that recently appeared.",
+    "hard, with effort (一生懸命) - He is studying hard. Doing something with all one's energy.",
+    "after school (放課後) - After school we went to a ramen shop. The time after classes end."
+  ],
+  "readingGrammar": [
+    "〜ことにしました - Koto ni shimashita - Decided to do. Example: 行くことにしました (decided to go).",
+    "〜たい - Tai - Want to do. Example: 食べたい (want to eat).",
+    "〜そうです - Sou desu - I heard that, apparently. Example: 来たかったそうです (apparently wanted to come).",
+    "〜ながら - Nagara - While doing. Example: 食べながら話しました (talked while eating).",
+    "〜てみたかった - Te mitakatta - Wanted to try doing. Example: 食べてみたかった (wanted to try eating)."
+  ],
+  "readingGrammarEn": [
+    "'Decided to go' - 行くことにしました - Using ことにする for decisions.",
+    "'Want to learn' - 習いたい - Using たい form to express desire.",
+    "'Talked while eating' - 食べながら話しました - Using ながら for simultaneous actions."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "今日、クラスに新しい学生が来ました。",
+      "romanization": "Kyou, kurasu ni atarashii gakusei ga kimashita.",
+      "translation": "Today, a new student came to our class.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_01.mp3"
+    },
+    {
+      "japanese": "名前はケンです。",
+      "romanization": "Namae wa Ken desu.",
+      "translation": "His name is Ken.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_02.mp3"
+    },
+    {
+      "japanese": "アメリカから来ました。",
+      "romanization": "Amerika kara kimashita.",
+      "translation": "He came from America.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_03.mp3"
+    },
+    {
+      "japanese": "日本語はまだ上手ではありませんが、一生懸命勉強しています。",
+      "romanization": "Nihongo wa mada jouzu de wa arimasen ga, isshoukenmei benkyou shite imasu.",
+      "translation": "His Japanese isn't good yet, but he is studying hard.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_04.mp3"
+    },
+    {
+      "japanese": "お昼の時間に、私はケンに話しかけました。",
+      "romanization": "Ohiru no jikan ni, watashi wa Ken ni hanashikakemashita.",
+      "translation": "During lunch time, I talked to Ken.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_05.mp3"
+    },
+    {
+      "japanese": "「日本の食べ物は好きですか」と聞きました。",
+      "romanization": "'Nihon no tabemono wa suki desu ka' to kikimashita.",
+      "translation": "I asked, 'Do you like Japanese food?'",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_06.mp3"
+    },
+    {
+      "japanese": "ケンは「ラーメンが大好きです」と言いました。",
+      "romanization": "Ken wa 'Raamen ga daisuki desu' to iimashita.",
+      "translation": "Ken said, 'I love ramen.'",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_07.mp3"
+    },
+    {
+      "japanese": "私もラーメンが好きです。",
+      "romanization": "Watashi mo raamen ga suki desu.",
+      "translation": "I also like ramen.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_08.mp3"
+    },
+    {
+      "japanese": "放課後、一緒にラーメン屋に行くことにしました。",
+      "romanization": "Houkago, issho ni raamenya ni iku koto ni shimashita.",
+      "translation": "After school, we decided to go to a ramen shop together.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_09.mp3"
+    },
+    {
+      "japanese": "店に着いた時、ケンはとてもうれしそうでした。",
+      "romanization": "Mise ni tsuita toki, Ken wa totemo ureshisou deshita.",
+      "translation": "When we arrived at the shop, Ken looked very happy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_10.mp3"
+    },
+    {
+      "japanese": "「日本のラーメンを食べてみたかったんです」と言いました。",
+      "romanization": "'Nihon no raamen wo tabete mitakattan desu' to iimashita.",
+      "translation": "He said, 'I wanted to try Japanese ramen.'",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_11.mp3"
+    },
+    {
+      "japanese": "ラーメンを食べながら、たくさん話しました。",
+      "romanization": "Raamen wo tabenagara, takusan hanashimashita.",
+      "translation": "While eating ramen, we talked a lot.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_12.mp3"
+    },
+    {
+      "japanese": "ケンは日本のアニメが好きで、日本に来たかったそうです。",
+      "romanization": "Ken wa Nihon no anime ga suki de, Nihon ni kitakatta sou desu.",
+      "translation": "Ken likes Japanese anime and apparently wanted to come to Japan.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_13.mp3"
+    },
+    {
+      "japanese": "私は英語を習いたいと思っていたので、お互いに教えあうことにしました。",
+      "romanization": "Watashi wa eigo wo naraitai to omotte ita node, otagai ni oshieaau koto ni shimashita.",
+      "translation": "Since I wanted to learn English, we decided to teach each other.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_02/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_02/r_en_14.mp3"
+    }
+  ]
+}

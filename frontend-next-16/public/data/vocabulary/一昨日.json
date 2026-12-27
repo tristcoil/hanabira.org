@@ -1,0 +1,138 @@
+{
+  "word": "一昨日",
+  "reading": "おととい",
+  "english": "the day before yesterday",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一昨日.mp3",
+  "jmdict": {
+    "original": "一昨日",
+    "hiragana": "おととい",
+    "englishTranslations": [
+      "the day before yesterday"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "昨",
+      "meanings": [
+        "yesterday",
+        "previous"
+      ],
+      "onReadings": [
+        "サク"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "一昨日は友達と映画を見に行きました。",
+      "romaji": "Ototoshi wa tomodachi to eiga o mi ni ikimashita.",
+      "english": "The day before yesterday, I went to see a movie with a friend."
+    }
+  ],
+  "synonyms": {
+    "word": "一昨日",
+    "meaning": "the day before yesterday",
+    "readings": [
+      "おととい"
+    ],
+    "children": [
+      {
+        "word": "きのう",
+        "readings": [
+          "きのう"
+        ],
+        "meaning": "yesterday",
+        "usage": "One day back",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一昨日",
+    "meaning": "the day before yesterday",
+    "readings": [
+      "おととい"
+    ],
+    "children": [
+      {
+        "word": "あさって",
+        "readings": [
+          "あさって"
+        ],
+        "meaning": "the day after tomorrow",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "一昨日",
+    "meaning": "the day before yesterday",
+    "readings": [
+      "おととい"
+    ],
+    "children": [
+      {
+        "word": "一昨日の夜",
+        "readings": [
+          "おとといのよる"
+        ],
+        "meaning": "the night before last",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:56:02.697Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

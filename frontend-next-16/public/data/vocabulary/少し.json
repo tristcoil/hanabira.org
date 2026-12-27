@@ -1,0 +1,119 @@
+{
+  "word": "少し",
+  "reading": "すこし",
+  "english": "a little, a few",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_少し.mp3",
+  "jmdict": {
+    "original": "少し",
+    "hiragana": "すこし",
+    "englishTranslations": [
+      "a little, a few"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "少",
+      "meanings": [
+        "few",
+        "little"
+      ],
+      "onReadings": [
+        "ショウ"
+      ],
+      "kunReadings": [
+        "すく.ない",
+        "すこ.し"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "お腹が少し空いたので、何か食べます。",
+      "romaji": "Onaka ga sukoshi suita node, nanika tabemasu.",
+      "english": "I'm a little hungry, so I'll eat something."
+    }
+  ],
+  "synonyms": {
+    "word": "少し",
+    "meaning": "a little, a few",
+    "readings": [
+      "すこし"
+    ],
+    "children": [
+      {
+        "word": "ちょっと",
+        "readings": [
+          "ちょっと"
+        ],
+        "meaning": "a little",
+        "usage": "Casual",
+        "children": []
+      },
+      {
+        "word": "少々",
+        "readings": [
+          "しょうしょう"
+        ],
+        "meaning": "a little",
+        "usage": "Formal, in shops: 少々お待ちください",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "少し",
+    "meaning": "a little, a few",
+    "readings": [
+      "すこし"
+    ],
+    "children": [
+      {
+        "word": "たくさん",
+        "readings": [
+          "たくさん"
+        ],
+        "meaning": "a lot",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "少し",
+    "meaning": "a little, a few",
+    "readings": [
+      "すこし"
+    ],
+    "children": [
+      {
+        "word": "少し待つ",
+        "readings": [
+          "すこしまつ"
+        ],
+        "meaning": "to wait a little",
+        "children": []
+      },
+      {
+        "word": "もう少し",
+        "readings": [
+          "もうすこし"
+        ],
+        "meaning": "a little more",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:13:08.270Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

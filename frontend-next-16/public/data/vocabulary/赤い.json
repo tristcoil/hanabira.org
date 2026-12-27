@@ -1,0 +1,104 @@
+{
+  "word": "赤い",
+  "reading": "あかい",
+  "english": "red",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_赤い.mp3",
+  "jmdict": {
+    "original": "赤い",
+    "hiragana": "あかい",
+    "englishTranslations": [
+      "red"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "赤",
+      "meanings": [
+        "red"
+      ],
+      "onReadings": [
+        "セキ",
+        "シャク"
+      ],
+      "kunReadings": [
+        "あか",
+        "あか-",
+        "あか.い",
+        "あか.らむ",
+        "あか.らめる"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は赤いドレスを着てパーティーに行った。",
+      "romaji": "Kanojo wa akai doresu o kite pātī ni itta.",
+      "english": "She wore a red dress to the party."
+    }
+  ],
+  "synonyms": {
+    "word": "赤い",
+    "meaning": "red",
+    "readings": [
+      "あかい"
+    ],
+    "children": [
+      {
+        "word": "赤",
+        "readings": [
+          "あか"
+        ],
+        "meaning": "red",
+        "usage": "The noun: the color itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "赤い",
+    "meaning": "red",
+    "readings": [
+      "あかい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "赤い",
+    "meaning": "red",
+    "readings": [
+      "あかい"
+    ],
+    "children": [
+      {
+        "word": "赤い花",
+        "readings": [
+          "あかいはな"
+        ],
+        "meaning": "a red flower",
+        "children": []
+      },
+      {
+        "word": "顔が赤い",
+        "readings": [
+          "かおがあかい"
+        ],
+        "meaning": "one's face is red",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:47:42.143Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

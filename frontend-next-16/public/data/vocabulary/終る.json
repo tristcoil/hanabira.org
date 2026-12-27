@@ -1,0 +1,240 @@
+{
+  "word": "終る",
+  "reading": "おわる",
+  "english": "to end, to finish",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_終る.mp3",
+  "jmdict": {
+    "original": "終わる",
+    "hiragana": "おわる",
+    "englishTranslations": [
+      "to end, to finish"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "終",
+      "meanings": [
+        "end",
+        "finish"
+      ],
+      "onReadings": [
+        "シュウ"
+      ],
+      "kunReadings": [
+        "お.わる",
+        "-お.わる",
+        "おわ.る",
+        "お.える",
+        "つい",
+        "つい.に"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "授業は三時に終わります。",
+      "romaji": "Jugyou wa sanji ni owarimasu.",
+      "english": "Class ends at three o'clock."
+    }
+  ],
+  "synonyms": {
+    "word": "終る",
+    "meaning": "to end, to finish",
+    "readings": [
+      "おわる"
+    ],
+    "children": [
+      {
+        "word": "終わる",
+        "readings": [
+          "おわる"
+        ],
+        "meaning": "to end",
+        "usage": "The standard spelling of this word",
+        "children": []
+      },
+      {
+        "word": "済む",
+        "readings": [
+          "すむ"
+        ],
+        "meaning": "to be finished, to be settled",
+        "usage": "Something being taken care of",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "終る",
+    "meaning": "to end, to finish",
+    "readings": [
+      "おわる"
+    ],
+    "children": [
+      {
+        "word": "始まる",
+        "readings": [
+          "はじまる"
+        ],
+        "meaning": "to begin",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "終わる",
+    "readings": [
+      "おわる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "終わります",
+        "readings": [
+          "おわります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "終わりました",
+            "readings": [
+              "おわりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "終わりません",
+            "readings": [
+              "おわりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "終わりませんでした",
+            "readings": [
+              "おわりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "終わる",
+        "readings": [
+          "おわる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "終わった",
+            "readings": [
+              "おわった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "終わらない",
+            "readings": [
+              "おわらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "終わらなかった",
+            "readings": [
+              "おわらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "終わって",
+        "readings": [
+          "おわって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "終わっている",
+            "readings": [
+              "おわっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "終われる",
+        "readings": [
+          "おわれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "終わろう",
+        "readings": [
+          "おわろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "終われば",
+        "readings": [
+          "おわれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "終る",
+    "meaning": "to end, to finish",
+    "readings": [
+      "おわる"
+    ],
+    "children": [
+      {
+        "word": "授業が終わる",
+        "readings": [
+          "じゅぎょうがおわる"
+        ],
+        "meaning": "class ends",
+        "children": []
+      },
+      {
+        "word": "仕事が終わる",
+        "readings": [
+          "しごとがおわる"
+        ],
+        "meaning": "work is over",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:08:30.087Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

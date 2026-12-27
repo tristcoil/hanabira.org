@@ -1,0 +1,136 @@
+{
+  "word": "夕方",
+  "reading": "ゆうがた",
+  "english": "early evening, dusk",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_夕方.mp3",
+  "jmdict": {
+    "original": "夕方",
+    "hiragana": "ゆうがた",
+    "englishTranslations": [
+      "early evening, dusk"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "夕",
+      "meanings": [
+        "evening"
+      ],
+      "onReadings": [
+        "セキ"
+      ],
+      "kunReadings": [
+        "ゆう"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "3",
+      "grade": "1"
+    },
+    {
+      "character": "方",
+      "meanings": [
+        "direction",
+        "person",
+        "alternative"
+      ],
+      "onReadings": [
+        "ホウ"
+      ],
+      "kunReadings": [
+        "かた",
+        "-かた",
+        "-がた"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夕方に友達と公園で散歩しました。",
+      "romaji": "Yuugata ni tomodachi to kouen de sanpo shimashita.",
+      "english": "I took a walk in the park with my friend in the evening."
+    }
+  ],
+  "synonyms": {
+    "word": "夕方",
+    "meaning": "early evening, dusk",
+    "readings": [
+      "ゆうがた"
+    ],
+    "children": [
+      {
+        "word": "夜",
+        "readings": [
+          "よる"
+        ],
+        "meaning": "night",
+        "usage": "Later, after dark",
+        "children": []
+      },
+      {
+        "word": "晩",
+        "readings": [
+          "ばん"
+        ],
+        "meaning": "evening",
+        "usage": "A bit later than 夕方",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "夕方",
+    "meaning": "early evening, dusk",
+    "readings": [
+      "ゆうがた"
+    ],
+    "children": [
+      {
+        "word": "朝",
+        "readings": [
+          "あさ"
+        ],
+        "meaning": "morning",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "夕方",
+    "meaning": "early evening, dusk",
+    "readings": [
+      "ゆうがた"
+    ],
+    "children": [
+      {
+        "word": "夕方から",
+        "readings": [
+          "ゆうがたから"
+        ],
+        "meaning": "from the evening",
+        "children": []
+      },
+      {
+        "word": "夕方の空",
+        "readings": [
+          "ゆうがたのそら"
+        ],
+        "meaning": "the evening sky",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:32:23.778Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

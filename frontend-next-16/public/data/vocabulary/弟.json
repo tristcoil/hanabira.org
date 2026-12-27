@@ -1,0 +1,103 @@
+{
+  "word": "弟",
+  "reading": "おとうと",
+  "english": "(my) younger brother",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_弟.mp3",
+  "jmdict": {
+    "original": "弟",
+    "hiragana": "おとうと",
+    "englishTranslations": [
+      "(my) younger brother"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "弟",
+      "meanings": [
+        "younger brother",
+        "faithful service to elders"
+      ],
+      "onReadings": [
+        "テイ",
+        "ダイ",
+        "デ"
+      ],
+      "kunReadings": [
+        "おとうと"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の弟は毎日サッカーを練習しています。",
+      "romaji": "Watashi no otouto wa mainichi sakkā o renshuu shiteimasu.",
+      "english": "My younger brother practices soccer every day."
+    }
+  ],
+  "synonyms": {
+    "word": "弟",
+    "meaning": "(my) younger brother",
+    "readings": [
+      "おとうと"
+    ],
+    "children": [
+      {
+        "word": "弟さん",
+        "readings": [
+          "おとうとさん"
+        ],
+        "meaning": "(someone else's) younger brother",
+        "usage": "Polite, for others' families",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "弟",
+    "meaning": "(my) younger brother",
+    "readings": [
+      "おとうと"
+    ],
+    "children": [
+      {
+        "word": "兄",
+        "readings": [
+          "あに"
+        ],
+        "meaning": "older brother",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "弟",
+    "meaning": "(my) younger brother",
+    "readings": [
+      "おとうと"
+    ],
+    "children": [
+      {
+        "word": "私の弟",
+        "readings": [
+          "わたしのおとうと"
+        ],
+        "meaning": "my younger brother",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:54:11.441Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

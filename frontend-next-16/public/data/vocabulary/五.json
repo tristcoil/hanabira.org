@@ -1,0 +1,100 @@
+{
+  "word": "五",
+  "reading": "ご",
+  "english": "five",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_五.mp3",
+  "jmdict": {
+    "original": "五",
+    "hiragana": "ご",
+    "englishTranslations": [
+      "five"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "五",
+      "meanings": [
+        "five"
+      ],
+      "onReadings": [
+        "ゴ"
+      ],
+      "kunReadings": [
+        "いつ",
+        "いつ.つ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "五時に家に帰ります。",
+      "romaji": "Goji ni ie ni kaerimasu.",
+      "english": "I go home at five."
+    }
+  ],
+  "synonyms": {
+    "word": "五",
+    "meaning": "five",
+    "readings": [
+      "ご"
+    ],
+    "children": [
+      {
+        "word": "五つ",
+        "readings": [
+          "いつつ"
+        ],
+        "meaning": "five (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "五",
+    "meaning": "five",
+    "readings": [
+      "ご"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "五",
+    "meaning": "five",
+    "readings": [
+      "ご"
+    ],
+    "children": [
+      {
+        "word": "五時",
+        "readings": [
+          "ごじ"
+        ],
+        "meaning": "five o'clock",
+        "children": []
+      },
+      {
+        "word": "五人",
+        "readings": [
+          "ごにん"
+        ],
+        "meaning": "five people",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:13:58.115Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

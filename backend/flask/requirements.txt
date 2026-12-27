@@ -1,0 +1,11 @@
+Flask
+flask-cors
+flask-pymongo
+requests
+pymongo
+gunicorn
+youtube-transcript-api
+zstandard
+# Anki .apkg export (modules/anki_export.py)
+genanki
+pywebpush

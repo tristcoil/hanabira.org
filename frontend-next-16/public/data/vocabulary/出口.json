@@ -1,0 +1,135 @@
+{
+  "word": "出口",
+  "reading": "でぐち",
+  "english": "exit, way out",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_出口.mp3",
+  "jmdict": {
+    "original": "出口",
+    "hiragana": "でぐち",
+    "englishTranslations": [
+      "exit, way out"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "出",
+      "meanings": [
+        "exit",
+        "leave",
+        "go out",
+        "come out",
+        "put out",
+        "protrude"
+      ],
+      "onReadings": [
+        "シュツ",
+        "スイ"
+      ],
+      "kunReadings": [
+        "で.る",
+        "-で",
+        "だ.す",
+        "-だ.す",
+        "い.でる",
+        "い.だす"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "口",
+      "meanings": [
+        "mouth"
+      ],
+      "onReadings": [
+        "コウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "くち"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "すみません、出口はどこですか。",
+      "romaji": "Sumimasen, deguchi wa doko desu ka.",
+      "english": "Excuse me, where is the exit?"
+    }
+  ],
+  "synonyms": {
+    "word": "出口",
+    "meaning": "exit, way out",
+    "readings": [
+      "でぐち"
+    ],
+    "children": [
+      {
+        "word": "非常口",
+        "readings": [
+          "ひじょうぐち"
+        ],
+        "meaning": "emergency exit",
+        "usage": "Only for emergencies",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "出口",
+    "meaning": "exit, way out",
+    "readings": [
+      "でぐち"
+    ],
+    "children": [
+      {
+        "word": "入口",
+        "readings": [
+          "いりぐち"
+        ],
+        "meaning": "entrance",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "出口",
+    "meaning": "exit, way out",
+    "readings": [
+      "でぐち"
+    ],
+    "children": [
+      {
+        "word": "東口",
+        "readings": [
+          "ひがしぐち"
+        ],
+        "meaning": "east exit",
+        "children": []
+      },
+      {
+        "word": "出口はどこですか",
+        "readings": [
+          "でぐちはどこですか"
+        ],
+        "meaning": "where is the exit?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:11:32.494Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

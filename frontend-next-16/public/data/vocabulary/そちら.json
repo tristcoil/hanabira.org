@@ -1,0 +1,101 @@
+{
+  "word": "そちら",
+  "reading": "そちら",
+  "english": "that way (near the listener)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_そちら.mp3",
+  "jmdict": {
+    "original": "そちら",
+    "hiragana": "そちら",
+    "englishTranslations": [
+      "that way (near the listener)",
+      "you, your side (polite)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "そちらの席に座ってもいいですか？",
+      "romaji": "Sochira no seki ni suwatte mo ii desu ka?",
+      "english": "May I sit in that seat over there?"
+    }
+  ],
+  "synonyms": {
+    "word": "そちら",
+    "meaning": "that way (near the listener)",
+    "readings": [
+      "そちら"
+    ],
+    "children": [
+      {
+        "word": "そっち",
+        "readings": [
+          "そっち"
+        ],
+        "meaning": "that way",
+        "usage": "Casual form of そちら",
+        "children": []
+      },
+      {
+        "word": "そこ",
+        "readings": [
+          "そこ"
+        ],
+        "meaning": "there",
+        "usage": "Names the place; そちら is politer",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "そちら",
+    "meaning": "that way (near the listener)",
+    "readings": [
+      "そちら"
+    ],
+    "children": [
+      {
+        "word": "こちら",
+        "readings": [
+          "こちら"
+        ],
+        "meaning": "this way",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "そちら",
+    "meaning": "that way (near the listener)",
+    "readings": [
+      "そちら"
+    ],
+    "children": [
+      {
+        "word": "そちらの席",
+        "readings": [
+          "そちらのせき"
+        ],
+        "meaning": "that seat (near you)",
+        "children": []
+      },
+      {
+        "word": "そちらはいかがですか",
+        "readings": [
+          "そちらはいかがですか"
+        ],
+        "meaning": "how are things on your side?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:30:28.480Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

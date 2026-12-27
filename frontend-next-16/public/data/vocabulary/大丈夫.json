@@ -1,0 +1,167 @@
+{
+  "word": "大丈夫",
+  "reading": "だいじょうぶ",
+  "english": "all right, OK",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大丈夫.mp3",
+  "jmdict": {
+    "original": "大丈夫",
+    "hiragana": "だいじょうぶ",
+    "englishTranslations": [
+      "all right, OK",
+      "safe, no problem"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "丈",
+      "meanings": [
+        "length",
+        "ten shaku",
+        "measure",
+        "Mr.",
+        "Ms.",
+        "height",
+        "stature",
+        "all (one has)",
+        "only",
+        "that's all",
+        "merely"
+      ],
+      "onReadings": [
+        "ジョウ"
+      ],
+      "kunReadings": [
+        "たけ",
+        "だけ"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "1",
+      "grade": "8"
+    },
+    {
+      "character": "夫",
+      "meanings": [
+        "husband",
+        "man"
+      ],
+      "onReadings": [
+        "フ",
+        "フウ",
+        "ブ"
+      ],
+      "kunReadings": [
+        "おっと",
+        "それ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は大丈夫だと言ったので安心しました。",
+      "romaji": "Kare wa daijoubu da to itta node anshin shimashita.",
+      "english": "He said he is fine, so I felt relieved."
+    }
+  ],
+  "synonyms": {
+    "word": "大丈夫",
+    "meaning": "all right, OK",
+    "readings": [
+      "だいじょうぶ"
+    ],
+    "children": [
+      {
+        "word": "平気",
+        "readings": [
+          "へいき"
+        ],
+        "meaning": "fine, unbothered",
+        "usage": "About not being bothered",
+        "children": []
+      },
+      {
+        "word": "安全",
+        "readings": [
+          "あんぜん"
+        ],
+        "meaning": "safe",
+        "usage": "Formal; physical safety",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大丈夫",
+    "meaning": "all right, OK",
+    "readings": [
+      "だいじょうぶ"
+    ],
+    "children": [
+      {
+        "word": "危ない",
+        "readings": [
+          "あぶない"
+        ],
+        "meaning": "dangerous",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "大丈夫",
+    "meaning": "all right, OK",
+    "readings": [
+      "だいじょうぶ"
+    ],
+    "children": [
+      {
+        "word": "大丈夫ですか",
+        "readings": [
+          "だいじょうぶですか"
+        ],
+        "meaning": "are you OK?",
+        "children": []
+      },
+      {
+        "word": "もう大丈夫",
+        "readings": [
+          "もうだいじょうぶ"
+        ],
+        "meaning": "it's fine now",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:37:22.637Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

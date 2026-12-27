@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <!-- White circle with soft blue border -->
+  <circle cx="256" cy="256" r="240" fill="#A3B1D6" />
+  <circle cx="256" cy="256" r="222" fill="white" />
+  <!-- 花 kanji - blue, centered -->
+  <text
+    x="256"
+    y="256"
+    text-anchor="middle"
+    dominant-baseline="central"
+    font-family="'Noto Sans JP', 'Hiragino Kaku Gothic Pro', 'Yu Gothic', sans-serif"
+    font-weight="700"
+    font-size="260"
+    fill="#3B52A4"
+    dy="12"
+  >花</text>
+</svg>

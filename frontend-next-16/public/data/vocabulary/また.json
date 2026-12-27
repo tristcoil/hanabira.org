@@ -1,0 +1,92 @@
+{
+  "word": "また",
+  "reading": "また",
+  "english": "again",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_また.mp3",
+  "jmdict": {
+    "original": "又",
+    "hiragana": "また",
+    "englishTranslations": [
+      "again",
+      "also, as well"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はまた新しい本を買いました。",
+      "romaji": "Kare wa mata atarashii hon o kaimashita.",
+      "english": "He bought another new book."
+    }
+  ],
+  "synonyms": {
+    "word": "また",
+    "meaning": "again",
+    "readings": [
+      "また"
+    ],
+    "children": [
+      {
+        "word": "もう一度",
+        "readings": [
+          "もういちど"
+        ],
+        "meaning": "once more",
+        "usage": "Stresses one more time",
+        "children": []
+      },
+      {
+        "word": "再び",
+        "readings": [
+          "ふたたび"
+        ],
+        "meaning": "again",
+        "usage": "Formal and written",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "また",
+    "meaning": "again",
+    "readings": [
+      "また"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "また",
+    "meaning": "again",
+    "readings": [
+      "また"
+    ],
+    "children": [
+      {
+        "word": "また明日",
+        "readings": [
+          "またあした"
+        ],
+        "meaning": "see you tomorrow",
+        "children": []
+      },
+      {
+        "word": "またね",
+        "readings": [
+          "またね"
+        ],
+        "meaning": "see you",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:03:23.773Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

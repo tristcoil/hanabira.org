@@ -1,0 +1,99 @@
+{
+  "word": "この",
+  "reading": "この",
+  "english": "this (before a noun)",
+  "wordType": "Pre-noun adjectival",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_この.mp3",
+  "jmdict": {
+    "original": "この",
+    "hiragana": "この",
+    "englishTranslations": [
+      "this (before a noun)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この本はとてもおもしろいです。",
+      "romaji": "Kono hon wa totemo omoshiroi desu.",
+      "english": "This book is very interesting."
+    }
+  ],
+  "synonyms": {
+    "word": "この",
+    "meaning": "this (before a noun)",
+    "readings": [
+      "この"
+    ],
+    "children": [
+      {
+        "word": "これ",
+        "readings": [
+          "これ"
+        ],
+        "meaning": "this one",
+        "usage": "Stands alone; この needs a noun after it",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "この",
+    "meaning": "this (before a noun)",
+    "readings": [
+      "この"
+    ],
+    "children": [
+      {
+        "word": "あの",
+        "readings": [
+          "あの"
+        ],
+        "meaning": "that ~ over there",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "この",
+    "meaning": "this (before a noun)",
+    "readings": [
+      "この"
+    ],
+    "children": [
+      {
+        "word": "この人",
+        "readings": [
+          "このひと"
+        ],
+        "meaning": "this person",
+        "children": []
+      },
+      {
+        "word": "この間",
+        "readings": [
+          "このあいだ"
+        ],
+        "meaning": "the other day",
+        "children": []
+      },
+      {
+        "word": "この近く",
+        "readings": [
+          "このちかく"
+        ],
+        "meaning": "near here",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:03:07.381Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

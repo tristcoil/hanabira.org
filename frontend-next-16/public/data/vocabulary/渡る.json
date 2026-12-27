@@ -1,0 +1,225 @@
+{
+  "word": "渡る",
+  "reading": "わたる",
+  "english": "to cross (over)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_渡る.mp3",
+  "jmdict": {
+    "original": "渡る",
+    "hiragana": "わたる",
+    "englishTranslations": [
+      "to cross (over)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "渡",
+      "meanings": [
+        "transit",
+        "ford",
+        "ferry",
+        "cross",
+        "import",
+        "deliver",
+        "diameter",
+        "migrate"
+      ],
+      "onReadings": [
+        "ト"
+      ],
+      "kunReadings": [
+        "わた.る",
+        "-わた.る",
+        "わた.す"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "信号が青になったので、渡ります。",
+      "romaji": "Shingou ga ao ni natta node, watarimasu.",
+      "english": "The traffic light turned green, so I will cross."
+    }
+  ],
+  "synonyms": {
+    "word": "渡る",
+    "meaning": "to cross (over)",
+    "readings": [
+      "わたる"
+    ],
+    "children": [
+      {
+        "word": "越える",
+        "readings": [
+          "こえる"
+        ],
+        "meaning": "to go over, to cross (a mountain, border)",
+        "usage": "Going over the top of something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "渡る",
+    "meaning": "to cross (over)",
+    "readings": [
+      "わたる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "渡る",
+    "readings": [
+      "わたる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "渡ります",
+        "readings": [
+          "わたります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "渡りました",
+            "readings": [
+              "わたりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "渡りません",
+            "readings": [
+              "わたりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "渡りませんでした",
+            "readings": [
+              "わたりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "渡る",
+        "readings": [
+          "わたる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "渡った",
+            "readings": [
+              "わたった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "渡らない",
+            "readings": [
+              "わたらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "渡らなかった",
+            "readings": [
+              "わたらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "渡って",
+        "readings": [
+          "わたって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "渡っている",
+            "readings": [
+              "わたっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "渡れる",
+        "readings": [
+          "わたれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "渡ろう",
+        "readings": [
+          "わたろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "渡れば",
+        "readings": [
+          "わたれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "渡る",
+    "meaning": "to cross (over)",
+    "readings": [
+      "わたる"
+    ],
+    "children": [
+      {
+        "word": "道を渡る",
+        "readings": [
+          "みちをわたる"
+        ],
+        "meaning": "to cross the road",
+        "children": []
+      },
+      {
+        "word": "橋を渡る",
+        "readings": [
+          "はしをわたる"
+        ],
+        "meaning": "to cross a bridge",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:55:29.063Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

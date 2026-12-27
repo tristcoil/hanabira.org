@@ -1,0 +1,255 @@
+{
+  "word": "出す",
+  "reading": "だす",
+  "english": "to take out, to put out",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_出す.mp3",
+  "jmdict": {
+    "original": "出す",
+    "hiragana": "だす",
+    "englishTranslations": [
+      "to take out, to put out",
+      "to send (a letter), to submit",
+      "to serve"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "出",
+      "meanings": [
+        "exit",
+        "leave",
+        "go out",
+        "come out",
+        "put out",
+        "protrude"
+      ],
+      "onReadings": [
+        "シュツ",
+        "スイ"
+      ],
+      "kunReadings": [
+        "で.る",
+        "-で",
+        "だ.す",
+        "-だ.す",
+        "い.でる",
+        "い.だす"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、私はゴミを出すのを忘れます。",
+      "romaji": "Maiasa, watashi wa gomi o dasu no o wasuremasu.",
+      "english": "Every morning, I forget to take out the trash."
+    }
+  ],
+  "synonyms": {
+    "word": "出す",
+    "meaning": "to take out, to put out",
+    "readings": [
+      "だす"
+    ],
+    "children": [
+      {
+        "word": "送る",
+        "readings": [
+          "おくる"
+        ],
+        "meaning": "to send",
+        "usage": "Only the sending sense",
+        "children": []
+      },
+      {
+        "word": "提出する",
+        "readings": [
+          "ていしゅつする"
+        ],
+        "meaning": "to hand in",
+        "usage": "Formal: homework, documents",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "出す",
+    "meaning": "to take out, to put out",
+    "readings": [
+      "だす"
+    ],
+    "children": [
+      {
+        "word": "入れる",
+        "readings": [
+          "いれる"
+        ],
+        "meaning": "to put in",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "出す",
+    "readings": [
+      "だす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "出します",
+        "readings": [
+          "だします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "出しました",
+            "readings": [
+              "だしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "出しません",
+            "readings": [
+              "だしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "出しませんでした",
+            "readings": [
+              "だしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出す",
+        "readings": [
+          "だす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "出した",
+            "readings": [
+              "だした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "出さない",
+            "readings": [
+              "ださない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "出さなかった",
+            "readings": [
+              "ださなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出して",
+        "readings": [
+          "だして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "出している",
+            "readings": [
+              "だしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出せる",
+        "readings": [
+          "だせる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "出そう",
+        "readings": [
+          "だそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "出せば",
+        "readings": [
+          "だせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "出す",
+    "meaning": "to take out, to put out",
+    "readings": [
+      "だす"
+    ],
+    "children": [
+      {
+        "word": "ゴミを出す",
+        "readings": [
+          "ゴミをだす"
+        ],
+        "meaning": "to take out the trash",
+        "children": []
+      },
+      {
+        "word": "手紙を出す",
+        "readings": [
+          "てがみをだす"
+        ],
+        "meaning": "to send a letter",
+        "children": []
+      },
+      {
+        "word": "宿題を出す",
+        "readings": [
+          "しゅくだいをだす"
+        ],
+        "meaning": "to hand in homework",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:42:27.602Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "word": "みんな",
+  "reading": "みんな",
+  "english": "everyone, all",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_みんな.mp3",
+  "jmdict": {
+    "original": "皆",
+    "hiragana": "みんな",
+    "englishTranslations": [
+      "everyone, all"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "みんなで公園に行きませんか。",
+      "romaji": "Minna de kouen ni ikimasen ka.",
+      "english": "Shall we all go to the park together?"
+    }
+  ],
+  "synonyms": {
+    "word": "みんな",
+    "meaning": "everyone, all",
+    "readings": [
+      "みんな"
+    ],
+    "children": [
+      {
+        "word": "皆さん",
+        "readings": [
+          "みなさん"
+        ],
+        "meaning": "everyone (polite)",
+        "usage": "Used to address a group politely",
+        "children": []
+      },
+      {
+        "word": "全員",
+        "readings": [
+          "ぜんいん"
+        ],
+        "meaning": "all members",
+        "usage": "Formal; stresses every single one",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "みんな",
+    "meaning": "everyone, all",
+    "readings": [
+      "みんな"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "みんな",
+    "meaning": "everyone, all",
+    "readings": [
+      "みんな"
+    ],
+    "children": [
+      {
+        "word": "みんなで",
+        "readings": [
+          "みんなで"
+        ],
+        "meaning": "all together",
+        "children": []
+      },
+      {
+        "word": "みんなの前",
+        "readings": [
+          "みんなのまえ"
+        ],
+        "meaning": "in front of everyone",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:17:41.802Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

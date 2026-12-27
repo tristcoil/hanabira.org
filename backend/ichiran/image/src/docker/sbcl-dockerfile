@@ -1,0 +1,39 @@
+FROM debian:bookworm-slim
+
+RUN apt update && apt -y install locales
+RUN echo "LC_ALL=en_US.UTF-8" >> /etc/environment
+RUN echo "en_US.UTF-8 UTF-8" >> /etc/locale.gen
+RUN echo "LANG=en_US.UTF-8" > /etc/locale.conf
+RUN locale-gen en_US.UTF-8
+ENV LANG en_US.UTF-8
+ENV LANGUAGE en_US:en
+ENV LC_ALL en_US.UTF-8
+
+RUN    DEBIAN_FRONTEND=noninteractive \
+       apt-get update \
+    && apt-get install -y wget postgresql-client git sbcl rlwrap python3 python3-pip
+
+
+# quicklisp
+WORKDIR /root
+RUN wget https://beta.quicklisp.org/quicklisp.lisp
+RUN sbcl --load quicklisp.lisp --non-interactive \
+         --eval "(quicklisp-quickstart:install)" \
+         --eval "(ql-util:without-prompting (ql:add-to-init-file))" \
+         --eval "(sb-ext:quit)"
+
+# Install Flask and flask-cors early to cache in separate layer
+RUN pip3 install --default-timeout=100 --no-cache-dir flask flask-cors --break-system-packages || \
+    pip3 install --default-timeout=100 --no-cache-dir flask flask-cors --break-system-packages
+
+# ichiran
+WORKDIR /root
+RUN     git clone https://gitlab.com/yamagoya/jmdictdb.git
+COPY    ./  /root/quicklisp/local-projects/ichiran/
+WORKDIR /root/quicklisp/local-projects/ichiran
+RUN     cp docker/settings.lisp settings.lisp
+RUN     sbcl --non-interactive --eval "(ql:quickload :ichiran)"
+
+ENV PATH=/root/quicklisp/local-projects/ichiran/docker/ichiran-scripts:$PATH
+
+ENTRYPOINT entrypoint.sh

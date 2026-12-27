@@ -1,0 +1,91 @@
+{
+  "word": "コップ",
+  "reading": "コップ",
+  "english": "glass, tumbler",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_コップ.mp3",
+  "jmdict": {
+    "original": "コップ",
+    "hiragana": "コップ",
+    "englishTranslations": [
+      "glass, tumbler"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "テーブルの上にコップがあります。",
+      "romaji": "Teeburu no ue ni koppu ga arimasu.",
+      "english": "There is a glass on the table."
+    }
+  ],
+  "synonyms": {
+    "word": "コップ",
+    "meaning": "glass, tumbler",
+    "readings": [
+      "コップ"
+    ],
+    "children": [
+      {
+        "word": "カップ",
+        "readings": [
+          "カップ"
+        ],
+        "meaning": "cup",
+        "usage": "Usually with a handle, for hot drinks",
+        "children": []
+      },
+      {
+        "word": "グラス",
+        "readings": [
+          "グラス"
+        ],
+        "meaning": "glass (for wine or drinks)",
+        "usage": "More stylish; often stemmed",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "コップ",
+    "meaning": "glass, tumbler",
+    "readings": [
+      "コップ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "コップ",
+    "meaning": "glass, tumbler",
+    "readings": [
+      "コップ"
+    ],
+    "children": [
+      {
+        "word": "コップ一杯の水",
+        "readings": [
+          "コップいっぱいのみず"
+        ],
+        "meaning": "a glass of water",
+        "children": []
+      },
+      {
+        "word": "コップに注ぐ",
+        "readings": [
+          "コップにそそぐ"
+        ],
+        "meaning": "to pour into a glass",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:24:58.612Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

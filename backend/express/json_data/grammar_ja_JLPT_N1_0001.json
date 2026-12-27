@@ -1090,7 +1090,7 @@
   {
     "title": "Noun でなくてなんだろう (〜de nakute nandarou)",
     "short_explanation": "A strong rhetorical question: 'If not X, then what is it?'",
-    "long_explanation": "「Noun + でなくてなんだろう」expresses the speaker’s strong conviction that something must be that noun—no other possibility. Literally, 'If it isn't Noun, then what is it?'",
+    "long_explanation": "「Noun + でなくてなんだろう」expresses the speaker’s strong conviction that something must be that noun - no other possibility. Literally, 'If it isn't Noun, then what is it?'",
     "formation": "Noun + でなくてなんだろう",
     "examples": [
       {
@@ -1294,7 +1294,7 @@
   {
     "title": "Noun + というもの (~ to iu mono)",
     "short_explanation": "Used to express a generic concept: 'all ~', 'any ~ of that kind'.",
-    "long_explanation": "The grammar pattern 'Noun + というもの' refers to the entirety or general nature of that noun—often implying 'all of this category' or 'this thing called...'. It can also highlight a universal truth about the noun mentioned.",
+    "long_explanation": "The grammar pattern 'Noun + というもの' refers to the entirety or general nature of that noun - often implying 'all of this category' or 'this thing called...'. It can also highlight a universal truth about the noun mentioned.",
     "formation": "Noun + というもの",
     "examples": [
       {
@@ -1396,7 +1396,7 @@
   {
     "title": "Noun + ときたら (〜tokitara)",
     "short_explanation": "Expresses strong feelings about a topic; 'speaking of', 'when it comes to'.",
-    "long_explanation": "Noun + ときたら emphasizes strong feelings—often frustration, admiration, or surprise—about that noun. It can translate as 'when it comes to...', 'speaking of...', or 'honestly, about...'.",
+    "long_explanation": "Noun + ときたら emphasizes strong feelings - often frustration, admiration, or surprise - about that noun. It can translate as 'when it comes to...', 'speaking of...', or 'honestly, about...'.",
     "formation": "Noun + ときたら",
     "examples": [
       {
@@ -1430,7 +1430,7 @@
   {
     "title": "Noun とは比べものにならない (~to wa kurabemono ni naranai)",
     "short_explanation": "Indicates something is not comparable; 'beyond comparison'.",
-    "long_explanation": "Use とは比べものにならない to emphasize that two things differ so greatly they cannot be compared—one is vastly superior or different in scale, quality, etc.",
+    "long_explanation": "Use とは比べものにならない to emphasize that two things differ so greatly they cannot be compared - one is vastly superior or different in scale, quality, etc.",
     "formation": "Noun + とは比べものにならない",
     "examples": [
       {
@@ -1788,7 +1788,7 @@
       {
         "jp": "パンなり、おにぎりなり、何か食べてください。",
         "romaji": "Pan nari, onigiri nari, nanika tabete kudasai.",
-        "en": "Please eat something—bread, onigiri, or whatever you’d like.",
+        "en": "Please eat something - bread, onigiri, or whatever you’d like.",
         "grammar_audio": "/audio/japanese/grammar/s_Noun_なり_Noun_なり_A_nari_B_nari_20250209_パンなりおにぎりなり何か食べてください.mp3"
       },
       {
@@ -4184,7 +4184,7 @@
   {
     "title": "Verb そばから (〜soba kara)",
     "short_explanation": "Expresses that as soon as one action finishes, another begins immediately.",
-    "long_explanation": "The 〜そばから grammar point is used to indicate that right after a certain action is completed, another action takes place—often suggesting a repetitive or frustrating cycle.",
+    "long_explanation": "The 〜そばから grammar point is used to indicate that right after a certain action is completed, another action takes place - often suggesting a repetitive or frustrating cycle.",
     "formation": "Verb-ますstem + そばから",
     "examples": [
       {
@@ -4353,7 +4353,7 @@
   },
   {
     "title": "Verb たら最後 (〜tara saigo)",
-    "short_explanation": "Expresses that once a certain action happens, the situation changes irreversibly—usually in a negative way.",
+    "short_explanation": "Expresses that once a certain action happens, the situation changes irreversibly - usually in a negative way.",
     "long_explanation": "The たら最後 grammar point indicates that once an action (in た-form) occurs, there is no going back and an unpleasant or unavoidable state follows. Often translated as 'once...then it's all over' or 'the moment...there’s no turning back.'",
     "formation": "Verb-た form + ら最後",
     "examples": [
@@ -4693,14 +4693,14 @@
   },
   {
     "title": "Verb ないではすまない (Verb nai dewa sumanai)",
-    "short_explanation": "'Cannot end without doing', 'must do'—an unavoidable moral or social necessity.",
+    "short_explanation": "'Cannot end without doing', 'must do' - an unavoidable moral or social necessity.",
     "long_explanation": "The grammar Verb ないではすまない expresses that something must be done (often for moral, social, or personal reasons) and cannot be left undone. It implies an obligation or inevitability, akin to 'I can't get away without doing it.'",
     "formation": "Verb-ない form + ではすまない",
     "examples": [
       {
         "jp": "失敗をしたら、謝らないではすまない。",
         "romaji": "Shippai o shitara, ayamaranai de wa sumanai.",
-        "en": "If you make a mistake, you have to apologize—there’s no way around it.",
+        "en": "If you make a mistake, you have to apologize - there’s no way around it.",
         "grammar_audio": "/audio/japanese/grammar/s_Verb_ないではすまない_Verb_nai_dewa_sumanai_20250209_失敗をしたら謝らないではすまない.mp3"
       },
       {
@@ -4718,7 +4718,7 @@
       {
         "jp": "子供が間違えたら、教えないではすまない。",
         "romaji": "Kodomo ga machigaetara, oshienai de wa sumanai.",
-        "en": "If a child makes a mistake, you must correct them—there’s no avoiding it.",
+        "en": "If a child makes a mistake, you must correct them - there’s no avoiding it.",
         "grammar_audio": "/audio/japanese/grammar/s_Verb_ないではすまない_Verb_nai_dewa_sumanai_20250209_子供が間違えたら教えないではすまない.mp3"
       }
     ],
@@ -4864,7 +4864,7 @@
   {
     "title": "Verb ば きりがない (〜ba kiri ga nai)",
     "short_explanation": "Indicates there's no end once you start listing, doing, or saying something: 'If one starts to..., there will be no end.'",
-    "long_explanation": "The pattern ～ばきりがない is used when expressing that if you start an action—like listing examples or complaining—there is no end. It literally means 'if (you) do X, there's no limit/end.'",
+    "long_explanation": "The pattern ～ばきりがない is used when expressing that if you start an action - like listing examples or complaining - there is no end. It literally means 'if (you) do X, there's no limit/end.'",
     "formation": "Verb-conditional form (ば) + きりがない",
     "examples": [
       {
@@ -5034,7 +5034,7 @@
   {
     "title": "Verb ようが Verb るまいが (Verb you ga Verb ru mai ga)",
     "short_explanation": "Expresses 'whether or not', 'no matter if something happens or not'.",
-    "long_explanation": "Verbようが Verbるまいが indicates that whatever happens—whether the action is done or not—the outcome remains unchanged or the speaker's stance remains the same.",
+    "long_explanation": "Verbようが Verbるまいが indicates that whatever happens - whether the action is done or not - the outcome remains unchanged or the speaker's stance remains the same.",
     "formation": "Verb-volitional form + が + Verb-negative volitional form + が",
     "examples": [
       {
@@ -5442,7 +5442,7 @@
   {
     "title": "Verbる ともなく Verb (Verb-ru tomonaku Verb)",
     "short_explanation": "Used to express 'without a particular intention', 'unconsciously', or 'before one knows it'.",
-    "long_explanation": "The phrase VerbるともなくVerb indicates doing something unintentionally or unconsciously— you just find yourself doing it without a clear aim or intention.",
+    "long_explanation": "The phrase VerbるともなくVerb indicates doing something unintentionally or unconsciously - you just find yourself doing it without a clear aim or intention.",
     "formation": "Verb-dictionary form + ともなく + Verb",
     "examples": [
       {
@@ -6564,7 +6564,7 @@
   {
     "title": "～といったらありゃしない (〜to ittara arya shinai)",
     "short_explanation": "Emphasizes that something is to the extreme; 'you have no idea how...', 'it's incredibly...'.",
-    "long_explanation": "The ～といったらありゃしない grammar point is an idiomatic expression used to emphasize that something is extremely or incredibly a certain way—often beyond words. It can be loosely rendered as 'you wouldn't believe how...' or 'it's indescribably...'.",
+    "long_explanation": "The ～といったらありゃしない grammar point is an idiomatic expression used to emphasize that something is extremely or incredibly a certain way - often beyond words. It can be loosely rendered as 'you wouldn't believe how...' or 'it's indescribably...'.",
     "formation": "Verb-casual + といったらありゃしない / い-Adjective + といったらありゃしない / な-Adjective + だ + といったらありゃしない / Noun + だ + といったらありゃしない",
     "examples": [
       {
@@ -6632,7 +6632,7 @@
   {
     "title": "～ときている (〜to kite iru)",
     "short_explanation": "Highlights a situation or condition that is serious/extreme, often with a negative nuance.",
-    "long_explanation": "The grammar point ～ときている is used to emphasize that some circumstance is particularly notable—often negatively. It implies, “Given that things are so ~, it’s no wonder that...” or “Because the situation is (too) ~, such-and-such follows.” It is relatively informal and more common in spoken language.",
+    "long_explanation": "The grammar point ～ときている is used to emphasize that some circumstance is particularly notable - often negatively. It implies, “Given that things are so ~, it’s no wonder that...” or “Because the situation is (too) ~, such-and-such follows.” It is relatively informal and more common in spoken language.",
     "formation": "Verb-casual / い-Adjective / な-Adjective（＋だ） / Noun（＋だ） + ときている",
     "examples": [
       {
@@ -7930,7 +7930,7 @@
       {
         "jp": "彼とは友達までだ。それ以上の関係ではありません。",
         "romaji": "Kare to wa tomodachi made da. Sore ijou no kankei dewa arimasen.",
-        "en": "With him, it's only friendship—nothing more.",
+        "en": "With him, it's only friendship - nothing more.",
         "grammar_audio": "/audio/japanese/grammar/s_～までだ_～made_da_20250209_彼とは友達までだそれ以上の関係ではありません.mp3"
       },
       {
@@ -8322,7 +8322,7 @@
       {
         "jp": "試験に合格できて、ほっとした限りだ。",
         "romaji": "Shiken ni goukaku dekite, hotto shita kagiri da.",
-        "en": "I passed the exam—what a relief!",
+        "en": "I passed the exam - what a relief!",
         "grammar_audio": "/audio/japanese/grammar/s_～限りだ_kagiri_da_20250209_試験に合格できてほっとした限りだ.mp3"
       }
     ],

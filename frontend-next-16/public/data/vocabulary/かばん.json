@@ -1,0 +1,91 @@
+{
+  "word": "かばん",
+  "reading": "かばん",
+  "english": "bag, briefcase",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_かばん.mp3",
+  "jmdict": {
+    "original": "鞄",
+    "hiragana": "かばん",
+    "englishTranslations": [
+      "bag, briefcase"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼女は新しいかばんを買ったと嬉しそうに言った。",
+      "romaji": "Kanojo wa atarashii kaban o katta to ureshisou ni itta.",
+      "english": "She happily said that she bought a new bag."
+    }
+  ],
+  "synonyms": {
+    "word": "かばん",
+    "meaning": "bag, briefcase",
+    "readings": [
+      "かばん"
+    ],
+    "children": [
+      {
+        "word": "バッグ",
+        "readings": [
+          "バッグ"
+        ],
+        "meaning": "bag",
+        "usage": "Loanword, often a handbag",
+        "children": []
+      },
+      {
+        "word": "リュック",
+        "readings": [
+          "リュック"
+        ],
+        "meaning": "backpack",
+        "usage": "A bag worn on the back",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "かばん",
+    "meaning": "bag, briefcase",
+    "readings": [
+      "かばん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "かばん",
+    "meaning": "bag, briefcase",
+    "readings": [
+      "かばん"
+    ],
+    "children": [
+      {
+        "word": "かばんを持つ",
+        "readings": [
+          "かばんをもつ"
+        ],
+        "meaning": "to carry a bag",
+        "children": []
+      },
+      {
+        "word": "かばんに入れる",
+        "readings": [
+          "かばんにいれる"
+        ],
+        "meaning": "to put in a bag",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:27:59.318Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

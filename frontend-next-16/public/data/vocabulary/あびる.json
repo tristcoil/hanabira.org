@@ -1,0 +1,209 @@
+{
+  "word": "あびる",
+  "reading": "あびる",
+  "english": "to take (a shower)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あびる.mp3",
+  "jmdict": {
+    "original": "浴びる",
+    "hiragana": "あびる",
+    "englishTranslations": [
+      "to take (a shower)",
+      "to bathe in (sunlight)",
+      "to pour over oneself"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "朝、シャワーをあびるのが好きです。",
+      "romaji": "Asa, shawā o abiru no ga suki desu.",
+      "english": "I like to take a shower in the morning."
+    }
+  ],
+  "synonyms": {
+    "word": "あびる",
+    "meaning": "to take (a shower)",
+    "readings": [
+      "あびる"
+    ],
+    "children": [
+      {
+        "word": "入る",
+        "readings": [
+          "はいる"
+        ],
+        "meaning": "to get into (a bath)",
+        "usage": "Baths use 入る; showers use あびる",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あびる",
+    "meaning": "to take (a shower)",
+    "readings": [
+      "あびる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "あびる",
+    "readings": [
+      "あびる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "あびます",
+        "readings": [
+          "あびます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "あびました",
+            "readings": [
+              "あびました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "あびません",
+            "readings": [
+              "あびません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "あびませんでした",
+            "readings": [
+              "あびませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "あびる",
+        "readings": [
+          "あびる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "あびた",
+            "readings": [
+              "あびた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "あびない",
+            "readings": [
+              "あびない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "あびなかった",
+            "readings": [
+              "あびなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "あびて",
+        "readings": [
+          "あびて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "あびている",
+            "readings": [
+              "あびている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "あびられる",
+        "readings": [
+          "あびられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "あびよう",
+        "readings": [
+          "あびよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "あびれば",
+        "readings": [
+          "あびれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あびる",
+    "meaning": "to take (a shower)",
+    "readings": [
+      "あびる"
+    ],
+    "children": [
+      {
+        "word": "シャワーを浴びる",
+        "readings": [
+          "シャワーをあびる"
+        ],
+        "meaning": "to take a shower",
+        "children": []
+      },
+      {
+        "word": "日光を浴びる",
+        "readings": [
+          "にっこうをあびる"
+        ],
+        "meaning": "to bask in the sun",
+        "children": []
+      },
+      {
+        "word": "注目を浴びる",
+        "readings": [
+          "ちゅうもくをあびる"
+        ],
+        "meaning": "to attract attention",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:59:15.041Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "word": "何",
+  "reading": "なん/なに",
+  "english": "what",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_何.mp3",
+  "jmdict": {
+    "original": "何",
+    "hiragana": "なん/なに",
+    "englishTranslations": [
+      "what"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "何",
+      "meanings": [
+        "what"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "なに",
+        "なん",
+        "なに-",
+        "なん-"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は何を考えているのか、知りたいです。",
+      "romaji": "Kare wa nani o kangaete iru no ka, shiritai desu.",
+      "english": "I want to know what he is thinking."
+    }
+  ],
+  "synonyms": {
+    "word": "何",
+    "meaning": "what",
+    "readings": [
+      "なん/なに"
+    ],
+    "children": [
+      {
+        "word": "どれ",
+        "readings": [
+          "どれ"
+        ],
+        "meaning": "which one",
+        "usage": "Choosing among things you can see",
+        "children": []
+      },
+      {
+        "word": "何か",
+        "readings": [
+          "なにか"
+        ],
+        "meaning": "something",
+        "usage": "Not a question: something or other",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "何",
+    "meaning": "what",
+    "readings": [
+      "なん/なに"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "何",
+    "meaning": "what",
+    "readings": [
+      "なん/なに"
+    ],
+    "children": [
+      {
+        "word": "何ですか",
+        "readings": [
+          "なんですか"
+        ],
+        "meaning": "what is it?",
+        "children": []
+      },
+      {
+        "word": "何時",
+        "readings": [
+          "なんじ"
+        ],
+        "meaning": "what time",
+        "children": []
+      },
+      {
+        "word": "何でも",
+        "readings": [
+          "なんでも"
+        ],
+        "meaning": "anything",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:47:53.003Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,221 @@
+{
+  "word": "飛ぶ",
+  "reading": "とぶ",
+  "english": "to fly",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_飛ぶ.mp3",
+  "jmdict": {
+    "original": "飛ぶ",
+    "hiragana": "とぶ",
+    "englishTranslations": [
+      "to fly",
+      "to jump"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "飛",
+      "meanings": [
+        "fly",
+        "skip (pages)",
+        "scatter"
+      ],
+      "onReadings": [
+        "ヒ"
+      ],
+      "kunReadings": [
+        "と.ぶ",
+        "と.ばす",
+        "-と.ばす"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "鳥が空を飛ぶのを見るのが好きです。",
+      "romaji": "Tori ga sora o tobu no o miru no ga suki desu.",
+      "english": "I like watching the birds fly in the sky."
+    }
+  ],
+  "synonyms": {
+    "word": "飛ぶ",
+    "meaning": "to fly",
+    "readings": [
+      "とぶ"
+    ],
+    "children": [
+      {
+        "word": "跳ぶ",
+        "readings": [
+          "とぶ"
+        ],
+        "meaning": "to jump",
+        "usage": "Same sound: 跳ぶ is jumping with your legs",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "飛ぶ",
+    "meaning": "to fly",
+    "readings": [
+      "とぶ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "飛ぶ",
+    "readings": [
+      "とぶ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "飛びます",
+        "readings": [
+          "とびます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "飛びました",
+            "readings": [
+              "とびました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "飛びません",
+            "readings": [
+              "とびません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "飛びませんでした",
+            "readings": [
+              "とびませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飛ぶ",
+        "readings": [
+          "とぶ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "飛んだ",
+            "readings": [
+              "とんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "飛ばない",
+            "readings": [
+              "とばない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "飛ばなかった",
+            "readings": [
+              "とばなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飛んで",
+        "readings": [
+          "とんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "飛んでいる",
+            "readings": [
+              "とんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飛べる",
+        "readings": [
+          "とべる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "飛ぼう",
+        "readings": [
+          "とぼう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "飛べば",
+        "readings": [
+          "とべば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "飛ぶ",
+    "meaning": "to fly",
+    "readings": [
+      "とぶ"
+    ],
+    "children": [
+      {
+        "word": "鳥が飛ぶ",
+        "readings": [
+          "とりがとぶ"
+        ],
+        "meaning": "birds fly",
+        "children": []
+      },
+      {
+        "word": "空を飛ぶ",
+        "readings": [
+          "そらをとぶ"
+        ],
+        "meaning": "to fly through the sky",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:31:46.379Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,130 @@
+{
+  "word": "お菓子",
+  "reading": "おかし",
+  "english": "sweets, snacks, confectionery",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お菓子.mp3",
+  "jmdict": {
+    "original": "お菓子",
+    "hiragana": "おかし",
+    "englishTranslations": [
+      "sweets, snacks, confectionery"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "菓",
+      "meanings": [
+        "candy",
+        "cakes",
+        "fruit"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "子",
+      "meanings": [
+        "child",
+        "sign of the rat",
+        "11PM-1AM",
+        "first sign of Chinese zodiac"
+      ],
+      "onReadings": [
+        "シ",
+        "ス",
+        "ツ"
+      ],
+      "kunReadings": [
+        "こ",
+        "-こ",
+        "ね"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "子供たちは公園でお菓子を食べています。",
+      "romaji": "Kodomo-tachi wa kouen de okashi o tabeteimasu.",
+      "english": "The children are eating snacks at the park."
+    }
+  ],
+  "synonyms": {
+    "word": "お菓子",
+    "meaning": "sweets, snacks, confectionery",
+    "readings": [
+      "おかし"
+    ],
+    "children": [
+      {
+        "word": "おやつ",
+        "readings": [
+          "おやつ"
+        ],
+        "meaning": "snack (between meals)",
+        "usage": "A snack or snack time, not only sweets",
+        "children": []
+      },
+      {
+        "word": "和菓子",
+        "readings": [
+          "わがし"
+        ],
+        "meaning": "Japanese sweets",
+        "usage": "Traditional Japanese confectionery",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お菓子",
+    "meaning": "sweets, snacks, confectionery",
+    "readings": [
+      "おかし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "お菓子",
+    "meaning": "sweets, snacks, confectionery",
+    "readings": [
+      "おかし"
+    ],
+    "children": [
+      {
+        "word": "お菓子を食べる",
+        "readings": [
+          "おかしをたべる"
+        ],
+        "meaning": "to eat sweets",
+        "children": []
+      },
+      {
+        "word": "お菓子を作る",
+        "readings": [
+          "おかしをつくる"
+        ],
+        "meaning": "to make sweets",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:44:33.955Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

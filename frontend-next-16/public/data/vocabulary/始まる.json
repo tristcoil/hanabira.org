@@ -1,0 +1,212 @@
+{
+  "word": "始まる",
+  "reading": "はじまる",
+  "english": "to begin, to start",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_始まる.mp3",
+  "jmdict": {
+    "original": "始まる",
+    "hiragana": "はじまる",
+    "englishTranslations": [
+      "to begin, to start"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "始",
+      "meanings": [
+        "commence",
+        "begin"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "はじ.める",
+        "-はじ.める",
+        "はじ.まる"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "授業は午後三時に始まります。",
+      "romaji": "Jugyou wa gogo san-ji ni hajimarimasu.",
+      "english": "The class begins at three o'clock in the afternoon."
+    }
+  ],
+  "synonyms": {
+    "word": "始まる",
+    "meaning": "to begin, to start",
+    "readings": [
+      "はじまる"
+    ],
+    "children": [
+      {
+        "word": "始める",
+        "readings": [
+          "はじめる"
+        ],
+        "meaning": "to begin (something)",
+        "usage": "Transitive: you start something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "始まる",
+    "meaning": "to begin, to start",
+    "readings": [
+      "はじまる"
+    ],
+    "children": [
+      {
+        "word": "終わる",
+        "readings": [
+          "おわる"
+        ],
+        "meaning": "to end",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "始まる",
+    "readings": [
+      "はじまる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "始まります",
+        "readings": [
+          "はじまります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "始まりました",
+            "readings": [
+              "はじまりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "始まりません",
+            "readings": [
+              "はじまりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "始まりませんでした",
+            "readings": [
+              "はじまりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "始まる",
+        "readings": [
+          "はじまる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "始まった",
+            "readings": [
+              "はじまった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "始まらない",
+            "readings": [
+              "はじまらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "始まらなかった",
+            "readings": [
+              "はじまらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "始まって",
+        "readings": [
+          "はじまって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "始まっている",
+            "readings": [
+              "はじまっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "始まれば",
+        "readings": [
+          "はじまれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "始まる",
+    "meaning": "to begin, to start",
+    "readings": [
+      "はじまる"
+    ],
+    "children": [
+      {
+        "word": "授業が始まる",
+        "readings": [
+          "じゅぎょうがはじまる"
+        ],
+        "meaning": "class starts",
+        "children": []
+      },
+      {
+        "word": "夏休みが始まる",
+        "readings": [
+          "なつやすみがはじまる"
+        ],
+        "meaning": "summer vacation begins",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:06:43.704Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

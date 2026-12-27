@@ -1,0 +1,91 @@
+{
+  "word": "たぶん",
+  "reading": "たぶん",
+  "english": "probably, maybe",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_たぶん.mp3",
+  "jmdict": {
+    "original": "多分",
+    "hiragana": "たぶん",
+    "englishTranslations": [
+      "probably, maybe"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はたぶん明日来ると思います。",
+      "romaji": "Kare wa tabun ashita kuru to omoimasu.",
+      "english": "I think he will probably come tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "たぶん",
+    "meaning": "probably, maybe",
+    "readings": [
+      "たぶん"
+    ],
+    "children": [
+      {
+        "word": "きっと",
+        "readings": [
+          "きっと"
+        ],
+        "meaning": "surely",
+        "usage": "Much more certain than たぶん",
+        "children": []
+      },
+      {
+        "word": "もしかしたら",
+        "readings": [
+          "もしかしたら"
+        ],
+        "meaning": "perhaps, possibly",
+        "usage": "Less certain than たぶん",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "たぶん",
+    "meaning": "probably, maybe",
+    "readings": [
+      "たぶん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "たぶん",
+    "meaning": "probably, maybe",
+    "readings": [
+      "たぶん"
+    ],
+    "children": [
+      {
+        "word": "たぶん大丈夫",
+        "readings": [
+          "たぶんだいじょうぶ"
+        ],
+        "meaning": "probably fine",
+        "children": []
+      },
+      {
+        "word": "たぶん～でしょう",
+        "readings": [
+          "たぶん～でしょう"
+        ],
+        "meaning": "probably ~",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:46:42.019Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

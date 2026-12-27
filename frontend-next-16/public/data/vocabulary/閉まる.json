@@ -1,0 +1,214 @@
+{
+  "word": "閉まる",
+  "reading": "しまる",
+  "english": "to close, to be closed",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_閉まる.mp3",
+  "jmdict": {
+    "original": "閉まる",
+    "hiragana": "しまる",
+    "englishTranslations": [
+      "to close, to be closed"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "閉",
+      "meanings": [
+        "closed",
+        "shut"
+      ],
+      "onReadings": [
+        "ヘイ"
+      ],
+      "kunReadings": [
+        "と.じる",
+        "と.ざす",
+        "し.める",
+        "し.まる",
+        "た.てる"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "ドアが閉まると、静かになりました。",
+      "romaji": "Doa ga shimaru to, shizuka ni narimashita.",
+      "english": "When the door closed, it became quiet."
+    }
+  ],
+  "synonyms": {
+    "word": "閉まる",
+    "meaning": "to close, to be closed",
+    "readings": [
+      "しまる"
+    ],
+    "children": [
+      {
+        "word": "閉める",
+        "readings": [
+          "しめる"
+        ],
+        "meaning": "to close (something)",
+        "usage": "Transitive: you close something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "閉まる",
+    "meaning": "to close, to be closed",
+    "readings": [
+      "しまる"
+    ],
+    "children": [
+      {
+        "word": "開く",
+        "readings": [
+          "あく"
+        ],
+        "meaning": "to open",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "閉まる",
+    "readings": [
+      "しまる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "閉まります",
+        "readings": [
+          "しまります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "閉まりました",
+            "readings": [
+              "しまりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "閉まりません",
+            "readings": [
+              "しまりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "閉まりませんでした",
+            "readings": [
+              "しまりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "閉まる",
+        "readings": [
+          "しまる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "閉まった",
+            "readings": [
+              "しまった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "閉まらない",
+            "readings": [
+              "しまらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "閉まらなかった",
+            "readings": [
+              "しまらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "閉まって",
+        "readings": [
+          "しまって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "閉まっている",
+            "readings": [
+              "しまっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "閉まれば",
+        "readings": [
+          "しまれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "閉まる",
+    "meaning": "to close, to be closed",
+    "readings": [
+      "しまる"
+    ],
+    "children": [
+      {
+        "word": "ドアが閉まる",
+        "readings": [
+          "ドアがしまる"
+        ],
+        "meaning": "the door closes",
+        "children": []
+      },
+      {
+        "word": "店が閉まる",
+        "readings": [
+          "みせがしまる"
+        ],
+        "meaning": "the shop closes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:54:56.959Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

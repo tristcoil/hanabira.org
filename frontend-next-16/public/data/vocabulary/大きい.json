@@ -1,0 +1,122 @@
+{
+  "word": "大きい",
+  "reading": "おおきい",
+  "english": "big, large",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大きい.mp3",
+  "jmdict": {
+    "original": "大きい",
+    "hiragana": "おおきい",
+    "englishTranslations": [
+      "big, large",
+      "loud (voice, sound)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "あの木はとても大きいですね。",
+      "romaji": "Ano ki wa totemo ookii desu ne.",
+      "english": "That tree is very big, isn't it?"
+    }
+  ],
+  "synonyms": {
+    "word": "大きい",
+    "meaning": "big, large",
+    "readings": [
+      "おおきい"
+    ],
+    "children": [
+      {
+        "word": "大きな",
+        "readings": [
+          "おおきな"
+        ],
+        "meaning": "big",
+        "usage": "Only before a noun: 大きな家",
+        "children": []
+      },
+      {
+        "word": "広い",
+        "readings": [
+          "ひろい"
+        ],
+        "meaning": "spacious, wide",
+        "usage": "Area, not size",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大きい",
+    "meaning": "big, large",
+    "readings": [
+      "おおきい"
+    ],
+    "children": [
+      {
+        "word": "小さい",
+        "readings": [
+          "ちいさい"
+        ],
+        "meaning": "small",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "大きい",
+    "meaning": "big, large",
+    "readings": [
+      "おおきい"
+    ],
+    "children": [
+      {
+        "word": "大きい声",
+        "readings": [
+          "おおきいこえ"
+        ],
+        "meaning": "a loud voice",
+        "children": []
+      },
+      {
+        "word": "大きい家",
+        "readings": [
+          "おおきいいえ"
+        ],
+        "meaning": "a big house",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:42:08.481Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

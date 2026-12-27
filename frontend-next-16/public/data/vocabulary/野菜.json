@@ -1,0 +1,130 @@
+{
+  "word": "野菜",
+  "reading": "やさい",
+  "english": "vegetables",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_野菜.mp3",
+  "jmdict": {
+    "original": "野菜",
+    "hiragana": "やさい",
+    "englishTranslations": [
+      "vegetables"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "野",
+      "meanings": [
+        "plains",
+        "field",
+        "rustic",
+        "civilian life"
+      ],
+      "onReadings": [
+        "ヤ",
+        "ショ"
+      ],
+      "kunReadings": [
+        "の",
+        "の-"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "菜",
+      "meanings": [
+        "vegetable",
+        "side dish",
+        "greens"
+      ],
+      "onReadings": [
+        "サイ"
+      ],
+      "kunReadings": [
+        "な"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日、野菜を食べることが大切です。",
+      "romaji": "Mainichi, yasai o taberu koto ga taisetsu desu.",
+      "english": "It is important to eat vegetables every day."
+    }
+  ],
+  "synonyms": {
+    "word": "野菜",
+    "meaning": "vegetables",
+    "readings": [
+      "やさい"
+    ],
+    "children": [
+      {
+        "word": "果物",
+        "readings": [
+          "くだもの"
+        ],
+        "meaning": "fruit",
+        "usage": "Sweet produce",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "野菜",
+    "meaning": "vegetables",
+    "readings": [
+      "やさい"
+    ],
+    "children": [
+      {
+        "word": "肉",
+        "readings": [
+          "にく"
+        ],
+        "meaning": "meat",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "野菜",
+    "meaning": "vegetables",
+    "readings": [
+      "やさい"
+    ],
+    "children": [
+      {
+        "word": "野菜を食べる",
+        "readings": [
+          "やさいをたべる"
+        ],
+        "meaning": "to eat vegetables",
+        "children": []
+      },
+      {
+        "word": "新鮮な野菜",
+        "readings": [
+          "しんせんなやさい"
+        ],
+        "meaning": "fresh vegetables",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:27:43.696Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

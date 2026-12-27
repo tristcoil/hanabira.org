@@ -1,0 +1,126 @@
+{
+  "word": "下",
+  "reading": "した",
+  "english": "under, below",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_下.mp3",
+  "jmdict": {
+    "original": "下",
+    "hiragana": "した",
+    "englishTranslations": [
+      "under, below",
+      "down, lower"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "下",
+      "meanings": [
+        "below",
+        "down",
+        "descend",
+        "give",
+        "low",
+        "inferior"
+      ],
+      "onReadings": [
+        "カ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "した",
+        "しも",
+        "もと",
+        "さ.げる",
+        "さ.がる",
+        "くだ.る",
+        "くだ.り",
+        "くだ.す",
+        "-くだ.す",
+        "くだ.さる",
+        "お.ろす",
+        "お.りる"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は下に落ちたボールを拾った。",
+      "romaji": "Kare wa shita ni ochita booru o hirotta.",
+      "english": "He picked up the ball that fell down."
+    }
+  ],
+  "synonyms": {
+    "word": "下",
+    "meaning": "under, below",
+    "readings": [
+      "した"
+    ],
+    "children": [
+      {
+        "word": "下の方",
+        "readings": [
+          "したのほう"
+        ],
+        "meaning": "lower part, down there",
+        "usage": "A general downward area",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "下",
+    "meaning": "under, below",
+    "readings": [
+      "した"
+    ],
+    "children": [
+      {
+        "word": "上",
+        "readings": [
+          "うえ"
+        ],
+        "meaning": "on, above",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "下",
+    "meaning": "under, below",
+    "readings": [
+      "した"
+    ],
+    "children": [
+      {
+        "word": "机の下",
+        "readings": [
+          "つくえのした"
+        ],
+        "meaning": "under the desk",
+        "children": []
+      },
+      {
+        "word": "下に落ちる",
+        "readings": [
+          "したにおちる"
+        ],
+        "meaning": "to fall down",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:48:59.500Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

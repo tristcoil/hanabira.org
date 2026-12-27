@@ -1,0 +1,87 @@
+{
+  "word": "ギター",
+  "reading": "ギター",
+  "english": "guitar",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ギター.mp3",
+  "jmdict": {
+    "original": "ギター",
+    "hiragana": "ギター",
+    "englishTranslations": [
+      "guitar"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は毎日ギターを弾いています。",
+      "romaji": "Kare wa mainichi gitaa o hiiteimasu.",
+      "english": "He plays the guitar every day."
+    },
+    {
+      "japanese": "彼は毎晩ギターを練習しています。",
+      "romaji": "Kare wa maiban gitā o renshū shiteimasu.",
+      "english": "He practices the guitar every evening."
+    }
+  ],
+  "synonyms": {
+    "word": "ギター",
+    "meaning": "guitar",
+    "readings": [
+      "ギター"
+    ],
+    "children": [
+      {
+        "word": "ピアノ",
+        "readings": [
+          "ピアノ"
+        ],
+        "meaning": "piano",
+        "usage": "Another instrument",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ギター",
+    "meaning": "guitar",
+    "readings": [
+      "ギター"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ギター",
+    "meaning": "guitar",
+    "readings": [
+      "ギター"
+    ],
+    "children": [
+      {
+        "word": "ギターを弾く",
+        "readings": [
+          "ギターをひく"
+        ],
+        "meaning": "to play the guitar",
+        "children": []
+      },
+      {
+        "word": "ギターを習う",
+        "readings": [
+          "ギターをならう"
+        ],
+        "meaning": "to take guitar lessons",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:41:32.795Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

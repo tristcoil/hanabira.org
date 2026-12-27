@@ -1,0 +1,152 @@
+{
+  "key": "jlpt_n5_reading_08",
+  "title": "My Hobby",
+  "titleRomaji": "Watashi no Shumi",
+  "titleJp": "私のしゅみ",
+  "p_tag": "jlpt_n5",
+  "s_tag": "hobbies",
+  "shortDescription": "A beginner story about photography as a hobby. Practices 〜ことです, 〜ています (state), 〜たいです (want to), and hobby vocabulary.",
+  "shortDescriptionRomaji": "Shashin wo toru shumi ni tsuite no kantan na hanashi desu.",
+  "shortDescriptionJp": "写真をとるしゅみについての簡単な話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_08/jlpt_n5_reading_08_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_08/jlpt_n5_reading_08_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_08/jlpt_n5_reading_08_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_08/jlpt_n5_reading_08_en_full.mp3",
+  "japaneseText": [
+    "私のしゅみは写真をとることです。小さいカメラをもっています。休みの日に、いろいろな所へ行きます。そして、きれいな景色をとります。",
+    "先週、海へ行きました。空も海も青くて、とてもきれいでした。私は写真をたくさんとりました。友達にその写真を見せました。",
+    "みんな「すごい」と言いました。私はとてもうれしかったです。これからも、もっと写真をとりたいです。写真は私の大切なしゅみです。"
+  ],
+  "romanizedText": [
+    "Watashi no shumi wa shashin wo toru koto desu. Chiisai kamera wo motte imasu. Yasumi no hi ni, iroiro na tokoro e ikimasu. Soshite, kirei na keshiki wo torimasu.",
+    "Senshuu, umi e ikimashita. Sora mo umi mo aokute, totemo kirei deshita. Watashi wa shashin wo takusan torimashita. Tomodachi ni sono shashin wo misemashita.",
+    "Minna 'sugoi' to iimashita. Watashi wa totemo ureshikatta desu. Korekara mo, motto shashin wo toritai desu. Shashin wa watashi no taisetsu na shumi desu."
+  ],
+  "englishTranslation": [
+    "My hobby is taking photos. I have a small camera. On days off, I go to various places. And I take pictures of beautiful scenery.",
+    "Last week, I went to the sea. Both the sky and the sea were blue and very beautiful. I took many photos. I showed those photos to my friends.",
+    "Everyone said, 'Amazing.' I was very happy. From now on, I want to take more photos. Photography is my precious hobby."
+  ],
+  "readingVocabulary": [
+    "しゅみ (しゅみ) - Shumi - Hobby",
+    "写真 (しゃしん) - Shashin - Photo",
+    "カメラ (かめら) - Kamera - Camera",
+    "休み (やすみ) - Yasumi - Day off, holiday",
+    "所 (ところ) - Tokoro - Place",
+    "景色 (けしき) - Keshiki - Scenery",
+    "空 (そら) - Sora - Sky",
+    "青い (あおい) - Aoi - Blue",
+    "うれしい (うれしい) - Ureshii - Happy, glad",
+    "大切 (たいせつ) - Taisetsu - Precious, important"
+  ],
+  "readingVocabularyEn": [
+    "hobby (しゅみ) - My hobby is taking photos. Something you enjoy in your free time.",
+    "photo (写真) - I take photos. A picture made with a camera.",
+    "camera (カメラ) - I have a small camera. A device for taking photos.",
+    "day off (休み) - On days off, I go to many places. A day without work or school.",
+    "place (所) - I go to various places. A location or spot.",
+    "scenery (景色) - I take pictures of beautiful scenery. A view of nature.",
+    "sky (空) - The sky was blue. The space above the earth.",
+    "blue (青い) - The sky and sea were blue. The color of a clear sky.",
+    "happy (うれしい) - I was very happy. Feeling glad.",
+    "precious (大切) - It is my precious hobby. Very important to you."
+  ],
+  "readingGrammar": [
+    "〜ことです - koto desu - Turns a verb into a noun ('is to do'). Example: しゅみは写真をとることです (My hobby is taking photos).",
+    "〜ています - te imasu - Shows an ongoing state. Example: カメラをもっています (I have a camera).",
+    "〜も〜も - mo...mo - Means 'both ... and'. Example: 空も海も青いです (Both the sky and sea are blue).",
+    "〜に見せます - ni misemasu - Means 'show to someone'. Example: 友達に写真を見せました (I showed photos to my friend).",
+    "〜たいです - tai desu - Expresses wanting to do something. Example: 写真をとりたいです (I want to take photos)."
+  ],
+  "readingGrammarEn": [
+    "'My hobby is taking photos' - しゅみは写真をとることです - Using 〜ことです to nominalize a verb.",
+    "'Both the sky and the sea are blue' - 空も海も青いです - Using 〜も〜も for 'both ... and'.",
+    "'I want to take photos' - 写真をとりたいです - Using 〜たいです to express desire to do something."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "私のしゅみは写真をとることです。",
+      "romanization": "Watashi no shumi wa shashin wo toru koto desu.",
+      "translation": "My hobby is taking photos.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_01.mp3"
+    },
+    {
+      "japanese": "小さいカメラをもっています。",
+      "romanization": "Chiisai kamera wo motte imasu.",
+      "translation": "I have a small camera.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_02.mp3"
+    },
+    {
+      "japanese": "休みの日に、いろいろな所へ行きます。",
+      "romanization": "Yasumi no hi ni, iroiro na tokoro e ikimasu.",
+      "translation": "On days off, I go to various places.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_03.mp3"
+    },
+    {
+      "japanese": "そして、きれいな景色をとります。",
+      "romanization": "Soshite, kirei na keshiki wo torimasu.",
+      "translation": "And I take pictures of beautiful scenery.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_04.mp3"
+    },
+    {
+      "japanese": "先週、海へ行きました。",
+      "romanization": "Senshuu, umi e ikimashita.",
+      "translation": "Last week, I went to the sea.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_05.mp3"
+    },
+    {
+      "japanese": "空も海も青くて、とてもきれいでした。",
+      "romanization": "Sora mo umi mo aokute, totemo kirei deshita.",
+      "translation": "Both the sky and the sea were blue and very beautiful.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_06.mp3"
+    },
+    {
+      "japanese": "私は写真をたくさんとりました。",
+      "romanization": "Watashi wa shashin wo takusan torimashita.",
+      "translation": "I took many photos.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_07.mp3"
+    },
+    {
+      "japanese": "友達にその写真を見せました。",
+      "romanization": "Tomodachi ni sono shashin wo misemashita.",
+      "translation": "I showed those photos to my friends.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_08.mp3"
+    },
+    {
+      "japanese": "みんな「すごい」と言いました。",
+      "romanization": "Minna 'sugoi' to iimashita.",
+      "translation": "Everyone said, 'Amazing.'",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_09.mp3"
+    },
+    {
+      "japanese": "私はとてもうれしかったです。",
+      "romanization": "Watashi wa totemo ureshikatta desu.",
+      "translation": "I was very happy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_10.mp3"
+    },
+    {
+      "japanese": "これからも、もっと写真をとりたいです。",
+      "romanization": "Korekara mo, motto shashin wo toritai desu.",
+      "translation": "From now on, I want to take more photos.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_11.mp3"
+    },
+    {
+      "japanese": "写真は私の大切なしゅみです。",
+      "romanization": "Shashin wa watashi no taisetsu na shumi desu.",
+      "translation": "Photography is my precious hobby.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_08/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_08/r_en_12.mp3"
+    }
+  ]
+}

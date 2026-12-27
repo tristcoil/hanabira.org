@@ -1,0 +1,91 @@
+{
+  "word": "おいしい",
+  "reading": "おいしい",
+  "english": "delicious, tasty",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_おいしい.mp3",
+  "jmdict": {
+    "original": "美味しい",
+    "hiragana": "おいしい",
+    "englishTranslations": [
+      "delicious, tasty"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "このケーキは本当においしいですね。",
+      "romaji": "Kono kēki wa hontōni oishii desu ne.",
+      "english": "This cake is really delicious, isn't it?"
+    }
+  ],
+  "synonyms": {
+    "word": "おいしい",
+    "meaning": "delicious, tasty",
+    "readings": [
+      "おいしい"
+    ],
+    "children": [
+      {
+        "word": "うまい",
+        "readings": [
+          "うまい"
+        ],
+        "meaning": "tasty",
+        "usage": "Casual, used mostly by men",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "おいしい",
+    "meaning": "delicious, tasty",
+    "readings": [
+      "おいしい"
+    ],
+    "children": [
+      {
+        "word": "まずい",
+        "readings": [
+          "まずい"
+        ],
+        "meaning": "bad-tasting",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "おいしい",
+    "meaning": "delicious, tasty",
+    "readings": [
+      "おいしい"
+    ],
+    "children": [
+      {
+        "word": "おいしい料理",
+        "readings": [
+          "おいしいりょうり"
+        ],
+        "meaning": "delicious food",
+        "children": []
+      },
+      {
+        "word": "おいしそう",
+        "readings": [
+          "おいしそう"
+        ],
+        "meaning": "looks delicious",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:41:00.637Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

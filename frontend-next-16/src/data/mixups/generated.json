@@ -1,0 +1,10941 @@
+{
+ "levels": {
+  "agaru-ageru": "N1",
+  "aida-ma": "N4",
+  "akeru-open-dawn-empty": "N1",
+  "aku-akeru": "N5",
+  "aku-open-free": "N4",
+  "ame-rain-candy": "N5",
+  "ase-kitanai": "N3",
+  "atsui-hot-hot-thick": "N5",
+  "atsui-sho-cho": "N3",
+  "atsumaru-atsumeru": "N1",
+  "au-meet-fit-encounter": "N2",
+  "ba-yu-you": "N3",
+  "bi-chou": "N3",
+  "biru-biiru": "N3",
+  "bou-defend-obstruct-boy": "N2",
+  "bu-to": "N4",
+  "bunbetsu-funbetsu": "N1",
+  "byouin-biyouin": "N1",
+  "cha-sai": "N5",
+  "chi-shoku-chi": "N3",
+  "chizu-chiizu": "N3",
+  "chou-notebook-stretch": "N2",
+  "chuusha-injection-parking": "N3",
+  "dai-inu-futoi": "N5",
+  "daigaku-taigaku": "N1",
+  "daiji-oogoto": "N4",
+  "dentou-light-tradition": "N3",
+  "deru-dasu": "N5",
+  "en-dan-kan": "N2",
+  "en-tei": "N1",
+  "fueru-fuyasu": "N2",
+  "fukai-sagasu": "N4",
+  "fuku-haba-fuku-tomi": "N2",
+  "fuku-return-double-belly": "N3",
+  "fun-erupt-indignant": "N1",
+  "fun-kona": "N1",
+  "furu-fall-wave": "N3",
+  "fuusha-kazaguruma": "N1",
+  "gai-outline-emotion": "N1",
+  "gaka-gakka": "N2",
+  "gaku-ji": "N5",
+  "gen-kon-gan-gin": "N3",
+  "gi-gi-gi": "N1",
+  "go-ushi": "N5",
+  "ha-tooth-leaf": "N4",
+  "haha-mai": "N5",
+  "hairu-ireru": "N5",
+  "hajimaru-hajimeru": "N4",
+  "hakaru-time-length-weight": "N2",
+  "haku-stay-press-clap": "N2",
+  "han-edition-board-sell": "N3",
+  "hana-flower-nose": "N5",
+  "hanasu-go": "N5",
+  "hanasu-separate-release": "N3",
+  "hare-kiyoi-jou-sei": "N3",
+  "haru-spring-stick": "N5",
+  "hashi-bridge-chopsticks-edge": "N2",
+  "hayai-early-fast": "N5",
+  "heikou-parallel-simultaneous": "N1",
+  "heta-shimote": "N5",
+  "hi-criticise-compare": "N3",
+  "hi-me-shiro-ji": "N5",
+  "hi-sun-fire": "N4",
+  "hieru-hiyasu": "N2",
+  "hiku-pull-play": "N5",
+  "hin-ka": "N3",
+  "hiraku-shimeru-kan": "N5",
+  "hirou-suteru": "N4",
+  "hito-iru-hachi": "N5",
+  "ho-catch-supplement-pave": "N1",
+  "hoken-health-insurance": "N1",
+  "hoshou-guarantee-security-compensation": "N1",
+  "hou-cell-hug-bubble-cannon": "N1",
+  "hou-peak-bee-sew": "N1",
+  "housou-broadcast-wrapping": "N2",
+  "hyou-vote-mark-drift": "N1",
+  "ichiba-shijou": "N3",
+  "ichinichi-tsuitachi": "N5",
+  "idou-move-transfer": "N1",
+  "igai-except-unexpected": "N3",
+  "igi-significance-objection": "N1",
+  "iin-clinic-committee": "N1",
+  "ijou-more-abnormal": "N3",
+  "ikou-after-intention-transition": "N1",
+  "ima-now-living-room": "N3",
+  "ima-rei": "N3",
+  "irogami-shikishi": "N1",
+  "ishi-stone-doctor-will": "N3",
+  "izen-before-still": "N1",
+  "jinji-hitogoto": "N1",
+  "jinkou-population-artificial": "N3",
+  "jishin-quake-confidence-self": "N1",
+  "jiyuu-juu": "N3",
+  "jouzu-uwate": "N5",
+  "jun-ku": "N2",
+  "ka-chin": "N3",
+  "kaeru-change-exchange": "N3",
+  "kaeru-fu-sou": "N4",
+  "kaesu-saka-ita-han": "N3",
+  "kagaku-science-chemistry": "N3",
+  "kage-shadow-shade": "N3",
+  "kai-break-nostalgic": "N2",
+  "kai-ketsu": "N3",
+  "kai-mina": "N5",
+  "kaihou-open-release-care": "N1",
+  "kaisei-fine-weather-revision": "N2",
+  "kaisetsu-explanation-opening": "N1",
+  "kaitou-solution-reply": "N2",
+  "kaji-fire-housework": "N3",
+  "kakari-mago": "N3",
+  "kako-kago": "N3",
+  "kaku-kou-expand-ore": "N2",
+  "kaku-shiboru": "N2",
+  "kami-paper-hair-god": "N3",
+  "kan-kan-kan": "N3",
+  "kan-kan-ken-kan": "N3",
+  "kan-kei-publish-punish": "N2",
+  "kan-pierce-custom": "N1",
+  "kan-ring-return": "N1",
+  "kanji-character-feeling": "N3",
+  "kankou-sightseeing-publication-custom": "N1",
+  "kanshin-admire-interest": "N3",
+  "kanshou-appreciation-viewing-interference": "N1",
+  "kara-sachi": "N3",
+  "kata-hou": "N5",
+  "katachi-kata": "N3",
+  "katana-chikara": "N3",
+  "katei-process-course-home": "N2",
+  "kau-buy-keep": "N3",
+  "kau-kasu": "N5",
+  "kawa-skin-leather": "N3",
+  "kawaru-kaeru": "N4",
+  "kei-kei-kei": "N2",
+  "ken-i-send-leave": "N1",
+  "ken-maki": "N2",
+  "ken-steep-inspect-test": "N3",
+  "ki-i-season-entrust": "N3",
+  "ki-ki": "N4",
+  "ki-tree-spirit": "N4",
+  "kieru-kesu": "N5",
+  "kikai-chance-machine": "N3",
+  "kiku-hear-work": "N3",
+  "kimaru-kimeru": "N1",
+  "kin-gin": "N1",
+  "kinou-yesterday-function": "N3",
+  "kiru-wear-cut": "N5",
+  "kisei-homecoming-regulation": "N1",
+  "kisha-train-reporter": "N3",
+  "kisoku-kizoku": "N1",
+  "kitai-expectation-gas-airframe": "N1",
+  "koi-love-strong": "N3",
+  "kon-in": "N4",
+  "kou-kaku-kou-kou": "N3",
+  "kou-kou-success-attack": "N3",
+  "kou-resist-sail": "N3",
+  "kou-rope-net-steel": "N1",
+  "kou-structure-lecture-buy": "N1",
+  "kouen-park-lecture": "N3",
+  "kouhyou-favourable-announcement": "N1",
+  "kouka-effect-coin-costly": "N3",
+  "koukai-release-regret-voyage": "N1",
+  "kousei-structure-fair": "N2",
+  "kouza-account-course": "N1",
+  "kowareru-kowasu": "N4",
+  "kureru-haka-maku-bo": "N2",
+  "kyo-distance-refuse": "N1",
+  "kyou-gorge-narrow-pinch": "N1",
+  "kyou-hometown-echo": "N3",
+  "kyou-konnichi": "N5",
+  "kyouryoku-cooperation-powerful": "N3",
+  "kyousou-competition-race": "N1",
+  "kyuu-iki": "N4",
+  "man-hou": "N5",
+  "matsu-motsu-toku-toki": "N4",
+  "meshi-nomu-kan": "N5",
+  "meshita-mokka": "N2",
+  "mi-matsu": "N3",
+  "michi-michibiku": "N3",
+  "midori-roku-en": "N3",
+  "migi-hidari": "N5",
+  "migi-ishi": "N4",
+  "mitsukaru-mitsukeru": "N4",
+  "mizu-koori-ei": "N3",
+  "naka-inside-relationship": "N3",
+  "naku-cry-call": "N4",
+  "nakunaru-lost-die": "N4",
+  "naoru-fixed-healed": "N4",
+  "naoru-naosu": "N4",
+  "narabu-naraberu": "N5",
+  "ninki-hitoke": "N3",
+  "noboru-climb-go-up-rise": "N2",
+  "nokoru-nokosu": "N3",
+  "nou-koi": "N3",
+  "obasan-obaasan": "N5",
+  "ochiru-otosu": "N1",
+  "ojisan-ojiisan": "N3",
+  "okiru-okosu": "N1",
+  "okoru-angry-happen": "N3",
+  "oku-oku": "N3",
+  "oku-put-hundred-million-inside": "N3",
+  "okuru-send-give": "N3",
+  "ooya-taika": "N3",
+  "oru-seki": "N3",
+  "oto-otto": "N4",
+  "ou-tama-shu": "N3",
+  "retsu-rei": "N3",
+  "retsu-tear-row-fierce": "N1",
+  "ritsu-sotsu": "N3",
+  "rou-kou": "N3",
+  "ryo-zoku": "N5",
+  "ryokou-rikou": "N3",
+  "ryou-treat-colleague-dorm": "N2",
+  "sagaru-sageru": "N1",
+  "sai-judge-plant-load": "N1",
+  "sai-satsu": "N4",
+  "saichuu-monaka": "N3",
+  "saigo-last-death": "N1",
+  "saka-sakka": "N3",
+  "samuke-kanki": "N1",
+  "sasu-umbrella-point-sting": "N2",
+  "sei-sei": "N2",
+  "seibutsu-namamono": "N3",
+  "seikaku-character-accurate": "N3",
+  "seiki-century-regular": "N1",
+  "seisan-production-settlement": "N1",
+  "sekai-seikai": "N1",
+  "seki-regret-borrow-measure": "N1",
+  "seki-sai-pile-debt": "N1",
+  "seki-seat-cough": "N3",
+  "sen-hosu": "N2",
+  "sentaku-laundry-choice": "N3",
+  "shiji-instruction-support": "N1",
+  "shikai-host-visibility": "N1",
+  "shiki-shoku-ori": "N3",
+  "shimaru-shimeru": "N5",
+  "shimeru-close-fasten": "N5",
+  "shinkou-progress-faith": "N1",
+  "shiro-hyaku": "N5",
+  "shiro-white-castle": "N3",
+  "shita-below-tongue": "N3",
+  "shou-kou-collide-balance": "N1",
+  "shou-shou": "N4",
+  "shouka-digestion-firefighting": "N1",
+  "shujin-shuujin": "N1",
+  "shuukan-habit-week": "N3",
+  "shuuryou-end-completion": "N1",
+  "shuushuu-collection-control": "N1",
+  "so-kumi": "N4",
+  "sodatsu-sodateru": "N3",
+  "soku-soku-soku": "N3",
+  "sui-ai-chuu": "N1",
+  "sumu-live-finish": "N4",
+  "sumu-ou": "N2",
+  "sumu-sosogu-hashira": "N2",
+  "susumeru-advance-recommend": "N3",
+  "ta-yu-shin": "N4",
+  "taishou-target-contrast-symmetry": "N1",
+  "tanoshii-kusuri": "N5",
+  "taoreru-taosu": "N3",
+  "tateru-stand-build": "N4",
+  "tatsu-stand-pass": "N3",
+  "tazuneru-visit-ask": "N4",
+  "tei-bank-present": "N1",
+  "ten-otto": "N5",
+  "tenki-denki": "N5",
+  "to-juu": "N3",
+  "todoku-todokeru": "N3",
+  "tomaru-stop-stay": "N4",
+  "tomaru-tomeru": "N4",
+  "tomeru-stop-lodge-fasten": "N2",
+  "tori-shima-naku": "N4",
+  "tori-toori": "N3",
+  "toru-take-photo": "N5",
+  "toru-tooru": "N4",
+  "toshi-year-city": "N3",
+  "tou-ma-kiku": "N5",
+  "tsuchi-shi": "N3",
+  "tsuikyuu-pursue-investigate-press": "N1",
+  "tsukau-ben": "N5",
+  "tsuku-tsukeru": "N3",
+  "tsumu-seki": "N3",
+  "tsuzuku-tsuzukeru": "N4",
+  "ugoku-hataraku": "N5",
+  "un-ren": "N4",
+  "wakai-nigai": "N4",
+  "waku-wakasu": "N4",
+  "wareru-waru": "N3",
+  "ya-ushinau": "N2",
+  "yaku-tou-setsu": "N3",
+  "yasashii-easy-kind": "N4",
+  "yasumu-karada": "N5",
+  "yogoreru-yogosu": "N2",
+  "yomu-tsuzuku": "N4",
+  "youken-business-requirement": "N1",
+  "yu-rin-ron": "N3",
+  "yuka-toko": "N3",
+  "yuki-kumo-den-kaminari": "N3",
+  "yuki-yuuki": "N3",
+  "zan-zen": "N1",
+  "zen-nen": "N3",
+  "zou-zou": "N3",
+  "zou-zou-niku-sou": "N2",
+  "zou-zou-zou": "N3"
+ },
+ "words": {
+  "お母さん": {
+   "word": "お母さん",
+   "kana": "おかあさん",
+   "english": "(honorable) mother",
+   "audio": "/audio/tanos/JLPT_N5/v_お母さん.mp3",
+   "level": "N5"
+  },
+  "お腹": {
+   "word": "お腹",
+   "kana": "おなか",
+   "english": "stomach",
+   "audio": "/audio/tanos/JLPT_N3/v_お腹.mp3",
+   "level": "N3"
+  },
+  "お茶": {
+   "word": "お茶",
+   "kana": "おちゃ",
+   "english": "green tea",
+   "audio": "/audio/tanos/JLPT_N5/v_お茶.mp3",
+   "level": "N5"
+  },
+  "一層": {
+   "word": "一層",
+   "kana": "いっそう",
+   "english": "much more, still more, all the more",
+   "audio": "/audio/tanos/JLPT_N3/v_一層.mp3",
+   "level": "N3"
+  },
+  "万": {
+   "word": "万",
+   "kana": "まん",
+   "english": "ten thousand",
+   "audio": "/audio/tanos/JLPT_N5/v_万.mp3",
+   "level": "N5"
+  },
+  "万年筆": {
+   "word": "万年筆",
+   "kana": "まんねんひつ",
+   "english": "fountain pen",
+   "audio": "/audio/tanos/JLPT_N5/v_万年筆.mp3",
+   "level": "N5"
+  },
+  "上旬": {
+   "word": "上旬",
+   "kana": "じょうじゅん",
+   "english": "first 10 days of month",
+   "audio": "/audio/tanos/JLPT_N2/v_上旬.mp3",
+   "level": "N2"
+  },
+  "下旬": {
+   "word": "下旬",
+   "kana": "げじゅん",
+   "english": "month (last third of)",
+   "audio": "/audio/tanos/JLPT_N2/v_下旬.mp3",
+   "level": "N2"
+  },
+  "両側": {
+   "word": "両側",
+   "kana": "りょうがわ",
+   "english": "both sides",
+   "audio": "/audio/tanos/JLPT_N2/v_両側.mp3",
+   "level": "N2"
+  },
+  "両方": {
+   "word": "両方",
+   "kana": "りょうほう",
+   "english": "both sides",
+   "audio": "/audio/tanos/JLPT_N4/v_両方.mp3",
+   "level": "N4"
+  },
+  "主に": {
+   "word": "主に",
+   "kana": "おもに",
+   "english": "mainly, primarily",
+   "audio": "/audio/tanos/JLPT_N3/v_主に.mp3",
+   "level": "N3"
+  },
+  "主婦": {
+   "word": "主婦",
+   "kana": "しゅふ",
+   "english": "housewife, mistress",
+   "audio": "/audio/tanos/JLPT_N3/v_主婦.mp3",
+   "level": "N3"
+  },
+  "主張": {
+   "word": "主張",
+   "kana": "しゅちょう",
+   "english": "claim, request, insistence, assertion",
+   "audio": "/audio/tanos/JLPT_N3/v_主張.mp3",
+   "level": "N3"
+  },
+  "主義": {
+   "word": "主義",
+   "kana": "しゅぎ",
+   "english": "doctrine, rule, principle",
+   "audio": "/audio/tanos/JLPT_N3/v_主義.mp3",
+   "level": "N3"
+  },
+  "予測": {
+   "word": "予測",
+   "kana": "よそく",
+   "english": "prediction, estimation",
+   "audio": "/audio/tanos/JLPT_N3/v_予測.mp3",
+   "level": "N3"
+  },
+  "予防": {
+   "word": "予防",
+   "kana": "よぼう",
+   "english": "prevention, precaution, protection against",
+   "audio": "/audio/tanos/JLPT_N3/v_予防.mp3",
+   "level": "N3"
+  },
+  "人形": {
+   "word": "人形",
+   "kana": "にんぎょう",
+   "english": "doll, figure",
+   "audio": "/audio/tanos/JLPT_N4/v_人形.mp3",
+   "level": "N4"
+  },
+  "今": {
+   "word": "今",
+   "kana": "いま",
+   "english": "now",
+   "audio": "/audio/tanos/JLPT_N5/v_今.mp3",
+   "level": "N5"
+  },
+  "今日": {
+   "word": "今日",
+   "kana": "きょう",
+   "english": "Today",
+   "audio": "/audio/tanos/JLPT_N5/v_今日.mp3",
+   "level": "N5"
+  },
+  "休み": {
+   "word": "休み",
+   "kana": "やすみ",
+   "english": "rest,holiday",
+   "audio": "/audio/tanos/JLPT_N5/v_休み.mp3",
+   "level": "N5"
+  },
+  "休む": {
+   "word": "休む",
+   "kana": "やすむ",
+   "english": "to rest",
+   "audio": "/audio/tanos/JLPT_N5/v_休む.mp3",
+   "level": "N5"
+  },
+  "会場": {
+   "word": "会場",
+   "kana": "かいじょう",
+   "english": "assembly hall or meeting place",
+   "audio": "/audio/tanos/JLPT_N4/v_会場.mp3",
+   "level": "N4"
+  },
+  "会議": {
+   "word": "会議",
+   "kana": "かいぎ",
+   "english": "meeting",
+   "audio": "/audio/tanos/JLPT_N4/v_会議.mp3",
+   "level": "N4"
+  },
+  "位置": {
+   "word": "位置",
+   "kana": "いち",
+   "english": "place, situation, position, location",
+   "audio": "/audio/tanos/JLPT_N3/v_位置.mp3",
+   "level": "N3"
+  },
+  "住む": {
+   "word": "住む",
+   "kana": "すむ",
+   "english": "to live in",
+   "audio": "/audio/tanos/JLPT_N5/v_住む.mp3",
+   "level": "N5"
+  },
+  "住所": {
+   "word": "住所",
+   "kana": "じゅうしょ",
+   "english": "an address, a residence",
+   "audio": "/audio/tanos/JLPT_N4/v_住所.mp3",
+   "level": "N4"
+  },
+  "体": {
+   "word": "体",
+   "kana": "からだ",
+   "english": "Body",
+   "audio": "/audio/tanos/JLPT_N5/v_体.mp3",
+   "level": "N5"
+  },
+  "使う": {
+   "word": "使う",
+   "kana": "つかう",
+   "english": "to use",
+   "audio": "/audio/tanos/JLPT_N5/v_使う.mp3",
+   "level": "N5"
+  },
+  "例": {
+   "word": "例",
+   "kana": "れい",
+   "english": "instance, example, case",
+   "audio": "/audio/tanos/JLPT_N3/v_例.mp3",
+   "level": "N3"
+  },
+  "例えば": {
+   "word": "例えば",
+   "kana": "たとえば",
+   "english": "for example",
+   "audio": "/audio/tanos/JLPT_N4/v_例えば.mp3",
+   "level": "N4"
+  },
+  "価値": {
+   "word": "価値",
+   "kana": "かち",
+   "english": "value, worth, merit",
+   "audio": "/audio/tanos/JLPT_N3/v_価値.mp3",
+   "level": "N3"
+  },
+  "便利": {
+   "word": "便利",
+   "kana": "べんり",
+   "english": "useful, convenient",
+   "audio": "/audio/tanos/JLPT_N5/v_便利.mp3",
+   "level": "N5"
+  },
+  "係": {
+   "word": "係",
+   "kana": "かかり",
+   "english": "official, duty, person in charge",
+   "audio": "/audio/tanos/JLPT_N3/v_係.mp3",
+   "level": "N3"
+  },
+  "俳句": {
+   "word": "俳句",
+   "kana": "はいく",
+   "english": "haiku poetry",
+   "audio": "/audio/tanos/JLPT_N2/v_俳句.mp3",
+   "level": "N2"
+  },
+  "候補": {
+   "word": "候補",
+   "kana": "こうほ",
+   "english": "candidacy",
+   "audio": "/audio/tanos/JLPT_N3/v_候補.mp3",
+   "level": "N3"
+  },
+  "借りる": {
+   "word": "借りる",
+   "kana": "かりる",
+   "english": "to borrow",
+   "audio": "/audio/tanos/JLPT_N5/v_借りる.mp3",
+   "level": "N5"
+  },
+  "借金": {
+   "word": "借金",
+   "kana": "しゃっきん",
+   "english": "debt, loan, liabilities",
+   "audio": "/audio/tanos/JLPT_N3/v_借金.mp3",
+   "level": "N3"
+  },
+  "値段": {
+   "word": "値段",
+   "kana": "ねだん",
+   "english": "price, cost",
+   "audio": "/audio/tanos/JLPT_N3/v_値段.mp3",
+   "level": "N3"
+  },
+  "働く": {
+   "word": "働く",
+   "kana": "はたらく",
+   "english": "to work",
+   "audio": "/audio/tanos/JLPT_N5/v_働く.mp3",
+   "level": "N5"
+  },
+  "億": {
+   "word": "億",
+   "kana": "おく",
+   "english": "one hundred million",
+   "audio": "/audio/tanos/JLPT_N4/v_億.mp3",
+   "level": "N4"
+  },
+  "入る": {
+   "word": "入る",
+   "kana": "はいる",
+   "english": "to enter,to contain",
+   "audio": "/audio/tanos/JLPT_N5/v_入る.mp3",
+   "level": "N5"
+  },
+  "入口": {
+   "word": "入口",
+   "kana": "いりぐち",
+   "english": "entrance",
+   "audio": "/audio/tanos/JLPT_N5/v_入口.mp3",
+   "level": "N5"
+  },
+  "全体": {
+   "word": "全体",
+   "kana": "ぜんたい",
+   "english": "whole, entirety, whatever (is the matter)",
+   "audio": "/audio/tanos/JLPT_N3/v_全体.mp3",
+   "level": "N3"
+  },
+  "全然": {
+   "word": "全然",
+   "kana": "ぜんぜん",
+   "english": "(1) wholly, entirely, completely, (2) not at all (with neg. verb)",
+   "audio": "/audio/tanos/JLPT_N3/v_全然.mp3",
+   "level": "N3"
+  },
+  "全部": {
+   "word": "全部",
+   "kana": "ぜんぶ",
+   "english": "All",
+   "audio": "/audio/tanos/JLPT_N5/v_全部.mp3",
+   "level": "N5"
+  },
+  "八つ": {
+   "word": "八つ",
+   "kana": "やっつ",
+   "english": "eight",
+   "audio": "/audio/tanos/JLPT_N5/v_八つ.mp3",
+   "level": "N5"
+  },
+  "八百屋": {
+   "word": "八百屋",
+   "kana": "やおや",
+   "english": "greengrocer",
+   "audio": "/audio/tanos/JLPT_N5/v_八百屋.mp3",
+   "level": "N5"
+  },
+  "典型": {
+   "word": "典型",
+   "kana": "てんけい",
+   "english": "type, pattern, archetypal",
+   "audio": "/audio/tanos/JLPT_N3/v_典型.mp3",
+   "level": "N3"
+  },
+  "内臓": {
+   "word": "内臓",
+   "kana": "ないぞう",
+   "english": "internal organs, intestines, viscera",
+   "audio": "/audio/tanos/JLPT_N1/v_内臓.mp3",
+   "level": "N1"
+  },
+  "冒険": {
+   "word": "冒険",
+   "kana": "ぼうけん",
+   "english": "risk, venture, adventure",
+   "audio": "/audio/tanos/JLPT_N3/v_冒険.mp3",
+   "level": "N3"
+  },
+  "冷蔵庫": {
+   "word": "冷蔵庫",
+   "kana": "れいぞうこ",
+   "english": "refrigerator",
+   "audio": "/audio/tanos/JLPT_N5/v_冷蔵庫.mp3",
+   "level": "N5"
+  },
+  "出版": {
+   "word": "出版",
+   "kana": "しゅっぱん",
+   "english": "publication",
+   "audio": "/audio/tanos/JLPT_N3/v_出版.mp3",
+   "level": "N3"
+  },
+  "刀": {
+   "word": "刀",
+   "kana": "かたな",
+   "english": "sword, saber, knife, engraving tool",
+   "audio": "/audio/tanos/JLPT_N3/v_刀.mp3",
+   "level": "N3"
+  },
+  "分析": {
+   "word": "分析",
+   "kana": "ぶんせき",
+   "english": "analysis",
+   "audio": "/audio/tanos/JLPT_N3/v_分析.mp3",
+   "level": "N3"
+  },
+  "分裂": {
+   "word": "分裂",
+   "kana": "ぶんれつ",
+   "english": "split, division, break up",
+   "audio": "/audio/tanos/JLPT_N1/v_分裂.mp3",
+   "level": "N1"
+  },
+  "刊行": {
+   "word": "刊行",
+   "kana": "かんこう",
+   "english": "publication, issue",
+   "audio": "/audio/tanos/JLPT_N1/v_刊行.mp3",
+   "level": "N1"
+  },
+  "刑事": {
+   "word": "刑事",
+   "kana": "けいじ",
+   "english": "criminal case, (police) detective",
+   "audio": "/audio/tanos/JLPT_N3/v_刑事.mp3",
+   "level": "N3"
+  },
+  "列": {
+   "word": "列",
+   "kana": "れつ",
+   "english": "queue, line, row",
+   "audio": "/audio/tanos/JLPT_N3/v_列.mp3",
+   "level": "N3"
+  },
+  "列車": {
+   "word": "列車",
+   "kana": "れっしゃ",
+   "english": "train (ordinary)",
+   "audio": "/audio/tanos/JLPT_N3/v_列車.mp3",
+   "level": "N3"
+  },
+  "制限": {
+   "word": "制限",
+   "kana": "せいげん",
+   "english": "restriction, restraint, limitation",
+   "audio": "/audio/tanos/JLPT_N3/v_制限.mp3",
+   "level": "N3"
+  },
+  "券": {
+   "word": "券",
+   "kana": "けん",
+   "english": "ticket, coupon, bond, certificate",
+   "audio": "/audio/tanos/JLPT_N3/v_券.mp3",
+   "level": "N3"
+  },
+  "副詞": {
+   "word": "副詞",
+   "kana": "ふくし",
+   "english": "adverb",
+   "audio": "/audio/tanos/JLPT_N2/v_副詞.mp3",
+   "level": "N2"
+  },
+  "力": {
+   "word": "力",
+   "kana": "ちから",
+   "english": "strength, power",
+   "audio": "/audio/tanos/JLPT_N4/v_力.mp3",
+   "level": "N4"
+  },
+  "努力": {
+   "word": "努力",
+   "kana": "どりょく",
+   "english": "great effort, exertion, endeavour, effort",
+   "audio": "/audio/tanos/JLPT_N3/v_努力.mp3",
+   "level": "N3"
+  },
+  "労働": {
+   "word": "労働",
+   "kana": "ろうどう",
+   "english": "manual labor, toil, work",
+   "audio": "/audio/tanos/JLPT_N3/v_労働.mp3",
+   "level": "N3"
+  },
+  "効く": {
+   "word": "効く",
+   "kana": "きく",
+   "english": "to be effective",
+   "audio": "/audio/tanos/JLPT_N3/v_効く.mp3",
+   "level": "N3"
+  },
+  "効果": {
+   "word": "効果",
+   "kana": "こうか",
+   "english": "effect, effectiveness, efficacy, result",
+   "audio": "/audio/tanos/JLPT_N3/v_効果.mp3",
+   "level": "N3"
+  },
+  "効率": {
+   "word": "効率",
+   "kana": "こうりつ",
+   "english": "efficiency",
+   "audio": "/audio/tanos/JLPT_N1/v_効率.mp3",
+   "level": "N1"
+  },
+  "動く": {
+   "word": "動く",
+   "kana": "うごく",
+   "english": "to move",
+   "audio": "/audio/tanos/JLPT_N4/v_動く.mp3",
+   "level": "N4"
+  },
+  "動物": {
+   "word": "動物",
+   "kana": "どうぶつ",
+   "english": "animal",
+   "audio": "/audio/tanos/JLPT_N5/v_動物.mp3",
+   "level": "N5"
+  },
+  "募集": {
+   "word": "募集",
+   "kana": "ぼしゅう",
+   "english": "recruiting, taking applications",
+   "audio": "/audio/tanos/JLPT_N2/v_募集.mp3",
+   "level": "N2"
+  },
+  "勧める": {
+   "word": "勧める",
+   "kana": "すすめる",
+   "english": "to recommend, to advise, to encourage, to offer (wine)",
+   "audio": "/audio/tanos/JLPT_N3/v_勧める.mp3",
+   "level": "N3"
+  },
+  "医療": {
+   "word": "医療",
+   "kana": "いりょう",
+   "english": "medical care, medical treatment",
+   "audio": "/audio/tanos/JLPT_N3/v_医療.mp3",
+   "level": "N3"
+  },
+  "千": {
+   "word": "千",
+   "kana": "せん",
+   "english": "Thousand",
+   "audio": "/audio/tanos/JLPT_N5/v_千.mp3",
+   "level": "N5"
+  },
+  "午前": {
+   "word": "午前",
+   "kana": "ごぜん",
+   "english": "morning",
+   "audio": "/audio/tanos/JLPT_N5/v_午前.mp3",
+   "level": "N5"
+  },
+  "午後": {
+   "word": "午後",
+   "kana": "ごご",
+   "english": "afternoon",
+   "audio": "/audio/tanos/JLPT_N5/v_午後.mp3",
+   "level": "N5"
+  },
+  "半島": {
+   "word": "半島",
+   "kana": "はんとう",
+   "english": "peninsula",
+   "audio": "/audio/tanos/JLPT_N2/v_半島.mp3",
+   "level": "N2"
+  },
+  "半径": {
+   "word": "半径",
+   "kana": "はんけい",
+   "english": "radius",
+   "audio": "/audio/tanos/JLPT_N2/v_半径.mp3",
+   "level": "N2"
+  },
+  "卒業": {
+   "word": "卒業",
+   "kana": "そつぎょう",
+   "english": "graduation",
+   "audio": "/audio/tanos/JLPT_N4/v_卒業.mp3",
+   "level": "N4"
+  },
+  "単語": {
+   "word": "単語",
+   "kana": "たんご",
+   "english": "word, vocabulary, (usually) single-character word",
+   "audio": "/audio/tanos/JLPT_N3/v_単語.mp3",
+   "level": "N3"
+  },
+  "博士": {
+   "word": "博士",
+   "kana": "はかせ",
+   "english": "doctorate, PhD",
+   "audio": "/audio/tanos/JLPT_N3/v_博士.mp3",
+   "level": "N3"
+  },
+  "印象": {
+   "word": "印象",
+   "kana": "いんしょう",
+   "english": "impression",
+   "audio": "/audio/tanos/JLPT_N3/v_印象.mp3",
+   "level": "N3"
+  },
+  "危険": {
+   "word": "危険",
+   "kana": "きけん",
+   "english": "danger",
+   "audio": "/audio/tanos/JLPT_N4/v_危険.mp3",
+   "level": "N4"
+  },
+  "原因": {
+   "word": "原因",
+   "kana": "げんいん",
+   "english": "cause, source",
+   "audio": "/audio/tanos/JLPT_N4/v_原因.mp3",
+   "level": "N4"
+  },
+  "参考": {
+   "word": "参考",
+   "kana": "さんこう",
+   "english": "reference, consultation",
+   "audio": "/audio/tanos/JLPT_N3/v_参考.mp3",
+   "level": "N3"
+  },
+  "反抗": {
+   "word": "反抗",
+   "kana": "はんこう",
+   "english": "opposition, resistance",
+   "audio": "/audio/tanos/JLPT_N3/v_反抗.mp3",
+   "level": "N3"
+  },
+  "可哀想": {
+   "word": "可哀想",
+   "kana": "かわいそう",
+   "english": "poor, pitiable, pathetic",
+   "audio": "/audio/tanos/JLPT_N1/v_可哀想.mp3",
+   "level": "N1"
+  },
+  "右": {
+   "word": "右",
+   "kana": "みぎ",
+   "english": "right side",
+   "audio": "/audio/tanos/JLPT_N5/v_右.mp3",
+   "level": "N5"
+  },
+  "同僚": {
+   "word": "同僚",
+   "kana": "どうりょう",
+   "english": "coworker, colleague, associate",
+   "audio": "/audio/tanos/JLPT_N3/v_同僚.mp3",
+   "level": "N3"
+  },
+  "命令": {
+   "word": "命令",
+   "kana": "めいれい",
+   "english": "order, command, decree, directive, (software) instruction",
+   "audio": "/audio/tanos/JLPT_N3/v_命令.mp3",
+   "level": "N3"
+  },
+  "哀れ": {
+   "word": "哀れ",
+   "kana": "あわれ",
+   "english": "helpless, pity, sorrow, grief",
+   "audio": "/audio/tanos/JLPT_N3/v_哀れ.mp3",
+   "level": "N3"
+  },
+  "問題": {
+   "word": "問題",
+   "kana": "もんだい",
+   "english": "problem",
+   "audio": "/audio/tanos/JLPT_N5/v_問題.mp3",
+   "level": "N5"
+  },
+  "噴水": {
+   "word": "噴水",
+   "kana": "ふんすい",
+   "english": "water fountain",
+   "audio": "/audio/tanos/JLPT_N2/v_噴水.mp3",
+   "level": "N2"
+  },
+  "噴火": {
+   "word": "噴火",
+   "kana": "ふんか",
+   "english": "eruption",
+   "audio": "/audio/tanos/JLPT_N2/v_噴火.mp3",
+   "level": "N2"
+  },
+  "四季": {
+   "word": "四季",
+   "kana": "しき",
+   "english": "four seasons",
+   "audio": "/audio/tanos/JLPT_N2/v_四季.mp3",
+   "level": "N2"
+  },
+  "回復": {
+   "word": "回復",
+   "kana": "かいふく",
+   "english": "recovery (from illness), improvement, rehabilitation, restoration",
+   "audio": "/audio/tanos/JLPT_N3/v_回復.mp3",
+   "level": "N3"
+  },
+  "困る": {
+   "word": "困る",
+   "kana": "こまる",
+   "english": "to be worried",
+   "audio": "/audio/tanos/JLPT_N5/v_困る.mp3",
+   "level": "N5"
+  },
+  "図書館": {
+   "word": "図書館",
+   "kana": "としょかん",
+   "english": "library",
+   "audio": "/audio/tanos/JLPT_N5/v_図書館.mp3",
+   "level": "N5"
+  },
+  "土地": {
+   "word": "土地",
+   "kana": "とち",
+   "english": "plot of land, lot, soil",
+   "audio": "/audio/tanos/JLPT_N3/v_土地.mp3",
+   "level": "N3"
+  },
+  "土曜日": {
+   "word": "土曜日",
+   "kana": "どようび",
+   "english": "Saturday",
+   "audio": "/audio/tanos/JLPT_N5/v_土曜日.mp3",
+   "level": "N5"
+  },
+  "圧迫": {
+   "word": "圧迫",
+   "kana": "あっぱく",
+   "english": "pressure, coercion, oppression",
+   "audio": "/audio/tanos/JLPT_N1/v_圧迫.mp3",
+   "level": "N1"
+  },
+  "坂": {
+   "word": "坂",
+   "kana": "さか",
+   "english": "slope, hill",
+   "audio": "/audio/tanos/JLPT_N4/v_坂.mp3",
+   "level": "N4"
+  },
+  "均衡": {
+   "word": "均衡",
+   "kana": "きんこう",
+   "english": "equilibrium, balance",
+   "audio": "/audio/tanos/JLPT_N1/v_均衡.mp3",
+   "level": "N1"
+  },
+  "型": {
+   "word": "型",
+   "kana": "かた",
+   "english": "mold, model, style, shape, data-type",
+   "audio": "/audio/tanos/JLPT_N3/v_型.mp3",
+   "level": "N3"
+  },
+  "堤防": {
+   "word": "堤防",
+   "kana": "ていぼう",
+   "english": "bank, weir",
+   "audio": "/audio/tanos/JLPT_N1/v_堤防.mp3",
+   "level": "N1"
+  },
+  "場所": {
+   "word": "場所",
+   "kana": "ばしょ",
+   "english": "location",
+   "audio": "/audio/tanos/JLPT_N4/v_場所.mp3",
+   "level": "N4"
+  },
+  "墓": {
+   "word": "墓",
+   "kana": "はか",
+   "english": "grave, tomb",
+   "audio": "/audio/tanos/JLPT_N3/v_墓.mp3",
+   "level": "N3"
+  },
+  "増える": {
+   "word": "増える",
+   "kana": "ふえる",
+   "english": "to increase",
+   "audio": "/audio/tanos/JLPT_N4/v_増える.mp3",
+   "level": "N4"
+  },
+  "増加": {
+   "word": "増加",
+   "kana": "ぞうか",
+   "english": "increase, addition",
+   "audio": "/audio/tanos/JLPT_N3/v_増加.mp3",
+   "level": "N3"
+  },
+  "壊す": {
+   "word": "壊す",
+   "kana": "こわす",
+   "english": "to break",
+   "audio": "/audio/tanos/JLPT_N4/v_壊す.mp3",
+   "level": "N4"
+  },
+  "夕刊": {
+   "word": "夕刊",
+   "kana": "ゆうかん",
+   "english": "evening paper",
+   "audio": "/audio/tanos/JLPT_N2/v_夕刊.mp3",
+   "level": "N2"
+  },
+  "夕方": {
+   "word": "夕方",
+   "kana": "ゆうがた",
+   "english": "evening",
+   "audio": "/audio/tanos/JLPT_N5/v_夕方.mp3",
+   "level": "N5"
+  },
+  "夕飯": {
+   "word": "夕飯",
+   "kana": "ゆうはん",
+   "english": "dinner",
+   "audio": "/audio/tanos/JLPT_N5/v_夕飯.mp3",
+   "level": "N5"
+  },
+  "外国人": {
+   "word": "外国人",
+   "kana": "がいこくじん",
+   "english": "Foreigner",
+   "audio": "/audio/tanos/JLPT_N5/v_外国人.mp3",
+   "level": "N5"
+  },
+  "大きい": {
+   "word": "大きい",
+   "kana": "おおきい",
+   "english": "big",
+   "audio": "/audio/tanos/JLPT_N5/v_大きい.mp3",
+   "level": "N5"
+  },
+  "大丈夫": {
+   "word": "大丈夫",
+   "kana": "だいじょうぶ",
+   "english": "all right",
+   "audio": "/audio/tanos/JLPT_N5/v_大丈夫.mp3",
+   "level": "N5"
+  },
+  "大人": {
+   "word": "大人",
+   "kana": "おとな",
+   "english": "Adult",
+   "audio": "/audio/tanos/JLPT_N5/v_大人.mp3",
+   "level": "N5"
+  },
+  "大使館": {
+   "word": "大使館",
+   "kana": "たいしかん",
+   "english": "embassy",
+   "audio": "/audio/tanos/JLPT_N5/v_大使館.mp3",
+   "level": "N5"
+  },
+  "大学": {
+   "word": "大学",
+   "kana": "だいがく",
+   "english": "university",
+   "audio": "/audio/tanos/JLPT_N5/v_大学.mp3",
+   "level": "N5"
+  },
+  "天候": {
+   "word": "天候",
+   "kana": "てんこう",
+   "english": "weather",
+   "audio": "/audio/tanos/JLPT_N3/v_天候.mp3",
+   "level": "N3"
+  },
+  "天気": {
+   "word": "天気",
+   "kana": "てんき",
+   "english": "weather",
+   "audio": "/audio/tanos/JLPT_N5/v_天気.mp3",
+   "level": "N5"
+  },
+  "太い": {
+   "word": "太い",
+   "kana": "ふとい",
+   "english": "fat",
+   "audio": "/audio/tanos/JLPT_N5/v_太い.mp3",
+   "level": "N5"
+  },
+  "太陽": {
+   "word": "太陽",
+   "kana": "たいよう",
+   "english": "sun, solar",
+   "audio": "/audio/tanos/JLPT_N3/v_太陽.mp3",
+   "level": "N3"
+  },
+  "夫婦": {
+   "word": "夫婦",
+   "kana": "ふうふ",
+   "english": "married couple, husband and wife",
+   "audio": "/audio/tanos/JLPT_N3/v_夫婦.mp3",
+   "level": "N3"
+  },
+  "失う": {
+   "word": "失う",
+   "kana": "うしなう",
+   "english": "to lose, to part with",
+   "audio": "/audio/tanos/JLPT_N3/v_失う.mp3",
+   "level": "N3"
+  },
+  "失敗": {
+   "word": "失敗",
+   "kana": "しっぱい",
+   "english": "failure, mistake",
+   "audio": "/audio/tanos/JLPT_N4/v_失敗.mp3",
+   "level": "N4"
+  },
+  "女性": {
+   "word": "女性",
+   "kana": "じょせい",
+   "english": "woman",
+   "audio": "/audio/tanos/JLPT_N4/v_女性.mp3",
+   "level": "N4"
+  },
+  "女王": {
+   "word": "女王",
+   "kana": "じょおう",
+   "english": "queen",
+   "audio": "/audio/tanos/JLPT_N3/v_女王.mp3",
+   "level": "N3"
+  },
+  "妨げる": {
+   "word": "妨げる",
+   "kana": "さまたげる",
+   "english": "to disturb, to prevent",
+   "audio": "/audio/tanos/JLPT_N2/v_妨げる.mp3",
+   "level": "N2"
+  },
+  "妨害": {
+   "word": "妨害",
+   "kana": "ぼうがい",
+   "english": "disturbance, obstruction, hindrance, jamming, interference",
+   "audio": "/audio/tanos/JLPT_N1/v_妨害.mp3",
+   "level": "N1"
+  },
+  "姓": {
+   "word": "姓",
+   "kana": "せい",
+   "english": "surname, family name",
+   "audio": "/audio/tanos/JLPT_N2/v_姓.mp3",
+   "level": "N2"
+  },
+  "委員": {
+   "word": "委員",
+   "kana": "いいん",
+   "english": "committee member",
+   "audio": "/audio/tanos/JLPT_N3/v_委員.mp3",
+   "level": "N3"
+  },
+  "季節": {
+   "word": "季節",
+   "kana": "きせつ",
+   "english": "season",
+   "audio": "/audio/tanos/JLPT_N4/v_季節.mp3",
+   "level": "N4"
+  },
+  "学校": {
+   "word": "学校",
+   "kana": "がっこう",
+   "english": "School",
+   "audio": "/audio/tanos/JLPT_N5/v_学校.mp3",
+   "level": "N5"
+  },
+  "学生": {
+   "word": "学生",
+   "kana": "がくせい",
+   "english": "Student",
+   "audio": "/audio/tanos/JLPT_N5/v_学生.mp3",
+   "level": "N5"
+  },
+  "孫": {
+   "word": "孫",
+   "kana": "まご",
+   "english": "grandchild",
+   "audio": "/audio/tanos/JLPT_N3/v_孫.mp3",
+   "level": "N3"
+  },
+  "官僚": {
+   "word": "官僚",
+   "kana": "かんりょう",
+   "english": "bureaucrat, bureaucracy",
+   "audio": "/audio/tanos/JLPT_N1/v_官僚.mp3",
+   "level": "N1"
+  },
+  "定期券": {
+   "word": "定期券",
+   "kana": "ていきけん",
+   "english": "commuter pass, season ticket",
+   "audio": "/audio/tanos/JLPT_N2/v_定期券.mp3",
+   "level": "N2"
+  },
+  "実績": {
+   "word": "実績",
+   "kana": "じっせき",
+   "english": "achievements, actual results",
+   "audio": "/audio/tanos/JLPT_N2/v_実績.mp3",
+   "level": "N2"
+  },
+  "家族": {
+   "word": "家族",
+   "kana": "かぞく",
+   "english": "Family",
+   "audio": "/audio/tanos/JLPT_N5/v_家族.mp3",
+   "level": "N5"
+  },
+  "家賃": {
+   "word": "家賃",
+   "kana": "やちん",
+   "english": "rent",
+   "audio": "/audio/tanos/JLPT_N3/v_家賃.mp3",
+   "level": "N3"
+  },
+  "宿泊": {
+   "word": "宿泊",
+   "kana": "しゅくはく",
+   "english": "lodging",
+   "audio": "/audio/tanos/JLPT_N3/v_宿泊.mp3",
+   "level": "N3"
+  },
+  "寝坊": {
+   "word": "寝坊",
+   "kana": "ねぼう",
+   "english": "sleeping in late",
+   "audio": "/audio/tanos/JLPT_N4/v_寝坊.mp3",
+   "level": "N4"
+  },
+  "寮": {
+   "word": "寮",
+   "kana": "りょう",
+   "english": "hostel, dormitory",
+   "audio": "/audio/tanos/JLPT_N2/v_寮.mp3",
+   "level": "N2"
+  },
+  "専攻": {
+   "word": "専攻",
+   "kana": "せんこう",
+   "english": "major subject, special study",
+   "audio": "/audio/tanos/JLPT_N3/v_専攻.mp3",
+   "level": "N3"
+  },
+  "導く": {
+   "word": "導く",
+   "kana": "みちびく",
+   "english": "to be guided, to be shown",
+   "audio": "/audio/tanos/JLPT_N1/v_導く.mp3",
+   "level": "N1"
+  },
+  "小遣い": {
+   "word": "小遣い",
+   "kana": "こづかい",
+   "english": "personal expenses, pocket money, spending money, incidental expenses, allowance",
+   "audio": "/audio/tanos/JLPT_N2/v_小遣い.mp3",
+   "level": "N2"
+  },
+  "小鳥": {
+   "word": "小鳥",
+   "kana": "ことり",
+   "english": "small bird",
+   "audio": "/audio/tanos/JLPT_N4/v_小鳥.mp3",
+   "level": "N4"
+  },
+  "就職": {
+   "word": "就職",
+   "kana": "しゅうしょく",
+   "english": "finding employment, inauguration",
+   "audio": "/audio/tanos/JLPT_N3/v_就職.mp3",
+   "level": "N3"
+  },
+  "屋根": {
+   "word": "屋根",
+   "kana": "やね",
+   "english": "roof",
+   "audio": "/audio/tanos/JLPT_N3/v_屋根.mp3",
+   "level": "N3"
+  },
+  "峰": {
+   "word": "峰",
+   "kana": "みね",
+   "english": "peak, ridge",
+   "audio": "/audio/tanos/JLPT_N1/v_峰.mp3",
+   "level": "N1"
+  },
+  "島": {
+   "word": "島",
+   "kana": "しま",
+   "english": "island",
+   "audio": "/audio/tanos/JLPT_N4/v_島.mp3",
+   "level": "N4"
+  },
+  "左": {
+   "word": "左",
+   "kana": "ひだり",
+   "english": "left hand side",
+   "audio": "/audio/tanos/JLPT_N5/v_左.mp3",
+   "level": "N5"
+  },
+  "左利き": {
+   "word": "左利き",
+   "kana": "ひだりきき",
+   "english": "left-handedness, sake drinker, left-hander",
+   "audio": "/audio/tanos/JLPT_N1/v_左利き.mp3",
+   "level": "N1"
+  },
+  "左右": {
+   "word": "左右",
+   "kana": "さゆう",
+   "english": "(1) left and right, (2) influence, control, domination",
+   "audio": "/audio/tanos/JLPT_N3/v_左右.mp3",
+   "level": "N3"
+  },
+  "巻く": {
+   "word": "巻く",
+   "kana": "まく",
+   "english": "to wind, to coil, to roll",
+   "audio": "/audio/tanos/JLPT_N2/v_巻く.mp3",
+   "level": "N2"
+  },
+  "帰り": {
+   "word": "帰り",
+   "kana": "かえり",
+   "english": "return",
+   "audio": "/audio/tanos/JLPT_N4/v_帰り.mp3",
+   "level": "N4"
+  },
+  "帰る": {
+   "word": "帰る",
+   "kana": "かえる",
+   "english": "to go back",
+   "audio": "/audio/tanos/JLPT_N5/v_帰る.mp3",
+   "level": "N5"
+  },
+  "常識": {
+   "word": "常識",
+   "kana": "じょうしき",
+   "english": "common sense",
+   "audio": "/audio/tanos/JLPT_N3/v_常識.mp3",
+   "level": "N3"
+  },
+  "幅": {
+   "word": "幅",
+   "kana": "はば",
+   "english": "width, breadth",
+   "audio": "/audio/tanos/JLPT_N3/v_幅.mp3",
+   "level": "N3"
+  },
+  "幕": {
+   "word": "幕",
+   "kana": "まく",
+   "english": "curtain, bunting, act (in play)",
+   "audio": "/audio/tanos/JLPT_N3/v_幕.mp3",
+   "level": "N3"
+  },
+  "干す": {
+   "word": "干す",
+   "kana": "ほす",
+   "english": "to air, to dry, to desiccate, to drain (off), to drink up",
+   "audio": "/audio/tanos/JLPT_N2/v_干す.mp3",
+   "level": "N2"
+  },
+  "幸せ": {
+   "word": "幸せ",
+   "kana": "しあわせ",
+   "english": "happiness, good fortune, luck, blessing",
+   "audio": "/audio/tanos/JLPT_N3/v_幸せ.mp3",
+   "level": "N3"
+  },
+  "幸福": {
+   "word": "幸福",
+   "kana": "こうふく",
+   "english": "happiness, blessedness",
+   "audio": "/audio/tanos/JLPT_N3/v_幸福.mp3",
+   "level": "N3"
+  },
+  "延期": {
+   "word": "延期",
+   "kana": "えんき",
+   "english": "postponement, adjournment",
+   "audio": "/audio/tanos/JLPT_N3/v_延期.mp3",
+   "level": "N3"
+  },
+  "延長": {
+   "word": "延長",
+   "kana": "えんちょう",
+   "english": "extension, elongation, prolongation, lengthening",
+   "audio": "/audio/tanos/JLPT_N2/v_延長.mp3",
+   "level": "N2"
+  },
+  "建設": {
+   "word": "建設",
+   "kana": "けんせつ",
+   "english": "construction, establishment",
+   "audio": "/audio/tanos/JLPT_N3/v_建設.mp3",
+   "level": "N3"
+  },
+  "強烈": {
+   "word": "強烈",
+   "kana": "きょうれつ",
+   "english": "strong, intense, severe",
+   "audio": "/audio/tanos/JLPT_N1/v_強烈.mp3",
+   "level": "N1"
+  },
+  "形": {
+   "word": "形",
+   "kana": "かたち",
+   "english": "shape",
+   "audio": "/audio/tanos/JLPT_N4/v_形.mp3",
+   "level": "N4"
+  },
+  "影響": {
+   "word": "影響",
+   "kana": "えいきょう",
+   "english": "influence, effect",
+   "audio": "/audio/tanos/JLPT_N3/v_影響.mp3",
+   "level": "N3"
+  },
+  "役に立つ": {
+   "word": "役に立つ",
+   "kana": "やくにたつ",
+   "english": "to be helpful",
+   "audio": "/audio/tanos/JLPT_N4/v_役に立つ.mp3",
+   "level": "N4"
+  },
+  "役割": {
+   "word": "役割",
+   "kana": "やくわり",
+   "english": "part, assigning (allotment of) parts, role, duties",
+   "audio": "/audio/tanos/JLPT_N3/v_役割.mp3",
+   "level": "N3"
+  },
+  "往復": {
+   "word": "往復",
+   "kana": "おうふく",
+   "english": "(col) round trip, coming and going, return ticket",
+   "audio": "/audio/tanos/JLPT_N2/v_往復.mp3",
+   "level": "N2"
+  },
+  "待つ": {
+   "word": "待つ",
+   "kana": "まつ",
+   "english": "to wait",
+   "audio": "/audio/tanos/JLPT_N5/v_待つ.mp3",
+   "level": "N5"
+  },
+  "徒歩": {
+   "word": "徒歩",
+   "kana": "とほ",
+   "english": "walking, going on foot",
+   "audio": "/audio/tanos/JLPT_N1/v_徒歩.mp3",
+   "level": "N1"
+  },
+  "従う": {
+   "word": "従う",
+   "kana": "したがう",
+   "english": "to abide (by the rules), to obey, to follow, to accompany",
+   "audio": "/audio/tanos/JLPT_N3/v_従う.mp3",
+   "level": "N3"
+  },
+  "御飯": {
+   "word": "御飯",
+   "kana": "ごはん",
+   "english": "cooked rice, meal",
+   "audio": "/audio/tanos/JLPT_N5/v_御飯.mp3",
+   "level": "N5"
+  },
+  "復習": {
+   "word": "復習",
+   "kana": "ふくしゅう",
+   "english": "revision",
+   "audio": "/audio/tanos/JLPT_N4/v_復習.mp3",
+   "level": "N4"
+  },
+  "循環": {
+   "word": "循環",
+   "kana": "じゅんかん",
+   "english": "circulation, rotation, cycle",
+   "audio": "/audio/tanos/JLPT_N2/v_循環.mp3",
+   "level": "N2"
+  },
+  "微妙": {
+   "word": "微妙",
+   "kana": "びみょう",
+   "english": "delicate, subtle",
+   "audio": "/audio/tanos/JLPT_N3/v_微妙.mp3",
+   "level": "N3"
+  },
+  "心臓": {
+   "word": "心臓",
+   "kana": "しんぞう",
+   "english": "heart",
+   "audio": "/audio/tanos/JLPT_N3/v_心臓.mp3",
+   "level": "N3"
+  },
+  "応援": {
+   "word": "応援",
+   "kana": "おうえん",
+   "english": "aid, assistance, help, reinforcement",
+   "audio": "/audio/tanos/JLPT_N2/v_応援.mp3",
+   "level": "N2"
+  },
+  "快適": {
+   "word": "快適",
+   "kana": "かいてき",
+   "english": "pleasant, agreeable, comfortable",
+   "audio": "/audio/tanos/JLPT_N3/v_快適.mp3",
+   "level": "N3"
+  },
+  "急ぐ": {
+   "word": "急ぐ",
+   "kana": "いそぐ",
+   "english": "to hurry",
+   "audio": "/audio/tanos/JLPT_N4/v_急ぐ.mp3",
+   "level": "N4"
+  },
+  "急行": {
+   "word": "急行",
+   "kana": "きゅうこう",
+   "english": "speedy, express",
+   "audio": "/audio/tanos/JLPT_N4/v_急行.mp3",
+   "level": "N4"
+  },
+  "性格": {
+   "word": "性格",
+   "kana": "せいかく",
+   "english": "character, personality",
+   "audio": "/audio/tanos/JLPT_N3/v_性格.mp3",
+   "level": "N3"
+  },
+  "息": {
+   "word": "息",
+   "kana": "いき",
+   "english": "breath, tone",
+   "audio": "/audio/tanos/JLPT_N3/v_息.mp3",
+   "level": "N3"
+  },
+  "息子": {
+   "word": "息子",
+   "kana": "むすこ",
+   "english": "(humble) son",
+   "audio": "/audio/tanos/JLPT_N4/v_息子.mp3",
+   "level": "N4"
+  },
+  "情報": {
+   "word": "情報",
+   "kana": "じょうほう",
+   "english": "information, (military) intelligence",
+   "audio": "/audio/tanos/JLPT_N3/v_情報.mp3",
+   "level": "N3"
+  },
+  "惜しい": {
+   "word": "惜しい",
+   "kana": "おしい",
+   "english": "regrettable, disappointing, precious",
+   "audio": "/audio/tanos/JLPT_N2/v_惜しい.mp3",
+   "level": "N2"
+  },
+  "想像": {
+   "word": "想像",
+   "kana": "そうぞう",
+   "english": "imagination, guess",
+   "audio": "/audio/tanos/JLPT_N3/v_想像.mp3",
+   "level": "N3"
+  },
+  "愉快": {
+   "word": "愉快",
+   "kana": "ゆかい",
+   "english": "pleasant, happy",
+   "audio": "/audio/tanos/JLPT_N3/v_愉快.mp3",
+   "level": "N3"
+  },
+  "感情": {
+   "word": "感情",
+   "kana": "かんじょう",
+   "english": "emotion(s), feeling(s), sentiment",
+   "audio": "/audio/tanos/JLPT_N3/v_感情.mp3",
+   "level": "N3"
+  },
+  "感慨": {
+   "word": "感慨",
+   "kana": "かんがい",
+   "english": "strong feelings, deep emotion",
+   "audio": "/audio/tanos/JLPT_N1/v_感慨.mp3",
+   "level": "N1"
+  },
+  "慣れる": {
+   "word": "慣れる",
+   "kana": "なれる",
+   "english": "to grow accustomed to",
+   "audio": "/audio/tanos/JLPT_N4/v_慣れる.mp3",
+   "level": "N4"
+  },
+  "憎む": {
+   "word": "憎む",
+   "kana": "にくむ",
+   "english": "to hate, to detest",
+   "audio": "/audio/tanos/JLPT_N2/v_憎む.mp3",
+   "level": "N2"
+  },
+  "憤慨": {
+   "word": "憤慨",
+   "kana": "ふんがい",
+   "english": "indignation, resentment",
+   "audio": "/audio/tanos/JLPT_N1/v_憤慨.mp3",
+   "level": "N1"
+  },
+  "懐かしい": {
+   "word": "懐かしい",
+   "kana": "なつかしい",
+   "english": "dear, desired, missed",
+   "audio": "/audio/tanos/JLPT_N2/v_懐かしい.mp3",
+   "level": "N2"
+  },
+  "成功": {
+   "word": "成功",
+   "kana": "せいこう",
+   "english": "success, hit",
+   "audio": "/audio/tanos/JLPT_N3/v_成功.mp3",
+   "level": "N3"
+  },
+  "成績": {
+   "word": "成績",
+   "kana": "せいせき",
+   "english": "results, record",
+   "audio": "/audio/tanos/JLPT_N3/v_成績.mp3",
+   "level": "N3"
+  },
+  "手帳": {
+   "word": "手帳",
+   "kana": "てちょう",
+   "english": "notebook",
+   "audio": "/audio/tanos/JLPT_N2/v_手帳.mp3",
+   "level": "N2"
+  },
+  "批判": {
+   "word": "批判",
+   "kana": "ひはん",
+   "english": "criticism, judgement, comment",
+   "audio": "/audio/tanos/JLPT_N3/v_批判.mp3",
+   "level": "N3"
+  },
+  "批評": {
+   "word": "批評",
+   "kana": "ひひょう",
+   "english": "criticism, review, commentary",
+   "audio": "/audio/tanos/JLPT_N3/v_批評.mp3",
+   "level": "N3"
+  },
+  "投げる": {
+   "word": "投げる",
+   "kana": "なげる",
+   "english": "to throw or cast away",
+   "audio": "/audio/tanos/JLPT_N4/v_投げる.mp3",
+   "level": "N4"
+  },
+  "投票": {
+   "word": "投票",
+   "kana": "とうひょう",
+   "english": "voting, poll",
+   "audio": "/audio/tanos/JLPT_N3/v_投票.mp3",
+   "level": "N3"
+  },
+  "折る": {
+   "word": "折る",
+   "kana": "おる",
+   "english": "to break or to fold",
+   "audio": "/audio/tanos/JLPT_N4/v_折る.mp3",
+   "level": "N4"
+  },
+  "折衷": {
+   "word": "折衷",
+   "kana": "せっちゅう",
+   "english": "compromise, cross, blending, eclecticism",
+   "audio": "/audio/tanos/JLPT_N1/v_折衷.mp3",
+   "level": "N1"
+  },
+  "抱える": {
+   "word": "抱える",
+   "kana": "かかえる",
+   "english": "to hold or carry under or in the arms",
+   "audio": "/audio/tanos/JLPT_N3/v_抱える.mp3",
+   "level": "N3"
+  },
+  "抵抗": {
+   "word": "抵抗",
+   "kana": "ていこう",
+   "english": "electrical resistance, resistance, opposition",
+   "audio": "/audio/tanos/JLPT_N3/v_抵抗.mp3",
+   "level": "N3"
+  },
+  "拍手": {
+   "word": "拍手",
+   "kana": "はくしゅ",
+   "english": "clapping hands, applause",
+   "audio": "/audio/tanos/JLPT_N3/v_拍手.mp3",
+   "level": "N3"
+  },
+  "拒否": {
+   "word": "拒否",
+   "kana": "きょひ",
+   "english": "denial, veto, rejection, refusal",
+   "audio": "/audio/tanos/JLPT_N1/v_拒否.mp3",
+   "level": "N1"
+  },
+  "拒絶": {
+   "word": "拒絶",
+   "kana": "きょぜつ",
+   "english": "refusal, rejection",
+   "audio": "/audio/tanos/JLPT_N1/v_拒絶.mp3",
+   "level": "N1"
+  },
+  "招く": {
+   "word": "招く",
+   "kana": "まねく",
+   "english": "to invite",
+   "audio": "/audio/tanos/JLPT_N3/v_招く.mp3",
+   "level": "N3"
+  },
+  "招待": {
+   "word": "招待",
+   "kana": "しょうたい",
+   "english": "invitation",
+   "audio": "/audio/tanos/JLPT_N3/v_招待.mp3",
+   "level": "N3"
+  },
+  "拡大": {
+   "word": "拡大",
+   "kana": "かくだい",
+   "english": "magnification, enlargement",
+   "audio": "/audio/tanos/JLPT_N3/v_拡大.mp3",
+   "level": "N3"
+  },
+  "拡張": {
+   "word": "拡張",
+   "kana": "かくちょう",
+   "english": "expansion, extension, enlargement, escape (ESC)",
+   "audio": "/audio/tanos/JLPT_N2/v_拡張.mp3",
+   "level": "N2"
+  },
+  "拾う": {
+   "word": "拾う",
+   "kana": "ひろう",
+   "english": "to pick up, to gather",
+   "audio": "/audio/tanos/JLPT_N4/v_拾う.mp3",
+   "level": "N4"
+  },
+  "持つ": {
+   "word": "持つ",
+   "kana": "もつ",
+   "english": "to hold",
+   "audio": "/audio/tanos/JLPT_N5/v_持つ.mp3",
+   "level": "N5"
+  },
+  "指導": {
+   "word": "指導",
+   "kana": "しどう",
+   "english": "leadership, guidance, coaching",
+   "audio": "/audio/tanos/JLPT_N3/v_指導.mp3",
+   "level": "N3"
+  },
+  "指輪": {
+   "word": "指輪",
+   "kana": "ゆびわ",
+   "english": "finger ring",
+   "audio": "/audio/tanos/JLPT_N4/v_指輪.mp3",
+   "level": "N4"
+  },
+  "挟まる": {
+   "word": "挟まる",
+   "kana": "はさまる",
+   "english": "to get between, to be caught in",
+   "audio": "/audio/tanos/JLPT_N2/v_挟まる.mp3",
+   "level": "N2"
+  },
+  "挟む": {
+   "word": "挟む",
+   "kana": "はさむ",
+   "english": "to interpose, to hold between, to insert",
+   "audio": "/audio/tanos/JLPT_N2/v_挟む.mp3",
+   "level": "N2"
+  },
+  "捕まえる": {
+   "word": "捕まえる",
+   "kana": "つかまえる",
+   "english": "to seize",
+   "audio": "/audio/tanos/JLPT_N4/v_捕まえる.mp3",
+   "level": "N4"
+  },
+  "捨てる": {
+   "word": "捨てる",
+   "kana": "すてる",
+   "english": "to throw away",
+   "audio": "/audio/tanos/JLPT_N4/v_捨てる.mp3",
+   "level": "N4"
+  },
+  "掃除": {
+   "word": "掃除",
+   "kana": "そうじする",
+   "english": "to clean, to sweep",
+   "audio": "/audio/tanos/JLPT_N5/v_掃除.mp3",
+   "level": "N5"
+  },
+  "探す": {
+   "word": "探す",
+   "kana": "さがす",
+   "english": "to look for",
+   "audio": "/audio/tanos/JLPT_N4/v_探す.mp3",
+   "level": "N4"
+  },
+  "措置": {
+   "word": "措置",
+   "kana": "そち",
+   "english": "measure, step",
+   "audio": "/audio/tanos/JLPT_N1/v_措置.mp3",
+   "level": "N1"
+  },
+  "掲載": {
+   "word": "掲載",
+   "kana": "けいさい",
+   "english": "appearance (e.g. article in paper)",
+   "audio": "/audio/tanos/JLPT_N1/v_掲載.mp3",
+   "level": "N1"
+  },
+  "提出": {
+   "word": "提出",
+   "kana": "ていしゅつ",
+   "english": "presentation, submission, filing",
+   "audio": "/audio/tanos/JLPT_N3/v_提出.mp3",
+   "level": "N3"
+  },
+  "提案": {
+   "word": "提案",
+   "kana": "ていあん",
+   "english": "proposal, proposition, suggestion",
+   "audio": "/audio/tanos/JLPT_N3/v_提案.mp3",
+   "level": "N3"
+  },
+  "援助": {
+   "word": "援助",
+   "kana": "えんじょ",
+   "english": "assistance, aid, support",
+   "audio": "/audio/tanos/JLPT_N3/v_援助.mp3",
+   "level": "N3"
+  },
+  "撮る": {
+   "word": "撮る",
+   "kana": "とる",
+   "english": "to take a photo or record a film",
+   "audio": "/audio/tanos/JLPT_N5/v_撮る.mp3",
+   "level": "N5"
+  },
+  "撮影": {
+   "word": "撮影",
+   "kana": "さつえい",
+   "english": "photographing",
+   "audio": "/audio/tanos/JLPT_N2/v_撮影.mp3",
+   "level": "N2"
+  },
+  "攻撃": {
+   "word": "攻撃",
+   "kana": "こうげき",
+   "english": "attack, strike, offensive, criticism, censure",
+   "audio": "/audio/tanos/JLPT_N3/v_攻撃.mp3",
+   "level": "N3"
+  },
+  "故郷": {
+   "word": "故郷",
+   "kana": "こきょう",
+   "english": "home town, birthplace, old village, historic village",
+   "audio": "/audio/tanos/JLPT_N3/v_故郷.mp3",
+   "level": "N3"
+  },
+  "文句": {
+   "word": "文句",
+   "kana": "もんく",
+   "english": "phrase, complaint",
+   "audio": "/audio/tanos/JLPT_N3/v_文句.mp3",
+   "level": "N3"
+  },
+  "文字": {
+   "word": "文字",
+   "kana": "もじ",
+   "english": "letter (of alphabet), character",
+   "audio": "/audio/tanos/JLPT_N3/v_文字.mp3",
+   "level": "N3"
+  },
+  "新聞": {
+   "word": "新聞",
+   "kana": "しんぶん",
+   "english": "newspaper",
+   "audio": "/audio/tanos/JLPT_N5/v_新聞.mp3",
+   "level": "N5"
+  },
+  "旅行": {
+   "word": "旅行",
+   "kana": "りょこう",
+   "english": "travel",
+   "audio": "/audio/tanos/JLPT_N5/v_旅行.mp3",
+   "level": "N5"
+  },
+  "旅館": {
+   "word": "旅館",
+   "kana": "りょかん",
+   "english": "Japanese hotel",
+   "audio": "/audio/tanos/JLPT_N4/v_旅館.mp3",
+   "level": "N4"
+  },
+  "日曜日": {
+   "word": "日曜日",
+   "kana": "にちようび",
+   "english": "Sunday",
+   "audio": "/audio/tanos/JLPT_N5/v_日曜日.mp3",
+   "level": "N5"
+  },
+  "映像": {
+   "word": "映像",
+   "kana": "えいぞう",
+   "english": "reflection, image",
+   "audio": "/audio/tanos/JLPT_N1/v_映像.mp3",
+   "level": "N1"
+  },
+  "映画館": {
+   "word": "映画館",
+   "kana": "えいがかん",
+   "english": "cinema",
+   "audio": "/audio/tanos/JLPT_N5/v_映画館.mp3",
+   "level": "N5"
+  },
+  "時計": {
+   "word": "時計",
+   "kana": "とけい",
+   "english": "watch,clock",
+   "audio": "/audio/tanos/JLPT_N5/v_時計.mp3",
+   "level": "N5"
+  },
+  "時間": {
+   "word": "時間",
+   "kana": "じかん",
+   "english": "Time",
+   "audio": "/audio/tanos/JLPT_N5/v_時間.mp3",
+   "level": "N5"
+  },
+  "晴れ": {
+   "word": "晴れ",
+   "kana": "はれ",
+   "english": "clear weather",
+   "audio": "/audio/tanos/JLPT_N5/v_晴れ.mp3",
+   "level": "N5"
+  },
+  "晴れる": {
+   "word": "晴れる",
+   "kana": "はれる",
+   "english": "to be sunny",
+   "audio": "/audio/tanos/JLPT_N5/v_晴れる.mp3",
+   "level": "N5"
+  },
+  "暑い": {
+   "word": "暑い",
+   "kana": "あつい",
+   "english": "hot",
+   "audio": "/audio/tanos/JLPT_N5/v_暑い.mp3",
+   "level": "N5"
+  },
+  "暖かい": {
+   "word": "暖かい",
+   "kana": "あたたかい",
+   "english": "warm",
+   "audio": "/audio/tanos/JLPT_N5/v_暖かい.mp3",
+   "level": "N5"
+  },
+  "暖房": {
+   "word": "暖房",
+   "kana": "だんぼう",
+   "english": "heating",
+   "audio": "/audio/tanos/JLPT_N4/v_暖房.mp3",
+   "level": "N4"
+  },
+  "暫く": {
+   "word": "暫く",
+   "kana": "しばらく",
+   "english": "little while",
+   "audio": "/audio/tanos/JLPT_N1/v_暫く.mp3",
+   "level": "N1"
+  },
+  "暮らす": {
+   "word": "暮らす",
+   "kana": "くらす",
+   "english": "to live, to get along",
+   "audio": "/audio/tanos/JLPT_N3/v_暮らす.mp3",
+   "level": "N3"
+  },
+  "暮れる": {
+   "word": "暮れる",
+   "kana": "くれる",
+   "english": "to get dark, to come to an end",
+   "audio": "/audio/tanos/JLPT_N4/v_暮れる.mp3",
+   "level": "N4"
+  },
+  "最初": {
+   "word": "最初",
+   "kana": "さいしょ",
+   "english": "beginning, first",
+   "audio": "/audio/tanos/JLPT_N4/v_最初.mp3",
+   "level": "N4"
+  },
+  "最近": {
+   "word": "最近",
+   "kana": "さいきん",
+   "english": "latest, nowadays",
+   "audio": "/audio/tanos/JLPT_N4/v_最近.mp3",
+   "level": "N4"
+  },
+  "月末": {
+   "word": "月末",
+   "kana": "げつまつ",
+   "english": "end of the month",
+   "audio": "/audio/tanos/JLPT_N2/v_月末.mp3",
+   "level": "N2"
+  },
+  "期待": {
+   "word": "期待",
+   "kana": "きたい",
+   "english": "expectation, anticipation, hope",
+   "audio": "/audio/tanos/JLPT_N3/v_期待.mp3",
+   "level": "N3"
+  },
+  "未来": {
+   "word": "未来",
+   "kana": "みらい",
+   "english": "future (life, tense)",
+   "audio": "/audio/tanos/JLPT_N3/v_未来.mp3",
+   "level": "N3"
+  },
+  "未満": {
+   "word": "未満",
+   "kana": "みまん",
+   "english": "less than, insufficient",
+   "audio": "/audio/tanos/JLPT_N2/v_未満.mp3",
+   "level": "N2"
+  },
+  "末っ子": {
+   "word": "末っ子",
+   "kana": "すえっこ",
+   "english": "youngest child",
+   "audio": "/audio/tanos/JLPT_N2/v_末っ子.mp3",
+   "level": "N2"
+  },
+  "板": {
+   "word": "板",
+   "kana": "いた",
+   "english": "board, plank",
+   "audio": "/audio/tanos/JLPT_N3/v_板.mp3",
+   "level": "N3"
+  },
+  "柱": {
+   "word": "柱",
+   "kana": "はしら",
+   "english": "pillar, post",
+   "audio": "/audio/tanos/JLPT_N1/v_柱.mp3",
+   "level": "N1"
+  },
+  "根": {
+   "word": "根",
+   "kana": "ね",
+   "english": "root",
+   "audio": "/audio/tanos/JLPT_N3/v_根.mp3",
+   "level": "N3"
+  },
+  "栽培": {
+   "word": "栽培",
+   "kana": "さいばい",
+   "english": "cultivation",
+   "audio": "/audio/tanos/JLPT_N1/v_栽培.mp3",
+   "level": "N1"
+  },
+  "植える": {
+   "word": "植える",
+   "kana": "うえる",
+   "english": "to plant, to grow",
+   "audio": "/audio/tanos/JLPT_N4/v_植える.mp3",
+   "level": "N4"
+  },
+  "植物": {
+   "word": "植物",
+   "kana": "しょくぶつ",
+   "english": "plant, vegetation",
+   "audio": "/audio/tanos/JLPT_N3/v_植物.mp3",
+   "level": "N3"
+  },
+  "検査": {
+   "word": "検査",
+   "kana": "けんさ",
+   "english": "inspection (e.g. customs, factory), examination",
+   "audio": "/audio/tanos/JLPT_N3/v_検査.mp3",
+   "level": "N3"
+  },
+  "検討": {
+   "word": "検討",
+   "kana": "けんとう",
+   "english": "consideration, examination, investigation, study, scrutiny",
+   "audio": "/audio/tanos/JLPT_N3/v_検討.mp3",
+   "level": "N3"
+  },
+  "楽しい": {
+   "word": "楽しい",
+   "kana": "たのしい",
+   "english": "enjoyable",
+   "audio": "/audio/tanos/JLPT_N5/v_楽しい.mp3",
+   "level": "N5"
+  },
+  "概念": {
+   "word": "概念",
+   "kana": "がいねん",
+   "english": "general idea, concept, notion",
+   "audio": "/audio/tanos/JLPT_N1/v_概念.mp3",
+   "level": "N1"
+  },
+  "概論": {
+   "word": "概論",
+   "kana": "がいろん",
+   "english": "intro, outline, general remarks",
+   "audio": "/audio/tanos/JLPT_N2/v_概論.mp3",
+   "level": "N2"
+  },
+  "構成": {
+   "word": "構成",
+   "kana": "こうせい",
+   "english": "organization, composition",
+   "audio": "/audio/tanos/JLPT_N3/v_構成.mp3",
+   "level": "N3"
+  },
+  "標識": {
+   "word": "標識",
+   "kana": "ひょうしき",
+   "english": "sign, mark",
+   "audio": "/audio/tanos/JLPT_N2/v_標識.mp3",
+   "level": "N2"
+  },
+  "権利": {
+   "word": "権利",
+   "kana": "けんり",
+   "english": "right, privilege",
+   "audio": "/audio/tanos/JLPT_N3/v_権利.mp3",
+   "level": "N3"
+  },
+  "横綱": {
+   "word": "横綱",
+   "kana": "よこづな",
+   "english": "sumo grand champion",
+   "audio": "/audio/tanos/JLPT_N1/v_横綱.mp3",
+   "level": "N1"
+  },
+  "歓迎": {
+   "word": "歓迎",
+   "kana": "かんげい",
+   "english": "welcome, reception",
+   "audio": "/audio/tanos/JLPT_N3/v_歓迎.mp3",
+   "level": "N3"
+  },
+  "武士": {
+   "word": "武士",
+   "kana": "ぶし",
+   "english": "warrior, samurai",
+   "audio": "/audio/tanos/JLPT_N2/v_武士.mp3",
+   "level": "N2"
+  },
+  "死刑": {
+   "word": "死刑",
+   "kana": "しけい",
+   "english": "death penalty, capital punishment",
+   "audio": "/audio/tanos/JLPT_N1/v_死刑.mp3",
+   "level": "N1"
+  },
+  "母親": {
+   "word": "母親",
+   "kana": "ははおや",
+   "english": "mother",
+   "audio": "/audio/tanos/JLPT_N3/v_母親.mp3",
+   "level": "N3"
+  },
+  "毎日": {
+   "word": "毎日",
+   "kana": "まいにち",
+   "english": "every day",
+   "audio": "/audio/tanos/JLPT_N5/v_毎日.mp3",
+   "level": "N5"
+  },
+  "毎朝": {
+   "word": "毎朝",
+   "kana": "まいあさ",
+   "english": "every morning",
+   "audio": "/audio/tanos/JLPT_N5/v_毎朝.mp3",
+   "level": "N5"
+  },
+  "比べる": {
+   "word": "比べる",
+   "kana": "くらべる",
+   "english": "to compare",
+   "audio": "/audio/tanos/JLPT_N4/v_比べる.mp3",
+   "level": "N4"
+  },
+  "比較": {
+   "word": "比較",
+   "kana": "ひかく",
+   "english": "comparison",
+   "audio": "/audio/tanos/JLPT_N3/v_比較.mp3",
+   "level": "N3"
+  },
+  "民族": {
+   "word": "民族",
+   "kana": "みんぞく",
+   "english": "people, race, nation, racial customs, folk customs",
+   "audio": "/audio/tanos/JLPT_N1/v_民族.mp3",
+   "level": "N1"
+  },
+  "気持ち": {
+   "word": "気持ち",
+   "kana": "きもち",
+   "english": "feeling, mood",
+   "audio": "/audio/tanos/JLPT_N4/v_気持ち.mp3",
+   "level": "N4"
+  },
+  "水": {
+   "word": "水",
+   "kana": "みず",
+   "english": "water",
+   "audio": "/audio/tanos/JLPT_N5/v_水.mp3",
+   "level": "N5"
+  },
+  "水道": {
+   "word": "水道",
+   "kana": "すいどう",
+   "english": "water supply",
+   "audio": "/audio/tanos/JLPT_N4/v_水道.mp3",
+   "level": "N4"
+  },
+  "氷": {
+   "word": "氷",
+   "kana": "こおり",
+   "english": "ice, hail",
+   "audio": "/audio/tanos/JLPT_N3/v_氷.mp3",
+   "level": "N3"
+  },
+  "永久": {
+   "word": "永久",
+   "kana": "えいきゅう",
+   "english": "eternity, perpetuity, immortality",
+   "audio": "/audio/tanos/JLPT_N3/v_永久.mp3",
+   "level": "N3"
+  },
+  "永遠": {
+   "word": "永遠",
+   "kana": "えいえん",
+   "english": "eternity, perpetuity, immortality, permanence",
+   "audio": "/audio/tanos/JLPT_N3/v_永遠.mp3",
+   "level": "N3"
+  },
+  "汗": {
+   "word": "汗",
+   "kana": "あせ",
+   "english": "sweat, perspiration",
+   "audio": "/audio/tanos/JLPT_N3/v_汗.mp3",
+   "level": "N3"
+  },
+  "汚い": {
+   "word": "汚い",
+   "kana": "きたない",
+   "english": "Dirty",
+   "audio": "/audio/tanos/JLPT_N5/v_汚い.mp3",
+   "level": "N5"
+  },
+  "汚染": {
+   "word": "汚染",
+   "kana": "おせん",
+   "english": "pollution, contamination",
+   "audio": "/audio/tanos/JLPT_N3/v_汚染.mp3",
+   "level": "N3"
+  },
+  "決める": {
+   "word": "決める",
+   "kana": "きめる",
+   "english": "to decide",
+   "audio": "/audio/tanos/JLPT_N4/v_決める.mp3",
+   "level": "N4"
+  },
+  "汽車": {
+   "word": "汽車",
+   "kana": "きしゃ",
+   "english": "steam train",
+   "audio": "/audio/tanos/JLPT_N4/v_汽車.mp3",
+   "level": "N4"
+  },
+  "治療": {
+   "word": "治療",
+   "kana": "ちりょう",
+   "english": "medical treatment",
+   "audio": "/audio/tanos/JLPT_N1/v_治療.mp3",
+   "level": "N1"
+  },
+  "泊まる": {
+   "word": "泊まる",
+   "kana": "とまる",
+   "english": "to lodge at",
+   "audio": "/audio/tanos/JLPT_N4/v_泊まる.mp3",
+   "level": "N4"
+  },
+  "法廷": {
+   "word": "法廷",
+   "kana": "ほうてい",
+   "english": "courtroom",
+   "audio": "/audio/tanos/JLPT_N1/v_法廷.mp3",
+   "level": "N1"
+  },
+  "泡": {
+   "word": "泡",
+   "kana": "あわ",
+   "english": "bubble, foam, froth, head on beer",
+   "audio": "/audio/tanos/JLPT_N3/v_泡.mp3",
+   "level": "N3"
+  },
+  "注意": {
+   "word": "注意",
+   "kana": "ちゅうい",
+   "english": "caution",
+   "audio": "/audio/tanos/JLPT_N4/v_注意.mp3",
+   "level": "N4"
+  },
+  "注文": {
+   "word": "注文",
+   "kana": "ちゅうもん",
+   "english": "order, request",
+   "audio": "/audio/tanos/JLPT_N3/v_注文.mp3",
+   "level": "N3"
+  },
+  "海峡": {
+   "word": "海峡",
+   "kana": "かいきょう",
+   "english": "channel",
+   "audio": "/audio/tanos/JLPT_N1/v_海峡.mp3",
+   "level": "N1"
+  },
+  "消防署": {
+   "word": "消防署",
+   "kana": "しょうぼうしょ",
+   "english": "fire station",
+   "audio": "/audio/tanos/JLPT_N2/v_消防署.mp3",
+   "level": "N2"
+  },
+  "深い": {
+   "word": "深い",
+   "kana": "ふかい",
+   "english": "deep",
+   "audio": "/audio/tanos/JLPT_N4/v_深い.mp3",
+   "level": "N4"
+  },
+  "深夜": {
+   "word": "深夜",
+   "kana": "しんや",
+   "english": "late at night",
+   "audio": "/audio/tanos/JLPT_N2/v_深夜.mp3",
+   "level": "N2"
+  },
+  "清掃": {
+   "word": "清掃",
+   "kana": "せいそう",
+   "english": "cleaning",
+   "audio": "/audio/tanos/JLPT_N2/v_清掃.mp3",
+   "level": "N2"
+  },
+  "清潔": {
+   "word": "清潔",
+   "kana": "せいけつ",
+   "english": "clean",
+   "audio": "/audio/tanos/JLPT_N3/v_清潔.mp3",
+   "level": "N3"
+  },
+  "測る": {
+   "word": "測る",
+   "kana": "はかる",
+   "english": "to measure, to weigh, to survey",
+   "audio": "/audio/tanos/JLPT_N2/v_測る.mp3",
+   "level": "N2"
+  },
+  "湯": {
+   "word": "湯",
+   "kana": "ゆ",
+   "english": "hot water",
+   "audio": "/audio/tanos/JLPT_N4/v_湯.mp3",
+   "level": "N4"
+  },
+  "漂う": {
+   "word": "漂う",
+   "kana": "ただよう",
+   "english": "to drift about, to float, to hang in air",
+   "audio": "/audio/tanos/JLPT_N1/v_漂う.mp3",
+   "level": "N1"
+  },
+  "漢字": {
+   "word": "漢字",
+   "kana": "かんじ",
+   "english": "Chinese character",
+   "audio": "/audio/tanos/JLPT_N5/v_漢字.mp3",
+   "level": "N5"
+  },
+  "漸く": {
+   "word": "漸く",
+   "kana": "ようやく",
+   "english": "gradually, finally, hardly",
+   "audio": "/audio/tanos/JLPT_N2/v_漸く.mp3",
+   "level": "N2"
+  },
+  "濃い": {
+   "word": "濃い",
+   "kana": "こい",
+   "english": "thick (as of color, liquid), dense, strong",
+   "audio": "/audio/tanos/JLPT_N3/v_濃い.mp3",
+   "level": "N3"
+  },
+  "燃える": {
+   "word": "燃える",
+   "kana": "もえる",
+   "english": "to burn",
+   "audio": "/audio/tanos/JLPT_N3/v_燃える.mp3",
+   "level": "N3"
+  },
+  "版": {
+   "word": "版",
+   "kana": "はん",
+   "english": "edition",
+   "audio": "/audio/tanos/JLPT_N1/v_版.mp3",
+   "level": "N1"
+  },
+  "牛乳": {
+   "word": "牛乳",
+   "kana": "ぎゅうにゅう",
+   "english": "Milk",
+   "audio": "/audio/tanos/JLPT_N5/v_牛乳.mp3",
+   "level": "N5"
+  },
+  "牛肉": {
+   "word": "牛肉",
+   "kana": "ぎゅうにく",
+   "english": "Beef",
+   "audio": "/audio/tanos/JLPT_N5/v_牛肉.mp3",
+   "level": "N5"
+  },
+  "特に": {
+   "word": "特に",
+   "kana": "とくに",
+   "english": "particularly, especially",
+   "audio": "/audio/tanos/JLPT_N4/v_特に.mp3",
+   "level": "N4"
+  },
+  "特別": {
+   "word": "特別",
+   "kana": "とくべつ",
+   "english": "special",
+   "audio": "/audio/tanos/JLPT_N4/v_特別.mp3",
+   "level": "N4"
+  },
+  "特徴": {
+   "word": "特徴",
+   "kana": "とくちょう",
+   "english": "feature, characteristic",
+   "audio": "/audio/tanos/JLPT_N3/v_特徴.mp3",
+   "level": "N3"
+  },
+  "犠牲": {
+   "word": "犠牲",
+   "kana": "ぎせい",
+   "english": "sacrifice",
+   "audio": "/audio/tanos/JLPT_N1/v_犠牲.mp3",
+   "level": "N1"
+  },
+  "犬": {
+   "word": "犬",
+   "kana": "いぬ",
+   "english": "dog",
+   "audio": "/audio/tanos/JLPT_N5/v_犬.mp3",
+   "level": "N5"
+  },
+  "狭い": {
+   "word": "狭い",
+   "kana": "せまい",
+   "english": "Narrow",
+   "audio": "/audio/tanos/JLPT_N5/v_狭い.mp3",
+   "level": "N5"
+  },
+  "猛烈": {
+   "word": "猛烈",
+   "kana": "もうれつ",
+   "english": "violent, vehement, rage",
+   "audio": "/audio/tanos/JLPT_N1/v_猛烈.mp3",
+   "level": "N1"
+  },
+  "玄関": {
+   "word": "玄関",
+   "kana": "げんかん",
+   "english": "entry hall",
+   "audio": "/audio/tanos/JLPT_N5/v_玄関.mp3",
+   "level": "N5"
+  },
+  "玉": {
+   "word": "玉",
+   "kana": "たま",
+   "english": "ball, sphere, coin",
+   "audio": "/audio/tanos/JLPT_N3/v_玉.mp3",
+   "level": "N3"
+  },
+  "王様": {
+   "word": "王様",
+   "kana": "おうさま",
+   "english": "king",
+   "audio": "/audio/tanos/JLPT_N3/v_王様.mp3",
+   "level": "N3"
+  },
+  "現象": {
+   "word": "現象",
+   "kana": "げんしょう",
+   "english": "phenomenon",
+   "audio": "/audio/tanos/JLPT_N3/v_現象.mp3",
+   "level": "N3"
+  },
+  "理由": {
+   "word": "理由",
+   "kana": "りゆう",
+   "english": "reason",
+   "audio": "/audio/tanos/JLPT_N4/v_理由.mp3",
+   "level": "N4"
+  },
+  "環境": {
+   "word": "環境",
+   "kana": "かんきょう",
+   "english": "environment, circumstance",
+   "audio": "/audio/tanos/JLPT_N3/v_環境.mp3",
+   "level": "N3"
+  },
+  "生徒": {
+   "word": "生徒",
+   "kana": "せいと",
+   "english": "Pupil",
+   "audio": "/audio/tanos/JLPT_N5/v_生徒.mp3",
+   "level": "N5"
+  },
+  "田": {
+   "word": "田",
+   "kana": "た",
+   "english": "rice field",
+   "audio": "/audio/tanos/JLPT_N3/v_田.mp3",
+   "level": "N3"
+  },
+  "田舎": {
+   "word": "田舎",
+   "kana": "いなか",
+   "english": "countryside",
+   "audio": "/audio/tanos/JLPT_N4/v_田舎.mp3",
+   "level": "N4"
+  },
+  "申し込む": {
+   "word": "申し込む",
+   "kana": "もうしこむ",
+   "english": "to apply for, to make an application",
+   "audio": "/audio/tanos/JLPT_N3/v_申し込む.mp3",
+   "level": "N3"
+  },
+  "申す": {
+   "word": "申す",
+   "kana": "もうす",
+   "english": "(humble) to be called, to say",
+   "audio": "/audio/tanos/JLPT_N4/v_申す.mp3",
+   "level": "N4"
+  },
+  "番組": {
+   "word": "番組",
+   "kana": "ばんぐみ",
+   "english": "television or radio program",
+   "audio": "/audio/tanos/JLPT_N4/v_番組.mp3",
+   "level": "N4"
+  },
+  "白": {
+   "word": "白",
+   "kana": "しろ",
+   "english": "White",
+   "audio": "/audio/tanos/JLPT_N5/v_白.mp3",
+   "level": "N5"
+  },
+  "白い": {
+   "word": "白い",
+   "kana": "しろい",
+   "english": "White",
+   "audio": "/audio/tanos/JLPT_N5/v_白い.mp3",
+   "level": "N5"
+  },
+  "百": {
+   "word": "百",
+   "kana": "ひゃく",
+   "english": "hundred",
+   "audio": "/audio/tanos/JLPT_N5/v_百.mp3",
+   "level": "N5"
+  },
+  "皆": {
+   "word": "皆",
+   "kana": "みな",
+   "english": "everybody",
+   "audio": "/audio/tanos/JLPT_N4/v_皆.mp3",
+   "level": "N4"
+  },
+  "皆さん": {
+   "word": "皆さん",
+   "kana": "みなさん",
+   "english": "everyone",
+   "audio": "/audio/tanos/JLPT_N5/v_皆さん.mp3",
+   "level": "N5"
+  },
+  "目": {
+   "word": "目",
+   "kana": "め",
+   "english": "eye",
+   "audio": "/audio/tanos/JLPT_N5/v_目.mp3",
+   "level": "N5"
+  },
+  "目標": {
+   "word": "目標",
+   "kana": "もくひょう",
+   "english": "mark, objective, target",
+   "audio": "/audio/tanos/JLPT_N3/v_目標.mp3",
+   "level": "N3"
+  },
+  "目的": {
+   "word": "目的",
+   "kana": "もくてき",
+   "english": "purpose, goal, aim, objective, intention",
+   "audio": "/audio/tanos/JLPT_N3/v_目的.mp3",
+   "level": "N3"
+  },
+  "直径": {
+   "word": "直径",
+   "kana": "ちょっけい",
+   "english": "diameter",
+   "audio": "/audio/tanos/JLPT_N2/v_直径.mp3",
+   "level": "N2"
+  },
+  "真っ白": {
+   "word": "真っ白",
+   "kana": "まっしろ",
+   "english": "pure white",
+   "audio": "/audio/tanos/JLPT_N2/v_真っ白.mp3",
+   "level": "N2"
+  },
+  "眼鏡": {
+   "word": "眼鏡",
+   "kana": "めがね",
+   "english": "glasses",
+   "audio": "/audio/tanos/JLPT_N5/v_眼鏡.mp3",
+   "level": "N5"
+  },
+  "矢印": {
+   "word": "矢印",
+   "kana": "やじるし",
+   "english": "directing arrow",
+   "audio": "/audio/tanos/JLPT_N2/v_矢印.mp3",
+   "level": "N2"
+  },
+  "知識": {
+   "word": "知識",
+   "kana": "ちしき",
+   "english": "knowledge, information",
+   "audio": "/audio/tanos/JLPT_N3/v_知識.mp3",
+   "level": "N3"
+  },
+  "石": {
+   "word": "石",
+   "kana": "いし",
+   "english": "stone",
+   "audio": "/audio/tanos/JLPT_N4/v_石.mp3",
+   "level": "N4"
+  },
+  "石油": {
+   "word": "石油",
+   "kana": "せきゆ",
+   "english": "oil, petroleum, kerosene",
+   "audio": "/audio/tanos/JLPT_N3/v_石油.mp3",
+   "level": "N3"
+  },
+  "破壊": {
+   "word": "破壊",
+   "kana": "はかい",
+   "english": "destruction",
+   "audio": "/audio/tanos/JLPT_N1/v_破壊.mp3",
+   "level": "N1"
+  },
+  "硬貨": {
+   "word": "硬貨",
+   "kana": "こうか",
+   "english": "coin",
+   "audio": "/audio/tanos/JLPT_N3/v_硬貨.mp3",
+   "level": "N3"
+  },
+  "確率": {
+   "word": "確率",
+   "kana": "かくりつ",
+   "english": "probability",
+   "audio": "/audio/tanos/JLPT_N2/v_確率.mp3",
+   "level": "N2"
+  },
+  "礼儀": {
+   "word": "礼儀",
+   "kana": "れいぎ",
+   "english": "manners, courtesy, etiquette",
+   "audio": "/audio/tanos/JLPT_N3/v_礼儀.mp3",
+   "level": "N3"
+  },
+  "祈る": {
+   "word": "祈る",
+   "kana": "いのる",
+   "english": "to pray",
+   "audio": "/audio/tanos/JLPT_N4/v_祈る.mp3",
+   "level": "N4"
+  },
+  "祖母": {
+   "word": "祖母",
+   "kana": "そぼ",
+   "english": "grandmother",
+   "audio": "/audio/tanos/JLPT_N4/v_祖母.mp3",
+   "level": "N4"
+  },
+  "祖父": {
+   "word": "祖父",
+   "kana": "そふ",
+   "english": "grandfather",
+   "audio": "/audio/tanos/JLPT_N4/v_祖父.mp3",
+   "level": "N4"
+  },
+  "積む": {
+   "word": "積む",
+   "kana": "つむ",
+   "english": "to pile up, to stack",
+   "audio": "/audio/tanos/JLPT_N2/v_積む.mp3",
+   "level": "N2"
+  },
+  "積もる": {
+   "word": "積もる",
+   "kana": "つもる",
+   "english": "to pile up",
+   "audio": "/audio/tanos/JLPT_N3/v_積もる.mp3",
+   "level": "N3"
+  },
+  "管": {
+   "word": "管",
+   "kana": "くだ",
+   "english": "pipe, tube",
+   "audio": "/audio/tanos/JLPT_N3/v_管.mp3",
+   "level": "N3"
+  },
+  "管理": {
+   "word": "管理",
+   "kana": "かんり",
+   "english": "control, management (e.g. of a business)",
+   "audio": "/audio/tanos/JLPT_N3/v_管理.mp3",
+   "level": "N3"
+  },
+  "粉": {
+   "word": "粉",
+   "kana": "こな",
+   "english": "flour, meal, powder",
+   "audio": "/audio/tanos/JLPT_N3/v_粉.mp3",
+   "level": "N3"
+  },
+  "精神": {
+   "word": "精神",
+   "kana": "せいしん",
+   "english": "mind, soul, heart, spirit, intention",
+   "audio": "/audio/tanos/JLPT_N3/v_精神.mp3",
+   "level": "N3"
+  },
+  "紛らわしい": {
+   "word": "紛らわしい",
+   "kana": "まぎらわしい",
+   "english": "confusing, misleading, equivocal, ambiguous",
+   "audio": "/audio/tanos/JLPT_N1/v_紛らわしい.mp3",
+   "level": "N1"
+  },
+  "紛争": {
+   "word": "紛争",
+   "kana": "ふんそう",
+   "english": "dispute, trouble, strife",
+   "audio": "/audio/tanos/JLPT_N1/v_紛争.mp3",
+   "level": "N1"
+  },
+  "細胞": {
+   "word": "細胞",
+   "kana": "さいぼう",
+   "english": "cell (biology)",
+   "audio": "/audio/tanos/JLPT_N1/v_細胞.mp3",
+   "level": "N1"
+  },
+  "紹介": {
+   "word": "紹介",
+   "kana": "しょうかい",
+   "english": "introduction",
+   "audio": "/audio/tanos/JLPT_N4/v_紹介.mp3",
+   "level": "N4"
+  },
+  "組": {
+   "word": "組",
+   "kana": "くみ",
+   "english": "class, group, team, set",
+   "audio": "/audio/tanos/JLPT_N3/v_組.mp3",
+   "level": "N3"
+  },
+  "組織": {
+   "word": "組織",
+   "kana": "そしき",
+   "english": "(1) organization, (2) structure, construction, (3) tissue, (4) system",
+   "audio": "/audio/tanos/JLPT_N3/v_組織.mp3",
+   "level": "N3"
+  },
+  "経済": {
+   "word": "経済",
+   "kana": "けいざい",
+   "english": "finance, economy",
+   "audio": "/audio/tanos/JLPT_N4/v_経済.mp3",
+   "level": "N4"
+  },
+  "経験": {
+   "word": "経験",
+   "kana": "けいけん",
+   "english": "experience",
+   "audio": "/audio/tanos/JLPT_N3/v_経験.mp3",
+   "level": "N3"
+  },
+  "結構": {
+   "word": "結構",
+   "kana": "けっこう",
+   "english": "splendid, enough",
+   "audio": "/audio/tanos/JLPT_N5/v_結構.mp3",
+   "level": "N5"
+  },
+  "結論": {
+   "word": "結論",
+   "kana": "けつろん",
+   "english": "conclusion",
+   "audio": "/audio/tanos/JLPT_N3/v_結論.mp3",
+   "level": "N3"
+  },
+  "絞る": {
+   "word": "絞る",
+   "kana": "しぼる",
+   "english": "to press, to wring, to squeeze",
+   "audio": "/audio/tanos/JLPT_N2/v_絞る.mp3",
+   "level": "N2"
+  },
+  "続く": {
+   "word": "続く",
+   "kana": "つづく",
+   "english": "to be continued",
+   "audio": "/audio/tanos/JLPT_N4/v_続く.mp3",
+   "level": "N4"
+  },
+  "続ける": {
+   "word": "続ける",
+   "kana": "つづける",
+   "english": "to continue",
+   "audio": "/audio/tanos/JLPT_N4/v_続ける.mp3",
+   "level": "N4"
+  },
+  "綱": {
+   "word": "綱",
+   "kana": "つな",
+   "english": "rope",
+   "audio": "/audio/tanos/JLPT_N2/v_綱.mp3",
+   "level": "N2"
+  },
+  "網": {
+   "word": "網",
+   "kana": "あみ",
+   "english": "net, network",
+   "audio": "/audio/tanos/JLPT_N1/v_網.mp3",
+   "level": "N1"
+  },
+  "緊張": {
+   "word": "緊張",
+   "kana": "きんちょう",
+   "english": "tension, mental strain, nervousness",
+   "audio": "/audio/tanos/JLPT_N3/v_緊張.mp3",
+   "level": "N3"
+  },
+  "緑": {
+   "word": "緑",
+   "kana": "みどり",
+   "english": "green",
+   "audio": "/audio/tanos/JLPT_N5/v_緑.mp3",
+   "level": "N5"
+  },
+  "緩い": {
+   "word": "緩い",
+   "kana": "ゆるい",
+   "english": "loose, lenient, slow",
+   "audio": "/audio/tanos/JLPT_N2/v_緩い.mp3",
+   "level": "N2"
+  },
+  "縁": {
+   "word": "縁",
+   "kana": "ふち",
+   "english": "a means, e.g. of living",
+   "audio": "/audio/tanos/JLPT_N3/v_縁.mp3",
+   "level": "N3"
+  },
+  "縁側": {
+   "word": "縁側",
+   "kana": "えんがわ",
+   "english": "veranda, porch, balcony, open corridor",
+   "audio": "/audio/tanos/JLPT_N1/v_縁側.mp3",
+   "level": "N1"
+  },
+  "縫う": {
+   "word": "縫う",
+   "kana": "ぬう",
+   "english": "to sew",
+   "audio": "/audio/tanos/JLPT_N2/v_縫う.mp3",
+   "level": "N2"
+  },
+  "置く": {
+   "word": "置く",
+   "kana": "おく",
+   "english": "to put",
+   "audio": "/audio/tanos/JLPT_N5/v_置く.mp3",
+   "level": "N5"
+  },
+  "署名": {
+   "word": "署名",
+   "kana": "しょめい",
+   "english": "signature",
+   "audio": "/audio/tanos/JLPT_N3/v_署名.mp3",
+   "level": "N3"
+  },
+  "義務": {
+   "word": "義務",
+   "kana": "ぎむ",
+   "english": "duty, obligation, responsibility",
+   "audio": "/audio/tanos/JLPT_N3/v_義務.mp3",
+   "level": "N3"
+  },
+  "習慣": {
+   "word": "習慣",
+   "kana": "しゅうかん",
+   "english": "custom, manners",
+   "audio": "/audio/tanos/JLPT_N4/v_習慣.mp3",
+   "level": "N4"
+  },
+  "老人": {
+   "word": "老人",
+   "kana": "ろうじん",
+   "english": "the aged, old person",
+   "audio": "/audio/tanos/JLPT_N3/v_老人.mp3",
+   "level": "N3"
+  },
+  "老衰": {
+   "word": "老衰",
+   "kana": "ろうすい",
+   "english": "senility, senile decay",
+   "audio": "/audio/tanos/JLPT_N1/v_老衰.mp3",
+   "level": "N1"
+  },
+  "考える": {
+   "word": "考える",
+   "kana": "かんがえる",
+   "english": "to consider",
+   "audio": "/audio/tanos/JLPT_N4/v_考える.mp3",
+   "level": "N4"
+  },
+  "聞く": {
+   "word": "聞く",
+   "kana": "きく",
+   "english": "to hear, to listen to, to ask",
+   "audio": "/audio/tanos/JLPT_N5/v_聞く.mp3",
+   "level": "N5"
+  },
+  "職業": {
+   "word": "職業",
+   "kana": "しょくぎょう",
+   "english": "occupation, business",
+   "audio": "/audio/tanos/JLPT_N3/v_職業.mp3",
+   "level": "N3"
+  },
+  "腹": {
+   "word": "腹",
+   "kana": "はら",
+   "english": "abdomen, belly, stomach",
+   "audio": "/audio/tanos/JLPT_N3/v_腹.mp3",
+   "level": "N3"
+  },
+  "自分": {
+   "word": "自分",
+   "kana": "じぶん",
+   "english": "Oneself",
+   "audio": "/audio/tanos/JLPT_N5/v_自分.mp3",
+   "level": "N5"
+  },
+  "自動車": {
+   "word": "自動車",
+   "kana": "じどうしゃ",
+   "english": "Automobile",
+   "audio": "/audio/tanos/JLPT_N5/v_自動車.mp3",
+   "level": "N5"
+  },
+  "自然": {
+   "word": "自然",
+   "kana": "しぜん",
+   "english": "nature, spontaneous",
+   "audio": "/audio/tanos/JLPT_N3/v_自然.mp3",
+   "level": "N3"
+  },
+  "自由": {
+   "word": "自由",
+   "kana": "じゆう",
+   "english": "freedom",
+   "audio": "/audio/tanos/JLPT_N4/v_自由.mp3",
+   "level": "N4"
+  },
+  "舗装": {
+   "word": "舗装",
+   "kana": "ほそう",
+   "english": "pavement, road surface",
+   "audio": "/audio/tanos/JLPT_N1/v_舗装.mp3",
+   "level": "N1"
+  },
+  "航海": {
+   "word": "航海",
+   "kana": "こうかい",
+   "english": "sail, voyage",
+   "audio": "/audio/tanos/JLPT_N1/v_航海.mp3",
+   "level": "N1"
+  },
+  "航空": {
+   "word": "航空",
+   "kana": "こうくう",
+   "english": "aviation, flying",
+   "audio": "/audio/tanos/JLPT_N3/v_航空.mp3",
+   "level": "N3"
+  },
+  "花粉": {
+   "word": "花粉",
+   "kana": "かふん",
+   "english": "pollen",
+   "audio": "/audio/tanos/JLPT_N1/v_花粉.mp3",
+   "level": "N1"
+  },
+  "若い": {
+   "word": "若い",
+   "kana": "わかい",
+   "english": "young",
+   "audio": "/audio/tanos/JLPT_N5/v_若い.mp3",
+   "level": "N5"
+  },
+  "若干": {
+   "word": "若干",
+   "kana": "じゃっかん",
+   "english": "some, few, number of",
+   "audio": "/audio/tanos/JLPT_N1/v_若干.mp3",
+   "level": "N1"
+  },
+  "苦い": {
+   "word": "苦い",
+   "kana": "にがい",
+   "english": "bitter",
+   "audio": "/audio/tanos/JLPT_N4/v_苦い.mp3",
+   "level": "N4"
+  },
+  "苦手": {
+   "word": "苦手",
+   "kana": "にがて",
+   "english": "poor (at), weak (in), dislike (of)",
+   "audio": "/audio/tanos/JLPT_N3/v_苦手.mp3",
+   "level": "N3"
+  },
+  "英語": {
+   "word": "英語",
+   "kana": "えいご",
+   "english": "English language",
+   "audio": "/audio/tanos/JLPT_N5/v_英語.mp3",
+   "level": "N5"
+  },
+  "茶色": {
+   "word": "茶色",
+   "kana": "ちゃいろ",
+   "english": "brown",
+   "audio": "/audio/tanos/JLPT_N5/v_茶色.mp3",
+   "level": "N5"
+  },
+  "著者": {
+   "word": "著者",
+   "kana": "ちょしゃ",
+   "english": "author, writer",
+   "audio": "/audio/tanos/JLPT_N3/v_著者.mp3",
+   "level": "N3"
+  },
+  "蒸し暑い": {
+   "word": "蒸し暑い",
+   "kana": "むしあつい",
+   "english": "humid, sultry",
+   "audio": "/audio/tanos/JLPT_N2/v_蒸し暑い.mp3",
+   "level": "N2"
+  },
+  "薬": {
+   "word": "薬",
+   "kana": "くすり",
+   "english": "medicine",
+   "audio": "/audio/tanos/JLPT_N5/v_薬.mp3",
+   "level": "N5"
+  },
+  "薬局": {
+   "word": "薬局",
+   "kana": "やっきょく",
+   "english": "pharmacy, drugstore",
+   "audio": "/audio/tanos/JLPT_N2/v_薬局.mp3",
+   "level": "N2"
+  },
+  "蜂蜜": {
+   "word": "蜂蜜",
+   "kana": "はちみつ",
+   "english": "honey",
+   "audio": "/audio/tanos/JLPT_N1/v_蜂蜜.mp3",
+   "level": "N1"
+  },
+  "行儀": {
+   "word": "行儀",
+   "kana": "ぎょうぎ",
+   "english": "manners",
+   "audio": "/audio/tanos/JLPT_N3/v_行儀.mp3",
+   "level": "N3"
+  },
+  "行列": {
+   "word": "行列",
+   "kana": "ぎょうれつ",
+   "english": "(1) line, procession, (2) matrix (math)",
+   "audio": "/audio/tanos/JLPT_N2/v_行列.mp3",
+   "level": "N2"
+  },
+  "衝撃": {
+   "word": "衝撃",
+   "kana": "しょうげき",
+   "english": "shock, crash, impact, ballistic",
+   "audio": "/audio/tanos/JLPT_N1/v_衝撃.mp3",
+   "level": "N1"
+  },
+  "衝突": {
+   "word": "衝突",
+   "kana": "しょうとつ",
+   "english": "collision, conflict",
+   "audio": "/audio/tanos/JLPT_N3/v_衝突.mp3",
+   "level": "N3"
+  },
+  "衰える": {
+   "word": "衰える",
+   "kana": "おとろえる",
+   "english": "to become weak, to decline, to wear, to abate, to decay, to wither, to waste away",
+   "audio": "/audio/tanos/JLPT_N1/v_衰える.mp3",
+   "level": "N1"
+  },
+  "裁判": {
+   "word": "裁判",
+   "kana": "さいばん",
+   "english": "trial, judgement",
+   "audio": "/audio/tanos/JLPT_N3/v_裁判.mp3",
+   "level": "N3"
+  },
+  "裁縫": {
+   "word": "裁縫",
+   "kana": "さいほう",
+   "english": "sewing",
+   "audio": "/audio/tanos/JLPT_N2/v_裁縫.mp3",
+   "level": "N2"
+  },
+  "裂く": {
+   "word": "裂く",
+   "kana": "さく",
+   "english": "to tear, to split",
+   "audio": "/audio/tanos/JLPT_N2/v_裂く.mp3",
+   "level": "N2"
+  },
+  "補う": {
+   "word": "補う",
+   "kana": "おぎなう",
+   "english": "to compensate for",
+   "audio": "/audio/tanos/JLPT_N2/v_補う.mp3",
+   "level": "N2"
+  },
+  "複数": {
+   "word": "複数",
+   "kana": "ふくすう",
+   "english": "plural, multiple",
+   "audio": "/audio/tanos/JLPT_N2/v_複数.mp3",
+   "level": "N2"
+  },
+  "複雑": {
+   "word": "複雑",
+   "kana": "ふくざつ",
+   "english": "complexity, complication",
+   "audio": "/audio/tanos/JLPT_N4/v_複雑.mp3",
+   "level": "N4"
+  },
+  "規則": {
+   "word": "規則",
+   "kana": "きそく",
+   "english": "regulations",
+   "audio": "/audio/tanos/JLPT_N4/v_規則.mp3",
+   "level": "N4"
+  },
+  "観光": {
+   "word": "観光",
+   "kana": "かんこう",
+   "english": "sightseeing",
+   "audio": "/audio/tanos/JLPT_N3/v_観光.mp3",
+   "level": "N3"
+  },
+  "観客": {
+   "word": "観客",
+   "kana": "かんきゃく",
+   "english": "audience, spectator(s)",
+   "audio": "/audio/tanos/JLPT_N3/v_観客.mp3",
+   "level": "N3"
+  },
+  "解決": {
+   "word": "解決",
+   "kana": "かいけつ",
+   "english": "settlement, solution, resolution",
+   "audio": "/audio/tanos/JLPT_N3/v_解決.mp3",
+   "level": "N3"
+  },
+  "言葉遣い": {
+   "word": "言葉遣い",
+   "kana": "ことばづかい",
+   "english": "speech, expression, wording",
+   "audio": "/audio/tanos/JLPT_N2/v_言葉遣い.mp3",
+   "level": "N2"
+  },
+  "記憶": {
+   "word": "記憶",
+   "kana": "きおく",
+   "english": "memory, recollection, remembrance",
+   "audio": "/audio/tanos/JLPT_N3/v_記憶.mp3",
+   "level": "N3"
+  },
+  "記録": {
+   "word": "記録",
+   "kana": "きろく",
+   "english": "record, minutes, document",
+   "audio": "/audio/tanos/JLPT_N3/v_記録.mp3",
+   "level": "N3"
+  },
+  "設計": {
+   "word": "設計",
+   "kana": "せっけい",
+   "english": "plan, design",
+   "audio": "/audio/tanos/JLPT_N3/v_設計.mp3",
+   "level": "N3"
+  },
+  "試験": {
+   "word": "試験",
+   "kana": "しけん",
+   "english": "examination",
+   "audio": "/audio/tanos/JLPT_N4/v_試験.mp3",
+   "level": "N4"
+  },
+  "話す": {
+   "word": "話す",
+   "kana": "はなす",
+   "english": "to speak",
+   "audio": "/audio/tanos/JLPT_N5/v_話す.mp3",
+   "level": "N5"
+  },
+  "読む": {
+   "word": "読む",
+   "kana": "よむ",
+   "english": "to read",
+   "audio": "/audio/tanos/JLPT_N5/v_読む.mp3",
+   "level": "N5"
+  },
+  "読書": {
+   "word": "読書",
+   "kana": "どくしょ",
+   "english": "reading",
+   "audio": "/audio/tanos/JLPT_N3/v_読書.mp3",
+   "level": "N3"
+  },
+  "講演": {
+   "word": "講演",
+   "kana": "こうえん",
+   "english": "lecture, address",
+   "audio": "/audio/tanos/JLPT_N3/v_講演.mp3",
+   "level": "N3"
+  },
+  "講義": {
+   "word": "講義",
+   "kana": "こうぎ",
+   "english": "lecture",
+   "audio": "/audio/tanos/JLPT_N4/v_講義.mp3",
+   "level": "N4"
+  },
+  "警官": {
+   "word": "警官",
+   "kana": "けいかん",
+   "english": "policeman",
+   "audio": "/audio/tanos/JLPT_N5/v_警官.mp3",
+   "level": "N5"
+  },
+  "議論": {
+   "word": "議論",
+   "kana": "ぎろん",
+   "english": "argument, discussion, dispute",
+   "audio": "/audio/tanos/JLPT_N3/v_議論.mp3",
+   "level": "N3"
+  },
+  "豊富": {
+   "word": "豊富",
+   "kana": "ほうふ",
+   "english": "abundance, wealth, plenty, bounty",
+   "audio": "/audio/tanos/JLPT_N3/v_豊富.mp3",
+   "level": "N3"
+  },
+  "象徴": {
+   "word": "象徴",
+   "kana": "しょうちょう",
+   "english": "symbol",
+   "audio": "/audio/tanos/JLPT_N1/v_象徴.mp3",
+   "level": "N1"
+  },
+  "負債": {
+   "word": "負債",
+   "kana": "ふさい",
+   "english": "debt, liabilities",
+   "audio": "/audio/tanos/JLPT_N1/v_負債.mp3",
+   "level": "N1"
+  },
+  "貧しい": {
+   "word": "貧しい",
+   "kana": "まずしい",
+   "english": "poor, needy",
+   "audio": "/audio/tanos/JLPT_N3/v_貧しい.mp3",
+   "level": "N3"
+  },
+  "貧乏": {
+   "word": "貧乏",
+   "kana": "びんぼう",
+   "english": "poverty, destitute, poor",
+   "audio": "/audio/tanos/JLPT_N1/v_貧乏.mp3",
+   "level": "N1"
+  },
+  "貨物": {
+   "word": "貨物",
+   "kana": "かもつ",
+   "english": "cargo, freight",
+   "audio": "/audio/tanos/JLPT_N2/v_貨物.mp3",
+   "level": "N2"
+  },
+  "販売": {
+   "word": "販売",
+   "kana": "はんばい",
+   "english": "sale, selling, marketing",
+   "audio": "/audio/tanos/JLPT_N3/v_販売.mp3",
+   "level": "N3"
+  },
+  "貫く": {
+   "word": "貫く",
+   "kana": "つらぬく",
+   "english": "to go through",
+   "audio": "/audio/tanos/JLPT_N1/v_貫く.mp3",
+   "level": "N1"
+  },
+  "買い物": {
+   "word": "買い物",
+   "kana": "かいもの",
+   "english": "Shopping",
+   "audio": "/audio/tanos/JLPT_N5/v_買い物.mp3",
+   "level": "N5"
+  },
+  "買う": {
+   "word": "買う",
+   "kana": "かう",
+   "english": "to buy",
+   "audio": "/audio/tanos/JLPT_N5/v_買う.mp3",
+   "level": "N5"
+  },
+  "貸し出し": {
+   "word": "貸し出し",
+   "kana": "かしだし",
+   "english": "lending, loaning",
+   "audio": "/audio/tanos/JLPT_N2/v_貸し出し.mp3",
+   "level": "N2"
+  },
+  "貸す": {
+   "word": "貸す",
+   "kana": "かす",
+   "english": "to lend",
+   "audio": "/audio/tanos/JLPT_N5/v_貸す.mp3",
+   "level": "N5"
+  },
+  "質問": {
+   "word": "質問",
+   "kana": "しつもん",
+   "english": "Question",
+   "audio": "/audio/tanos/JLPT_N5/v_質問.mp3",
+   "level": "N5"
+  },
+  "購入": {
+   "word": "購入",
+   "kana": "こうにゅう",
+   "english": "purchase, buy",
+   "audio": "/audio/tanos/JLPT_N1/v_購入.mp3",
+   "level": "N1"
+  },
+  "贈り物": {
+   "word": "贈り物",
+   "kana": "おくりもの",
+   "english": "gift",
+   "audio": "/audio/tanos/JLPT_N4/v_贈り物.mp3",
+   "level": "N4"
+  },
+  "贈る": {
+   "word": "贈る",
+   "kana": "おくる",
+   "english": "to send, to give to, to award to, to confer on",
+   "audio": "/audio/tanos/JLPT_N3/v_贈る.mp3",
+   "level": "N3"
+  },
+  "赤ん坊": {
+   "word": "赤ん坊",
+   "kana": "あかんぼう",
+   "english": "baby",
+   "audio": "/audio/tanos/JLPT_N4/v_赤ん坊.mp3",
+   "level": "N4"
+  },
+  "距離": {
+   "word": "距離",
+   "kana": "きょり",
+   "english": "distance, range",
+   "audio": "/audio/tanos/JLPT_N1/v_距離.mp3",
+   "level": "N1"
+  },
+  "車輪": {
+   "word": "車輪",
+   "kana": "しゃりん",
+   "english": "(car) wheel",
+   "audio": "/audio/tanos/JLPT_N2/v_車輪.mp3",
+   "level": "N2"
+  },
+  "軽い": {
+   "word": "軽い",
+   "kana": "かるい",
+   "english": "Light",
+   "audio": "/audio/tanos/JLPT_N5/v_軽い.mp3",
+   "level": "N5"
+  },
+  "載せる": {
+   "word": "載せる",
+   "kana": "のせる",
+   "english": "to place on (something), to take on board, to give a ride",
+   "audio": "/audio/tanos/JLPT_N2/v_載せる.mp3",
+   "level": "N2"
+  },
+  "輸入": {
+   "word": "輸入",
+   "kana": "ゆにゅう",
+   "english": "importation, import, introduction",
+   "audio": "/audio/tanos/JLPT_N3/v_輸入.mp3",
+   "level": "N3"
+  },
+  "輸出": {
+   "word": "輸出",
+   "kana": "ゆしゅつ",
+   "english": "export",
+   "audio": "/audio/tanos/JLPT_N3/v_輸出.mp3",
+   "level": "N3"
+  },
+  "辛い": {
+   "word": "辛い",
+   "kana": "からい",
+   "english": "Spicy",
+   "audio": "/audio/tanos/JLPT_N5/v_辛い.mp3",
+   "level": "N5"
+  },
+  "辛抱": {
+   "word": "辛抱",
+   "kana": "しんぼう",
+   "english": "patience, endurance",
+   "audio": "/audio/tanos/JLPT_N1/v_辛抱.mp3",
+   "level": "N1"
+  },
+  "農家": {
+   "word": "農家",
+   "kana": "のうか",
+   "english": "farmer, farm family",
+   "audio": "/audio/tanos/JLPT_N3/v_農家.mp3",
+   "level": "N3"
+  },
+  "農業": {
+   "word": "農業",
+   "kana": "のうぎょう",
+   "english": "agriculture",
+   "audio": "/audio/tanos/JLPT_N3/v_農業.mp3",
+   "level": "N3"
+  },
+  "返す": {
+   "word": "返す",
+   "kana": "かえす",
+   "english": "to return something",
+   "audio": "/audio/tanos/JLPT_N5/v_返す.mp3",
+   "level": "N5"
+  },
+  "返事": {
+   "word": "返事",
+   "kana": "へんじ",
+   "english": "reply",
+   "audio": "/audio/tanos/JLPT_N4/v_返事.mp3",
+   "level": "N4"
+  },
+  "返還": {
+   "word": "返還",
+   "kana": "へんかん",
+   "english": "return, restoration",
+   "audio": "/audio/tanos/JLPT_N1/v_返還.mp3",
+   "level": "N1"
+  },
+  "迫る": {
+   "word": "迫る",
+   "kana": "せまる",
+   "english": "to draw near, to press",
+   "audio": "/audio/tanos/JLPT_N2/v_迫る.mp3",
+   "level": "N2"
+  },
+  "通帳": {
+   "word": "通帳",
+   "kana": "つうちょう",
+   "english": "passbook",
+   "audio": "/audio/tanos/JLPT_N2/v_通帳.mp3",
+   "level": "N2"
+  },
+  "連れる": {
+   "word": "連れる",
+   "kana": "つれる",
+   "english": "to lead",
+   "audio": "/audio/tanos/JLPT_N4/v_連れる.mp3",
+   "level": "N4"
+  },
+  "連絡": {
+   "word": "連絡",
+   "kana": "れんらく",
+   "english": "contact",
+   "audio": "/audio/tanos/JLPT_N4/v_連絡.mp3",
+   "level": "N4"
+  },
+  "逮捕": {
+   "word": "逮捕",
+   "kana": "たいほ",
+   "english": "arrest, apprehension, capture",
+   "audio": "/audio/tanos/JLPT_N3/v_逮捕.mp3",
+   "level": "N3"
+  },
+  "運ぶ": {
+   "word": "運ぶ",
+   "kana": "はこぶ",
+   "english": "to transport",
+   "audio": "/audio/tanos/JLPT_N4/v_運ぶ.mp3",
+   "level": "N4"
+  },
+  "運賃": {
+   "word": "運賃",
+   "kana": "うんちん",
+   "english": "freight rates, shipping expenses, fare",
+   "audio": "/audio/tanos/JLPT_N1/v_運賃.mp3",
+   "level": "N1"
+  },
+  "運転": {
+   "word": "運転",
+   "kana": "うんてん",
+   "english": "operation, motion, driving",
+   "audio": "/audio/tanos/JLPT_N3/v_運転.mp3",
+   "level": "N3"
+  },
+  "道": {
+   "word": "道",
+   "kana": "みち",
+   "english": "street",
+   "audio": "/audio/tanos/JLPT_N5/v_道.mp3",
+   "level": "N5"
+  },
+  "遺跡": {
+   "word": "遺跡",
+   "kana": "いせき",
+   "english": "historic ruins (remains relics)",
+   "audio": "/audio/tanos/JLPT_N1/v_遺跡.mp3",
+   "level": "N1"
+  },
+  "還元": {
+   "word": "還元",
+   "kana": "かんげん",
+   "english": "resolution, reduction, return to origins",
+   "audio": "/audio/tanos/JLPT_N1/v_還元.mp3",
+   "level": "N1"
+  },
+  "郊外": {
+   "word": "郊外",
+   "kana": "こうがい",
+   "english": "outskirts",
+   "audio": "/audio/tanos/JLPT_N4/v_郊外.mp3",
+   "level": "N4"
+  },
+  "部屋": {
+   "word": "部屋",
+   "kana": "へや",
+   "english": "room",
+   "audio": "/audio/tanos/JLPT_N5/v_部屋.mp3",
+   "level": "N5"
+  },
+  "郵便局": {
+   "word": "郵便局",
+   "kana": "ゆうびんきょく",
+   "english": "post office",
+   "audio": "/audio/tanos/JLPT_N5/v_郵便局.mp3",
+   "level": "N5"
+  },
+  "都会": {
+   "word": "都会",
+   "kana": "とかい",
+   "english": "city",
+   "audio": "/audio/tanos/JLPT_N3/v_都会.mp3",
+   "level": "N3"
+  },
+  "都合": {
+   "word": "都合",
+   "kana": "つごう",
+   "english": "circumstances, convenience",
+   "audio": "/audio/tanos/JLPT_N4/v_都合.mp3",
+   "level": "N4"
+  },
+  "野菜": {
+   "word": "野菜",
+   "kana": "やさい",
+   "english": "vegetable",
+   "audio": "/audio/tanos/JLPT_N5/v_野菜.mp3",
+   "level": "N5"
+  },
+  "鉄砲": {
+   "word": "鉄砲",
+   "kana": "てっぽう",
+   "english": "gun",
+   "audio": "/audio/tanos/JLPT_N2/v_鉄砲.mp3",
+   "level": "N2"
+  },
+  "鉄鋼": {
+   "word": "鉄鋼",
+   "kana": "てっこう",
+   "english": "iron and steel",
+   "audio": "/audio/tanos/JLPT_N1/v_鉄鋼.mp3",
+   "level": "N1"
+  },
+  "鉱山": {
+   "word": "鉱山",
+   "kana": "こうざん",
+   "english": "mine (ore)",
+   "audio": "/audio/tanos/JLPT_N1/v_鉱山.mp3",
+   "level": "N1"
+  },
+  "鉱物": {
+   "word": "鉱物",
+   "kana": "こうぶつ",
+   "english": "mineral",
+   "audio": "/audio/tanos/JLPT_N2/v_鉱物.mp3",
+   "level": "N2"
+  },
+  "銀": {
+   "word": "銀",
+   "kana": "ぎん",
+   "english": "silver, silver coin, silver paint",
+   "audio": "/audio/tanos/JLPT_N3/v_銀.mp3",
+   "level": "N3"
+  },
+  "銀行": {
+   "word": "銀行",
+   "kana": "ぎんこう",
+   "english": "Bank",
+   "audio": "/audio/tanos/JLPT_N5/v_銀行.mp3",
+   "level": "N5"
+  },
+  "録音": {
+   "word": "録音",
+   "kana": "ろくおん",
+   "english": "(audio) recording",
+   "audio": "/audio/tanos/JLPT_N2/v_録音.mp3",
+   "level": "N2"
+  },
+  "閉じる": {
+   "word": "閉じる",
+   "kana": "とじる",
+   "english": "to close (e.g. book, eyes), to shut",
+   "audio": "/audio/tanos/JLPT_N3/v_閉じる.mp3",
+   "level": "N3"
+  },
+  "閉める": {
+   "word": "閉める",
+   "kana": "しめる",
+   "english": "to close something",
+   "audio": "/audio/tanos/JLPT_N5/v_閉める.mp3",
+   "level": "N5"
+  },
+  "開ける": {
+   "word": "開ける",
+   "kana": "あける",
+   "english": "to open",
+   "audio": "/audio/tanos/JLPT_N5/v_開ける.mp3",
+   "level": "N5"
+  },
+  "開始": {
+   "word": "開始",
+   "kana": "かいし",
+   "english": "start, commencement, beginning",
+   "audio": "/audio/tanos/JLPT_N3/v_開始.mp3",
+   "level": "N3"
+  },
+  "間に合う": {
+   "word": "間に合う",
+   "kana": "まにあう",
+   "english": "to be in time for",
+   "audio": "/audio/tanos/JLPT_N4/v_間に合う.mp3",
+   "level": "N4"
+  },
+  "関係": {
+   "word": "関係",
+   "kana": "かんけい",
+   "english": "relationship",
+   "audio": "/audio/tanos/JLPT_N4/v_関係.mp3",
+   "level": "N4"
+  },
+  "防ぐ": {
+   "word": "防ぐ",
+   "kana": "ふせぐ",
+   "english": "to defend (against), to protect, to prevent",
+   "audio": "/audio/tanos/JLPT_N3/v_防ぐ.mp3",
+   "level": "N3"
+  },
+  "限る": {
+   "word": "限る",
+   "kana": "かぎる",
+   "english": "to restrict, to limit, to confine",
+   "audio": "/audio/tanos/JLPT_N3/v_限る.mp3",
+   "level": "N3"
+  },
+  "陽気": {
+   "word": "陽気",
+   "kana": "ようき",
+   "english": "season, weather, cheerfulness",
+   "audio": "/audio/tanos/JLPT_N3/v_陽気.mp3",
+   "level": "N3"
+  },
+  "階段": {
+   "word": "階段",
+   "kana": "かいだん",
+   "english": "Stairs",
+   "audio": "/audio/tanos/JLPT_N5/v_階段.mp3",
+   "level": "N5"
+  },
+  "雪": {
+   "word": "雪",
+   "kana": "ゆき",
+   "english": "snow",
+   "audio": "/audio/tanos/JLPT_N5/v_雪.mp3",
+   "level": "N5"
+  },
+  "雲": {
+   "word": "雲",
+   "kana": "くも",
+   "english": "cloud",
+   "audio": "/audio/tanos/JLPT_N4/v_雲.mp3",
+   "level": "N4"
+  },
+  "雷": {
+   "word": "雷",
+   "kana": "かみなり",
+   "english": "thunder",
+   "audio": "/audio/tanos/JLPT_N3/v_雷.mp3",
+   "level": "N3"
+  },
+  "電柱": {
+   "word": "電柱",
+   "kana": "でんちゅう",
+   "english": "telephone pole, telegraph pole, lightpole",
+   "audio": "/audio/tanos/JLPT_N2/v_電柱.mp3",
+   "level": "N2"
+  },
+  "電気": {
+   "word": "電気",
+   "kana": "でんき",
+   "english": "electricity,electric light",
+   "audio": "/audio/tanos/JLPT_N5/v_電気.mp3",
+   "level": "N5"
+  },
+  "電話": {
+   "word": "電話",
+   "kana": "でんわ",
+   "english": "telephone",
+   "audio": "/audio/tanos/JLPT_N5/v_電話.mp3",
+   "level": "N5"
+  },
+  "電車": {
+   "word": "電車",
+   "kana": "でんしゃ",
+   "english": "electric train",
+   "audio": "/audio/tanos/JLPT_N5/v_電車.mp3",
+   "level": "N5"
+  },
+  "面積": {
+   "word": "面積",
+   "kana": "めんせき",
+   "english": "area",
+   "audio": "/audio/tanos/JLPT_N2/v_面積.mp3",
+   "level": "N2"
+  },
+  "音楽": {
+   "word": "音楽",
+   "kana": "おんがく",
+   "english": "Music",
+   "audio": "/audio/tanos/JLPT_N5/v_音楽.mp3",
+   "level": "N5"
+  },
+  "響く": {
+   "word": "響く",
+   "kana": "ひびく",
+   "english": "to resound",
+   "audio": "/audio/tanos/JLPT_N2/v_響く.mp3",
+   "level": "N2"
+  },
+  "顕微鏡": {
+   "word": "顕微鏡",
+   "kana": "けんびきょう",
+   "english": "microscope",
+   "audio": "/audio/tanos/JLPT_N2/v_顕微鏡.mp3",
+   "level": "N2"
+  },
+  "飲み物": {
+   "word": "飲み物",
+   "kana": "のみもの",
+   "english": "a drink",
+   "audio": "/audio/tanos/JLPT_N5/v_飲み物.mp3",
+   "level": "N5"
+  },
+  "飲む": {
+   "word": "飲む",
+   "kana": "のむ",
+   "english": "to drink",
+   "audio": "/audio/tanos/JLPT_N5/v_飲む.mp3",
+   "level": "N5"
+  },
+  "骨折": {
+   "word": "骨折",
+   "kana": "こっせつ",
+   "english": "bone fracture",
+   "audio": "/audio/tanos/JLPT_N3/v_骨折.mp3",
+   "level": "N3"
+  },
+  "高層": {
+   "word": "高層",
+   "kana": "こうそう",
+   "english": "upper",
+   "audio": "/audio/tanos/JLPT_N2/v_高層.mp3",
+   "level": "N2"
+  },
+  "高校": {
+   "word": "高校",
+   "kana": "こうこう",
+   "english": "high school",
+   "audio": "/audio/tanos/JLPT_N4/v_高校.mp3",
+   "level": "N4"
+  },
+  "鳥": {
+   "word": "鳥",
+   "kana": "とり",
+   "english": "bird",
+   "audio": "/audio/tanos/JLPT_N5/v_鳥.mp3",
+   "level": "N5"
+  },
+  "鳴く": {
+   "word": "鳴く",
+   "kana": "なく",
+   "english": "animal noise. to chirp, roar or croak etc.",
+   "audio": "/audio/tanos/JLPT_N5/v_鳴く.mp3",
+   "level": "N5"
+  },
+  "鳴る": {
+   "word": "鳴る",
+   "kana": "なる",
+   "english": "to sound",
+   "audio": "/audio/tanos/JLPT_N4/v_鳴る.mp3",
+   "level": "N4"
+  },
+  "黒板": {
+   "word": "黒板",
+   "kana": "こくばん",
+   "english": "blackboard",
+   "audio": "/audio/tanos/JLPT_N3/v_黒板.mp3",
+   "level": "N3"
+  }
+ },
+ "readings": {
+  "万": {
+   "on": [
+    "マン",
+    "バン"
+   ],
+   "kun": [
+    "よろず"
+   ]
+  },
+  "主": {
+   "on": [
+    "シュ",
+    "ス",
+    "シュウ"
+   ],
+   "kun": [
+    "ぬし",
+    "おも",
+    "あるじ"
+   ]
+  },
+  "人": {
+   "on": [
+    "ジン",
+    "ニン"
+   ],
+   "kun": [
+    "ひと"
+   ]
+  },
+  "今": {
+   "on": [
+    "コン",
+    "キン"
+   ],
+   "kun": [
+    "いま"
+   ]
+  },
+  "令": {
+   "on": [
+    "レイ"
+   ],
+   "kun": []
+  },
+  "休": {
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "やす(む)",
+    "やす(まる)",
+    "やす(める)"
+   ]
+  },
+  "住": {
+   "on": [
+    "ジュウ",
+    "ヂュウ",
+    "チュウ"
+   ],
+   "kun": [
+    "す(む)",
+    "す(まう)"
+   ]
+  },
+  "体": {
+   "on": [
+    "タイ",
+    "テイ"
+   ],
+   "kun": [
+    "からだ",
+    "かたち"
+   ]
+  },
+  "使": {
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "つか(う)",
+    "つか(い)"
+   ]
+  },
+  "例": {
+   "on": [
+    "レイ"
+   ],
+   "kun": [
+    "たと(える)"
+   ]
+  },
+  "便": {
+   "on": [
+    "ベン",
+    "ビン"
+   ],
+   "kun": [
+    "たよ(り)"
+   ]
+  },
+  "係": {
+   "on": [
+    "ケイ"
+   ],
+   "kun": [
+    "かか(る)",
+    "かかり",
+    "かか(わる)"
+   ]
+  },
+  "借": {
+   "on": [
+    "シャク"
+   ],
+   "kun": [
+    "か(りる)"
+   ]
+  },
+  "値": {
+   "on": [
+    "チ"
+   ],
+   "kun": [
+    "ね",
+    "あたい"
+   ]
+  },
+  "側": {
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "かわ",
+    "がわ",
+    "そば"
+   ]
+  },
+  "債": {
+   "on": [
+    "サイ"
+   ],
+   "kun": []
+  },
+  "働": {
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "はたら(く)"
+   ]
+  },
+  "像": {
+   "on": [
+    "ゾウ"
+   ],
+   "kun": []
+  },
+  "僚": {
+   "on": [
+    "リョウ"
+   ],
+   "kun": []
+  },
+  "儀": {
+   "on": [
+    "ギ"
+   ],
+   "kun": []
+  },
+  "億": {
+   "on": [
+    "オク"
+   ],
+   "kun": []
+  },
+  "入": {
+   "on": [
+    "ニュウ",
+    "ジュ"
+   ],
+   "kun": [
+    "い(る)",
+    "い(れる)",
+    "はい(る)"
+   ]
+  },
+  "八": {
+   "on": [
+    "ハチ",
+    "ハツ"
+   ],
+   "kun": [
+    "や",
+    "や(つ)",
+    "やっ(つ)"
+   ]
+  },
+  "刀": {
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "かたな",
+    "そり"
+   ]
+  },
+  "刊": {
+   "on": [
+    "カン"
+   ],
+   "kun": []
+  },
+  "刑": {
+   "on": [
+    "ケイ"
+   ],
+   "kun": []
+  },
+  "列": {
+   "on": [
+    "レツ",
+    "レ"
+   ],
+   "kun": []
+  },
+  "券": {
+   "on": [
+    "ケン"
+   ],
+   "kun": []
+  },
+  "則": {
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "のっと(る)",
+    "のり",
+    "すなわち"
+   ]
+  },
+  "副": {
+   "on": [
+    "フク"
+   ],
+   "kun": []
+  },
+  "力": {
+   "on": [
+    "リョク",
+    "リキ",
+    "リイ"
+   ],
+   "kun": [
+    "ちから"
+   ]
+  },
+  "功": {
+   "on": [
+    "コウ",
+    "ク"
+   ],
+   "kun": [
+    "いさお"
+   ]
+  },
+  "効": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "き(く)",
+    "ききめ",
+    "なら(う)"
+   ]
+  },
+  "動": {
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "うご(く)",
+    "うご(かす)"
+   ]
+  },
+  "募": {
+   "on": [
+    "ボ"
+   ],
+   "kun": [
+    "つの(る)"
+   ]
+  },
+  "勧": {
+   "on": [
+    "カン",
+    "ケン"
+   ],
+   "kun": [
+    "すす(める)"
+   ]
+  },
+  "千": {
+   "on": [
+    "セン"
+   ],
+   "kun": [
+    "ち"
+   ]
+  },
+  "午": {
+   "on": [
+    "ゴ"
+   ],
+   "kun": [
+    "うま"
+   ]
+  },
+  "卒": {
+   "on": [
+    "ソツ",
+    "シュツ"
+   ],
+   "kun": [
+    "そっ(する)",
+    "お(える)",
+    "お(わる)"
+   ]
+  },
+  "句": {
+   "on": [
+    "ク"
+   ],
+   "kun": []
+  },
+  "右": {
+   "on": [
+    "ウ",
+    "ユウ"
+   ],
+   "kun": [
+    "みぎ"
+   ]
+  },
+  "哀": {
+   "on": [
+    "アイ"
+   ],
+   "kun": [
+    "あわ(れ)",
+    "あわ(れむ)",
+    "かな(しい)"
+   ]
+  },
+  "問": {
+   "on": [
+    "モン"
+   ],
+   "kun": [
+    "と(う)",
+    "と(い)",
+    "とん"
+   ]
+  },
+  "噴": {
+   "on": [
+    "フン"
+   ],
+   "kun": [
+    "ふ(く)"
+   ]
+  },
+  "因": {
+   "on": [
+    "イン"
+   ],
+   "kun": [
+    "よ(る)",
+    "ちな(む)"
+   ]
+  },
+  "困": {
+   "on": [
+    "コン"
+   ],
+   "kun": [
+    "こま(る)"
+   ]
+  },
+  "土": {
+   "on": [
+    "ド",
+    "ト"
+   ],
+   "kun": [
+    "つち"
+   ]
+  },
+  "坂": {
+   "on": [
+    "ハン"
+   ],
+   "kun": [
+    "さか"
+   ]
+  },
+  "坊": {
+   "on": [],
+   "kun": []
+  },
+  "型": {
+   "on": [
+    "ケイ"
+   ],
+   "kun": [
+    "かた"
+   ]
+  },
+  "堤": {
+   "on": [
+    "テイ"
+   ],
+   "kun": [
+    "つつみ"
+   ]
+  },
+  "場": {
+   "on": [
+    "ジョウ",
+    "チョウ"
+   ],
+   "kun": [
+    "ば"
+   ]
+  },
+  "墓": {
+   "on": [
+    "ボ"
+   ],
+   "kun": [
+    "はか"
+   ]
+  },
+  "増": {
+   "on": [
+    "ゾウ"
+   ],
+   "kun": [
+    "ま(す)",
+    "ま(し)",
+    "ふ(える)"
+   ]
+  },
+  "壊": {
+   "on": [
+    "カイ",
+    "エ"
+   ],
+   "kun": [
+    "こわ(す)",
+    "こわ(れる)",
+    "やぶ(る)"
+   ]
+  },
+  "士": {
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "さむらい"
+   ]
+  },
+  "大": {
+   "on": [
+    "ダイ",
+    "タイ"
+   ],
+   "kun": [
+    "おお",
+    "おお(きい)"
+   ]
+  },
+  "天": {
+   "on": [
+    "テン"
+   ],
+   "kun": [
+    "あまつ",
+    "あめ",
+    "あま"
+   ]
+  },
+  "太": {
+   "on": [
+    "タイ",
+    "タ"
+   ],
+   "kun": [
+    "ふと(い)",
+    "ふと(る)"
+   ]
+  },
+  "夫": {
+   "on": [
+    "フ",
+    "フウ",
+    "ブ"
+   ],
+   "kun": [
+    "おっと",
+    "それ"
+   ]
+  },
+  "失": {
+   "on": [
+    "シツ"
+   ],
+   "kun": [
+    "うしな(う)",
+    "う(せる)"
+   ]
+  },
+  "妨": {
+   "on": [
+    "ボウ"
+   ],
+   "kun": [
+    "さまた(げる)"
+   ]
+  },
+  "姓": {
+   "on": [
+    "セイ",
+    "ショウ"
+   ],
+   "kun": []
+  },
+  "委": {
+   "on": [
+    "イ"
+   ],
+   "kun": [
+    "ゆだ(ねる)"
+   ]
+  },
+  "婦": {
+   "on": [
+    "フ"
+   ],
+   "kun": [
+    "よめ"
+   ]
+  },
+  "字": {
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "あざ",
+    "あざな"
+   ]
+  },
+  "季": {
+   "on": [
+    "キ"
+   ],
+   "kun": []
+  },
+  "学": {
+   "on": [
+    "ガク"
+   ],
+   "kun": [
+    "まな(ぶ)"
+   ]
+  },
+  "孫": {
+   "on": [
+    "ソン"
+   ],
+   "kun": [
+    "まご"
+   ]
+  },
+  "官": {
+   "on": [
+    "カン"
+   ],
+   "kun": []
+  },
+  "富": {
+   "on": [
+    "フ",
+    "フウ"
+   ],
+   "kun": [
+    "と(む)",
+    "とみ"
+   ]
+  },
+  "寮": {
+   "on": [
+    "リョウ"
+   ],
+   "kun": []
+  },
+  "導": {
+   "on": [
+    "ドウ"
+   ],
+   "kun": [
+    "みちび(く)"
+   ]
+  },
+  "層": {
+   "on": [
+    "ソウ"
+   ],
+   "kun": []
+  },
+  "峡": {
+   "on": [
+    "キョウ",
+    "コウ"
+   ],
+   "kun": [
+    "はざま"
+   ]
+  },
+  "峰": {
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "みね",
+    "ね"
+   ]
+  },
+  "島": {
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "しま"
+   ]
+  },
+  "左": {
+   "on": [
+    "サ",
+    "シャ"
+   ],
+   "kun": [
+    "ひだり"
+   ]
+  },
+  "巻": {
+   "on": [
+    "カン",
+    "ケン"
+   ],
+   "kun": [
+    "ま(く)",
+    "まき",
+    "ま(き)"
+   ]
+  },
+  "帰": {
+   "on": [
+    "キ"
+   ],
+   "kun": [
+    "かえ(る)",
+    "かえ(す)",
+    "おく(る)"
+   ]
+  },
+  "帳": {
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "とばり"
+   ]
+  },
+  "幅": {
+   "on": [
+    "フク"
+   ],
+   "kun": [
+    "はば"
+   ]
+  },
+  "幕": {
+   "on": [
+    "マク",
+    "バク"
+   ],
+   "kun": [
+    "とばり"
+   ]
+  },
+  "干": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "ほ(す)",
+    "ほ(し)",
+    "ひ(る)"
+   ]
+  },
+  "幸": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "さいわ(い)",
+    "さち",
+    "しあわ(せ)"
+   ]
+  },
+  "延": {
+   "on": [
+    "エン"
+   ],
+   "kun": [
+    "の(びる)",
+    "の(べる)",
+    "の(べ)"
+   ]
+  },
+  "廷": {
+   "on": [
+    "テイ"
+   ],
+   "kun": []
+  },
+  "張": {
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "は(る)"
+   ]
+  },
+  "形": {
+   "on": [
+    "ケイ",
+    "ギョウ"
+   ],
+   "kun": [
+    "かた",
+    "かたち",
+    "なり"
+   ]
+  },
+  "役": {
+   "on": [
+    "ヤク",
+    "エキ"
+   ],
+   "kun": []
+  },
+  "往": {
+   "on": [
+    "オウ"
+   ],
+   "kun": [
+    "い(く)",
+    "いにしえ",
+    "さき(に)"
+   ]
+  },
+  "径": {
+   "on": [
+    "ケイ"
+   ],
+   "kun": [
+    "みち",
+    "こみち",
+    "さしわたし"
+   ]
+  },
+  "待": {
+   "on": [
+    "タイ"
+   ],
+   "kun": [
+    "ま(つ)"
+   ]
+  },
+  "徒": {
+   "on": [
+    "ト"
+   ],
+   "kun": [
+    "いたずら",
+    "あだ"
+   ]
+  },
+  "従": {
+   "on": [
+    "ジュウ",
+    "ショウ",
+    "ジュ"
+   ],
+   "kun": [
+    "したが(う)",
+    "したが(える)",
+    "より"
+   ]
+  },
+  "復": {
+   "on": [
+    "フク"
+   ],
+   "kun": [
+    "また"
+   ]
+  },
+  "微": {
+   "on": [
+    "ビ"
+   ],
+   "kun": [
+    "かす(か)"
+   ]
+  },
+  "徴": {
+   "on": [
+    "チョウ",
+    "チ"
+   ],
+   "kun": [
+    "しるし"
+   ]
+  },
+  "快": {
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "こころよ(い)"
+   ]
+  },
+  "急": {
+   "on": [
+    "キュウ"
+   ],
+   "kun": [
+    "いそ(ぐ)",
+    "いそ(ぎ)",
+    "せ(く)"
+   ]
+  },
+  "性": {
+   "on": [
+    "セイ",
+    "ショウ"
+   ],
+   "kun": [
+    "さが"
+   ]
+  },
+  "息": {
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "いき"
+   ]
+  },
+  "情": {
+   "on": [
+    "ジョウ",
+    "セイ"
+   ],
+   "kun": [
+    "なさ(け)"
+   ]
+  },
+  "惜": {
+   "on": [
+    "セキ"
+   ],
+   "kun": [
+    "お(しい)",
+    "お(しむ)"
+   ]
+  },
+  "慣": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "な(れる)",
+    "な(らす)"
+   ]
+  },
+  "慨": {
+   "on": [
+    "ガイ"
+   ],
+   "kun": [
+    "なげ(く)"
+   ]
+  },
+  "憎": {
+   "on": [
+    "ゾウ"
+   ],
+   "kun": [
+    "にく(む)",
+    "にく(い)",
+    "にく(らしい)"
+   ]
+  },
+  "憤": {
+   "on": [
+    "フン"
+   ],
+   "kun": [
+    "いきどお(る)"
+   ]
+  },
+  "憶": {
+   "on": [
+    "オク"
+   ],
+   "kun": []
+  },
+  "懐": {
+   "on": [
+    "カイ",
+    "エ"
+   ],
+   "kun": [
+    "ふところ",
+    "なつ(かしい)",
+    "なつ(かしむ)"
+   ]
+  },
+  "批": {
+   "on": [
+    "ヒ"
+   ],
+   "kun": []
+  },
+  "投": {
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "な(げる)"
+   ]
+  },
+  "抗": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "あらが(う)"
+   ]
+  },
+  "折": {
+   "on": [
+    "セツ",
+    "シャク"
+   ],
+   "kun": [
+    "お(る)",
+    "おり",
+    "お(り)"
+   ]
+  },
+  "抱": {
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "だ(く)",
+    "いだ(く)",
+    "かか(える)"
+   ]
+  },
+  "拍": {
+   "on": [
+    "ハク",
+    "ヒョウ"
+   ],
+   "kun": []
+  },
+  "拒": {
+   "on": [
+    "キョ",
+    "ゴ"
+   ],
+   "kun": [
+    "こば(む)"
+   ]
+  },
+  "招": {
+   "on": [
+    "ショウ"
+   ],
+   "kun": [
+    "まね(く)"
+   ]
+  },
+  "拡": {
+   "on": [
+    "カク",
+    "コウ"
+   ],
+   "kun": [
+    "ひろ(がる)",
+    "ひろ(げる)",
+    "ひろ(める)"
+   ]
+  },
+  "拾": {
+   "on": [
+    "シュウ",
+    "ジュウ"
+   ],
+   "kun": [
+    "ひろ(う)"
+   ]
+  },
+  "持": {
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "も(つ)",
+    "も(てる)"
+   ]
+  },
+  "挟": {
+   "on": [
+    "キョウ",
+    "ショウ"
+   ],
+   "kun": [
+    "はさ(む)",
+    "はさ(まる)",
+    "わきばさ(む)"
+   ]
+  },
+  "捕": {
+   "on": [
+    "ホ"
+   ],
+   "kun": [
+    "と(らえる)",
+    "と(らわれる)",
+    "と(る)"
+   ]
+  },
+  "捨": {
+   "on": [
+    "シャ"
+   ],
+   "kun": [
+    "す(てる)"
+   ]
+  },
+  "掃": {
+   "on": [
+    "ソウ",
+    "シュ"
+   ],
+   "kun": [
+    "は(く)"
+   ]
+  },
+  "探": {
+   "on": [
+    "タン"
+   ],
+   "kun": [
+    "さぐ(る)",
+    "さが(す)"
+   ]
+  },
+  "措": {
+   "on": [
+    "ソ"
+   ],
+   "kun": [
+    "お(く)"
+   ]
+  },
+  "提": {
+   "on": [
+    "テイ",
+    "チョウ",
+    "ダイ"
+   ],
+   "kun": [
+    "さ(げる)"
+   ]
+  },
+  "援": {
+   "on": [
+    "エン"
+   ],
+   "kun": []
+  },
+  "撮": {
+   "on": [
+    "サツ"
+   ],
+   "kun": [
+    "と(る)",
+    "つま(む)"
+   ]
+  },
+  "攻": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "せ(める)"
+   ]
+  },
+  "方": {
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "かた"
+   ]
+  },
+  "旅": {
+   "on": [
+    "リョ"
+   ],
+   "kun": [
+    "たび"
+   ]
+  },
+  "族": {
+   "on": [
+    "ゾク"
+   ],
+   "kun": []
+  },
+  "日": {
+   "on": [
+    "ニチ",
+    "ジツ"
+   ],
+   "kun": [
+    "ひ"
+   ]
+  },
+  "旬": {
+   "on": [
+    "ジュン",
+    "シュン"
+   ],
+   "kun": []
+  },
+  "時": {
+   "on": [
+    "ジ"
+   ],
+   "kun": [
+    "とき"
+   ]
+  },
+  "晴": {
+   "on": [
+    "セイ"
+   ],
+   "kun": [
+    "は(れる)",
+    "は(れ)",
+    "は(らす)"
+   ]
+  },
+  "暑": {
+   "on": [
+    "ショ"
+   ],
+   "kun": [
+    "あつ(い)"
+   ]
+  },
+  "暖": {
+   "on": [
+    "ダン",
+    "ノン"
+   ],
+   "kun": [
+    "あたた(か)",
+    "あたた(かい)",
+    "あたた(まる)"
+   ]
+  },
+  "暫": {
+   "on": [
+    "ザン"
+   ],
+   "kun": [
+    "しばら(く)"
+   ]
+  },
+  "暮": {
+   "on": [
+    "ボ"
+   ],
+   "kun": [
+    "く(れる)",
+    "く(らす)"
+   ]
+  },
+  "最": {
+   "on": [
+    "サイ",
+    "シュ"
+   ],
+   "kun": [
+    "もっと(も)",
+    "つま"
+   ]
+  },
+  "未": {
+   "on": [
+    "ミ",
+    "ビ"
+   ],
+   "kun": [
+    "いま(だ)",
+    "ま(だ)",
+    "ひつじ"
+   ]
+  },
+  "末": {
+   "on": [
+    "マツ",
+    "バツ"
+   ],
+   "kun": [
+    "すえ",
+    "うら",
+    "うれ"
+   ]
+  },
+  "板": {
+   "on": [
+    "ハン",
+    "バン"
+   ],
+   "kun": [
+    "いた"
+   ]
+  },
+  "析": {
+   "on": [
+    "セキ"
+   ],
+   "kun": []
+  },
+  "柱": {
+   "on": [
+    "チュウ"
+   ],
+   "kun": [
+    "はしら"
+   ]
+  },
+  "校": {
+   "on": [
+    "コウ",
+    "キョウ"
+   ],
+   "kun": []
+  },
+  "根": {
+   "on": [
+    "コン"
+   ],
+   "kun": [
+    "ね"
+   ]
+  },
+  "栽": {
+   "on": [
+    "サイ"
+   ],
+   "kun": []
+  },
+  "植": {
+   "on": [
+    "ショク"
+   ],
+   "kun": [
+    "う(える)",
+    "う(わる)"
+   ]
+  },
+  "検": {
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "しら(べる)"
+   ]
+  },
+  "楽": {
+   "on": [
+    "ガク",
+    "ラク",
+    "ゴウ"
+   ],
+   "kun": [
+    "たの(しい)",
+    "たの(しむ)",
+    "この(む)"
+   ]
+  },
+  "概": {
+   "on": [
+    "ガイ"
+   ],
+   "kun": [
+    "おおむ(ね)"
+   ]
+  },
+  "構": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "かま(える)",
+    "かま(う)"
+   ]
+  },
+  "標": {
+   "on": [
+    "ヒョウ"
+   ],
+   "kun": [
+    "しるべ",
+    "しるし"
+   ]
+  },
+  "権": {
+   "on": [
+    "ケン",
+    "ゴン"
+   ],
+   "kun": [
+    "おもり",
+    "かり",
+    "はか(る)"
+   ]
+  },
+  "歓": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "よろこ(ぶ)"
+   ]
+  },
+  "母": {
+   "on": [
+    "ボ"
+   ],
+   "kun": [
+    "はは",
+    "も"
+   ]
+  },
+  "毎": {
+   "on": [
+    "マイ"
+   ],
+   "kun": [
+    "ごと"
+   ]
+  },
+  "比": {
+   "on": [
+    "ヒ"
+   ],
+   "kun": [
+    "くら(べる)"
+   ]
+  },
+  "気": {
+   "on": [
+    "キ",
+    "ケ"
+   ],
+   "kun": [
+    "き"
+   ]
+  },
+  "水": {
+   "on": [
+    "スイ"
+   ],
+   "kun": [
+    "みず"
+   ]
+  },
+  "氷": {
+   "on": [
+    "ヒョウ"
+   ],
+   "kun": [
+    "こおり",
+    "ひ",
+    "こお(る)"
+   ]
+  },
+  "永": {
+   "on": [
+    "エイ"
+   ],
+   "kun": [
+    "なが(い)"
+   ]
+  },
+  "汗": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "あせ"
+   ]
+  },
+  "汚": {
+   "on": [
+    "オ"
+   ],
+   "kun": [
+    "けが(す)",
+    "けが(れる)",
+    "けが(らわしい)"
+   ]
+  },
+  "決": {
+   "on": [
+    "ケツ"
+   ],
+   "kun": [
+    "き(める)",
+    "き(まる)",
+    "さ(く)"
+   ]
+  },
+  "汽": {
+   "on": [
+    "キ"
+   ],
+   "kun": []
+  },
+  "泊": {
+   "on": [
+    "ハク"
+   ],
+   "kun": [
+    "と(まる)",
+    "と(める)"
+   ]
+  },
+  "泡": {
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "あわ"
+   ]
+  },
+  "注": {
+   "on": [
+    "チュウ"
+   ],
+   "kun": [
+    "そそ(ぐ)",
+    "さ(す)",
+    "つ(ぐ)"
+   ]
+  },
+  "深": {
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "ふか(い)",
+    "ふか(まる)",
+    "ふか(める)"
+   ]
+  },
+  "清": {
+   "on": [
+    "セイ",
+    "ショウ",
+    "シン"
+   ],
+   "kun": [
+    "きよ(い)",
+    "きよ(まる)",
+    "きよ(める)"
+   ]
+  },
+  "測": {
+   "on": [
+    "ソク"
+   ],
+   "kun": [
+    "はか(る)"
+   ]
+  },
+  "湯": {
+   "on": [
+    "トウ"
+   ],
+   "kun": [
+    "ゆ"
+   ]
+  },
+  "漂": {
+   "on": [
+    "ヒョウ"
+   ],
+   "kun": [
+    "ただよ(う)"
+   ]
+  },
+  "漸": {
+   "on": [
+    "ゼン"
+   ],
+   "kun": [
+    "ようや(く)",
+    "やや",
+    "ようよ(う)"
+   ]
+  },
+  "濃": {
+   "on": [
+    "ノウ"
+   ],
+   "kun": [
+    "こ(い)"
+   ]
+  },
+  "烈": {
+   "on": [
+    "レツ"
+   ],
+   "kun": [
+    "はげ(しい)"
+   ]
+  },
+  "然": {
+   "on": [
+    "ゼン",
+    "ネン"
+   ],
+   "kun": [
+    "しか",
+    "しか(り)",
+    "しか(し)"
+   ]
+  },
+  "燃": {
+   "on": [
+    "ネン"
+   ],
+   "kun": [
+    "も(える)",
+    "も(やす)",
+    "も(す)"
+   ]
+  },
+  "版": {
+   "on": [
+    "ハン"
+   ],
+   "kun": []
+  },
+  "牛": {
+   "on": [
+    "ギュウ"
+   ],
+   "kun": [
+    "うし"
+   ]
+  },
+  "特": {
+   "on": [
+    "トク"
+   ],
+   "kun": []
+  },
+  "犠": {
+   "on": [
+    "ギ",
+    "キ"
+   ],
+   "kun": [
+    "いけにえ"
+   ]
+  },
+  "犬": {
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "いぬ"
+   ]
+  },
+  "狭": {
+   "on": [
+    "キョウ",
+    "コウ"
+   ],
+   "kun": [
+    "せま(い)",
+    "せば(める)",
+    "せば(まる)"
+   ]
+  },
+  "率": {
+   "on": [
+    "ソツ",
+    "リツ",
+    "シュツ"
+   ],
+   "kun": [
+    "ひき(いる)"
+   ]
+  },
+  "玉": {
+   "on": [
+    "ギョク"
+   ],
+   "kun": [
+    "たま"
+   ]
+  },
+  "王": {
+   "on": [
+    "オウ",
+    "-ノウ"
+   ],
+   "kun": []
+  },
+  "環": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "わ"
+   ]
+  },
+  "田": {
+   "on": [
+    "デン"
+   ],
+   "kun": [
+    "た"
+   ]
+  },
+  "由": {
+   "on": [
+    "ユ",
+    "ユウ",
+    "ユイ"
+   ],
+   "kun": [
+    "よし",
+    "よ(る)"
+   ]
+  },
+  "申": {
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "もう(す)",
+    "もう(し)",
+    "さる"
+   ]
+  },
+  "療": {
+   "on": [
+    "リョウ"
+   ],
+   "kun": []
+  },
+  "白": {
+   "on": [
+    "ハク",
+    "ビャク"
+   ],
+   "kun": [
+    "しろ",
+    "しら",
+    "しろ(い)"
+   ]
+  },
+  "百": {
+   "on": [
+    "ヒャク",
+    "ビャク"
+   ],
+   "kun": [
+    "もも"
+   ]
+  },
+  "皆": {
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "みな",
+    "みんな"
+   ]
+  },
+  "目": {
+   "on": [
+    "モク",
+    "ボク"
+   ],
+   "kun": [
+    "め",
+    "ま"
+   ]
+  },
+  "眼": {
+   "on": [
+    "ガン",
+    "ゲン"
+   ],
+   "kun": [
+    "まなこ",
+    "め"
+   ]
+  },
+  "矢": {
+   "on": [
+    "シ"
+   ],
+   "kun": [
+    "や"
+   ]
+  },
+  "石": {
+   "on": [
+    "セキ",
+    "シャク",
+    "コク"
+   ],
+   "kun": [
+    "いし"
+   ]
+  },
+  "砲": {
+   "on": [
+    "ホウ"
+   ],
+   "kun": []
+  },
+  "祈": {
+   "on": [
+    "キ"
+   ],
+   "kun": [
+    "いの(る)"
+   ]
+  },
+  "祖": {
+   "on": [
+    "ソ"
+   ],
+   "kun": []
+  },
+  "票": {
+   "on": [
+    "ヒョウ"
+   ],
+   "kun": []
+  },
+  "福": {
+   "on": [
+    "フク"
+   ],
+   "kun": []
+  },
+  "積": {
+   "on": [
+    "セキ"
+   ],
+   "kun": [
+    "つ(む)",
+    "つ(もる)",
+    "つ(もり)"
+   ]
+  },
+  "管": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "くだ"
+   ]
+  },
+  "粉": {
+   "on": [
+    "フン"
+   ],
+   "kun": [
+    "デシメートル",
+    "こ",
+    "こな"
+   ]
+  },
+  "精": {
+   "on": [
+    "セイ",
+    "ショウ"
+   ],
+   "kun": [
+    "しら(げる)",
+    "くわ(しい)"
+   ]
+  },
+  "紛": {
+   "on": [
+    "フン"
+   ],
+   "kun": [
+    "まぎ(れる)",
+    "まぎ(らす)",
+    "まぎ(らわす)"
+   ]
+  },
+  "紹": {
+   "on": [
+    "ショウ"
+   ],
+   "kun": []
+  },
+  "組": {
+   "on": [
+    "ソ"
+   ],
+   "kun": [
+    "く(む)",
+    "くみ"
+   ]
+  },
+  "経": {
+   "on": [
+    "ケイ",
+    "キョウ",
+    "キン"
+   ],
+   "kun": [
+    "へ(る)",
+    "た(つ)",
+    "たていと"
+   ]
+  },
+  "絞": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "しぼ(る)",
+    "し(める)",
+    "し(まる)"
+   ]
+  },
+  "続": {
+   "on": [
+    "ゾク",
+    "ショク",
+    "コウ"
+   ],
+   "kun": [
+    "つづ(く)",
+    "つづ(ける)",
+    "つぐ(ない)"
+   ]
+  },
+  "綱": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "つな"
+   ]
+  },
+  "網": {
+   "on": [
+    "モウ"
+   ],
+   "kun": [
+    "あみ"
+   ]
+  },
+  "緑": {
+   "on": [
+    "リョク",
+    "ロク"
+   ],
+   "kun": [
+    "みどり"
+   ]
+  },
+  "緩": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "ゆる(い)",
+    "ゆる(やか)",
+    "ゆる(む)"
+   ]
+  },
+  "縁": {
+   "on": [
+    "エン",
+    "-ネン"
+   ],
+   "kun": [
+    "ふち",
+    "ふち(どる)",
+    "ゆかり"
+   ]
+  },
+  "縫": {
+   "on": [
+    "ホウ"
+   ],
+   "kun": [
+    "ぬ(う)"
+   ]
+  },
+  "績": {
+   "on": [
+    "セキ"
+   ],
+   "kun": []
+  },
+  "織": {
+   "on": [
+    "ショク",
+    "シキ"
+   ],
+   "kun": [
+    "お(る)",
+    "お(り)",
+    "おり"
+   ]
+  },
+  "置": {
+   "on": [
+    "チ"
+   ],
+   "kun": [
+    "お(く)"
+   ]
+  },
+  "署": {
+   "on": [
+    "ショ"
+   ],
+   "kun": []
+  },
+  "義": {
+   "on": [
+    "ギ"
+   ],
+   "kun": []
+  },
+  "老": {
+   "on": [
+    "ロウ"
+   ],
+   "kun": [
+    "お(いる)",
+    "ふ(ける)"
+   ]
+  },
+  "考": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "かんが(える)",
+    "かんが(え)"
+   ]
+  },
+  "聞": {
+   "on": [
+    "ブン",
+    "モン"
+   ],
+   "kun": [
+    "き(く)",
+    "き(こえる)"
+   ]
+  },
+  "職": {
+   "on": [
+    "ショク",
+    "ソク"
+   ],
+   "kun": []
+  },
+  "胞": {
+   "on": [
+    "ホウ"
+   ],
+   "kun": []
+  },
+  "腹": {
+   "on": [
+    "フク"
+   ],
+   "kun": [
+    "はら"
+   ]
+  },
+  "臓": {
+   "on": [
+    "ゾウ"
+   ],
+   "kun": [
+    "はらわた"
+   ]
+  },
+  "自": {
+   "on": [
+    "ジ",
+    "シ"
+   ],
+   "kun": [
+    "みずか(ら)",
+    "おの(ずから)",
+    "おの(ずと)"
+   ]
+  },
+  "舗": {
+   "on": [
+    "ホ"
+   ],
+   "kun": []
+  },
+  "航": {
+   "on": [
+    "コウ"
+   ],
+   "kun": []
+  },
+  "若": {
+   "on": [
+    "ジャク",
+    "ニャク",
+    "ニャ"
+   ],
+   "kun": [
+    "わか(い)",
+    "わか",
+    "も(しくわ)"
+   ]
+  },
+  "苦": {
+   "on": [
+    "ク"
+   ],
+   "kun": [
+    "くる(しい)",
+    "くる(しむ)",
+    "くる(しめる)"
+   ]
+  },
+  "茶": {
+   "on": [
+    "チャ",
+    "サ"
+   ],
+   "kun": []
+  },
+  "菜": {
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "な"
+   ]
+  },
+  "著": {
+   "on": [
+    "チョ",
+    "チャク"
+   ],
+   "kun": [
+    "あらわ(す)",
+    "いちじる(しい)"
+   ]
+  },
+  "蔵": {
+   "on": [
+    "ゾウ",
+    "ソウ"
+   ],
+   "kun": [
+    "くら",
+    "おさ(める)",
+    "かく(れる)"
+   ]
+  },
+  "薬": {
+   "on": [
+    "ヤク"
+   ],
+   "kun": [
+    "くすり"
+   ]
+  },
+  "蜂": {
+   "on": [],
+   "kun": []
+  },
+  "衝": {
+   "on": [
+    "ショウ"
+   ],
+   "kun": [
+    "つ(く)"
+   ]
+  },
+  "衡": {
+   "on": [
+    "コウ"
+   ],
+   "kun": []
+  },
+  "衰": {
+   "on": [
+    "スイ"
+   ],
+   "kun": [
+    "おとろ(える)"
+   ]
+  },
+  "衷": {
+   "on": [
+    "チュウ"
+   ],
+   "kun": []
+  },
+  "裁": {
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "た(つ)",
+    "さば(く)"
+   ]
+  },
+  "裂": {
+   "on": [
+    "レツ"
+   ],
+   "kun": [
+    "さ(く)",
+    "さ(ける)"
+   ]
+  },
+  "補": {
+   "on": [
+    "ホ"
+   ],
+   "kun": [
+    "おぎな(う)"
+   ]
+  },
+  "複": {
+   "on": [
+    "フク"
+   ],
+   "kun": []
+  },
+  "観": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "み(る)",
+    "しめ(す)"
+   ]
+  },
+  "設": {
+   "on": [
+    "セツ"
+   ],
+   "kun": [
+    "もう(ける)"
+   ]
+  },
+  "話": {
+   "on": [
+    "ワ"
+   ],
+   "kun": [
+    "はな(す)",
+    "はなし"
+   ]
+  },
+  "語": {
+   "on": [
+    "ゴ"
+   ],
+   "kun": [
+    "かた(る)",
+    "かた(らう)"
+   ]
+  },
+  "読": {
+   "on": [
+    "ドク",
+    "トク",
+    "トウ"
+   ],
+   "kun": [
+    "よ(む)"
+   ]
+  },
+  "論": {
+   "on": [
+    "ロン"
+   ],
+   "kun": [
+    "あげつら(う)"
+   ]
+  },
+  "講": {
+   "on": [
+    "コウ"
+   ],
+   "kun": []
+  },
+  "識": {
+   "on": [
+    "シキ"
+   ],
+   "kun": [
+    "し(る)",
+    "しる(す)"
+   ]
+  },
+  "議": {
+   "on": [
+    "ギ"
+   ],
+   "kun": []
+  },
+  "象": {
+   "on": [
+    "ショウ",
+    "ゾウ"
+   ],
+   "kun": [
+    "かたど(る)"
+   ]
+  },
+  "貧": {
+   "on": [
+    "ヒン",
+    "ビン"
+   ],
+   "kun": [
+    "まず(しい)"
+   ]
+  },
+  "貨": {
+   "on": [
+    "カ"
+   ],
+   "kun": [
+    "たから"
+   ]
+  },
+  "販": {
+   "on": [
+    "ハン"
+   ],
+   "kun": []
+  },
+  "貫": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "つらぬ(く)",
+    "ぬ(く)",
+    "ぬき"
+   ]
+  },
+  "買": {
+   "on": [
+    "バイ"
+   ],
+   "kun": [
+    "か(う)"
+   ]
+  },
+  "貸": {
+   "on": [
+    "タイ"
+   ],
+   "kun": [
+    "か(す)",
+    "か(し)",
+    "かし"
+   ]
+  },
+  "賃": {
+   "on": [
+    "チン"
+   ],
+   "kun": []
+  },
+  "購": {
+   "on": [
+    "コウ"
+   ],
+   "kun": []
+  },
+  "贈": {
+   "on": [
+    "ゾウ",
+    "ソウ"
+   ],
+   "kun": [
+    "おく(る)"
+   ]
+  },
+  "距": {
+   "on": [
+    "キョ"
+   ],
+   "kun": [
+    "へだ(たる)",
+    "けづめ"
+   ]
+  },
+  "軽": {
+   "on": [
+    "ケイ",
+    "キョウ",
+    "キン"
+   ],
+   "kun": [
+    "かる(い)",
+    "かろ(やか)",
+    "かろ(んじる)"
+   ]
+  },
+  "較": {
+   "on": [
+    "カク",
+    "コウ"
+   ],
+   "kun": [
+    "くら(べる)"
+   ]
+  },
+  "載": {
+   "on": [
+    "サイ"
+   ],
+   "kun": [
+    "の(せる)",
+    "の(る)"
+   ]
+  },
+  "輪": {
+   "on": [
+    "リン"
+   ],
+   "kun": [
+    "わ"
+   ]
+  },
+  "輸": {
+   "on": [
+    "ユ",
+    "シュ"
+   ],
+   "kun": []
+  },
+  "辛": {
+   "on": [
+    "シン"
+   ],
+   "kun": [
+    "から(い)",
+    "つら(い)",
+    "かのと"
+   ]
+  },
+  "農": {
+   "on": [
+    "ノウ"
+   ],
+   "kun": []
+  },
+  "返": {
+   "on": [
+    "ヘン"
+   ],
+   "kun": [
+    "かえ(す)",
+    "かえ(る)"
+   ]
+  },
+  "迫": {
+   "on": [
+    "ハク"
+   ],
+   "kun": [
+    "せま(る)"
+   ]
+  },
+  "連": {
+   "on": [
+    "レン"
+   ],
+   "kun": [
+    "つら(なる)",
+    "つら(ねる)",
+    "つ(れる)"
+   ]
+  },
+  "運": {
+   "on": [
+    "ウン"
+   ],
+   "kun": [
+    "はこ(ぶ)"
+   ]
+  },
+  "道": {
+   "on": [
+    "ドウ",
+    "トウ"
+   ],
+   "kun": [
+    "みち",
+    "いう"
+   ]
+  },
+  "遣": {
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "つか(う)",
+    "つか(わす)",
+    "や(る)"
+   ]
+  },
+  "遺": {
+   "on": [
+    "イ",
+    "ユイ"
+   ],
+   "kun": [
+    "のこ(す)"
+   ]
+  },
+  "還": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "かえ(る)"
+   ]
+  },
+  "郊": {
+   "on": [
+    "コウ"
+   ],
+   "kun": []
+  },
+  "部": {
+   "on": [
+    "ブ"
+   ],
+   "kun": []
+  },
+  "郷": {
+   "on": [
+    "キョウ",
+    "ゴウ"
+   ],
+   "kun": [
+    "さと"
+   ]
+  },
+  "都": {
+   "on": [
+    "ト",
+    "ツ"
+   ],
+   "kun": [
+    "みやこ"
+   ]
+  },
+  "鉱": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "あらがね"
+   ]
+  },
+  "銀": {
+   "on": [
+    "ギン"
+   ],
+   "kun": [
+    "しろがね"
+   ]
+  },
+  "鋼": {
+   "on": [
+    "コウ"
+   ],
+   "kun": [
+    "はがね"
+   ]
+  },
+  "録": {
+   "on": [
+    "ロク"
+   ],
+   "kun": [
+    "しる(す)",
+    "と(る)"
+   ]
+  },
+  "閉": {
+   "on": [
+    "ヘイ"
+   ],
+   "kun": [
+    "と(じる)",
+    "と(ざす)",
+    "し(める)"
+   ]
+  },
+  "開": {
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "ひら(く)",
+    "ひら(き)",
+    "ひら(ける)"
+   ]
+  },
+  "間": {
+   "on": [
+    "カン",
+    "ケン"
+   ],
+   "kun": [
+    "あいだ",
+    "ま",
+    "あい"
+   ]
+  },
+  "関": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "せき",
+    "かか(わる)",
+    "からくり"
+   ]
+  },
+  "防": {
+   "on": [
+    "ボウ"
+   ],
+   "kun": [
+    "ふせ(ぐ)"
+   ]
+  },
+  "限": {
+   "on": [
+    "ゲン"
+   ],
+   "kun": [
+    "かぎ(る)",
+    "かぎ(り)"
+   ]
+  },
+  "険": {
+   "on": [
+    "ケン"
+   ],
+   "kun": [
+    "けわ(しい)"
+   ]
+  },
+  "陽": {
+   "on": [
+    "ヨウ"
+   ],
+   "kun": [
+    "ひ"
+   ]
+  },
+  "階": {
+   "on": [
+    "カイ"
+   ],
+   "kun": [
+    "きざはし"
+   ]
+  },
+  "雪": {
+   "on": [
+    "セツ"
+   ],
+   "kun": [
+    "ゆき"
+   ]
+  },
+  "雲": {
+   "on": [
+    "ウン"
+   ],
+   "kun": [
+    "くも"
+   ]
+  },
+  "雷": {
+   "on": [
+    "ライ"
+   ],
+   "kun": [
+    "かみなり",
+    "いかずち",
+    "いかづち"
+   ]
+  },
+  "電": {
+   "on": [
+    "デン"
+   ],
+   "kun": []
+  },
+  "響": {
+   "on": [
+    "キョウ"
+   ],
+   "kun": [
+    "ひび(く)"
+   ]
+  },
+  "飯": {
+   "on": [
+    "ハン"
+   ],
+   "kun": [
+    "めし"
+   ]
+  },
+  "飲": {
+   "on": [
+    "イン",
+    "オン"
+   ],
+   "kun": [
+    "の(む)"
+   ]
+  },
+  "館": {
+   "on": [
+    "カン"
+   ],
+   "kun": [
+    "やかた",
+    "たて"
+   ]
+  },
+  "験": {
+   "on": [
+    "ケン",
+    "ゲン"
+   ],
+   "kun": [
+    "あかし",
+    "しるし",
+    "ため(す)"
+   ]
+  },
+  "鳥": {
+   "on": [
+    "チョウ"
+   ],
+   "kun": [
+    "とり"
+   ]
+  },
+  "鳴": {
+   "on": [
+    "メイ"
+   ],
+   "kun": [
+    "な(く)",
+    "な(る)",
+    "な(らす)"
+   ]
+  }
+ },
+ "diff": {
+  "ase-kitanai": {
+   "汗": [
+    5
+   ],
+   "汚": [
+    5
+   ]
+  },
+  "atsui-sho-cho": {
+   "暑": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "署": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "著": [
+    0,
+    1,
+    2
+   ]
+  },
+  "ba-yu-you": {
+   "場": [
+    0,
+    1,
+    2
+   ],
+   "湯": [
+    0,
+    1,
+    2
+   ],
+   "陽": [
+    0,
+    1,
+    2
+   ]
+  },
+  "bi-chou": {
+   "微": [
+    6,
+    7,
+    8
+   ],
+   "徴": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "bou-defend-obstruct-boy": {
+   "防": [
+    0,
+    1,
+    2
+   ],
+   "妨": [
+    0,
+    1,
+    2
+   ],
+   "坊": [
+    0,
+    1,
+    2
+   ]
+  },
+  "bu-to": {
+   "部": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "都": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "cha-sai": {
+   "茶": [
+    3,
+    4
+   ],
+   "菜": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "chi-shoku-chi": {
+   "値": [
+    0,
+    1
+   ],
+   "植": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "置": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "chou-notebook-stretch": {
+   "帳": [
+    0,
+    1,
+    2
+   ],
+   "張": [
+    0,
+    1,
+    2
+   ]
+  },
+  "dai-inu-futoi": {
+   "大": [],
+   "犬": [
+    3
+   ],
+   "太": [
+    3
+   ]
+  },
+  "en-dan-kan": {
+   "援": [
+    0,
+    1,
+    2
+   ],
+   "暖": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "緩": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "en-tei": {
+   "延": [
+    1,
+    2,
+    3,
+    4
+   ],
+   "廷": [
+    1,
+    2,
+    3
+   ]
+  },
+  "fukai-sagasu": {
+   "深": [
+    0,
+    1,
+    2
+   ],
+   "探": [
+    0,
+    1,
+    2
+   ]
+  },
+  "fuku-haba-fuku-tomi": {
+   "福": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "幅": [
+    0,
+    1,
+    2
+   ],
+   "副": [
+    9,
+    10
+   ],
+   "富": [
+    0,
+    1,
+    2
+   ]
+  },
+  "fuku-return-double-belly": {
+   "復": [
+    0,
+    1,
+    2
+   ],
+   "複": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "腹": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "fun-erupt-indignant": {
+   "噴": [
+    0,
+    1,
+    2
+   ],
+   "憤": [
+    0,
+    1,
+    2
+   ]
+  },
+  "fun-kona": {
+   "紛": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "粉": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "gai-outline-emotion": {
+   "概": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "慨": [
+    0,
+    1,
+    2
+   ]
+  },
+  "gaku-ji": {
+   "学": [
+    0,
+    1,
+    2
+   ],
+   "字": [
+    0
+   ]
+  },
+  "gen-kon-gan-gin": {
+   "限": [
+    0,
+    1,
+    2
+   ],
+   "根": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "眼": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "銀": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "gi-gi-gi": {
+   "義": [],
+   "議": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "儀": [
+    0,
+    1
+   ],
+   "犠": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "go-ushi": {
+   "午": [
+    3
+   ],
+   "牛": [
+    3
+   ]
+  },
+  "haha-mai": {
+   "母": [],
+   "毎": [
+    0,
+    1
+   ]
+  },
+  "haku-stay-press-clap": {
+   "泊": [
+    0,
+    1,
+    2
+   ],
+   "迫": [
+    5,
+    6,
+    7
+   ],
+   "拍": [
+    0,
+    1,
+    2
+   ]
+  },
+  "han-edition-board-sell": {
+   "版": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "板": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "販": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "hanasu-go": {
+   "話": [
+    7,
+    8,
+    9
+   ],
+   "語": [
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "hare-kiyoi-jou-sei": {
+   "晴": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "清": [
+    0,
+    1,
+    2
+   ],
+   "情": [
+    0,
+    1,
+    2
+   ],
+   "精": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "hi-criticise-compare": {
+   "比": [],
+   "批": [
+    0,
+    1,
+    2
+   ]
+  },
+  "hi-me-shiro-ji": {
+   "日": [
+    2
+   ],
+   "目": [
+    2,
+    3
+   ],
+   "白": [
+    0
+   ],
+   "自": [
+    0
+   ]
+  },
+  "hin-ka": {
+   "貧": [
+    2,
+    3
+   ],
+   "貨": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "hiraku-shimeru-kan": {
+   "開": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "閉": [
+    8,
+    9,
+    10
+   ],
+   "関": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  "hirou-suteru": {
+   "拾": [],
+   "捨": [
+    6,
+    7
+   ]
+  },
+  "hito-iru-hachi": {
+   "人": [
+    0,
+    1
+   ],
+   "入": [
+    0,
+    1
+   ],
+   "八": [
+    0,
+    1
+   ]
+  },
+  "ho-catch-supplement-pave": {
+   "捕": [
+    0,
+    1,
+    2
+   ],
+   "補": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "舗": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "hou-cell-hug-bubble-cannon": {
+   "胞": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "抱": [
+    0,
+    1,
+    2
+   ],
+   "泡": [
+    0,
+    1,
+    2
+   ],
+   "砲": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "hou-peak-bee-sew": {
+   "峰": [
+    0,
+    1,
+    2
+   ],
+   "蜂": [
+    0,
+    1,
+    2,
+    4,
+    5
+   ],
+   "縫": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    13,
+    14,
+    15
+   ]
+  },
+  "hyou-vote-mark-drift": {
+   "票": [],
+   "標": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "漂": [
+    0,
+    1,
+    2
+   ]
+  },
+  "ima-rei": {
+   "今": [
+    3
+   ],
+   "令": [
+    3,
+    4
+   ]
+  },
+  "jun-ku": {
+   "旬": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "句": [
+    2,
+    3,
+    4
+   ]
+  },
+  "ka-chin": {
+   "貨": [
+    2,
+    3
+   ],
+   "賃": [
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kaeru-fu-sou": {
+   "帰": [
+    0,
+    1
+   ],
+   "婦": [
+    0,
+    1,
+    2
+   ],
+   "掃": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kaesu-saka-ita-han": {
+   "返": [
+    4,
+    5,
+    6
+   ],
+   "坂": [
+    0,
+    1,
+    2
+   ],
+   "板": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "飯": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "kai-break-nostalgic": {
+   "壊": [
+    0,
+    1,
+    2
+   ],
+   "懐": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kai-ketsu": {
+   "快": [
+    0,
+    1,
+    2
+   ],
+   "決": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kai-mina": {
+   "皆": [],
+   "階": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kakari-mago": {
+   "係": [
+    0,
+    1
+   ],
+   "孫": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kaku-kou-expand-ore": {
+   "拡": [
+    0,
+    1,
+    2
+   ],
+   "鉱": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "kaku-shiboru": {
+   "較": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "絞": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kan-kan-kan": {
+   "官": [],
+   "管": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "館": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "kan-kan-ken-kan": {
+   "観": [
+    2,
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17
+   ],
+   "歓": [
+    2,
+    11,
+    12,
+    13,
+    14
+   ],
+   "権": [
+    0,
+    1,
+    2,
+    3,
+    6
+   ],
+   "勧": [
+    2,
+    11,
+    12
+   ]
+  },
+  "kan-kei-publish-punish": {
+   "刊": [],
+   "刑": [
+    2
+   ]
+  },
+  "kan-pierce-custom": {
+   "貫": [],
+   "慣": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kan-ring-return": {
+   "環": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "還": [
+    13,
+    14,
+    15
+   ]
+  },
+  "kara-sachi": {
+   "辛": [
+    0,
+    1
+   ],
+   "幸": [
+    0,
+    1,
+    2
+   ]
+  },
+  "katachi-kata": {
+   "形": [
+    4,
+    5,
+    6
+   ],
+   "型": [
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "katana-chikara": {
+   "刀": [
+    1
+   ],
+   "力": [
+    1
+   ]
+  },
+  "kau-kasu": {
+   "買": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "貸": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ]
+  },
+  "kei-kei-kei": {
+   "経": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "軽": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "径": [
+    0,
+    1,
+    2
+   ]
+  },
+  "ken-i-send-leave": {
+   "遣": [],
+   "遺": [
+    10,
+    11
+   ]
+  },
+  "ken-maki": {
+   "券": [
+    6,
+    7
+   ],
+   "巻": [
+    6,
+    7,
+    8
+   ]
+  },
+  "ken-steep-inspect-test": {
+   "険": [
+    0,
+    1,
+    2
+   ],
+   "検": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "験": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "ki-i-season-entrust": {
+   "季": [
+    5,
+    6,
+    7
+   ],
+   "委": [
+    5,
+    6,
+    7
+   ]
+  },
+  "ki-ki": {
+   "気": [
+    4,
+    5
+   ],
+   "汽": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kon-in": {
+   "困": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "因": [
+    2,
+    3,
+    4
+   ]
+  },
+  "kou-kaku-kou-kou": {
+   "校": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "較": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "効": [
+    6,
+    7
+   ],
+   "郊": [
+    6,
+    7,
+    8
+   ]
+  },
+  "kou-kou-success-attack": {
+   "功": [
+    3,
+    4
+   ],
+   "攻": [
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "kou-resist-sail": {
+   "抗": [
+    0,
+    1,
+    2
+   ],
+   "航": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "kou-rope-net-steel": {
+   "綱": [
+    11,
+    12,
+    13
+   ],
+   "網": [
+    11,
+    12,
+    13
+   ],
+   "鋼": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+   ]
+  },
+  "kou-structure-lecture-buy": {
+   "構": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "講": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "購": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "kureru-haka-maku-bo": {
+   "暮": [
+    10,
+    11,
+    12,
+    13
+   ],
+   "墓": [
+    10,
+    11,
+    12
+   ],
+   "幕": [
+    10,
+    11,
+    12
+   ],
+   "募": [
+    10,
+    11
+   ]
+  },
+  "kyo-distance-refuse": {
+   "距": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "拒": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kyou-gorge-narrow-pinch": {
+   "峡": [
+    0,
+    1,
+    2
+   ],
+   "狭": [
+    0,
+    1,
+    2
+   ],
+   "挟": [
+    0,
+    1,
+    2
+   ]
+  },
+  "kyou-hometown-echo": {
+   "郷": [],
+   "響": [
+    11,
+    12,
+    13,
+    14,
+    15,
+    16,
+    17,
+    18,
+    19
+   ]
+  },
+  "kyuu-iki": {
+   "急": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "息": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "man-hou": {
+   "万": [
+    0
+   ],
+   "方": [
+    0
+   ]
+  },
+  "matsu-motsu-toku-toki": {
+   "待": [
+    0,
+    1,
+    2
+   ],
+   "持": [
+    0,
+    1,
+    2
+   ],
+   "特": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "時": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "meshi-nomu-kan": {
+   "飯": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "飲": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "館": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    14,
+    15
+   ]
+  },
+  "mi-matsu": {
+   "未": [
+    0,
+    1
+   ],
+   "末": [
+    0,
+    1
+   ]
+  },
+  "michi-michibiku": {
+   "道": [],
+   "導": [
+    12,
+    13,
+    14
+   ]
+  },
+  "midori-roku-en": {
+   "緑": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "録": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    13
+   ],
+   "縁": [
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  "migi-hidari": {
+   "右": [
+    2,
+    3,
+    4
+   ],
+   "左": [
+    2,
+    3,
+    4
+   ]
+  },
+  "migi-ishi": {
+   "右": [
+    0,
+    1
+   ],
+   "石": [
+    0,
+    1
+   ]
+  },
+  "mizu-koori-ei": {
+   "水": [],
+   "氷": [
+    1
+   ],
+   "永": [
+    0
+   ]
+  },
+  "nou-koi": {
+   "農": [],
+   "濃": [
+    0,
+    1,
+    2
+   ]
+  },
+  "oku-oku": {
+   "億": [
+    0,
+    1
+   ],
+   "憶": [
+    0,
+    1,
+    2
+   ]
+  },
+  "oru-seki": {
+   "折": [
+    0,
+    1,
+    2
+   ],
+   "析": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "祈": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "ou-tama-shu": {
+   "王": [],
+   "玉": [
+    4
+   ],
+   "主": [
+    0
+   ]
+  },
+  "retsu-rei": {
+   "列": [],
+   "例": [
+    0,
+    1
+   ]
+  },
+  "retsu-tear-row-fierce": {
+   "列": [],
+   "裂": [
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "烈": [
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "ritsu-sotsu": {
+   "卒": [
+    2,
+    3,
+    4,
+    5
+   ],
+   "率": [
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ]
+  },
+  "rou-kou": {
+   "老": [
+    4,
+    5
+   ],
+   "考": [
+    4,
+    5
+   ]
+  },
+  "ryo-zoku": {
+   "旅": [
+    6,
+    7,
+    8,
+    9
+   ],
+   "族": [
+    6,
+    7,
+    8,
+    9,
+    10
+   ]
+  },
+  "ryou-treat-colleague-dorm": {
+   "療": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "僚": [
+    0,
+    1
+   ],
+   "寮": [
+    0,
+    1,
+    2
+   ]
+  },
+  "sai-judge-plant-load": {
+   "裁": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8
+   ],
+   "栽": [
+    3,
+    4,
+    5,
+    6
+   ],
+   "載": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+   ]
+  },
+  "sai-satsu": {
+   "最": [],
+   "撮": [
+    0,
+    1,
+    2
+   ]
+  },
+  "sei-sei": {
+   "性": [
+    0,
+    1,
+    2
+   ],
+   "姓": [
+    0,
+    1,
+    2
+   ]
+  },
+  "seki-regret-borrow-measure": {
+   "惜": [
+    0,
+    1,
+    2
+   ],
+   "借": [
+    0,
+    1
+   ],
+   "措": [
+    0,
+    1,
+    2
+   ]
+  },
+  "seki-sai-pile-debt": {
+   "積": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "債": [
+    0,
+    1
+   ]
+  },
+  "sen-hosu": {
+   "千": [
+    0
+   ],
+   "干": [
+    0
+   ]
+  },
+  "shiki-shoku-ori": {
+   "識": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "織": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ],
+   "職": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "shiro-hyaku": {
+   "白": [],
+   "百": [
+    0
+   ]
+  },
+  "shou-kou-collide-balance": {
+   "衝": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11
+   ],
+   "衡": [
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "shou-shou": {
+   "招": [
+    0,
+    1,
+    2
+   ],
+   "紹": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "so-kumi": {
+   "祖": [
+    0,
+    1,
+    2,
+    3
+   ],
+   "組": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "soku-soku-soku": {
+   "則": [],
+   "側": [
+    0,
+    1
+   ],
+   "測": [
+    0,
+    1,
+    2
+   ]
+  },
+  "sui-ai-chuu": {
+   "哀": [
+    2,
+    3,
+    4
+   ],
+   "衷": [
+    4
+   ],
+   "衰": [
+    4
+   ]
+  },
+  "sumu-ou": {
+   "住": [],
+   "往": [
+    0
+   ]
+  },
+  "sumu-sosogu-hashira": {
+   "住": [
+    0,
+    1
+   ],
+   "注": [
+    0,
+    1,
+    2
+   ],
+   "柱": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "ta-yu-shin": {
+   "田": [
+    2
+   ],
+   "由": [
+    2
+   ],
+   "申": [
+    4
+   ]
+  },
+  "tanoshii-kusuri": {
+   "楽": [],
+   "薬": [
+    0,
+    1,
+    2
+   ]
+  },
+  "tei-bank-present": {
+   "堤": [
+    0,
+    1,
+    2
+   ],
+   "提": [
+    0,
+    1,
+    2
+   ]
+  },
+  "ten-otto": {
+   "天": [
+    2
+   ],
+   "夫": [
+    2
+   ]
+  },
+  "to-juu": {
+   "徒": [
+    3,
+    4,
+    5
+   ],
+   "従": [
+    3,
+    4,
+    5
+   ]
+  },
+  "tori-shima-naku": {
+   "鳥": [],
+   "島": [
+    7,
+    8,
+    9
+   ],
+   "鳴": [
+    0,
+    1,
+    2
+   ]
+  },
+  "tou-ma-kiku": {
+   "問": [
+    8,
+    9,
+    10
+   ],
+   "間": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "聞": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13
+   ]
+  },
+  "tsuchi-shi": {
+   "土": [
+    0,
+    2
+   ],
+   "士": [
+    0,
+    2
+   ]
+  },
+  "tsukau-ben": {
+   "使": [
+    6
+   ],
+   "便": [
+    5
+   ]
+  },
+  "tsumu-seki": {
+   "積": [
+    0,
+    1,
+    2,
+    3,
+    4
+   ],
+   "績": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "ugoku-hataraku": {
+   "動": [],
+   "働": [
+    0,
+    1
+   ]
+  },
+  "un-ren": {
+   "運": [
+    0,
+    1
+   ],
+   "連": []
+  },
+  "wakai-nigai": {
+   "若": [
+    3
+   ],
+   "苦": [
+    4
+   ]
+  },
+  "ya-ushinau": {
+   "矢": [
+    3
+   ],
+   "失": [
+    3
+   ]
+  },
+  "yaku-tou-setsu": {
+   "役": [
+    0,
+    1,
+    2
+   ],
+   "投": [
+    0,
+    1,
+    2
+   ],
+   "設": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ]
+  },
+  "yasumu-karada": {
+   "休": [],
+   "体": [
+    6
+   ]
+  },
+  "yomu-tsuzuku": {
+   "読": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "続": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5
+   ]
+  },
+  "yu-rin-ron": {
+   "輸": [
+    7,
+    8,
+    11,
+    12,
+    13,
+    14,
+    15
+   ],
+   "輪": [
+    7,
+    8,
+    11,
+    12,
+    13,
+    14
+   ],
+   "論": [
+    0,
+    1,
+    2,
+    4,
+    5,
+    6,
+    7,
+    10,
+    13
+   ]
+  },
+  "yuki-kumo-den-kaminari": {
+   "雪": [
+    8,
+    9,
+    10
+   ],
+   "雲": [
+    8,
+    9,
+    10,
+    11
+   ],
+   "電": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ],
+   "雷": [
+    8,
+    9,
+    10,
+    11,
+    12
+   ]
+  },
+  "zan-zen": {
+   "暫": [
+    11,
+    12,
+    13,
+    14
+   ],
+   "漸": [
+    0,
+    1,
+    2
+   ]
+  },
+  "zen-nen": {
+   "然": [],
+   "燃": [
+    0,
+    1,
+    2,
+    3
+   ]
+  },
+  "zou-zou": {
+   "象": [],
+   "像": [
+    0,
+    1
+   ]
+  },
+  "zou-zou-niku-sou": {
+   "増": [
+    0,
+    1,
+    2
+   ],
+   "贈": [
+    0,
+    1,
+    2,
+    3,
+    4,
+    5,
+    6
+   ],
+   "憎": [
+    0,
+    1,
+    2
+   ],
+   "層": [
+    0,
+    1,
+    2
+   ]
+  },
+  "zou-zou-zou": {
+   "蔵": [],
+   "臓": [
+    0,
+    1,
+    2,
+    3
+   ]
+  }
+ },
+ "strokeVs": {
+  "ase-kitanai": {
+   "汗": [
+    "汚"
+   ],
+   "汚": [
+    "汗"
+   ]
+  },
+  "atsui-sho-cho": {
+   "暑": [
+    "署",
+    "著"
+   ],
+   "署": [
+    "暑",
+    "著"
+   ],
+   "著": [
+    "暑",
+    "署"
+   ]
+  },
+  "ba-yu-you": {
+   "場": [
+    "湯",
+    "陽"
+   ],
+   "湯": [
+    "場",
+    "陽"
+   ],
+   "陽": [
+    "場",
+    "湯"
+   ]
+  },
+  "bi-chou": {
+   "微": [
+    "徴"
+   ],
+   "徴": [
+    "微"
+   ]
+  },
+  "bou-defend-obstruct-boy": {
+   "防": [
+    "妨",
+    "坊"
+   ],
+   "妨": [
+    "防",
+    "坊"
+   ],
+   "坊": [
+    "防",
+    "妨"
+   ]
+  },
+  "bu-to": {
+   "部": [
+    "都"
+   ],
+   "都": [
+    "部"
+   ]
+  },
+  "cha-sai": {
+   "茶": [
+    "菜"
+   ],
+   "菜": [
+    "茶"
+   ]
+  },
+  "chi-shoku-chi": {
+   "値": [
+    "植",
+    "置"
+   ],
+   "植": [
+    "値",
+    "置"
+   ],
+   "置": [
+    "値",
+    "植"
+   ]
+  },
+  "chou-notebook-stretch": {
+   "帳": [
+    "張"
+   ],
+   "張": [
+    "帳"
+   ]
+  },
+  "dai-inu-futoi": {
+   "犬": [
+    "大",
+    "太"
+   ],
+   "太": [
+    "大",
+    "犬"
+   ]
+  },
+  "en-dan-kan": {
+   "援": [
+    "暖",
+    "緩"
+   ],
+   "暖": [
+    "援",
+    "緩"
+   ],
+   "緩": [
+    "援",
+    "暖"
+   ]
+  },
+  "en-tei": {
+   "延": [
+    "廷"
+   ],
+   "廷": [
+    "延"
+   ]
+  },
+  "fukai-sagasu": {
+   "深": [
+    "探"
+   ],
+   "探": [
+    "深"
+   ]
+  },
+  "fuku-haba-fuku-tomi": {
+   "福": [
+    "幅",
+    "副",
+    "富"
+   ],
+   "幅": [
+    "福",
+    "副",
+    "富"
+   ],
+   "副": [
+    "福",
+    "幅",
+    "富"
+   ],
+   "富": [
+    "福",
+    "幅",
+    "副"
+   ]
+  },
+  "fuku-return-double-belly": {
+   "復": [
+    "複",
+    "腹"
+   ],
+   "複": [
+    "復",
+    "腹"
+   ],
+   "腹": [
+    "復",
+    "複"
+   ]
+  },
+  "fun-erupt-indignant": {
+   "噴": [
+    "憤"
+   ],
+   "憤": [
+    "噴"
+   ]
+  },
+  "fun-kona": {
+   "紛": [
+    "粉"
+   ],
+   "粉": [
+    "紛"
+   ]
+  },
+  "gai-outline-emotion": {
+   "概": [
+    "慨"
+   ],
+   "慨": [
+    "概"
+   ]
+  },
+  "gaku-ji": {
+   "学": [
+    "字"
+   ],
+   "字": [
+    "学"
+   ]
+  },
+  "gen-kon-gan-gin": {
+   "限": [
+    "根",
+    "眼",
+    "銀"
+   ],
+   "根": [
+    "限",
+    "眼",
+    "銀"
+   ],
+   "眼": [
+    "限",
+    "根",
+    "銀"
+   ],
+   "銀": [
+    "限",
+    "根",
+    "眼"
+   ]
+  },
+  "gi-gi-gi": {
+   "議": [
+    "義",
+    "儀",
+    "犠"
+   ],
+   "儀": [
+    "義",
+    "議",
+    "犠"
+   ],
+   "犠": [
+    "義",
+    "議",
+    "儀"
+   ]
+  },
+  "go-ushi": {
+   "午": [
+    "牛"
+   ],
+   "牛": [
+    "午"
+   ]
+  },
+  "haha-mai": {
+   "毎": [
+    "母"
+   ]
+  },
+  "haku-stay-press-clap": {
+   "泊": [
+    "迫",
+    "拍"
+   ],
+   "迫": [
+    "泊",
+    "拍"
+   ],
+   "拍": [
+    "泊",
+    "迫"
+   ]
+  },
+  "han-edition-board-sell": {
+   "版": [
+    "板",
+    "販"
+   ],
+   "板": [
+    "版",
+    "販"
+   ],
+   "販": [
+    "版",
+    "板"
+   ]
+  },
+  "hanasu-go": {
+   "話": [
+    "語"
+   ],
+   "語": [
+    "話"
+   ]
+  },
+  "hare-kiyoi-jou-sei": {
+   "晴": [
+    "清",
+    "情",
+    "精"
+   ],
+   "清": [
+    "晴",
+    "情",
+    "精"
+   ],
+   "情": [
+    "晴",
+    "清",
+    "精"
+   ],
+   "精": [
+    "晴",
+    "清",
+    "情"
+   ]
+  },
+  "hi-criticise-compare": {
+   "批": [
+    "比"
+   ]
+  },
+  "hi-me-shiro-ji": {
+   "目": [
+    "日"
+   ],
+   "白": [
+    "日"
+   ],
+   "自": [
+    "目"
+   ]
+  },
+  "hin-ka": {
+   "貧": [
+    "貨"
+   ],
+   "貨": [
+    "貧"
+   ]
+  },
+  "hiraku-shimeru-kan": {
+   "開": [
+    "閉",
+    "関"
+   ],
+   "閉": [
+    "開",
+    "関"
+   ],
+   "関": [
+    "開",
+    "閉"
+   ]
+  },
+  "hirou-suteru": {
+   "捨": [
+    "拾"
+   ]
+  },
+  "hito-iru-hachi": {
+   "人": [
+    "入"
+   ],
+   "入": [
+    "八"
+   ],
+   "八": [
+    "入"
+   ]
+  },
+  "ho-catch-supplement-pave": {
+   "捕": [
+    "補",
+    "舗"
+   ],
+   "補": [
+    "捕",
+    "舗"
+   ],
+   "舗": [
+    "捕",
+    "補"
+   ]
+  },
+  "hou-cell-hug-bubble-cannon": {
+   "胞": [
+    "抱",
+    "泡",
+    "砲"
+   ],
+   "抱": [
+    "胞",
+    "泡",
+    "砲"
+   ],
+   "泡": [
+    "胞",
+    "抱",
+    "砲"
+   ],
+   "砲": [
+    "胞",
+    "抱",
+    "泡"
+   ]
+  },
+  "hou-peak-bee-sew": {
+   "峰": [
+    "蜂",
+    "縫"
+   ],
+   "蜂": [
+    "峰",
+    "縫"
+   ],
+   "縫": [
+    "峰",
+    "蜂"
+   ]
+  },
+  "hyou-vote-mark-drift": {
+   "標": [
+    "票",
+    "漂"
+   ],
+   "漂": [
+    "票",
+    "標"
+   ]
+  },
+  "ima-rei": {
+   "今": [
+    "令"
+   ],
+   "令": [
+    "今"
+   ]
+  },
+  "jun-ku": {
+   "旬": [
+    "句"
+   ],
+   "句": [
+    "旬"
+   ]
+  },
+  "ka-chin": {
+   "貨": [
+    "賃"
+   ],
+   "賃": [
+    "貨"
+   ]
+  },
+  "kaeru-fu-sou": {
+   "帰": [
+    "婦",
+    "掃"
+   ],
+   "婦": [
+    "帰",
+    "掃"
+   ],
+   "掃": [
+    "帰",
+    "婦"
+   ]
+  },
+  "kaesu-saka-ita-han": {
+   "返": [
+    "坂",
+    "板",
+    "飯"
+   ],
+   "坂": [
+    "返",
+    "板",
+    "飯"
+   ],
+   "板": [
+    "返",
+    "坂",
+    "飯"
+   ],
+   "飯": [
+    "返",
+    "坂",
+    "板"
+   ]
+  },
+  "kai-break-nostalgic": {
+   "壊": [
+    "懐"
+   ],
+   "懐": [
+    "壊"
+   ]
+  },
+  "kai-ketsu": {
+   "快": [
+    "決"
+   ],
+   "決": [
+    "快"
+   ]
+  },
+  "kai-mina": {
+   "階": [
+    "皆"
+   ]
+  },
+  "kakari-mago": {
+   "係": [
+    "孫"
+   ],
+   "孫": [
+    "係"
+   ]
+  },
+  "kaku-kou-expand-ore": {
+   "拡": [
+    "鉱"
+   ],
+   "鉱": [
+    "拡"
+   ]
+  },
+  "kaku-shiboru": {
+   "較": [
+    "絞"
+   ],
+   "絞": [
+    "較"
+   ]
+  },
+  "kan-kan-kan": {
+   "管": [
+    "官",
+    "館"
+   ],
+   "館": [
+    "官",
+    "管"
+   ]
+  },
+  "kan-kan-ken-kan": {
+   "観": [
+    "歓",
+    "権",
+    "勧"
+   ],
+   "歓": [
+    "観",
+    "権",
+    "勧"
+   ],
+   "権": [
+    "観",
+    "歓",
+    "勧"
+   ],
+   "勧": [
+    "観",
+    "歓",
+    "権"
+   ]
+  },
+  "kan-kei-publish-punish": {
+   "刑": [
+    "刊"
+   ]
+  },
+  "kan-pierce-custom": {
+   "慣": [
+    "貫"
+   ]
+  },
+  "kan-ring-return": {
+   "環": [
+    "還"
+   ],
+   "還": [
+    "環"
+   ]
+  },
+  "kara-sachi": {
+   "辛": [
+    "幸"
+   ],
+   "幸": [
+    "辛"
+   ]
+  },
+  "katachi-kata": {
+   "形": [
+    "型"
+   ],
+   "型": [
+    "形"
+   ]
+  },
+  "katana-chikara": {
+   "刀": [
+    "力"
+   ],
+   "力": [
+    "刀"
+   ]
+  },
+  "kau-kasu": {
+   "買": [
+    "貸"
+   ],
+   "貸": [
+    "買"
+   ]
+  },
+  "kei-kei-kei": {
+   "経": [
+    "軽",
+    "径"
+   ],
+   "軽": [
+    "経",
+    "径"
+   ],
+   "径": [
+    "経",
+    "軽"
+   ]
+  },
+  "ken-i-send-leave": {
+   "遺": [
+    "遣"
+   ]
+  },
+  "ken-maki": {
+   "券": [
+    "巻"
+   ],
+   "巻": [
+    "券"
+   ]
+  },
+  "ken-steep-inspect-test": {
+   "険": [
+    "検",
+    "験"
+   ],
+   "検": [
+    "険",
+    "験"
+   ],
+   "験": [
+    "険",
+    "検"
+   ]
+  },
+  "ki-i-season-entrust": {
+   "季": [
+    "委"
+   ],
+   "委": [
+    "季"
+   ]
+  },
+  "ki-ki": {
+   "気": [
+    "汽"
+   ],
+   "汽": [
+    "気"
+   ]
+  },
+  "kon-in": {
+   "困": [
+    "因"
+   ],
+   "因": [
+    "困"
+   ]
+  },
+  "kou-kaku-kou-kou": {
+   "校": [
+    "較",
+    "効",
+    "郊"
+   ],
+   "較": [
+    "校",
+    "効",
+    "郊"
+   ],
+   "効": [
+    "校",
+    "較",
+    "郊"
+   ],
+   "郊": [
+    "校",
+    "較",
+    "効"
+   ]
+  },
+  "kou-kou-success-attack": {
+   "功": [
+    "攻"
+   ],
+   "攻": [
+    "功"
+   ]
+  },
+  "kou-resist-sail": {
+   "抗": [
+    "航"
+   ],
+   "航": [
+    "抗"
+   ]
+  },
+  "kou-rope-net-steel": {
+   "綱": [
+    "網"
+   ],
+   "網": [
+    "綱"
+   ],
+   "鋼": [
+    "綱"
+   ]
+  },
+  "kou-structure-lecture-buy": {
+   "構": [
+    "講",
+    "購"
+   ],
+   "講": [
+    "構",
+    "購"
+   ],
+   "購": [
+    "構",
+    "講"
+   ]
+  },
+  "kureru-haka-maku-bo": {
+   "暮": [
+    "墓",
+    "幕",
+    "募"
+   ],
+   "墓": [
+    "暮",
+    "幕",
+    "募"
+   ],
+   "幕": [
+    "暮",
+    "墓",
+    "募"
+   ],
+   "募": [
+    "暮",
+    "墓",
+    "幕"
+   ]
+  },
+  "kyo-distance-refuse": {
+   "距": [
+    "拒"
+   ],
+   "拒": [
+    "距"
+   ]
+  },
+  "kyou-gorge-narrow-pinch": {
+   "峡": [
+    "狭",
+    "挟"
+   ],
+   "狭": [
+    "峡",
+    "挟"
+   ],
+   "挟": [
+    "峡",
+    "狭"
+   ]
+  },
+  "kyou-hometown-echo": {
+   "響": [
+    "郷"
+   ]
+  },
+  "kyuu-iki": {
+   "急": [
+    "息"
+   ],
+   "息": [
+    "急"
+   ]
+  },
+  "man-hou": {
+   "万": [
+    "方"
+   ],
+   "方": [
+    "万"
+   ]
+  },
+  "matsu-motsu-toku-toki": {
+   "待": [
+    "持",
+    "特",
+    "時"
+   ],
+   "持": [
+    "待",
+    "特",
+    "時"
+   ],
+   "特": [
+    "待",
+    "持",
+    "時"
+   ],
+   "時": [
+    "待",
+    "持",
+    "特"
+   ]
+  },
+  "meshi-nomu-kan": {
+   "飯": [
+    "飲",
+    "館"
+   ],
+   "飲": [
+    "飯",
+    "館"
+   ],
+   "館": [
+    "飯",
+    "飲"
+   ]
+  },
+  "mi-matsu": {
+   "未": [
+    "末"
+   ],
+   "末": [
+    "未"
+   ]
+  },
+  "michi-michibiku": {
+   "導": [
+    "道"
+   ]
+  },
+  "midori-roku-en": {
+   "緑": [
+    "録"
+   ],
+   "録": [
+    "緑"
+   ],
+   "縁": [
+    "緑"
+   ]
+  },
+  "migi-hidari": {
+   "右": [
+    "左"
+   ],
+   "左": [
+    "右"
+   ]
+  },
+  "migi-ishi": {
+   "右": [
+    "石"
+   ],
+   "石": [
+    "右"
+   ]
+  },
+  "mizu-koori-ei": {
+   "氷": [
+    "水",
+    "永"
+   ],
+   "永": [
+    "水",
+    "氷"
+   ]
+  },
+  "nou-koi": {
+   "濃": [
+    "農"
+   ]
+  },
+  "oku-oku": {
+   "億": [
+    "憶"
+   ],
+   "憶": [
+    "億"
+   ]
+  },
+  "oru-seki": {
+   "折": [
+    "析",
+    "祈"
+   ],
+   "析": [
+    "折",
+    "祈"
+   ],
+   "祈": [
+    "折",
+    "析"
+   ]
+  },
+  "ou-tama-shu": {
+   "玉": [
+    "王",
+    "主"
+   ],
+   "主": [
+    "王",
+    "玉"
+   ]
+  },
+  "retsu-rei": {
+   "例": [
+    "列"
+   ]
+  },
+  "retsu-tear-row-fierce": {
+   "裂": [
+    "列",
+    "烈"
+   ],
+   "烈": [
+    "列",
+    "裂"
+   ]
+  },
+  "ritsu-sotsu": {
+   "卒": [
+    "率"
+   ],
+   "率": [
+    "卒"
+   ]
+  },
+  "rou-kou": {
+   "老": [
+    "考"
+   ],
+   "考": [
+    "老"
+   ]
+  },
+  "ryo-zoku": {
+   "旅": [
+    "族"
+   ],
+   "族": [
+    "旅"
+   ]
+  },
+  "ryou-treat-colleague-dorm": {
+   "療": [
+    "僚",
+    "寮"
+   ],
+   "僚": [
+    "療",
+    "寮"
+   ],
+   "寮": [
+    "療",
+    "僚"
+   ]
+  },
+  "sai-judge-plant-load": {
+   "裁": [
+    "栽",
+    "載"
+   ],
+   "栽": [
+    "裁",
+    "載"
+   ],
+   "載": [
+    "裁",
+    "栽"
+   ]
+  },
+  "sai-satsu": {
+   "撮": [
+    "最"
+   ]
+  },
+  "sei-sei": {
+   "性": [
+    "姓"
+   ],
+   "姓": [
+    "性"
+   ]
+  },
+  "seki-regret-borrow-measure": {
+   "惜": [
+    "借",
+    "措"
+   ],
+   "借": [
+    "惜",
+    "措"
+   ],
+   "措": [
+    "惜",
+    "借"
+   ]
+  },
+  "seki-sai-pile-debt": {
+   "積": [
+    "債"
+   ],
+   "債": [
+    "積"
+   ]
+  },
+  "sen-hosu": {
+   "千": [
+    "干"
+   ],
+   "干": [
+    "千"
+   ]
+  },
+  "shiki-shoku-ori": {
+   "識": [
+    "織",
+    "職"
+   ],
+   "織": [
+    "識",
+    "職"
+   ],
+   "職": [
+    "識",
+    "織"
+   ]
+  },
+  "shiro-hyaku": {
+   "百": [
+    "白"
+   ]
+  },
+  "shou-kou-collide-balance": {
+   "衝": [
+    "衡"
+   ],
+   "衡": [
+    "衝"
+   ]
+  },
+  "shou-shou": {
+   "招": [
+    "紹"
+   ],
+   "紹": [
+    "招"
+   ]
+  },
+  "so-kumi": {
+   "祖": [
+    "組"
+   ],
+   "組": [
+    "祖"
+   ]
+  },
+  "soku-soku-soku": {
+   "側": [
+    "則",
+    "測"
+   ],
+   "測": [
+    "則",
+    "側"
+   ]
+  },
+  "sui-ai-chuu": {
+   "衷": [
+    "哀",
+    "衰"
+   ],
+   "衰": [
+    "哀",
+    "衷"
+   ]
+  },
+  "sumu-ou": {
+   "往": [
+    "住"
+   ]
+  },
+  "sumu-sosogu-hashira": {
+   "住": [
+    "注",
+    "柱"
+   ],
+   "注": [
+    "住",
+    "柱"
+   ],
+   "柱": [
+    "住",
+    "注"
+   ]
+  },
+  "ta-yu-shin": {
+   "田": [
+    "由",
+    "申"
+   ],
+   "由": [
+    "田",
+    "申"
+   ],
+   "申": [
+    "田",
+    "由"
+   ]
+  },
+  "tanoshii-kusuri": {
+   "薬": [
+    "楽"
+   ]
+  },
+  "tei-bank-present": {
+   "堤": [
+    "提"
+   ],
+   "提": [
+    "堤"
+   ]
+  },
+  "ten-otto": {
+   "天": [
+    "夫"
+   ],
+   "夫": [
+    "天"
+   ]
+  },
+  "to-juu": {
+   "徒": [
+    "従"
+   ],
+   "従": [
+    "徒"
+   ]
+  },
+  "tori-shima-naku": {
+   "島": [
+    "鳥",
+    "鳴"
+   ],
+   "鳴": [
+    "鳥",
+    "島"
+   ]
+  },
+  "tou-ma-kiku": {
+   "問": [
+    "間",
+    "聞"
+   ],
+   "間": [
+    "問",
+    "聞"
+   ],
+   "聞": [
+    "問",
+    "間"
+   ]
+  },
+  "tsuchi-shi": {
+   "土": [
+    "士"
+   ],
+   "士": [
+    "土"
+   ]
+  },
+  "tsukau-ben": {
+   "使": [
+    "便"
+   ],
+   "便": [
+    "使"
+   ]
+  },
+  "tsumu-seki": {
+   "積": [
+    "績"
+   ],
+   "績": [
+    "積"
+   ]
+  },
+  "ugoku-hataraku": {
+   "働": [
+    "動"
+   ]
+  },
+  "un-ren": {
+   "運": [
+    "連"
+   ]
+  },
+  "wakai-nigai": {
+   "若": [
+    "苦"
+   ],
+   "苦": [
+    "若"
+   ]
+  },
+  "ya-ushinau": {
+   "矢": [
+    "失"
+   ],
+   "失": [
+    "矢"
+   ]
+  },
+  "yaku-tou-setsu": {
+   "役": [
+    "投",
+    "設"
+   ],
+   "投": [
+    "役",
+    "設"
+   ],
+   "設": [
+    "役",
+    "投"
+   ]
+  },
+  "yasumu-karada": {
+   "体": [
+    "休"
+   ]
+  },
+  "yomu-tsuzuku": {
+   "読": [
+    "続"
+   ],
+   "続": [
+    "読"
+   ]
+  },
+  "yu-rin-ron": {
+   "輸": [
+    "輪"
+   ],
+   "輪": [
+    "輸"
+   ],
+   "論": [
+    "輪"
+   ]
+  },
+  "yuki-kumo-den-kaminari": {
+   "雪": [
+    "雲",
+    "電",
+    "雷"
+   ],
+   "雲": [
+    "雪",
+    "電",
+    "雷"
+   ],
+   "電": [
+    "雪",
+    "雲",
+    "雷"
+   ],
+   "雷": [
+    "雪",
+    "雲",
+    "電"
+   ]
+  },
+  "zan-zen": {
+   "暫": [
+    "漸"
+   ],
+   "漸": [
+    "暫"
+   ]
+  },
+  "zen-nen": {
+   "燃": [
+    "然"
+   ]
+  },
+  "zou-zou": {
+   "像": [
+    "象"
+   ]
+  },
+  "zou-zou-niku-sou": {
+   "増": [
+    "贈",
+    "憎",
+    "層"
+   ],
+   "贈": [
+    "増",
+    "憎",
+    "層"
+   ],
+   "憎": [
+    "増",
+    "贈",
+    "層"
+   ],
+   "層": [
+    "増",
+    "贈",
+    "憎"
+   ]
+  },
+  "zou-zou-zou": {
+   "臓": [
+    "蔵"
+   ]
+  }
+ },
+ "pitch": {
+  "チーズ|チーズ": "1",
+  "ビル|ビル": "1",
+  "ビール|ビール": "1",
+  "一日|いちにち": "4",
+  "一日|ついたち": "4",
+  "上がる|あがる": "0",
+  "上げる|あげる": "0",
+  "上る|のぼる": "0",
+  "上手|うわて": "0",
+  "上手|じょうず": "3",
+  "下|した": "0",
+  "下がる|さがる": "2",
+  "下げる|さげる": "2",
+  "下手|しもて": "0,3",
+  "下手|へた": "2",
+  "世界|せかい": "1",
+  "世紀|せいき": "1",
+  "並ぶ|ならぶ": "0",
+  "並べる|ならべる": "0",
+  "並行|へいこう": "0",
+  "中|なか": "1",
+  "主人|しゅじん": "1",
+  "亡くなる|なくなる": "0",
+  "人事|じんじ": "1",
+  "人事|ひとごと": "0",
+  "人口|じんこう": "0",
+  "人工|じんこう": "0",
+  "人気|にんき": "0",
+  "人気|ひとけ": "0",
+  "今|いま": "1",
+  "今日|きょう": "1",
+  "今日|こんにち": "1",
+  "介抱|かいほう": "1",
+  "付く|つく": "1,2",
+  "付ける|つける": "2",
+  "以上|いじょう": "1",
+  "以前|いぜん": "1",
+  "以外|いがい": "1",
+  "以降|いこう": "1",
+  "仲|なか": "1",
+  "会う|あう": "1",
+  "伝統|でんとう": "0",
+  "住む|すむ": "1",
+  "作家|さっか": "0",
+  "依然|いぜん": "0",
+  "保健|ほけん": "0",
+  "保証|ほしょう": "0",
+  "保険|ほけん": "0",
+  "保障|ほしょう": "0",
+  "信仰|しんこう": "0",
+  "修了|しゅうりょう": "0",
+  "倒す|たおす": "2",
+  "倒れる|たおれる": "3",
+  "億|おく": "1",
+  "優しい|やさしい": "0,3",
+  "入る|はいる": "1",
+  "入れる|いれる": "0",
+  "公園|こうえん": "0",
+  "公正|こうせい": "1",
+  "公表|こうひょう": "0",
+  "公開|こうかい": "0",
+  "冷える|ひえる": "2",
+  "冷やす|ひやす": "2",
+  "出す|だす": "1",
+  "出る|でる": "1",
+  "分別|ふんべつ": "1,0",
+  "分別|ぶんべつ": "0",
+  "切る|きる": "1",
+  "刊行|かんこう": "0",
+  "利口|りこう": "0",
+  "刺す|さす": "1",
+  "割る|わる": "0",
+  "割れる|われる": "0",
+  "効く|きく": "0",
+  "効果|こうか": "1",
+  "勇気|ゆうき": "1",
+  "勧める|すすめる": "0",
+  "包装|ほうそう": "0",
+  "化学|かがく": "1",
+  "医師|いし": "1",
+  "医院|いいん": "1",
+  "十|じゅう": "1",
+  "協力|きょうりょく": "0",
+  "厚い|あつい": "0",
+  "収拾|しゅうしゅう": "0",
+  "収集|しゅうしゅう": "0",
+  "取る|とる": "1",
+  "口座|こうざ": "0",
+  "司会|しかい": "0",
+  "合う|あう": "1",
+  "咳|せき": "2",
+  "囚人|しゅうじん": "0",
+  "回答|かいとう": "0",
+  "地図|ちず": "1",
+  "地震|じしん": "0",
+  "坂|さか": "2,1",
+  "城|しろ": "0",
+  "増える|ふえる": "2",
+  "増やす|ふやす": "2",
+  "壊す|こわす": "2",
+  "壊れる|こわれる": "3",
+  "変える|かえる": "0",
+  "変わる|かわる": "0",
+  "大事|おおごと": "0",
+  "大事|だいじ": "(名)1,3,(形動)0,3",
+  "大学|だいがく": "0",
+  "大家|おおや": "1",
+  "大家|たいか": "1",
+  "天気|てんき": "1",
+  "夫|おっと": "0",
+  "奥|おく": "1",
+  "好評|こうひょう": "0",
+  "始まる|はじまる": "0",
+  "始める|はじめる": "0",
+  "委員|いいん": "1",
+  "学科|がっか": "0",
+  "家事|かじ": "1",
+  "家庭|かてい": "0",
+  "寒気|かんき": "1",
+  "寒気|さむけ": "3",
+  "対照|たいしょう": "0",
+  "対称|たいしょう": "0",
+  "対象|たいしょう": "0",
+  "尋ねる|たずねる": "3",
+  "居間|いま": "2",
+  "届く|とどく": "2",
+  "届ける|とどける": "3",
+  "差す|さす": "1",
+  "市場|いちば": "1",
+  "市場|しじょう": "0",
+  "席|せき": "1",
+  "帰省|きせい": "0",
+  "干渉|かんしょう": "0",
+  "平行|へいこう": "0",
+  "年|とし": "2",
+  "床|とこ": "0",
+  "床|ゆか": "0",
+  "建てる|たてる": "2",
+  "引く|ひく": "0",
+  "強力|きょうりょく": "0",
+  "弾く|ひく": "0",
+  "影|かげ": "1",
+  "後悔|こうかい": "1",
+  "快晴|かいせい": "0",
+  "怒る|おこる": "2",
+  "性格|せいかく": "0",
+  "恋|こい": "1",
+  "意向|いこう": "0",
+  "意外|いがい": "0,1",
+  "意志|いし": "1",
+  "意義|いぎ": "1",
+  "感じ|かんじ": "0",
+  "感心|かんしん": "0",
+  "慣行|かんこう": "0",
+  "指す|さす": "1",
+  "指示|しじ": "1",
+  "振る|ふる": "0",
+  "換える|かえる": "0",
+  "撮る|とる": "1",
+  "支持|しじ": "1",
+  "改正|かいせい": "0",
+  "放す|はなす": "2",
+  "放送|ほうそう": "0",
+  "方|かた": "2",
+  "方|ほう": "1",
+  "旅行|りょこう": "0",
+  "日|ひ": "0",
+  "早い|はやい": "2",
+  "昇る|のぼる": "0",
+  "明ける|あける": "0",
+  "易しい|やさしい": "0,3",
+  "春|はる": "1",
+  "昨日|きのう": "2",
+  "暑い|あつい": "2",
+  "最中|さいちゅう": "1",
+  "最中|もなか": "1",
+  "最後|さいご": "1",
+  "最期|さいご": "1",
+  "期待|きたい": "0",
+  "木|き": "1",
+  "構成|こうせい": "0",
+  "橋|はし": "2",
+  "機会|きかい": "2,0",
+  "機体|きたい": "0",
+  "機械|きかい": "2",
+  "機能|きのう": "1",
+  "止まる|とまる": "0",
+  "止める|とめる": "0",
+  "正確|せいかく": "0",
+  "正規|せいき": "1",
+  "正解|せいかい": "0",
+  "歯|は": "1",
+  "残す|のこす": "2",
+  "残る|のこる": "2",
+  "気|き": "0",
+  "気体|きたい": "0",
+  "汚す|よごす": "0",
+  "汚れる|よごれる": "0",
+  "決まる|きまる": "0",
+  "決める|きめる": "0",
+  "汽車|きしゃ": "2",
+  "沸かす|わかす": "0",
+  "沸く|わく": "0",
+  "治る|なおる": "2",
+  "泊まる|とまる": "0",
+  "泊める|とめる": "0",
+  "泣く|なく": "0",
+  "注射|ちゅうしゃ": "0",
+  "洗濯|せんたく": "0",
+  "消える|きえる": "0",
+  "消す|けす": "0",
+  "消化|しょうか": "0",
+  "消火|しょうか": "0",
+  "済む|すむ": "1",
+  "測る|はかる": "2",
+  "漢字|かんじ": "0",
+  "濃い|こい": "1",
+  "火|ひ": "1",
+  "火事|かじ": "1",
+  "無くなる|なくなる": "0",
+  "熱い|あつい": "2",
+  "生物|せいぶつ": "1,0",
+  "生物|なまもの": "2",
+  "生産|せいさん": "0",
+  "用件|ようけん": "3",
+  "画家|がか": "0",
+  "留める|とめる": "0",
+  "異動|いどう": "0",
+  "異常|いじょう": "0",
+  "異議|いぎ": "1",
+  "病院|びょういん": "0",
+  "登る|のぼる": "0",
+  "白|しろ": "1",
+  "皮|かわ": "2",
+  "目下|めした": "0,3",
+  "目下|もっか": "1",
+  "直す|なおす": "2",
+  "直る|なおる": "2",
+  "着る|きる": "0",
+  "石|いし": "2",
+  "硬貨|こうか": "1",
+  "神|かみ": "1",
+  "科学|かがく": "1",
+  "移動|いどう": "0",
+  "移行|いこう": "0",
+  "空く|あく": "0",
+  "空ける|あける": "0",
+  "立つ|たつ": "1",
+  "立てる|たてる": "2",
+  "端|はし": "0",
+  "競争|きょうそう": "0",
+  "競走|きょうそう": "0",
+  "箸|はし": "1",
+  "籠|かご": "0",
+  "精算|せいさん": "0",
+  "紙|かみ": "2",
+  "終了|しゅうりょう": "0",
+  "経つ|たつ": "1",
+  "続く|つづく": "0",
+  "続ける|つづける": "0",
+  "締める|しめる": "2",
+  "置く|おく": "0",
+  "美容院|びよういん": "2",
+  "習慣|しゅうかん": "0",
+  "聞く|きく": "0",
+  "育つ|そだつ": "2",
+  "育てる|そだてる": "3",
+  "自信|じしん": "0",
+  "自由|じゆう": "2",
+  "自身|じしん": "1",
+  "舌|した": "2",
+  "航海|こうかい": "1",
+  "色紙|いろがみ": "2",
+  "色紙|しきし": "0",
+  "花|はな": "2",
+  "落ちる|おちる": "2",
+  "落とす|おとす": "2",
+  "葉|は": "0",
+  "補償|ほしょう": "0",
+  "要件|ようけん": "3,0",
+  "見つかる|みつかる": "0",
+  "見つける|みつける": "0",
+  "規制|きせい": "0",
+  "規則|きそく": "2,1",
+  "視界|しかい": "0",
+  "観光|かんこう": "0",
+  "観賞|かんしょう": "0",
+  "解放|かいほう": "0",
+  "解答|かいとう": "0",
+  "解説|かいせつ": "0",
+  "計る|はかる": "2",
+  "記者|きしゃ": "1,2",
+  "訪ねる|たずねる": "3",
+  "課程|かてい": "0",
+  "講座|こうざ": "0",
+  "講演|こうえん": "0",
+  "貴族|きぞく": "1",
+  "買う|かう": "0",
+  "貼る|はる": "0",
+  "贈る|おくる": "0",
+  "起きる|おきる": "2",
+  "起こす|おこす": "2",
+  "起こる|おこる": "2",
+  "追及|ついきゅう": "0",
+  "追求|ついきゅう": "0",
+  "追究|ついきゅう": "0",
+  "退学|たいがく": "0",
+  "送る|おくる": "0",
+  "通り|とおり": "3",
+  "通る|とおる": "1",
+  "速い|はやい": "2",
+  "週間|しゅうかん": "0",
+  "進める|すすめる": "0",
+  "進行|しんこう": "0",
+  "過去|かこ": "1",
+  "過程|かてい": "0",
+  "遭う|あう": "1",
+  "選択|せんたく": "0",
+  "都市|とし": "1",
+  "量る|はかる": "2",
+  "金|きん": "1",
+  "銀|ぎん": "1",
+  "鑑賞|かんしょう": "0",
+  "閉まる|しまる": "2",
+  "閉める|しめる": "2",
+  "開く|あく": "0",
+  "開ける|あける": "0",
+  "開放|かいほう": "0",
+  "開設|かいせつ": "0",
+  "間|あいだ": "0",
+  "間|ま": "0",
+  "関心|かんしん": "0",
+  "降る|ふる": "1",
+  "陰|かげ": "1",
+  "集まる|あつまる": "3",
+  "集める|あつめる": "3",
+  "離す|はなす": "2",
+  "雨|あめ": "1",
+  "雪|ゆき": "2",
+  "電気|でんき": "1",
+  "電灯|でんとう": "0",
+  "革|かわ": "2",
+  "音|おと": "2",
+  "風車|かざぐるま": "3",
+  "風車|ふうしゃ": "1,0",
+  "飴|あめ": "0",
+  "飼う|かう": "1",
+  "駐車|ちゅうしゃ": "0",
+  "高価|こうか": "1",
+  "髪|かみ": "2",
+  "鳥|とり": "0",
+  "鳴く|なく": "0",
+  "鼻|はな": "0"
+ },
+ "pitchDisambiguates": {
+  "akeru-open-dawn-empty": false,
+  "aku-open-free": false,
+  "ame-rain-candy": true,
+  "atsui-hot-hot-thick": false,
+  "au-meet-fit-encounter": false,
+  "chuusha-injection-parking": false,
+  "dentou-light-tradition": false,
+  "furu-fall-wave": true,
+  "ha-tooth-leaf": true,
+  "hakaru-time-length-weight": false,
+  "hana-flower-nose": true,
+  "hanasu-separate-release": false,
+  "haru-spring-stick": true,
+  "hashi-bridge-chopsticks-edge": true,
+  "hayai-early-fast": false,
+  "heikou-parallel-simultaneous": false,
+  "hi-sun-fire": true,
+  "hiku-pull-play": false,
+  "hoken-health-insurance": false,
+  "hoshou-guarantee-security-compensation": false,
+  "housou-broadcast-wrapping": false,
+  "idou-move-transfer": false,
+  "igai-except-unexpected": false,
+  "igi-significance-objection": false,
+  "iin-clinic-committee": false,
+  "ijou-more-abnormal": true,
+  "ikou-after-intention-transition": false,
+  "ima-now-living-room": true,
+  "ishi-stone-doctor-will": false,
+  "izen-before-still": true,
+  "jinkou-population-artificial": false,
+  "jishin-quake-confidence-self": false,
+  "kaeru-change-exchange": false,
+  "kagaku-science-chemistry": false,
+  "kage-shadow-shade": false,
+  "kaihou-open-release-care": false,
+  "kaisei-fine-weather-revision": false,
+  "kaisetsu-explanation-opening": false,
+  "kaitou-solution-reply": false,
+  "kaji-fire-housework": false,
+  "kami-paper-hair-god": false,
+  "kanji-character-feeling": false,
+  "kankou-sightseeing-publication-custom": false,
+  "kanshin-admire-interest": false,
+  "kanshou-appreciation-viewing-interference": false,
+  "katei-process-course-home": false,
+  "kau-buy-keep": true,
+  "kawa-skin-leather": false,
+  "ki-tree-spirit": true,
+  "kikai-chance-machine": false,
+  "kiku-hear-work": false,
+  "kinou-yesterday-function": true,
+  "kiru-wear-cut": true,
+  "kisei-homecoming-regulation": false,
+  "kisha-train-reporter": false,
+  "kitai-expectation-gas-airframe": false,
+  "koi-love-strong": false,
+  "kouen-park-lecture": false,
+  "kouhyou-favourable-announcement": false,
+  "kouka-effect-coin-costly": false,
+  "koukai-release-regret-voyage": false,
+  "kousei-structure-fair": true,
+  "kouza-account-course": false,
+  "kyouryoku-cooperation-powerful": false,
+  "kyousou-competition-race": false,
+  "naka-inside-relationship": false,
+  "naku-cry-call": false,
+  "nakunaru-lost-die": false,
+  "naoru-fixed-healed": false,
+  "noboru-climb-go-up-rise": false,
+  "okoru-angry-happen": false,
+  "oku-put-hundred-million-inside": false,
+  "okuru-send-give": false,
+  "saigo-last-death": false,
+  "sasu-umbrella-point-sting": false,
+  "seikaku-character-accurate": false,
+  "seiki-century-regular": false,
+  "seisan-production-settlement": false,
+  "seki-seat-cough": true,
+  "sentaku-laundry-choice": false,
+  "shiji-instruction-support": false,
+  "shikai-host-visibility": false,
+  "shimeru-close-fasten": false,
+  "shinkou-progress-faith": false,
+  "shiro-white-castle": true,
+  "shita-below-tongue": true,
+  "shouka-digestion-firefighting": false,
+  "shuukan-habit-week": false,
+  "shuuryou-end-completion": false,
+  "shuushuu-collection-control": false,
+  "sumu-live-finish": false,
+  "susumeru-advance-recommend": false,
+  "taishou-target-contrast-symmetry": false,
+  "tateru-stand-build": false,
+  "tatsu-stand-pass": false,
+  "tazuneru-visit-ask": false,
+  "tomaru-stop-stay": false,
+  "tomeru-stop-lodge-fasten": false,
+  "toru-take-photo": false,
+  "toshi-year-city": true,
+  "tsuikyuu-pursue-investigate-press": false,
+  "yasashii-easy-kind": false,
+  "youken-business-requirement": false
+ },
+ "audio": {
+  "H₂Oは水の化学式です。": "/audio/mixups/06e9ce0bc1d8c077.mp3",
+  "あの店はいい感じですね。": "/audio/mixups/863d2e131aa11742.mp3",
+  "あの方はどなたですか。": "/audio/mixups/d8a529e5da012821.mp3",
+  "あの時、本当のことを言わなかったのを後悔しています。": "/audio/mixups/1f112045ab79a013.mp3",
+  "うるさいので、音量を下げてください。": "/audio/mixups/2def1c3094304437.mp3",
+  "おじいさんは毎朝公園を散歩します。": "/audio/mixups/b2f9d3843aef3f55.mp3",
+  "おばあさんは今年九十歳になります。": "/audio/mixups/64cd90096fdb69a6.mp3",
+  "お土産に最中を買いました。": "/audio/mixups/db02f6a6e28fb471.mp3",
+  "お正月に実家へ帰省します。": "/audio/mixups/18d2b52e3824ca45.mp3",
+  "お正月に神様にお願いをしました。": "/audio/mixups/fd5a24452cd346fa.mp3",
+  "お湯が沸きました。": "/audio/mixups/4d9f1874057323f4.mp3",
+  "お茶をいれるので、お湯を沸かしてください。": "/audio/mixups/4a0c73e25de14f71.mp3",
+  "かばんの中に財布があります。": "/audio/mixups/ae36c34be8c408d3.mp3",
+  "ここに車を駐車しないでください。": "/audio/mixups/1ba1b8b9e18eb62d.mp3",
+  "このアンケートに回答してください。": "/audio/mixups/be8d2330fb86b085.mp3",
+  "このコーヒーは少し濃いです。": "/audio/mixups/42ba61d7cf1d1111.mp3",
+  "このドアは押さないで、引いてください。": "/audio/mixups/c0e3987e1548385d.mp3",
+  "このパソコンには一年の保証が付いています。": "/audio/mixups/62cd2d5b8fadfca9.mp3",
+  "このマンションではペットを飼うことができません。": "/audio/mixups/ff0527e68c013012.mp3",
+  "このラーメン屋は若者に人気があります。": "/audio/mixups/509ce0607b3191b6.mp3",
+  "このレポートは三つの章で構成されています。": "/audio/mixups/2d6862ec783d861e.mp3",
+  "この二本の線は平行です。": "/audio/mixups/dd74864af06f1b55.mp3",
+  "この会社はアジアの市場に進出しました。": "/audio/mixups/0eb3e88952f3f0da.mp3",
+  "この問題の正解はBです。": "/audio/mixups/10374f77d2c13f05.mp3",
+  "この問題は易しいので、すぐ分かります。": "/audio/mixups/c9cf9cf2ce5f4140.mp3",
+  "この坂を上ると、駅が見えます。": "/audio/mixups/6f389732adc7248f.mp3",
+  "この工場では車を生産しています。": "/audio/mixups/17a5c654470f5970.mp3",
+  "この建物は左右対称に作られています。": "/audio/mixups/70e7e6260f3113d9.mp3",
+  "この指輪は金でできています。": "/audio/mixups/f7459397fdd2a9e1.mp3",
+  "この掃除機は吸う力がとても強力です。": "/audio/mixups/df0f07e55e6184a4.mp3",
+  "この本は子どもを対象にしています。": "/audio/mixups/86dd0b82c0495b91.mp3",
+  "この村の人々は古い神を信仰しています。": "/audio/mixups/a417b72a13ff5065.mp3",
+  "この業界は競争が激しいです。": "/audio/mixups/86421799a5c604b0.mp3",
+  "この機械は古くて、よく壊れます。": "/audio/mixups/0dffca93315d1605.mp3",
+  "この湖は人工の湖です。": "/audio/mixups/2b6a013ca7837803.mp3",
+  "この犬はとても利口です。": "/audio/mixups/a2cd26f8126ebca4.mp3",
+  "この紙に名前を書いてください。": "/audio/mixups/94cd4a45e2007e20.mp3",
+  "この自動販売機は百円硬貨しか使えません。": "/audio/mixups/534e9025f1fbbf4f.mp3",
+  "この薬は頭痛によく効きます。": "/audio/mixups/aa3a094a97e07e68.mp3",
+  "この財布は革でできています。": "/audio/mixups/ffd7e1d8c756e55f.mp3",
+  "この辞書はとても厚いです。": "/audio/mixups/f09b60fca04e963e.mp3",
+  "この通りは夜になると静かです。": "/audio/mixups/c4b6b07b113fec35.mp3",
+  "この運動はダイエットに効果があります。": "/audio/mixups/4ed52ff5fefffbc7.mp3",
+  "この道は車がよく通ります。": "/audio/mixups/f1d35d520b1a58b4.mp3",
+  "この靴はサイズが合いません。": "/audio/mixups/1b63e33b98657903.mp3",
+  "これはとても高価な時計です。": "/audio/mixups/362999b6c1663a0f.mp3",
+  "これは生物なので、今日中に食べてください。": "/audio/mixups/c2bd728a60f8432a.mp3",
+  "これは祖母からもらった大事な指輪です。": "/audio/mixups/37b7949ad52febdf.mp3",
+  "ご用件をお伺いします。": "/audio/mixups/9b6d4604af7c2607.mp3",
+  "すみません、塩を取ってください。": "/audio/mixups/8bb82c8b45738fe5.mp3",
+  "その政党は若い人に支持されています。": "/audio/mixups/4edb85f6f6a90036.mp3",
+  "その映画は来月公開されます。": "/audio/mixups/d2e906ff61094cd2.mp3",
+  "その番組は毎週日曜日に放送されます。": "/audio/mixups/2e750c4692e49779.mp3",
+  "その絵は一億円で売れました。": "/audio/mixups/9e6ceb8eb9cfdbd0.mp3",
+  "その雑誌は毎月刊行されています。": "/audio/mixups/d8313b697fbefe1b.mp3",
+  "それは自分自身で決めてください。": "/audio/mixups/30a3d5d44f23e5d7.mp3",
+  "どの学科に入りたいですか。": "/audio/mixups/b5116bd534456406.mp3",
+  "なくした鍵が見つかりました。": "/audio/mixups/991985dfb4c41054.mp3",
+  "みんなで協力して準備しました。": "/audio/mixups/951071ab0859effe.mp3",
+  "もうすぐ映画が始まります。": "/audio/mixups/27bb4627c1d9f516.mp3",
+  "もう大人なんだから、分別のある行動をしなさい。": "/audio/mixups/6972ea5c0bee3e70.mp3",
+  "りんごの皮をむいてください。": "/audio/mixups/f18f8f341ec82299.mp3",
+  "エレベーターのドアが閉まります。": "/audio/mixups/eb7e36233326542e.mp3",
+  "オランダには古い風車がたくさんあります。": "/audio/mixups/7f33577555403ed6.mp3",
+  "オリンピックで銀メダルを取りました。": "/audio/mixups/e6b02bec9a8523f3.mp3",
+  "ガスの火を消してください。": "/audio/mixups/b91150afbffff298.mp3",
+  "クラスには学生が十人います。": "/audio/mixups/638e0f9e50a363f7.mp3",
+  "コーヒーに砂糖を入れますか。": "/audio/mixups/06df2c8fb8b450f9.mp3",
+  "ゴミはきちんと分別して出してください。": "/audio/mixups/059b258078e85311.mp3",
+  "シャツにコーヒーのしみが付いてしまいました。": "/audio/mixups/99ee7616fd2d9fba.mp3",
+  "テーブルにお皿を並べてください。": "/audio/mixups/5cc9872a6c8baedd.mp3",
+  "ドアを開けてください。": "/audio/mixups/fcec1a21efe89e30.mp3",
+  "ナイフでパンを切りました。": "/audio/mixups/726de1c20d8cd444.mp3",
+  "パンにチーズをのせて焼きました。": "/audio/mixups/6f9bb3bfd2afb80a.mp3",
+  "ピカソは有名な画家です。": "/audio/mixups/7eafd846926a7c2f.mp3",
+  "プレゼント用に包装してもらえますか。": "/audio/mixups/e45355eb9f173976.mp3",
+  "ボランティア活動には大きな意義があります。": "/audio/mixups/8d7c921ab5ebcad2.mp3",
+  "三年間の研修を修了しました。": "/audio/mixups/c1dbd40b2ee3c16f.mp3",
+  "世界で一番高い山はエベレストです。": "/audio/mixups/98687a95caa8b0d3.mp3",
+  "両親は新しい家を建てました。": "/audio/mixups/e35de3ab0bc373d8.mp3",
+  "主人は今、出張中です。": "/audio/mixups/a048fbfe1153affc.mp3",
+  "久しぶりに先生の家を訪ねました。": "/audio/mixups/76f5e482e5c01961.mp3",
+  "乗り越した分の運賃を駅で精算しました。": "/audio/mixups/fea22cda603f4cca.mp3",
+  "事故で電車が止まりました。": "/audio/mixups/e6ada312d050e660.mp3",
+  "事故の原因は目下調査中です。": "/audio/mixups/7fcdb7f67523276a.mp3",
+  "事故の被害者に補償金が支払われました。": "/audio/mixups/5568e4b5e0fc17b8.mp3",
+  "二十歳以上の人はお酒が飲めます。": "/audio/mixups/aba519839d76ce61.mp3",
+  "二週間日本を旅行しました。": "/audio/mixups/78416621908fcb39.mp3",
+  "交差点で事故が起こりました。": "/audio/mixups/f4ee56ec0e515cb1.mp3",
+  "交渉では、相手のほうが一枚上手でした。": "/audio/mixups/138e00aa93dcbabb.mp3",
+  "京都では旅館に泊まりました。": "/audio/mixups/33de277d0afcf507.mp3",
+  "京都は観光客に人気があります。": "/audio/mixups/192633333c40bae9.mp3",
+  "人質は無事に解放されました。": "/audio/mixups/0fc442b7e258ce11.mp3",
+  "今、何時ですか。": "/audio/mixups/9cb48c0a7381068d.mp3",
+  "今は二十一世紀です。": "/audio/mixups/2cfbd2c27d284daa.mp3",
+  "今年の夏は異常に暑いです。": "/audio/mixups/6f0d7c0bb81539ed.mp3",
+  "今日では、スマホを持っていない人は少ないです。": "/audio/mixups/4b49bd4c3cf80ad3.mp3",
+  "今日はとても暑いですね。": "/audio/mixups/ef84a813c12d7205.mp3",
+  "今日は何曜日ですか。": "/audio/mixups/ad4bf5b4a3ca05f9.mp3",
+  "今日は雨が降っています。": "/audio/mixups/7c3fbf491bfa3b15.mp3",
+  "今日は雲一つない快晴です。": "/audio/mixups/08f1d01230c28ae0.mp3",
+  "仕事と勉強を並行して進めています。": "/audio/mixups/6685d4a305573cf4.mp3",
+  "仕事の後の冷たいビールはおいしいです。": "/audio/mixups/252602c9fb97b55f.mp3",
+  "以前、この町に住んでいました。": "/audio/mixups/9c8109270b2a3ae1.mp3",
+  "企業は利益を追求します。": "/audio/mixups/8fa458d3ad360f05.mp3",
+  "会議で、部長の提案に異議を唱えました。": "/audio/mixups/5c77b1eca98fe9b8.mp3",
+  "会議は予定どおりに進行しています。": "/audio/mixups/47d326ecd3d41b55.mp3",
+  "会議を予定どおりに進めます。": "/audio/mixups/3432313d5d4f5fd4.mp3",
+  "信号が青に変わりました。": "/audio/mixups/171dfcb8859bf53d.mp3",
+  "兄と弟は性格が対照的です。": "/audio/mixups/99581346c68b06a7.mp3",
+  "兄は大阪に住んでいます。": "/audio/mixups/98e89bfe3672ef57.mp3",
+  "兄は料理が上手です。": "/audio/mixups/379d424222e9d92f.mp3",
+  "兄は東京の大学で勉強しています。": "/audio/mixups/0397fd3e0945b33b.mp3",
+  "先生が問題の解き方を解説してくれました。": "/audio/mixups/a9c286641201f917.mp3",
+  "先生が教室の前に立っています。": "/audio/mixups/ef5210a148f153e8.mp3",
+  "先生が試験の解答を黒板に書きました。": "/audio/mixups/acb94ccf87bb78b3.mp3",
+  "先生に宿題を出しました。": "/audio/mixups/1d0c27c39c480e2c.mp3",
+  "先生の指示に従ってください。": "/audio/mixups/91438b2b638478fa.mp3",
+  "先生は黒板の字を指しました。": "/audio/mixups/6f2a3f150c8bce24.mp3",
+  "公園に大きな木があります。": "/audio/mixups/2bbe3b9005b8a59f.mp3",
+  "冷蔵庫でビールが冷えています。": "/audio/mixups/37c0a3b469799124.mp3",
+  "冷蔵庫にケーキが少し残っています。": "/audio/mixups/47fede468a02cf8f.mp3",
+  "冷蔵庫の牛乳が無くなりました。": "/audio/mixups/6e6023c25007374d.mp3",
+  "分かった人は手を上げてください。": "/audio/mixups/4e293bd16b900c53.mp3",
+  "勇気を出して、先生に質問しました。": "/audio/mixups/0a17e6edfa7aa48a.mp3",
+  "北から強い寒気が来ています。": "/audio/mixups/bb528764569ea74e.mp3",
+  "北海道は冬に雪がたくさん降ります。": "/audio/mixups/88a3dc761991d6dd.mp3",
+  "医者に運動を勧められました。": "/audio/mixups/072ea4856209c902.mp3",
+  "午後六時以降は電話に出られません。": "/audio/mixups/be88e3aaf2bef78a.mp3",
+  "卒業式で先生に感謝の言葉を贈りました。": "/audio/mixups/3f573a9e1d5f2bdb.mp3",
+  "危ないので、ここで車を止めてください。": "/audio/mixups/dfa0a685c0bb844d.mp3",
+  "友だちにメールを送りました。": "/audio/mixups/83b9d7a7c27abd9e.mp3",
+  "友だちを家に泊めました。": "/audio/mixups/454d40be6f4a13bb.mp3",
+  "友達に結婚式の司会を頼まれました。": "/audio/mixups/c26ede397a6260cc.mp3",
+  "四月から大阪支店に異動になりました。": "/audio/mixups/9c16a2db3165eb66.mp3",
+  "四月に人事異動があります。": "/audio/mixups/41dbc0fd6ce9e328.mp3",
+  "四月一日から新しい仕事が始まります。": "/audio/mixups/299516ddd6e5ddb1.mp3",
+  "地震で窓ガラスが割れました。": "/audio/mixups/1e072bb6916df4cc.mp3",
+  "地震のニュースは人事とは思えません。": "/audio/mixups/5529ad2257401698.mp3",
+  "壁を白に塗りました。": "/audio/mixups/7e17e43547ff7331.mp3",
+  "壊れたパソコンがやっと直りました。": "/audio/mixups/0e01f11ea774675b.mp3",
+  "夏に富士山に登りました。": "/audio/mixups/aea84b6db6d91b56.mp3",
+  "夏休みに家族で旅行します。": "/audio/mixups/6cb514a1357ea468.mp3",
+  "夏休みの計画を立てました。": "/audio/mixups/8c7b79ade5349c7e.mp3",
+  "夏休みの間、学校のプールが開放されます。": "/audio/mixups/d5246b65f31119cf.mp3",
+  "夕方になると、影が長くなります。": "/audio/mixups/24413441bbe4faaf.mp3",
+  "夜が明けて、外が明るくなりました。": "/audio/mixups/62e5da54783b0806.mp3",
+  "夜の公園は人気がなくて、少し怖いです。": "/audio/mixups/92f16cf265c030a3.mp3",
+  "大きな地震が起きました。": "/audio/mixups/7d963734d2b35c61.mp3",
+  "大学院の博士課程に進みました。": "/audio/mixups/0758050750c6f145.mp3",
+  "大雪のため、高速道路で交通規制が行われています。": "/audio/mixups/d65aecfa0057ad9c.mp3",
+  "夫は料理がとても上手です。": "/audio/mixups/6956882b58c4f90d.mp3",
+  "妹はピアノを弾くのが上手です。": "/audio/mixups/4379eded0dfe825b.mp3",
+  "妹は髪が長いです。": "/audio/mixups/c78a99bab14c5ad9.mp3",
+  "姉は明るい性格です。": "/audio/mixups/0a790c805b76a737.mp3",
+  "子どもから目を離さないでください。": "/audio/mixups/819dfc958decf3cb.mp3",
+  "子どもがジュースで服を汚しました。": "/audio/mixups/efb262ea3c3d2716.mp3",
+  "子どもがボールで窓を割りました。": "/audio/mixups/c4b82c6995dcef80.mp3",
+  "子どもが風車を持って走っています。": "/audio/mixups/4f75025d47c4197e.mp3",
+  "子どもたちが公園で遊んでいます。": "/audio/mixups/8dc4a3a56ed40173.mp3",
+  "子どもに飴をあげました。": "/audio/mixups/2d22cc5348646db4.mp3",
+  "学校の規則を守ってください。": "/audio/mixups/90a4c97a9116a732.mp3",
+  "家族は居間でテレビを見ています。": "/audio/mixups/b43d8db95a196a53.mp3",
+  "家賃は毎月大家さんに払います。": "/audio/mixups/8ff6d0cb38f57468.mp3",
+  "宿題がやっと済みました。": "/audio/mixups/231fe9ca2dab71c5.mp3",
+  "寒いので、コートを着ました。": "/audio/mixups/a3d91d448e50de0f.mp3",
+  "寒いので、ドアを閉めてください。": "/audio/mixups/081e67b441cb6925.mp3",
+  "寒いので窓を閉めてください。": "/audio/mixups/2ed0308870be3ca7.mp3",
+  "寝る前に電気を消してください。": "/audio/mixups/5edb66b0486a9236.mp3",
+  "審判は公正な判断をしなければなりません。": "/audio/mixups/6cef74e6941b18ac.mp3",
+  "封筒に切手を貼ってください。": "/audio/mixups/290a1316be5e63d6.mp3",
+  "将来は小説の作家になりたいです。": "/audio/mixups/f520bff16a7a0d67.mp3",
+  "小麦粉を二百グラム量ってください。": "/audio/mixups/9b448e8e21ecc67c.mp3",
+  "山の上に古い城があります。": "/audio/mixups/c2eb885b2dc03a50.mp3",
+  "川に新しい橋ができました。": "/audio/mixups/231928f13a460173.mp3",
+  "川に石を投げてはいけません。": "/audio/mixups/55b6729a0e628435.mp3",
+  "市民センターで料理の講座を受けています。": "/audio/mixups/934de082255494c0.mp3",
+  "席が空いたら、座ってください。": "/audio/mixups/0804de439369ba6e.mp3",
+  "帰り道で事故に遭いました。": "/audio/mixups/e77fa836baed2eb6.mp3",
+  "年末にボーナスを払うのが会社の慣行です。": "/audio/mixups/c745ab94540a9e73.mp3",
+  "床に本が落ちています。": "/audio/mixups/9e6b2635db2b1361.mp3",
+  "店の前に人が並んでいます。": "/audio/mixups/c3a67760dfa35245.mp3",
+  "庭にきれいな花が咲いています。": "/audio/mixups/10f48c91166f2787.mp3",
+  "庭のトマトが大きく育ちました。": "/audio/mixups/6e90e3b7ee8afb4f.mp3",
+  "庭の花を観賞しながらお茶を飲みました。": "/audio/mixups/b88c183752e952bb.mp3",
+  "弟が私のおもちゃを壊しました。": "/audio/mixups/efb0acd84d69a5ea.mp3",
+  "弟は切手を集めています。": "/audio/mixups/97a01c8649d54c2d.mp3",
+  "強い風で木が倒れました。": "/audio/mixups/1cb58fda3c08511c.mp3",
+  "役者は舞台の下手から出てきました。": "/audio/mixups/6c9e22f0f496fd95.mp3",
+  "彼の日本語の上手さに感心しました。": "/audio/mixups/666b2b009a063ff1.mp3",
+  "彼はクラスの委員に選ばれました。": "/audio/mixups/454d0d51f9bbc672.mp3",
+  "彼は日本画の大家として知られています。": "/audio/mixups/117e729f9aef033c.mp3",
+  "彼は正規の社員として働いています。": "/audio/mixups/6846a50cb8d5e19e.mp3",
+  "彼は病気で高校を退学しました。": "/audio/mixups/539fbee27b284471.mp3",
+  "彼は隣の席の人に恋をしました。": "/audio/mixups/bead45e871c68df3.mp3",
+  "彼女は意志が強い人です。": "/audio/mixups/3bcaa21bd958a3db.mp3",
+  "彼女は明るい家庭で育ちました。": "/audio/mixups/11250f9fbea5e3ca.mp3",
+  "忘れ物を交番に届けました。": "/audio/mixups/0d5a0914702c8c06.mp3",
+  "急げば、まだ間に合います。": "/audio/mixups/8d2eb042b84ad4f6.mp3",
+  "急にバスが止まりました。": "/audio/mixups/3a2436aefad69e65.mp3",
+  "急に電気が消えました。": "/audio/mixups/d0677daf843713b0.mp3",
+  "憲法は国民の自由を保障しています。": "/audio/mixups/cf7ad75a87c02601.mp3",
+  "政府は調査の結果を公表しました。": "/audio/mixups/add54ce03c1e7f08.mp3",
+  "料理にソースを付けて食べます。": "/audio/mixups/368616287c244321.mp3",
+  "新しい先生に期待しています。": "/audio/mixups/e23e63ff2ca3305b.mp3",
+  "新しい商品は客に好評です。": "/audio/mixups/d8964ca17af35f21.mp3",
+  "新しい携帯には便利な機能がたくさんあります。": "/audio/mixups/5e64114ebdbf46f6.mp3",
+  "新幹線はとても速いです。": "/audio/mixups/ae91afc0875271f0.mp3",
+  "新聞記者が事故について質問しました。": "/audio/mixups/08d107caf7eaabad.mp3",
+  "旅行でたくさん写真を撮りました。": "/audio/mixups/bbbd05e8324a2476.mp3",
+  "旅行の前に保険に入りました。": "/audio/mixups/4324a3705c721fcc.mp3",
+  "旅行の日がやっと決まりました。": "/audio/mixups/7e785cbc643dc34b.mp3",
+  "日が長くなりました。": "/audio/mixups/b2adc6dd17f264a8.mp3",
+  "日曜日以外は毎日働いています。": "/audio/mixups/271d27b8241dfa78.mp3",
+  "日本では箸でご飯を食べます。": "/audio/mixups/55bff1da7aa95318.mp3",
+  "日本に来てから三年経ちました。": "/audio/mixups/e65062e465fdca91.mp3",
+  "日本に行く機会があったら、京都を見たいです。": "/audio/mixups/eecaee5f076a4e1d.mp3",
+  "日本の人口は少しずつ減っています。": "/audio/mixups/51278817b87fb165.mp3",
+  "早く消さないと、大事になるよ。": "/audio/mixups/8333e30f3b862191.mp3",
+  "明日の天気はどうですか。": "/audio/mixups/7550d19b9d13afb8.mp3",
+  "明日の朝、七時に私を起こしてください。": "/audio/mixups/a98cc3d39a11a207.mp3",
+  "明日は雪が降るそうです。": "/audio/mixups/29ed9179b754cb10.mp3",
+  "昔、この城には貴族が住んでいました。": "/audio/mixups/93e57fd2f84fb21b.mp3",
+  "昔はこの駅にも汽車が走っていました。": "/audio/mixups/5e0bf841f8f39fde.mp3",
+  "映画の中で、囚人が刑務所から逃げました。": "/audio/mixups/dea02e4c06f1cf02.mp3",
+  "春になると、桜が咲きます。": "/audio/mixups/e97713fb15d61323.mp3",
+  "昨日の夜、大きい地震がありました。": "/audio/mixups/f0e11d89da2aa9c8.mp3",
+  "昨日は一日中家にいました。": "/audio/mixups/af506fc637384213.mp3",
+  "昨日は一日中雨でした。": "/audio/mixups/2419e2969ef26bd8.mp3",
+  "昨日注文した本が届きました。": "/audio/mixups/747a0515abf253b7.mp3",
+  "時間を正確に教えてください。": "/audio/mixups/7bdcf15779a4b0c4.mp3",
+  "暑いので、木の陰で休みましょう。": "/audio/mixups/5dff52626f85f7f0.mp3",
+  "暑いので、窓を開けました。": "/audio/mixups/1b6ac22d7bcd0ea4.mp3",
+  "暑い日は、スイカを冷やして食べます。": "/audio/mixups/05b927bd094f6378.mp3",
+  "暗くなったので、電灯をつけました。": "/audio/mixups/e27df431e7881f8c.mp3",
+  "最後まであきらめないでください。": "/audio/mixups/31bac331cb5e44a2.mp3",
+  "最近、外国からの観光客が増えています。": "/audio/mixups/86343f55db41ed76.mp3",
+  "最近、環境問題に関心を持っています。": "/audio/mixups/e845b040ee3944ca.mp3",
+  "有名な作家の講演を聞きに行きました。": "/audio/mixups/4edd40a258c7877b.mp3",
+  "有名な選手に色紙にサインをもらいました。": "/audio/mixups/9454e5e1a0a32017.mp3",
+  "服がどろで汚れました。": "/audio/mixups/87187e0214ec837e.mp3",
+  "朝、魚の市場で新鮮な魚を買いました。": "/audio/mixups/16aa68b960e59330.mp3",
+  "朝から鳥が鳴いています。": "/audio/mixups/3de389b018fd3b41.mp3",
+  "朝早い時間は電車が空いています。": "/audio/mixups/8e9445f8f4677be1.mp3",
+  "木から葉が落ちました。": "/audio/mixups/3f106ca70a785d56.mp3",
+  "本日の営業は終了しました。": "/audio/mixups/1a06aaa76eadb400.mp3",
+  "来年、法律が改正されます。": "/audio/mixups/d3c54f96aa064ac0.mp3",
+  "来年から新しいシステムに移行します。": "/audio/mixups/cb357e406b1f93dd.mp3",
+  "来月から日本語の勉強を始めます。": "/audio/mixups/d9203610b9e2e056.mp3",
+  "来月から電気代が上がります。": "/audio/mixups/3bd15051fcfbe556.mp3",
+  "来週の土曜日を空けておいてください。": "/audio/mixups/5bb18355d32221f0.mp3",
+  "東の空に太陽が昇りました。": "/audio/mixups/b62642a84d69b0a2.mp3",
+  "東京のような大きい都市に住みたいです。": "/audio/mixups/e1cf64613e430ebc.mp3",
+  "棚の上の本を取ってください。": "/audio/mixups/a019878c238c9c98.mp3",
+  "次の中から正しい答えを選択しなさい。": "/audio/mixups/d5e2433759107602.mp3",
+  "母は一人で三人の子どもを育てました。": "/audio/mixups/2b5cde948f2c2393.mp3",
+  "毎日、歯を磨きます。": "/audio/mixups/374ee6e10bbeee44.mp3",
+  "毎日日本語の勉強を続けています。": "/audio/mixups/20a75ca89497f7fe.mp3",
+  "毎日漢字を十個覚えます。": "/audio/mixups/15a8336668161ebd.mp3",
+  "毎日覚える単語の数を増やしています。": "/audio/mixups/345fbaa83f2f895b.mp3",
+  "毎晩、寝る前に音楽を聞きます。": "/audio/mixups/dc8a6d6330989356.mp3",
+  "毎朝走るのが私の習慣です。": "/audio/mixups/c3f8760b7378f5a4.mp3",
+  "気分が悪くなったので、保健室で休みました。": "/audio/mixups/3d4136e3a3b14bd9.mp3",
+  "水は温めると気体になります。": "/audio/mixups/3d202acbe621d309.mp3",
+  "海にはたくさんの生物がいます。": "/audio/mixups/19503d0fe6907b24.mp3",
+  "混乱した事態を収拾するのに時間がかかりました。": "/audio/mixups/c4bd5dcef5e6de78.mp3",
+  "火事はすぐに消火されました。": "/audio/mixups/43a7f655c238d278.mp3",
+  "熱いお茶を飲みたいです。": "/audio/mixups/4c9057f746034c72.mp3",
+  "熱いスープで舌をやけどしました。": "/audio/mixups/6dc2bc17b8130e72.mp3",
+  "熱があって、寒気がします。": "/audio/mixups/58e53f2d5a85f1b5.mp3",
+  "熱があるかもしれないので、体温を測りました。": "/audio/mixups/57859000001ab181.mp3",
+  "熱があるので、病院に行きます。": "/audio/mixups/6812d2ec51d74fcd.mp3",
+  "父が壊れたいすを直しました。": "/audio/mixups/9331224f7506a99a.mp3",
+  "父は病院で医師として働いています。": "/audio/mixups/70a68c231167919e.mp3",
+  "物理や生物などの自然科学に興味があります。": "/audio/mixups/ebeb9d5c71563906.mp3",
+  "犯人は依然として見つかっていません。": "/audio/mixups/d03c4abceb98abcd.mp3",
+  "猫が机の下で寝ています。": "/audio/mixups/5644d58ab549b23c.mp3",
+  "田中さんはだれにでも優しいです。": "/audio/mixups/63d1192b7b0032bb.mp3",
+  "病院で注射をしてもらいました。": "/audio/mixups/c3de581f9408a067.mp3",
+  "目下の人にも丁寧に話します。": "/audio/mixups/43c2d93bd0491609.mp3",
+  "着物は日本の伝統的な服です。": "/audio/mixups/046741e9494c3d42.mp3",
+  "社長の意向を確認してから決めます。": "/audio/mixups/55cf7e83ab69f7e2.mp3",
+  "祖母は年をとっても元気です。": "/audio/mixups/ce78832eb0c1c567.mp3",
+  "祖父の最期を家族みんなで見送りました。": "/audio/mixups/f52f90a62bc15f97.mp3",
+  "祖父は去年亡くなりました。": "/audio/mixups/1a7459a648587a5d.mp3",
+  "祖父は毎晩九時に床に就きます。": "/audio/mixups/12ab9cae5cb511bf.mp3",
+  "私と妹はとても仲がいいです。": "/audio/mixups/bb61d769561b86be.mp3",
+  "私は応募の要件を満たしていません。": "/audio/mixups/6eaf565a41f00f16.mp3",
+  "私は歌が下手です。": "/audio/mixups/3b82f99c4dd51b2a.mp3",
+  "秋になると、葉が赤くなります。": "/audio/mixups/477bb73c10770283.mp3",
+  "科学者は真理を追究しています。": "/audio/mixups/f769f726ce085b2f.mp3",
+  "窓の外で鳥が鳴いています。": "/audio/mixups/84cb077f8238a3fb.mp3",
+  "窓を開けて、部屋の空気を換えましょう。": "/audio/mixups/0a49066d3216ec6f.mp3",
+  "箱の中に何が入っていますか。": "/audio/mixups/f5461ca2a3bb5019.mp3",
+  "籠にりんごがたくさん入っています。": "/audio/mixups/aab968db486d8891.mp3",
+  "約束を忘れて、友だちを怒らせてしまいました。": "/audio/mixups/5b060bd08ee3bffe.mp3",
+  "紙をホッチキスで留めてください。": "/audio/mixups/33d7ca9e695067f7.mp3",
+  "結果だけでなく、過程も大切です。": "/audio/mixups/843d321cda7bc644.mp3",
+  "自分で大学を決めました。": "/audio/mixups/60749e613c9aa88b.mp3",
+  "自転車のブレーキが直りました。": "/audio/mixups/327bc7b754fa2ac5.mp3",
+  "船は一か月の航海を終えて港に戻りました。": "/audio/mixups/33d1665197a1c784.mp3",
+  "色紙で鶴を折りました。": "/audio/mixups/ee369b10b54c6d1a.mp3",
+  "落としたら、時計が壊れました。": "/audio/mixups/8628424b3c8b6feb.mp3",
+  "薬を飲んだら、風邪が治りました。": "/audio/mixups/06fbda374f30a761.mp3",
+  "薬を飲んで、熱が下がりました。": "/audio/mixups/d2698ce2a1b541da.mp3",
+  "蚊に腕を刺されました。": "/audio/mixups/6bf7c071188b3a9f.mp3",
+  "親に干渉されるのが嫌です。": "/audio/mixups/8c7f9184759fac01.mp3",
+  "記者は大臣の責任を追及しました。": "/audio/mixups/a4352c376d37d83b.mp3",
+  "試験にはあまり自信がありません。": "/audio/mixups/f2a2ac2b275431bb.mp3",
+  "試験は意外に簡単でした。": "/audio/mixups/0c7cc2a8dab9c3dd.mp3",
+  "象の鼻はとても長いです。": "/audio/mixups/13b94d0d4eeafe6a.mp3",
+  "赤ちゃんが泣いています。": "/audio/mixups/82cb47f84b527b73.mp3",
+  "走っていて、自転車を倒してしまいました。": "/audio/mixups/641c2b90327a9b99.mp3",
+  "走るのにかかった時間を計りました。": "/audio/mixups/63894f2097214245.mp3",
+  "趣味は古い切手の収集です。": "/audio/mixups/e11fe55ea990c999.mp3",
+  "趣味は映画鑑賞です。": "/audio/mixups/3ffbae627e282df3.mp3",
+  "車に乗ったらシートベルトを締めましょう。": "/audio/mixups/5a3fc8ec96f27ef8.mp3",
+  "車に気をつけてください。": "/audio/mixups/aad05f2e510646a8.mp3",
+  "近くで火事があって、消防車が来ました。": "/audio/mixups/b9b627f3523e315d.mp3",
+  "近くの医院で風邪の薬をもらいました。": "/audio/mixups/8c8d4ba31df3c137.mp3",
+  "週末に洗濯をします。": "/audio/mixups/da61507971968665.mp3",
+  "週末は夫と家事を分けています。": "/audio/mixups/3e41ee63a8d1f281.mp3",
+  "週末は自由な時間がたくさんあります。": "/audio/mixups/39449813882da6a5.mp3",
+  "運動会の百メートル競走で一位になりました。": "/audio/mixups/e5e2ecb5b69c2204.mp3",
+  "過去のことは忘れましょう。": "/audio/mixups/a3a6dc4195755cb1.mp3",
+  "道の端を歩いてください。": "/audio/mixups/06f9d9ba5e8b9e58.mp3",
+  "部屋の奥に大きな本棚があります。": "/audio/mixups/ea9a1209f8ea6282.mp3",
+  "部屋の電気をつけてください。": "/audio/mixups/f76b53ddaa4577e1.mp3",
+  "野菜は消化にいいです。": "/audio/mixups/2d26888d25ead46b.mp3",
+  "野菜を残さないで食べなさい。": "/audio/mixups/306d5eb977d110bf.mp3",
+  "釣った魚を川に放しました。": "/audio/mixups/d36f0dcc7bc09000.mp3",
+  "銀行で口座を作りました。": "/audio/mixups/a4018307e6c73793.mp3",
+  "銀行は九時に開きます。": "/audio/mixups/c44964cb356571df.mp3",
+  "鍵を机の上に置きました。": "/audio/mixups/ee10326565ae45e8.mp3",
+  "隣のおばさんに野菜をもらいました。": "/audio/mixups/32340439b9349d74.mp3",
+  "隣の部屋から変な音が聞こえます。": "/audio/mixups/b57a4beb5d149373.mp3",
+  "雨が一週間続いています。": "/audio/mixups/f397eca5f1237795.mp3",
+  "雨が降ってきたので、傘を差しました。": "/audio/mixups/b42a566a42ec05ae.mp3",
+  "雨なので、予定を変えました。": "/audio/mixups/aa67348c3c77fb8b.mp3",
+  "電車でお年寄りに席を譲りました。": "/audio/mixups/8a1eaae8f32d7912.mp3",
+  "電車で東京から大阪まで移動しました。": "/audio/mixups/0eaeb84ea2681d37.mp3",
+  "電車の中で財布を落としました。": "/audio/mixups/d28b39e4c5df5a4a.mp3",
+  "霧で視界が悪くなっています。": "/audio/mixups/c38ca24ad103893d.mp3",
+  "風でドアが開きました。": "/audio/mixups/f4140149a5af9f42.mp3",
+  "風邪をひいて、咳が止まりません。": "/audio/mixups/32d6322d51ca28c4.mp3",
+  "風邪をひいて、熱が出ました。": "/audio/mixups/474c2ba32eeb1a83.mp3",
+  "飛行機の機体に傷が見つかりました。": "/audio/mixups/d91201490030ce79.mp3",
+  "食事の最中に電話が鳴りました。": "/audio/mixups/851f0407909924db.mp3",
+  "飲みすぎた友達を一晩中介抱しました。": "/audio/mixups/5a19e3bf58f3bf69.mp3",
+  "駅で友だちに会いました。": "/audio/mixups/e87842c610bbb0ff.mp3",
+  "駅で友だちに手を振りました。": "/audio/mixups/ac03d8479d270ddf.mp3",
+  "駅と学校の間に本屋があります。": "/audio/mixups/cd814106e1decb1b.mp3",
+  "駅の前で、知らないおじさんに道を聞かれました。": "/audio/mixups/db4268fc89d82cd8.mp3",
+  "駅の前に人がたくさん集まっています。": "/audio/mixups/bef0f953b07b7fef.mp3",
+  "駅の前に車を止めました。": "/audio/mixups/ca4b8cebbd665bbc.mp3",
+  "駅の前に高いビルが建ちました。": "/audio/mixups/81e70e0677d73cf2.mp3",
+  "駅の前の店で、パンと牛乳を買いました。": "/audio/mixups/c4424d59bd4df819.mp3",
+  "駅の近くでいい店を見つけました。": "/audio/mixups/dcb4c2fd9389adaa.mp3",
+  "駅はあちらの方です。": "/audio/mixups/dc40b8b0fe8eee01.mp3",
+  "駅までの地図を書いてください。": "/audio/mixups/0c034ef60814ac13.mp3",
+  "駅までの道を警察官に尋ねました。": "/audio/mixups/779ca20e1ab4d7a4.mp3",
+  "駅前に新しい病院が開設されました。": "/audio/mixups/2aebd7650c0bc8a1.mp3",
+  "髪の色を変えました。": "/audio/mixups/420a264a3d59cf62.mp3",
+  "髪を切りに美容院へ行きました。": "/audio/mixups/854efbf28f2110a8.mp3",
+  "鮭は秋になると川を上ります。": "/audio/mixups/2e5406d868280278.mp3"
+ },
+ "wordAudio": {
+  "おじいさん|おじいさん": "/audio/mixups/75c2ea7703b09815.mp3",
+  "おじさん|おじさん": "/audio/mixups/34b17f6248a7e620.mp3",
+  "おばあさん|おばあさん": "/audio/mixups/d9bf3464dbed39bb.mp3",
+  "おばさん|おばさん": "/audio/mixups/d641148b44aeb6a4.mp3",
+  "チーズ|チーズ": "/audio/mixups/de2ee3db824923b4.mp3",
+  "ビル|ビル": "/audio/mixups/6c2f043230bbd62e.mp3",
+  "ビール|ビール": "/audio/mixups/e30693d21cfc56a3.mp3",
+  "世界|せかい": "/audio/mixups/08b5cf114ca8ed9c.mp3",
+  "主人|しゅじん": "/audio/mixups/131c5ac8e42c60a5.mp3",
+  "作家|さっか": "/audio/mixups/79417fc2f62cf0b4.mp3",
+  "利口|りこう": "/audio/mixups/5bfc9038e978bf34.mp3",
+  "勇気|ゆうき": "/audio/mixups/044b9b416398316f.mp3",
+  "十|じゅう": "/audio/mixups/db5f82f80c3fea81.mp3",
+  "取る|とる": "/audio/mixups/697c897ece9ae4aa.mp3",
+  "囚人|しゅうじん": "/audio/mixups/6be7e75239c2fa9f.mp3",
+  "地図|ちず": "/audio/mixups/563c4784bff1bc07.mp3",
+  "坂|さか": "/audio/mixups/3ffccc8de0a0d223.mp3",
+  "大学|だいがく": "/audio/mixups/6f6f575e5ecf785a.mp3",
+  "天気|てんき": "/audio/mixups/52ef33baad6a8ec5.mp3",
+  "夫|おっと": "/audio/mixups/6e585b31245be17d.mp3",
+  "学科|がっか": "/audio/mixups/fb788c2c681fc278.mp3",
+  "旅行|りょこう": "/audio/mixups/226c6ec6ae0bc735.mp3",
+  "正解|せいかい": "/audio/mixups/509d0bf640c67daa.mp3",
+  "画家|がか": "/audio/mixups/145f128951db45e7.mp3",
+  "病院|びょういん": "/audio/mixups/e0ea0f25026e4111.mp3",
+  "籠|かご": "/audio/mixups/e99fddd30732ed1b.mp3",
+  "美容院|びよういん": "/audio/mixups/a1349bd0324d4cc8.mp3",
+  "自由|じゆう": "/audio/mixups/76406ce8ee4f92b8.mp3",
+  "規則|きそく": "/audio/mixups/ccd9bfcad44f24c5.mp3",
+  "貴族|きぞく": "/audio/mixups/83253e299e0d0284.mp3",
+  "退学|たいがく": "/audio/mixups/0990dee9e8055062.mp3",
+  "通り|とおり": "/audio/mixups/5f57050f2c28b7da.mp3",
+  "通る|とおる": "/audio/mixups/fa4c060db851eb76.mp3",
+  "過去|かこ": "/audio/mixups/e05cadcec908f5c8.mp3",
+  "金|きん": "/audio/mixups/b3304496e1f6c530.mp3",
+  "銀|ぎん": "/audio/mixups/4dd668160e616546.mp3",
+  "雪|ゆき": "/audio/mixups/3c8fb9f62c37f40c.mp3",
+  "電気|でんき": "/audio/mixups/0a9f4e7c20f41550.mp3",
+  "音|おと": "/audio/mixups/d440431628eb43bc.mp3",
+  "鳥|とり": "/audio/mixups/9348f86e2ecb64d5.mp3"
+ },
+ "pitchAudio": {
+  "依然|いぜん": "/audio/mixups/34618424ac5035a3.mp3",
+  "切る|きる": "/audio/mixups/62444611079da786.mp3",
+  "咳|せき": "/audio/mixups/1dc3cfe2225636b0.mp3",
+  "居間|いま": "/audio/mixups/2dca420f1eb34525.mp3",
+  "席|せき": "/audio/mixups/0b4c8f0b59b828d9.mp3",
+  "年|とし": "/audio/mixups/88c86eac7578366b.mp3",
+  "振る|ふる": "/audio/mixups/6b610f1472bb6837.mp3",
+  "日|ひ": "/audio/mixups/5a801d2001760989.mp3",
+  "春|はる": "/audio/mixups/1be88f1d7a272da5.mp3",
+  "木|き": "/audio/mixups/362261fec0b0ae7b.mp3",
+  "構成|こうせい": "/audio/mixups/9116167291a006ca.mp3",
+  "橋|はし": "/audio/mixups/63115f510b6c9678.mp3",
+  "歯|は": "/audio/mixups/1e041c4cc713e9b4.mp3",
+  "気|き": "/audio/mixups/3db24dd34db38393.mp3",
+  "火|ひ": "/audio/mixups/ab2ea60dfeeb047a.mp3",
+  "異常|いじょう": "/audio/mixups/654005e16547aef6.mp3",
+  "白|しろ": "/audio/mixups/6a2ab03bb8e23ca3.mp3",
+  "着る|きる": "/audio/mixups/ec19bcead043f8ba.mp3",
+  "箸|はし": "/audio/mixups/d257a561b972356b.mp3",
+  "花|はな": "/audio/mixups/2eb6f13070162d5a.mp3",
+  "葉|は": "/audio/mixups/d8e4da48028643e1.mp3",
+  "買う|かう": "/audio/mixups/6fd27df8db25e9d8.mp3",
+  "貼る|はる": "/audio/mixups/30618850d42bbc24.mp3",
+  "都市|とし": "/audio/mixups/922f8739a7d2ac82.mp3",
+  "降る|ふる": "/audio/mixups/e45789c8a796651f.mp3",
+  "飴|あめ": "/audio/mixups/0266c25894b0ab88.mp3",
+  "飼う|かう": "/audio/mixups/243721f5f93ed96c.mp3",
+  "鼻|はな": "/audio/mixups/d3504b2d0b38ebf3.mp3"
+ }
+}

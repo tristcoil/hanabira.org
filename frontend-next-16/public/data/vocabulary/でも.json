@@ -1,0 +1,74 @@
+{
+  "word": "でも",
+  "reading": "でも",
+  "english": "but, however",
+  "wordType": "Conjunction",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_でも.mp3",
+  "jmdict": {
+    "original": "でも",
+    "hiragana": "でも",
+    "englishTranslations": [
+      "but, however"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私は行きたくない。でも、行かなければならない。",
+      "romaji": "Watashi wa ikitakunai. Demo, ikanakereba naranai.",
+      "english": "I don't want to go. But, I have to go."
+    }
+  ],
+  "synonyms": {
+    "word": "でも",
+    "meaning": "but, however",
+    "readings": [
+      "でも"
+    ],
+    "children": [
+      {
+        "word": "しかし",
+        "readings": [
+          "しかし"
+        ],
+        "meaning": "however",
+        "usage": "Written and formal",
+        "children": []
+      },
+      {
+        "word": "だけど",
+        "readings": [
+          "だけど"
+        ],
+        "meaning": "but",
+        "usage": "Casual spoken",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "でも",
+    "meaning": "but, however",
+    "readings": [
+      "でも"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "でも",
+    "meaning": "but, however",
+    "readings": [
+      "でも"
+    ],
+    "children": []
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:13:53.388Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,169 @@
+{
+  "key": "jlpt_n4_reading_08",
+  "title": "A Birthday Present",
+  "titleRomaji": "Tanjoubi no Purezento",
+  "titleJp": "誕生日のプレゼント",
+  "p_tag": "jlpt_n4",
+  "s_tag": "family",
+  "shortDescription": "An elementary story about choosing a birthday present for mom. Practices giving and receiving (あげる/くれる/もらう), 〜つもり, 〜ことにする, and 〜てから.",
+  "shortDescriptionRomaji": "Haha no tanjoubi ni purezento wo ageru hanashi desu.",
+  "shortDescriptionJp": "母の誕生日にプレゼントをあげる話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_08/jlpt_n4_reading_08_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_08/jlpt_n4_reading_08_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_08/jlpt_n4_reading_08_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_08/jlpt_n4_reading_08_en_full.mp3",
+  "japaneseText": [
+    "来週は、母の誕生日です。私は母に、プレゼントをあげるつもりです。母はいつも家族のために、いろいろなことをしてくれます。だから、今年は特別なものをあげたいです。",
+    "妹と一緒に、デパートへ買い物に行きました。母は花が好きなので、花を買うことにしました。それから、あたたかいセーターも選びました。妹がプレゼントのお金を半分払ってくれました。",
+    "家に帰ってから、二人でカードを書きました。「いつもありがとう」とメッセージを書きました。プレゼントをきれいな紙で包みました。",
+    "誕生日の朝、母にプレゼントをわたしました。母はとてもよろこんで、なみだを流しました。母からも「ありがとう」と言ってもらえて、しあわせでした。"
+  ],
+  "romanizedText": [
+    "Raishuu wa, haha no tanjoubi desu. Watashi wa haha ni, purezento wo ageru tsumori desu. Haha wa itsumo kazoku no tame ni, iroiro na koto wo shite kuremasu. Dakara, kotoshi wa tokubetsu na mono wo agetai desu.",
+    "Imouto to issho ni, depaato e kaimono ni ikimashita. Haha wa hana ga suki na node, hana wo kau koto ni shimashita. Sorekara, atatakai seetaa mo erabimashita. Imouto ga purezento no okane wo hanbun haratte kuremashita.",
+    "Ie ni kaette kara, futari de kaado wo kakimashita. 'Itsumo arigatou' to messeeji wo kakimashita. Purezento wo kirei na kami de tsutsumimashita.",
+    "Tanjoubi no asa, haha ni purezento wo watashimashita. Haha wa totemo yorokonde, namida wo nagashimashita. Haha kara mo 'arigatou' to itte moraete, shiawase deshita."
+  ],
+  "englishTranslation": [
+    "Next week is my mother's birthday. I plan to give my mother a present. My mother always does various things for the family. So, this year I want to give something special.",
+    "I went shopping at the department store with my younger sister. Because my mother likes flowers, we decided to buy flowers. Then, we also chose a warm sweater. My sister paid half of the money for the present.",
+    "After getting home, the two of us wrote a card. We wrote the message, 'Thank you always.' We wrapped the present in pretty paper.",
+    "On the morning of her birthday, I handed the present to my mother. My mother was very happy and shed tears. Being told 'thank you' by my mother too, I was happy."
+  ],
+  "readingVocabulary": [
+    "誕生日 (たんじょうび) - Tanjoubi - Birthday",
+    "プレゼント (ぷれぜんと) - Purezento - Present, gift",
+    "あげます (あげます) - Agemasu - To give",
+    "特別 (とくべつ) - Tokubetsu - Special",
+    "妹 (いもうと) - Imouto - Younger sister",
+    "選びます (えらびます) - Erabimasu - To choose",
+    "包みます (つつみます) - Tsutsumimasu - To wrap",
+    "わたします (わたします) - Watashimasu - To hand over",
+    "よろこびます (よろこびます) - Yorokobimasu - To be glad",
+    "しあわせ (しあわせ) - Shiawase - Happiness"
+  ],
+  "readingVocabularyEn": [
+    "birthday (誕生日) - Next week is my mother's birthday. The day a person was born.",
+    "present (プレゼント) - I plan to give a present. A gift you give to someone.",
+    "to give (あげます) - I want to give her something special. To hand something to someone.",
+    "special (特別) - I want to give something special. Not ordinary; unusually good.",
+    "younger sister (妹) - I went shopping with my younger sister. A sister younger than you.",
+    "to choose (選びます) - We chose a warm sweater. To pick from options.",
+    "to wrap (包みます) - We wrapped the present in paper. To cover something all around.",
+    "to hand over (わたします) - I handed the present to my mother. To give directly by hand.",
+    "to be glad (よろこびます) - My mother was very happy. To feel joy.",
+    "happiness (しあわせ) - I felt happy. A deep feeling of joy."
+  ],
+  "readingGrammar": [
+    "あげます／くれます／もらいます - agemasu / kuremasu / moraimasu - Giving and receiving. あげる (I give), くれる (give to me), もらう (I receive). Example: 母にあげる、妹が払ってくれる、言ってもらえる.",
+    "〜つもりです - tsumori desu - Expresses intention. Example: プレゼントをあげるつもりです (I plan to give a present).",
+    "〜ことにしました - koto ni shimashita - Means 'decided to do'. Example: 花を買うことにしました (We decided to buy flowers).",
+    "〜てから - te kara - Means 'after doing'. Example: 家に帰ってから、カードを書きました (After getting home, we wrote a card).",
+    "〜てくれます - te kuremasu - Someone does a favor for me. Example: いろいろなことをしてくれます (She does various things for us)."
+  ],
+  "readingGrammarEn": [
+    "'My sister paid half for me' - 妹がお金を半分払ってくれました - Using 〜てくれる for a favor done for me.",
+    "'We decided to buy flowers' - 花を買うことにしました - Using 〜ことにする for a decision.",
+    "'After getting home, we wrote a card' - 家に帰ってから、カードを書きました - Using 〜てから for 'after doing'."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "来週は、母の誕生日です。",
+      "romanization": "Raishuu wa, haha no tanjoubi desu.",
+      "translation": "Next week is my mother's birthday.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_01.mp3"
+    },
+    {
+      "japanese": "私は母に、プレゼントをあげるつもりです。",
+      "romanization": "Watashi wa haha ni, purezento wo ageru tsumori desu.",
+      "translation": "I plan to give my mother a present.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_02.mp3"
+    },
+    {
+      "japanese": "母はいつも家族のために、いろいろなことをしてくれます。",
+      "romanization": "Haha wa itsumo kazoku no tame ni, iroiro na koto wo shite kuremasu.",
+      "translation": "My mother always does various things for the family.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_03.mp3"
+    },
+    {
+      "japanese": "だから、今年は特別なものをあげたいです。",
+      "romanization": "Dakara, kotoshi wa tokubetsu na mono wo agetai desu.",
+      "translation": "So, this year I want to give something special.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_04.mp3"
+    },
+    {
+      "japanese": "妹と一緒に、デパートへ買い物に行きました。",
+      "romanization": "Imouto to issho ni, depaato e kaimono ni ikimashita.",
+      "translation": "I went shopping at the department store with my younger sister.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_05.mp3"
+    },
+    {
+      "japanese": "母は花が好きなので、花を買うことにしました。",
+      "romanization": "Haha wa hana ga suki na node, hana wo kau koto ni shimashita.",
+      "translation": "Because my mother likes flowers, we decided to buy flowers.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_06.mp3"
+    },
+    {
+      "japanese": "それから、あたたかいセーターも選びました。",
+      "romanization": "Sorekara, atatakai seetaa mo erabimashita.",
+      "translation": "Then, we also chose a warm sweater.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_07.mp3"
+    },
+    {
+      "japanese": "妹がプレゼントのお金を半分払ってくれました。",
+      "romanization": "Imouto ga purezento no okane wo hanbun haratte kuremashita.",
+      "translation": "My sister paid half of the money for the present.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_08.mp3"
+    },
+    {
+      "japanese": "家に帰ってから、二人でカードを書きました。",
+      "romanization": "Ie ni kaette kara, futari de kaado wo kakimashita.",
+      "translation": "After getting home, the two of us wrote a card.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_09.mp3"
+    },
+    {
+      "japanese": "「いつもありがとう」とメッセージを書きました。",
+      "romanization": "'Itsumo arigatou' to messeeji wo kakimashita.",
+      "translation": "We wrote the message, 'Thank you always.'",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_10.mp3"
+    },
+    {
+      "japanese": "プレゼントをきれいな紙で包みました。",
+      "romanization": "Purezento wo kirei na kami de tsutsumimashita.",
+      "translation": "We wrapped the present in pretty paper.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_11.mp3"
+    },
+    {
+      "japanese": "誕生日の朝、母にプレゼントをわたしました。",
+      "romanization": "Tanjoubi no asa, haha ni purezento wo watashimashita.",
+      "translation": "On the morning of her birthday, I handed the present to my mother.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_12.mp3"
+    },
+    {
+      "japanese": "母はとてもよろこんで、なみだを流しました。",
+      "romanization": "Haha wa totemo yorokonde, namida wo nagashimashita.",
+      "translation": "My mother was very happy and shed tears.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_13.mp3"
+    },
+    {
+      "japanese": "母からも「ありがとう」と言ってもらえて、しあわせでした。",
+      "romanization": "Haha kara mo 'arigatou' to itte moraete, shiawase deshita.",
+      "translation": "Being told 'thank you' by my mother too, I was happy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_08/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_08/r_en_14.mp3"
+    }
+  ]
+}

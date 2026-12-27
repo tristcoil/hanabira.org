@@ -1,0 +1,128 @@
+{
+  "word": "来月",
+  "reading": "らいげつ",
+  "english": "next month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_来月.mp3",
+  "jmdict": {
+    "original": "来月",
+    "hiragana": "らいげつ",
+    "englishTranslations": [
+      "next month"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "来",
+      "meanings": [
+        "come",
+        "due",
+        "next",
+        "cause",
+        "become"
+      ],
+      "onReadings": [
+        "ライ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "く.る",
+        "きた.る",
+        "きた.す",
+        "き.たす",
+        "き.たる",
+        "き",
+        "こ"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "月",
+      "meanings": [
+        "month",
+        "moon"
+      ],
+      "onReadings": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunReadings": [
+        "つき"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "来月、友達と旅行に行く予定です。",
+      "romaji": "Raigetsu, tomodachi to ryokou ni iku yotei desu.",
+      "english": "Next month, I plan to go on a trip with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "来月",
+    "meaning": "next month",
+    "readings": [
+      "らいげつ"
+    ],
+    "children": [
+      {
+        "word": "再来月",
+        "readings": [
+          "さらいげつ"
+        ],
+        "meaning": "the month after next",
+        "usage": "Two months ahead",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "来月",
+    "meaning": "next month",
+    "readings": [
+      "らいげつ"
+    ],
+    "children": [
+      {
+        "word": "先月",
+        "readings": [
+          "せんげつ"
+        ],
+        "meaning": "last month",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "来月",
+    "meaning": "next month",
+    "readings": [
+      "らいげつ"
+    ],
+    "children": [
+      {
+        "word": "来月の初め",
+        "readings": [
+          "らいげつのはじめ"
+        ],
+        "meaning": "early next month",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:42:01.196Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

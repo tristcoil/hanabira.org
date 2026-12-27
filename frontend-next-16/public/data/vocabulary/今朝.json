@@ -1,0 +1,121 @@
+{
+  "word": "今朝",
+  "reading": "けさ",
+  "english": "this morning",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_今朝.mp3",
+  "jmdict": {
+    "original": "今朝",
+    "hiragana": "けさ",
+    "englishTranslations": [
+      "this morning"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "今",
+      "meanings": [
+        "now"
+      ],
+      "onReadings": [
+        "コン",
+        "キン"
+      ],
+      "kunReadings": [
+        "いま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "朝",
+      "meanings": [
+        "morning",
+        "dynasty",
+        "regime",
+        "epoch",
+        "period",
+        "(North) Korea"
+      ],
+      "onReadings": [
+        "チョウ"
+      ],
+      "kunReadings": [
+        "あさ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今朝、友達と一緒に朝ごはんを食べました。",
+      "romaji": "Kesa, tomodachi to issho ni asagohan o tabemashita.",
+      "english": "This morning, I had breakfast with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "今朝",
+    "meaning": "this morning",
+    "readings": [
+      "けさ"
+    ],
+    "children": [
+      {
+        "word": "朝",
+        "readings": [
+          "あさ"
+        ],
+        "meaning": "morning",
+        "usage": "Any morning",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "今朝",
+    "meaning": "this morning",
+    "readings": [
+      "けさ"
+    ],
+    "children": [
+      {
+        "word": "今晩",
+        "readings": [
+          "こんばん"
+        ],
+        "meaning": "this evening",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "今朝",
+    "meaning": "this morning",
+    "readings": [
+      "けさ"
+    ],
+    "children": [
+      {
+        "word": "今朝早く",
+        "readings": [
+          "けさはやく"
+        ],
+        "meaning": "early this morning",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:09:02.081Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

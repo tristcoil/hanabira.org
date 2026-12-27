@@ -1,0 +1,83 @@
+{
+  "word": "ボールペン",
+  "reading": "ボールペン",
+  "english": "ballpoint pen",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ボールペン.mp3",
+  "jmdict": {
+    "original": "ボールペン",
+    "hiragana": "ボールペン",
+    "englishTranslations": [
+      "ballpoint pen"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私はボールペンで手紙を書きます。",
+      "romaji": "Watashi wa boorupen de tegami o kakimasu.",
+      "english": "I will write a letter with a ballpoint pen."
+    }
+  ],
+  "synonyms": {
+    "word": "ボールペン",
+    "meaning": "ballpoint pen",
+    "readings": [
+      "ボールペン"
+    ],
+    "children": [
+      {
+        "word": "ペン",
+        "readings": [
+          "ペン"
+        ],
+        "meaning": "pen",
+        "usage": "Any pen",
+        "children": []
+      },
+      {
+        "word": "鉛筆",
+        "readings": [
+          "えんぴつ"
+        ],
+        "meaning": "pencil",
+        "usage": "Can be erased",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ボールペン",
+    "meaning": "ballpoint pen",
+    "readings": [
+      "ボールペン"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ボールペン",
+    "meaning": "ballpoint pen",
+    "readings": [
+      "ボールペン"
+    ],
+    "children": [
+      {
+        "word": "ボールペンで書く",
+        "readings": [
+          "ボールペンでかく"
+        ],
+        "meaning": "to write with a ballpoint pen",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:08:00.297Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

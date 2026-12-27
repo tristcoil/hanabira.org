@@ -1,0 +1,245 @@
+{
+  "word": "出かける",
+  "reading": "でかける",
+  "english": "to go out, to set out",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_出かける.mp3",
+  "jmdict": {
+    "original": "出かける",
+    "hiragana": "でかける",
+    "englishTranslations": [
+      "to go out, to set out"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "出",
+      "meanings": [
+        "exit",
+        "leave",
+        "go out",
+        "come out",
+        "put out",
+        "protrude"
+      ],
+      "onReadings": [
+        "シュツ",
+        "スイ"
+      ],
+      "kunReadings": [
+        "で.る",
+        "-で",
+        "だ.す",
+        "-だ.す",
+        "い.でる",
+        "い.だす"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日、友達と出かける予定です。",
+      "romaji": "Ashita, tomodachi to dekakeru yotei desu.",
+      "english": "I plan to go out with my friends tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "出かける",
+    "meaning": "to go out, to set out",
+    "readings": [
+      "でかける"
+    ],
+    "children": [
+      {
+        "word": "出る",
+        "readings": [
+          "でる"
+        ],
+        "meaning": "to leave, to go out",
+        "usage": "Simply leaving a place",
+        "children": []
+      },
+      {
+        "word": "外出する",
+        "readings": [
+          "がいしゅつする"
+        ],
+        "meaning": "to go out",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "出かける",
+    "meaning": "to go out, to set out",
+    "readings": [
+      "でかける"
+    ],
+    "children": [
+      {
+        "word": "帰る",
+        "readings": [
+          "かえる"
+        ],
+        "meaning": "to come home",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "出かける",
+    "readings": [
+      "でかける"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "出かけます",
+        "readings": [
+          "でかけます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "出かけました",
+            "readings": [
+              "でかけました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "出かけません",
+            "readings": [
+              "でかけません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "出かけませんでした",
+            "readings": [
+              "でかけませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出かける",
+        "readings": [
+          "でかける"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "出かけた",
+            "readings": [
+              "でかけた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "出かけない",
+            "readings": [
+              "でかけない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "出かけなかった",
+            "readings": [
+              "でかけなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出かけて",
+        "readings": [
+          "でかけて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "出かけている",
+            "readings": [
+              "でかけている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出かけられる",
+        "readings": [
+          "でかけられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "出かけよう",
+        "readings": [
+          "でかけよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "出かければ",
+        "readings": [
+          "でかければ"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "出かける",
+    "meaning": "to go out, to set out",
+    "readings": [
+      "でかける"
+    ],
+    "children": [
+      {
+        "word": "買い物に出かける",
+        "readings": [
+          "かいものにでかける"
+        ],
+        "meaning": "to go out shopping",
+        "children": []
+      },
+      {
+        "word": "朝早く出かける",
+        "readings": [
+          "あさはやくでかける"
+        ],
+        "meaning": "to set out early in the morning",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:09:45.898Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,112 @@
+{
+  "word": "長い",
+  "reading": "ながい",
+  "english": "long",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_長い.mp3",
+  "jmdict": {
+    "original": "長い",
+    "hiragana": "ながい",
+    "englishTranslations": [
+      "long"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "長",
+      "meanings": [
+        "long",
+        "leader",
+        "superior",
+        "senior"
+      ],
+      "onReadings": [
+        "チョウ"
+      ],
+      "kunReadings": [
+        "なが.い",
+        "おさ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この本はとても長いですが、面白いです。",
+      "romaji": "Kono hon wa totemo nagai desu ga, omoshiroi desu.",
+      "english": "This book is very long, but it's interesting."
+    }
+  ],
+  "synonyms": {
+    "word": "長い",
+    "meaning": "long",
+    "readings": [
+      "ながい"
+    ],
+    "children": [
+      {
+        "word": "遠い",
+        "readings": [
+          "とおい"
+        ],
+        "meaning": "far",
+        "usage": "Distance, not length",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "長い",
+    "meaning": "long",
+    "readings": [
+      "ながい"
+    ],
+    "children": [
+      {
+        "word": "短い",
+        "readings": [
+          "みじかい"
+        ],
+        "meaning": "short",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "長い",
+    "meaning": "long",
+    "readings": [
+      "ながい"
+    ],
+    "children": [
+      {
+        "word": "長い髪",
+        "readings": [
+          "ながいかみ"
+        ],
+        "meaning": "long hair",
+        "children": []
+      },
+      {
+        "word": "長い時間",
+        "readings": [
+          "ながいじかん"
+        ],
+        "meaning": "a long time",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:38:46.732Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

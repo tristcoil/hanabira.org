@@ -1,0 +1,120 @@
+{
+  "word": "一月",
+  "reading": "ひとつき",
+  "english": "one month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一月.mp3",
+  "jmdict": {
+    "original": "一月",
+    "hiragana": "ひとつき",
+    "englishTranslations": [
+      "one month"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "月",
+      "meanings": [
+        "month",
+        "moon"
+      ],
+      "onReadings": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunReadings": [
+        "つき"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "一月ぐらい日本にいました。",
+      "romaji": "Hitotsuki gurai Nihon ni imashita.",
+      "english": "I was in Japan for about a month."
+    }
+  ],
+  "synonyms": {
+    "word": "一月",
+    "meaning": "one month",
+    "readings": [
+      "ひとつき"
+    ],
+    "children": [
+      {
+        "word": "一か月",
+        "readings": [
+          "いっかげつ"
+        ],
+        "meaning": "one month",
+        "usage": "The more common way to say it",
+        "children": []
+      },
+      {
+        "word": "一月",
+        "readings": [
+          "いちがつ"
+        ],
+        "meaning": "January",
+        "usage": "Same kanji read いちがつ: the month of January",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一月",
+    "meaning": "one month",
+    "readings": [
+      "ひとつき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "一月",
+    "meaning": "one month",
+    "readings": [
+      "ひとつき"
+    ],
+    "children": [
+      {
+        "word": "一月前",
+        "readings": [
+          "ひとつきまえ"
+        ],
+        "meaning": "a month ago",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:29:45.211Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "word": "毎朝",
+  "reading": "まいあさ",
+  "english": "every morning",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_毎朝.mp3",
+  "jmdict": {
+    "original": "毎朝",
+    "hiragana": "まいあさ",
+    "englishTranslations": [
+      "every morning"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "毎",
+      "meanings": [
+        "every"
+      ],
+      "onReadings": [
+        "マイ"
+      ],
+      "kunReadings": [
+        "ごと",
+        "-ごと.に"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "朝",
+      "meanings": [
+        "morning",
+        "dynasty",
+        "regime",
+        "epoch",
+        "period",
+        "(North) Korea"
+      ],
+      "onReadings": [
+        "チョウ"
+      ],
+      "kunReadings": [
+        "あさ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝ジョギングをして健康を保っています。",
+      "romaji": "Maiasa jogingu o shite kenkou o tamotteimasu.",
+      "english": "I go jogging every morning to stay healthy."
+    }
+  ],
+  "synonyms": {
+    "word": "毎朝",
+    "meaning": "every morning",
+    "readings": [
+      "まいあさ"
+    ],
+    "children": [
+      {
+        "word": "朝",
+        "readings": [
+          "あさ"
+        ],
+        "meaning": "morning",
+        "usage": "Any morning",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "毎朝",
+    "meaning": "every morning",
+    "readings": [
+      "まいあさ"
+    ],
+    "children": [
+      {
+        "word": "毎晩",
+        "readings": [
+          "まいばん"
+        ],
+        "meaning": "every night",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "毎朝",
+    "meaning": "every morning",
+    "readings": [
+      "まいあさ"
+    ],
+    "children": [
+      {
+        "word": "毎朝早く起きる",
+        "readings": [
+          "まいあさはやくおきる"
+        ],
+        "meaning": "to get up early every morning",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:58:22.839Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

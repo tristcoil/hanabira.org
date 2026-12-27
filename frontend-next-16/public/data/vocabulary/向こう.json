@@ -1,0 +1,125 @@
+{
+  "word": "向こう",
+  "reading": "むこう",
+  "english": "over there, the other side",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_向こう.mp3",
+  "jmdict": {
+    "original": "向こう",
+    "hiragana": "むこう",
+    "englishTranslations": [
+      "over there, the other side",
+      "beyond"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "向",
+      "meanings": [
+        "yonder",
+        "facing",
+        "beyond",
+        "confront",
+        "defy",
+        "tend toward",
+        "approach"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "む.く",
+        "む.い",
+        "-む.き",
+        "む.ける",
+        "-む.け",
+        "む.かう",
+        "む.かい",
+        "む.こう",
+        "む.こう-",
+        "むこ",
+        "むか.い"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "向こうに大きな山が見えます。",
+      "romaji": "Mukou ni ookina yama ga miemasu.",
+      "english": "You can see a big mountain over there."
+    }
+  ],
+  "synonyms": {
+    "word": "向こう",
+    "meaning": "over there, the other side",
+    "readings": [
+      "むこう"
+    ],
+    "children": [
+      {
+        "word": "あちら",
+        "readings": [
+          "あちら"
+        ],
+        "meaning": "over there",
+        "usage": "Points a direction; 向こう is the far side",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "向こう",
+    "meaning": "over there, the other side",
+    "readings": [
+      "むこう"
+    ],
+    "children": [
+      {
+        "word": "こちら",
+        "readings": [
+          "こちら"
+        ],
+        "meaning": "this side",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "向こう",
+    "meaning": "over there, the other side",
+    "readings": [
+      "むこう"
+    ],
+    "children": [
+      {
+        "word": "川の向こう",
+        "readings": [
+          "かわのむこう"
+        ],
+        "meaning": "across the river",
+        "children": []
+      },
+      {
+        "word": "向こう側",
+        "readings": [
+          "むこうがわ"
+        ],
+        "meaning": "the other side",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:19:01.742Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

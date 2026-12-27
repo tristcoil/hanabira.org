@@ -1,0 +1,91 @@
+{
+  "word": "パーティー",
+  "reading": "パーティー",
+  "english": "party",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_パーティー.mp3",
+  "jmdict": {
+    "original": "パーティー",
+    "hiragana": "パーティー",
+    "englishTranslations": [
+      "party"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "今週末に友達のパーティーに行きます。",
+      "romaji": "Konshuumatsu ni tomodachi no paatii ni ikimasu.",
+      "english": "I will go to my friend's party this weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "パーティー",
+    "meaning": "party",
+    "readings": [
+      "パーティー"
+    ],
+    "children": [
+      {
+        "word": "飲み会",
+        "readings": [
+          "のみかい"
+        ],
+        "meaning": "drinking party",
+        "usage": "Casual get-together with drinks",
+        "children": []
+      },
+      {
+        "word": "集まり",
+        "readings": [
+          "あつまり"
+        ],
+        "meaning": "gathering",
+        "usage": "Any meeting of people",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "パーティー",
+    "meaning": "party",
+    "readings": [
+      "パーティー"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "パーティー",
+    "meaning": "party",
+    "readings": [
+      "パーティー"
+    ],
+    "children": [
+      {
+        "word": "パーティーを開く",
+        "readings": [
+          "パーティーをひらく"
+        ],
+        "meaning": "to throw a party",
+        "children": []
+      },
+      {
+        "word": "パーティーに行く",
+        "readings": [
+          "パーティーにいく"
+        ],
+        "meaning": "to go to a party",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:00:29.046Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

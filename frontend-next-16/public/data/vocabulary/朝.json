@@ -1,0 +1,130 @@
+{
+  "word": "朝",
+  "reading": "あさ",
+  "english": "morning",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_朝.mp3",
+  "jmdict": {
+    "original": "朝",
+    "hiragana": "あさ",
+    "englishTranslations": [
+      "morning"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "朝",
+      "meanings": [
+        "morning",
+        "dynasty",
+        "regime",
+        "epoch",
+        "period",
+        "(North) Korea"
+      ],
+      "onReadings": [
+        "チョウ"
+      ],
+      "kunReadings": [
+        "あさ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "朝は新しい日が始まる素晴らしい時間です。",
+      "romaji": "Asa wa atarashii hi ga hajimaru subarashii jikan desu.",
+      "english": "Morning is a wonderful time when a new day begins."
+    }
+  ],
+  "synonyms": {
+    "word": "朝",
+    "meaning": "morning",
+    "readings": [
+      "あさ"
+    ],
+    "children": [
+      {
+        "word": "午前",
+        "readings": [
+          "ごぜん"
+        ],
+        "meaning": "morning, a.m.",
+        "usage": "Used with clock times",
+        "children": []
+      },
+      {
+        "word": "今朝",
+        "readings": [
+          "けさ"
+        ],
+        "meaning": "this morning",
+        "usage": "Today's morning",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "朝",
+    "meaning": "morning",
+    "readings": [
+      "あさ"
+    ],
+    "children": [
+      {
+        "word": "夜",
+        "readings": [
+          "よる"
+        ],
+        "meaning": "night",
+        "children": []
+      },
+      {
+        "word": "晩",
+        "readings": [
+          "ばん"
+        ],
+        "meaning": "evening",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "朝",
+    "meaning": "morning",
+    "readings": [
+      "あさ"
+    ],
+    "children": [
+      {
+        "word": "朝ご飯",
+        "readings": [
+          "あさごはん"
+        ],
+        "meaning": "breakfast",
+        "children": []
+      },
+      {
+        "word": "朝早く",
+        "readings": [
+          "あさはやく"
+        ],
+        "meaning": "early in the morning",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:49:04.923Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,96 @@
+{
+  "word": "いちばん",
+  "reading": "いちばん",
+  "english": "most, best",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いちばん.mp3",
+  "jmdict": {
+    "original": "一番",
+    "hiragana": "いちばん",
+    "englishTranslations": [
+      "most, best",
+      "number one, first"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はクラスでいちばん速く走ります。",
+      "romaji": "Kare wa kurasu de ichiban hayaku hashirimasu.",
+      "english": "He runs the fastest in the class."
+    },
+    {
+      "japanese": "彼はサッカーがいちばん得意です。",
+      "romaji": "Kare wa sakkaa ga ichiban tokui desu.",
+      "english": "He is the best at soccer."
+    }
+  ],
+  "synonyms": {
+    "word": "いちばん",
+    "meaning": "most, best",
+    "readings": [
+      "いちばん"
+    ],
+    "children": [
+      {
+        "word": "最も",
+        "readings": [
+          "もっとも"
+        ],
+        "meaning": "most",
+        "usage": "Written, formal version of いちばん",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いちばん",
+    "meaning": "most, best",
+    "readings": [
+      "いちばん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "いちばん",
+    "meaning": "most, best",
+    "readings": [
+      "いちばん"
+    ],
+    "children": [
+      {
+        "word": "いちばん好き",
+        "readings": [
+          "いちばんすき"
+        ],
+        "meaning": "to like best",
+        "children": []
+      },
+      {
+        "word": "いちばん上",
+        "readings": [
+          "いちばんうえ"
+        ],
+        "meaning": "the very top",
+        "children": []
+      },
+      {
+        "word": "クラスでいちばん",
+        "readings": [
+          "クラスでいちばん"
+        ],
+        "meaning": "the best in the class",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:16:44.542Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "word": "テレビ",
+  "reading": "テレビ",
+  "english": "television, TV",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_テレビ.mp3",
+  "jmdict": {
+    "original": "テレビ",
+    "hiragana": "テレビ",
+    "englishTranslations": [
+      "television, TV"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎晩、テレビを見ながらリラックスします。",
+      "romaji": "Maiban, terebi o minagara rirakkusu shimasu.",
+      "english": "Every evening, I relax while watching television."
+    }
+  ],
+  "synonyms": {
+    "word": "テレビ",
+    "meaning": "television, TV",
+    "readings": [
+      "テレビ"
+    ],
+    "children": [
+      {
+        "word": "番組",
+        "readings": [
+          "ばんぐみ"
+        ],
+        "meaning": "(TV) program",
+        "usage": "A show, not the device",
+        "children": []
+      },
+      {
+        "word": "ラジオ",
+        "readings": [
+          "ラジオ"
+        ],
+        "meaning": "radio",
+        "usage": "Sound only",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "テレビ",
+    "meaning": "television, TV",
+    "readings": [
+      "テレビ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "テレビ",
+    "meaning": "television, TV",
+    "readings": [
+      "テレビ"
+    ],
+    "children": [
+      {
+        "word": "テレビを見る",
+        "readings": [
+          "テレビをみる"
+        ],
+        "meaning": "to watch TV",
+        "children": []
+      },
+      {
+        "word": "テレビをつける",
+        "readings": [
+          "テレビをつける"
+        ],
+        "meaning": "to turn on the TV",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:15:21.694Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

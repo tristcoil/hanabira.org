@@ -1,0 +1,231 @@
+{
+  "word": "忘れる",
+  "reading": "わすれる",
+  "english": "to forget",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_忘れる.mp3",
+  "jmdict": {
+    "original": "忘れる",
+    "hiragana": "わすれる",
+    "englishTranslations": [
+      "to forget",
+      "to leave behind (by mistake)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "忘",
+      "meanings": [
+        "forget"
+      ],
+      "onReadings": [
+        "ボウ"
+      ],
+      "kunReadings": [
+        "わす.れる"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "大事なことを忘れると、みんなに迷惑をかける。",
+      "romaji": "Daiji na koto o wasureru to, minna ni meiwaku o kakeru.",
+      "english": "If you forget something important, it will trouble everyone."
+    },
+    {
+      "japanese": "大切な約束を忘れることはありませんか？",
+      "romaji": "Taisetsu na yakusoku o wasureru koto wa arimasen ka?",
+      "english": "Do you ever forget important promises?"
+    }
+  ],
+  "synonyms": {
+    "word": "忘れる",
+    "meaning": "to forget",
+    "readings": [
+      "わすれる"
+    ],
+    "children": [
+      {
+        "word": "置き忘れる",
+        "readings": [
+          "おきわすれる"
+        ],
+        "meaning": "to leave something behind",
+        "usage": "Only for forgetting things somewhere",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "忘れる",
+    "meaning": "to forget",
+    "readings": [
+      "わすれる"
+    ],
+    "children": [
+      {
+        "word": "覚える",
+        "readings": [
+          "おぼえる"
+        ],
+        "meaning": "to remember, to memorize",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "忘れる",
+    "readings": [
+      "わすれる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "忘れます",
+        "readings": [
+          "わすれます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "忘れました",
+            "readings": [
+              "わすれました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "忘れません",
+            "readings": [
+              "わすれません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "忘れませんでした",
+            "readings": [
+              "わすれませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "忘れる",
+        "readings": [
+          "わすれる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "忘れた",
+            "readings": [
+              "わすれた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "忘れない",
+            "readings": [
+              "わすれない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "忘れなかった",
+            "readings": [
+              "わすれなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "忘れて",
+        "readings": [
+          "わすれて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "忘れている",
+            "readings": [
+              "わすれている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "忘れられる",
+        "readings": [
+          "わすれられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "忘れよう",
+        "readings": [
+          "わすれよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "忘れれば",
+        "readings": [
+          "わすれれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "忘れる",
+    "meaning": "to forget",
+    "readings": [
+      "わすれる"
+    ],
+    "children": [
+      {
+        "word": "名前を忘れる",
+        "readings": [
+          "なまえをわすれる"
+        ],
+        "meaning": "to forget a name",
+        "children": []
+      },
+      {
+        "word": "傘を忘れる",
+        "readings": [
+          "かさをわすれる"
+        ],
+        "meaning": "to leave one's umbrella behind",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:53:29.082Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

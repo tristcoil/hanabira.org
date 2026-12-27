@@ -1,0 +1,203 @@
+{
+  "word": "困る",
+  "reading": "こまる",
+  "english": "to be in trouble, to be at a loss",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_困る.mp3",
+  "jmdict": {
+    "original": "困る",
+    "hiragana": "こまる",
+    "englishTranslations": [
+      "to be in trouble, to be at a loss",
+      "to be troubled"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "困",
+      "meanings": [
+        "quandary",
+        "become distressed",
+        "annoyed"
+      ],
+      "onReadings": [
+        "コン"
+      ],
+      "kunReadings": [
+        "こま.る"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "問題が解決できないと、とても困ります。",
+      "romaji": "Mondai ga kaiketsu dekinai to, totemo komarimasu.",
+      "english": "I get very troubled when I can't solve the problem."
+    }
+  ],
+  "synonyms": {
+    "word": "困る",
+    "meaning": "to be in trouble, to be at a loss",
+    "readings": [
+      "こまる"
+    ],
+    "children": [
+      {
+        "word": "悩む",
+        "readings": [
+          "なやむ"
+        ],
+        "meaning": "to worry over",
+        "usage": "Worrying for a long time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "困る",
+    "meaning": "to be in trouble, to be at a loss",
+    "readings": [
+      "こまる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "困る",
+    "readings": [
+      "こまる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "困ります",
+        "readings": [
+          "こまります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "困りました",
+            "readings": [
+              "こまりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "困りません",
+            "readings": [
+              "こまりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "困りませんでした",
+            "readings": [
+              "こまりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "困る",
+        "readings": [
+          "こまる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "困った",
+            "readings": [
+              "こまった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "困らない",
+            "readings": [
+              "こまらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "困らなかった",
+            "readings": [
+              "こまらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "困って",
+        "readings": [
+          "こまって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "困っている",
+            "readings": [
+              "こまっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "困れば",
+        "readings": [
+          "こまれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "困る",
+    "meaning": "to be in trouble, to be at a loss",
+    "readings": [
+      "こまる"
+    ],
+    "children": [
+      {
+        "word": "困っている",
+        "readings": [
+          "こまっている"
+        ],
+        "meaning": "to be in trouble",
+        "children": []
+      },
+      {
+        "word": "お金に困る",
+        "readings": [
+          "おかねにこまる"
+        ],
+        "meaning": "to be short of money",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:30:18.963Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

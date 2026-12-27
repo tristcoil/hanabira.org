@@ -83,9 +83,7 @@ const addSentenceRelationship = async (vocab) => {
       tkt_sentences.forEach((item) => {
         word.sentences.push(item);
       });
-      const savedWord = await word.save();
-      //console.log("saved word: ");
-      //console.log(savedWord);
+      await word.save();
       console.log("populating words: ");
 
       const populatedWord = await Word.findOne({
@@ -151,16 +149,14 @@ const Sentence = mongoose.model("Sentence", sentenceSchema);
       .then(() => console.log("Data insertion successful"))
       .catch((err) => {
         console.error("Error during insertion: ", err);
-        mongoose.connection.close();
-        console.log("error caught, closed db connection");
+        console.log("error caught in Word.insertMany");
       });
 
     await Sentence.insertMany(sentences_data)
       .then(() => console.log("Data insertion successful"))
       .catch((err) => {
         console.error("Error during insertion: ", err);
-        mongoose.connection.close();
-        console.log("error caught, closed db connection");
+        console.log("error caught in Sentence.insertMany");
       });
 
 
@@ -197,8 +193,10 @@ const Sentence = mongoose.model("Sentence", sentenceSchema);
     //console.log("uniqueVocabSet");
     //console.log(uniqueVocabSet);
 
-    mongoose.connection.close();
-    console.log("finally block - closing db conn");
+    if (mongoose.connection.readyState !== 0) {
+      await mongoose.connection.close();
+      console.log("finally block - closing db conn");
+    }
     console.log("finally block - executed");
   }
 })();

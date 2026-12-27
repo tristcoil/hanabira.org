@@ -1,0 +1,115 @@
+{
+  "word": "牛肉",
+  "reading": "ぎゅうにく",
+  "english": "beef",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_牛肉.mp3",
+  "jmdict": {
+    "original": "牛肉",
+    "hiragana": "ぎゅうにく",
+    "englishTranslations": [
+      "beef"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "牛",
+      "meanings": [
+        "cow"
+      ],
+      "onReadings": [
+        "ギュウ"
+      ],
+      "kunReadings": [
+        "うし"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "肉",
+      "meanings": [
+        "meat"
+      ],
+      "onReadings": [
+        "ニク"
+      ],
+      "kunReadings": [
+        "しし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夕食には牛肉のステーキを食べました。",
+      "romaji": "Yūshoku ni wa gyūniku no sutēki o tabemashita.",
+      "english": "For dinner, I had a beef steak."
+    }
+  ],
+  "synonyms": {
+    "word": "牛肉",
+    "meaning": "beef",
+    "readings": [
+      "ぎゅうにく"
+    ],
+    "children": [
+      {
+        "word": "豚肉",
+        "readings": [
+          "ぶたにく"
+        ],
+        "meaning": "pork",
+        "usage": "Another kind of meat",
+        "children": []
+      },
+      {
+        "word": "鶏肉",
+        "readings": [
+          "とりにく"
+        ],
+        "meaning": "chicken",
+        "usage": "Another kind of meat",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "牛肉",
+    "meaning": "beef",
+    "readings": [
+      "ぎゅうにく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "牛肉",
+    "meaning": "beef",
+    "readings": [
+      "ぎゅうにく"
+    ],
+    "children": [
+      {
+        "word": "牛肉を焼く",
+        "readings": [
+          "ぎゅうにくをやく"
+        ],
+        "meaning": "to grill beef",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:46:17.511Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

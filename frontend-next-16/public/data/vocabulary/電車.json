@@ -1,0 +1,121 @@
+{
+  "word": "電車",
+  "reading": "でんしゃ",
+  "english": "train",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_電車.mp3",
+  "jmdict": {
+    "original": "電車",
+    "hiragana": "でんしゃ",
+    "englishTranslations": [
+      "train"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "電",
+      "meanings": [
+        "electricity"
+      ],
+      "onReadings": [
+        "デン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "車",
+      "meanings": [
+        "car"
+      ],
+      "onReadings": [
+        "シャ"
+      ],
+      "kunReadings": [
+        "くるま"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、電車で会社に通っています。",
+      "romaji": "Maiasa, densha de kaisha ni tsūtteimasu.",
+      "english": "Every morning, I commute to work by train."
+    }
+  ],
+  "synonyms": {
+    "word": "電車",
+    "meaning": "train",
+    "readings": [
+      "でんしゃ"
+    ],
+    "children": [
+      {
+        "word": "地下鉄",
+        "readings": [
+          "ちかてつ"
+        ],
+        "meaning": "subway",
+        "usage": "An underground train",
+        "children": []
+      },
+      {
+        "word": "新幹線",
+        "readings": [
+          "しんかんせん"
+        ],
+        "meaning": "bullet train",
+        "usage": "High-speed train",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "電車",
+    "meaning": "train",
+    "readings": [
+      "でんしゃ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "電車",
+    "meaning": "train",
+    "readings": [
+      "でんしゃ"
+    ],
+    "children": [
+      {
+        "word": "電車に乗る",
+        "readings": [
+          "でんしゃにのる"
+        ],
+        "meaning": "to take the train",
+        "children": []
+      },
+      {
+        "word": "電車で行く",
+        "readings": [
+          "でんしゃでいく"
+        ],
+        "meaning": "to go by train",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:17:14.130Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

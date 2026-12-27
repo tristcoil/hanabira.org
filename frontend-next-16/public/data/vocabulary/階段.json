@@ -1,0 +1,126 @@
+{
+  "word": "階段",
+  "reading": "かいだん",
+  "english": "stairs, staircase",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_階段.mp3",
+  "jmdict": {
+    "original": "階段",
+    "hiragana": "かいだん",
+    "englishTranslations": [
+      "stairs, staircase"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "階",
+      "meanings": [
+        "storey",
+        "stair",
+        "counter for storeys of a building"
+      ],
+      "onReadings": [
+        "カイ"
+      ],
+      "kunReadings": [
+        "きざはし"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "段",
+      "meanings": [
+        "grade",
+        "steps",
+        "stairs"
+      ],
+      "onReadings": [
+        "ダン",
+        "タン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は階段を使って上に行きます。",
+      "romaji": "Watashi wa kaidan o tsukatte ue ni ikimasu.",
+      "english": "I will use the stairs to go up."
+    }
+  ],
+  "synonyms": {
+    "word": "階段",
+    "meaning": "stairs, staircase",
+    "readings": [
+      "かいだん"
+    ],
+    "children": [
+      {
+        "word": "エレベーター",
+        "readings": [
+          "エレベーター"
+        ],
+        "meaning": "elevator",
+        "usage": "Going up without climbing",
+        "children": []
+      },
+      {
+        "word": "エスカレーター",
+        "readings": [
+          "エスカレーター"
+        ],
+        "meaning": "escalator",
+        "usage": "Moving stairs",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "階段",
+    "meaning": "stairs, staircase",
+    "readings": [
+      "かいだん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "階段",
+    "meaning": "stairs, staircase",
+    "readings": [
+      "かいだん"
+    ],
+    "children": [
+      {
+        "word": "階段を上る",
+        "readings": [
+          "かいだんをのぼる"
+        ],
+        "meaning": "to go up the stairs",
+        "children": []
+      },
+      {
+        "word": "階段を下りる",
+        "readings": [
+          "かいだんをおりる"
+        ],
+        "meaning": "to go down the stairs",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:13:18.874Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

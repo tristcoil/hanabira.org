@@ -1,0 +1,216 @@
+{
+  "word": "開く",
+  "reading": "あく",
+  "english": "to open, to be opened",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_開く.mp3",
+  "jmdict": {
+    "original": "開く",
+    "hiragana": "あく",
+    "englishTranslations": [
+      "to open, to be opened"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "開",
+      "meanings": [
+        "open",
+        "unfold",
+        "unseal"
+      ],
+      "onReadings": [
+        "カイ"
+      ],
+      "kunReadings": [
+        "ひら.く",
+        "ひら.き",
+        "-びら.き",
+        "ひら.ける",
+        "あ.く",
+        "あ.ける"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "店は十時に開きます。",
+      "romaji": "Mise wa juuji ni akimasu.",
+      "english": "The shop opens at ten."
+    }
+  ],
+  "synonyms": {
+    "word": "開く",
+    "meaning": "to open, to be opened",
+    "readings": [
+      "あく"
+    ],
+    "children": [
+      {
+        "word": "開ける",
+        "readings": [
+          "あける"
+        ],
+        "meaning": "to open (something)",
+        "usage": "Transitive: you open something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "開く",
+    "meaning": "to open, to be opened",
+    "readings": [
+      "あく"
+    ],
+    "children": [
+      {
+        "word": "閉まる",
+        "readings": [
+          "しまる"
+        ],
+        "meaning": "to close",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "開く",
+    "readings": [
+      "あく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "開きます",
+        "readings": [
+          "あきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "開きました",
+            "readings": [
+              "あきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "開きません",
+            "readings": [
+              "あきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "開きませんでした",
+            "readings": [
+              "あきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "開く",
+        "readings": [
+          "あく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "開いた",
+            "readings": [
+              "あいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "開かない",
+            "readings": [
+              "あかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "開かなかった",
+            "readings": [
+              "あかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "開いて",
+        "readings": [
+          "あいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "開いている",
+            "readings": [
+              "あいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "開けば",
+        "readings": [
+          "あけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "開く",
+    "meaning": "to open, to be opened",
+    "readings": [
+      "あく"
+    ],
+    "children": [
+      {
+        "word": "ドアが開く",
+        "readings": [
+          "ドアがあく"
+        ],
+        "meaning": "the door opens",
+        "children": []
+      },
+      {
+        "word": "店が開く",
+        "readings": [
+          "みせがあく"
+        ],
+        "meaning": "the shop opens",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:48:22.272Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

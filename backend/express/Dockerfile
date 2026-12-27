@@ -1,57 +1,41 @@
-# Use the official Ubuntu 24.04 LTS as a base image
-FROM ubuntu:24.04
+# Base image (override with --build-arg).
+ARG BASE_UBUNTU=ubuntu:26.04
+ARG BASE_NODE_SLIM=node:lts-slim
+FROM ${BASE_NODE_SLIM} AS node-runtime
+FROM ${BASE_UBUNTU}
 
-# Set the environment variable to prevent interactive prompts during package installation
+# --- shared base: keep these lines identical in the Dockerfiles of dictionary,
+# express and flask, so that Docker stores and downloads this layer only once ---
 ENV DEBIAN_FRONTEND=noninteractive
+ARG MONGODB_VERSION=9.0.8
+RUN set -e; \
+    apt-get update; \
+    apt-get install -y --no-install-recommends --no-install-suggests curl ca-certificates gnupg; \
+    v=$(echo ${MONGODB_VERSION} | cut -d. -f1,2); \
+    ( curl -fsSL https://pgp.mongodb.com/server-$v.asc || curl -fsSL https://pgp.mongodb.com/server-${v%.*}.asc ) \
+        | gpg -o /usr/share/keyrings/mongodb-server.gpg --dearmor; \
+    echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server.gpg ] https://repo.mongodb.org/apt/ubuntu $(. /etc/os-release && echo $VERSION_CODENAME)/mongodb-org/$v multiverse" \
+        > /etc/apt/sources.list.d/mongodb-org.list; \
+    apt-get update; \
+    apt-get install -y --no-install-recommends --no-install-suggests \
+        mongodb-org-server=${MONGODB_VERSION} libatomic1 libstdc++6; \
+    apt-get purge -y --auto-remove gnupg; \
+    rm -rf /var/lib/apt/lists/*; \
+    mkdir -p /data/db /var/log/mongodb; \
+    chown -R mongodb:mongodb /data/db /var/log/mongodb
+# --- end of shared base ---
 
-# Update the package list and install required packages
-RUN apt-get update && \
-    apt-get install -y gnupg curl wget
+# Node.js comes from the official node image. (Same lines in dictionary and
+# express, which share these layers too.)
+COPY --from=node-runtime /usr/local/bin/node /usr/local/bin/node
+COPY --from=node-runtime /usr/local/lib/node_modules /usr/local/lib/node_modules
+RUN ln -s ../lib/node_modules/npm/bin/npm-cli.js /usr/local/bin/npm && \
+    ln -s ../lib/node_modules/npm/bin/npx-cli.js /usr/local/bin/npx && node --version && npm --version
 
-# --- Mongo DB (v8) part --- #
-
-# Import the MongoDB public GPG key
-RUN curl -fsSL https://www.mongodb.org/static/pgp/server-8.0.asc | \
-    gpg -o /usr/share/keyrings/mongodb-server-8.0.gpg \
-    --dearmor
-
-
-
-# Create the MongoDB source list
-RUN echo "deb [ arch=amd64,arm64 signed-by=/usr/share/keyrings/mongodb-server-8.0.gpg ] https://repo.mongodb.org/apt/ubuntu noble/mongodb-org/8.0 multiverse" | \
-    tee /etc/apt/sources.list.d/mongodb-org-8.0.list
-
-# Reload the local package database
-RUN apt-get update
-
-# Install the MongoDB packages
-RUN apt-get install -y mongodb-org
-
-# vanilla Mongo 7 by default expects this dir to be present
-# Create the default MongoDB data directory and ensure it's writable
-RUN mkdir -p /data/db && chown -R mongodb:mongodb /data/db
-
-# at least the log dir is handy
-# Create MongoDB data and log directories
-RUN mkdir -p /var/log/mongodb && \
-    chown -R mongodb:mongodb /var/log/mongodb
-
-
-# --- nodejs part --- #
-
-# official source of node 18, i found it manually
-RUN curl -fsSL https://deb.nodesource.com/setup_20.x | bash -
-RUN apt-get install -y nodejs
-    
-# Set working directory
 WORKDIR /app
-    
-# Copy package.json and package-lock.json
-COPY package*.json ./
-    
-# Install app dependencies
-RUN npm install
 
+COPY package*.json ./
+RUN npm install --omit=dev --no-audit --no-fund && npm cache clean --force
 
 # Copy the Express app files to the container
 COPY . .
@@ -60,4 +44,9 @@ COPY . .
 EXPOSE 8000
 
 # start mongo, seed static data, start express server wrapper daemon
-CMD ["sh", "-c", "mongod --dbpath /data/db --bind_ip_all --fork --logpath /var/log/mongodb/mongod.log && ./seed_db_wrapper.sh"]
+# mongod on loopback only: the seed scripts and the express app are the sole
+# clients and run in this container; other services reach express over HTTP.
+# Data and log live in /tmp: the database is re-seeded on every start, and /data/db +
+# /var/log/mongodb belong to the mongodb user while mongod runs as root, which fails
+# once the compose file drops all capabilities.
+CMD ["sh", "-c", "mkdir -p /tmp/mongodb && mongod --dbpath /tmp/mongodb --bind_ip 127.0.0.1 --fork --logpath /tmp/mongod.log && ./seed_db_wrapper.sh"]

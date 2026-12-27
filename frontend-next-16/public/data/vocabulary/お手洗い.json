@@ -1,0 +1,129 @@
+{
+  "word": "お手洗い",
+  "reading": "おてあらい",
+  "english": "restroom, toilet",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お手洗い.mp3",
+  "jmdict": {
+    "original": "お手洗い",
+    "hiragana": "おてあらい",
+    "englishTranslations": [
+      "restroom, toilet"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "手",
+      "meanings": [
+        "hand"
+      ],
+      "onReadings": [
+        "シュ",
+        "ズ"
+      ],
+      "kunReadings": [
+        "て",
+        "て-",
+        "-て",
+        "た-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "洗",
+      "meanings": [
+        "wash",
+        "inquire into",
+        "probe"
+      ],
+      "onReadings": [
+        "セン"
+      ],
+      "kunReadings": [
+        "あら.う"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "お手洗いは二階にありますか？",
+      "romaji": "Otearai wa nikai ni arimasu ka?",
+      "english": "Is the restroom on the second floor?"
+    }
+  ],
+  "synonyms": {
+    "word": "お手洗い",
+    "meaning": "restroom, toilet",
+    "readings": [
+      "おてあらい"
+    ],
+    "children": [
+      {
+        "word": "トイレ",
+        "readings": [
+          "トイレ"
+        ],
+        "meaning": "toilet",
+        "usage": "Everyday word; お手洗い is politer",
+        "children": []
+      },
+      {
+        "word": "化粧室",
+        "readings": [
+          "けしょうしつ"
+        ],
+        "meaning": "restroom",
+        "usage": "Formal; in hotels and department stores",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お手洗い",
+    "meaning": "restroom, toilet",
+    "readings": [
+      "おてあらい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "お手洗い",
+    "meaning": "restroom, toilet",
+    "readings": [
+      "おてあらい"
+    ],
+    "children": [
+      {
+        "word": "お手洗いに行く",
+        "readings": [
+          "おてあらいにいく"
+        ],
+        "meaning": "to go to the restroom",
+        "children": []
+      },
+      {
+        "word": "お手洗いはどこですか",
+        "readings": [
+          "おてあらいはどこですか"
+        ],
+        "meaning": "where is the restroom?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:53:03.383Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

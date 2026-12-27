@@ -1,0 +1,82 @@
+{
+  "word": "しょうゆ",
+  "reading": "しょうゆ",
+  "english": "soy sauce",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_しょうゆ.mp3",
+  "jmdict": {
+    "original": "醤油",
+    "hiragana": "しょうゆ",
+    "englishTranslations": [
+      "soy sauce"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "寿司には必ずしょうゆをかけます。",
+      "romaji": "Sushi niwa kanarazu shoyu o kakemasu.",
+      "english": "I always put soy sauce on sushi."
+    }
+  ],
+  "synonyms": {
+    "word": "しょうゆ",
+    "meaning": "soy sauce",
+    "readings": [
+      "しょうゆ"
+    ],
+    "children": [
+      {
+        "word": "ソース",
+        "readings": [
+          "ソース"
+        ],
+        "meaning": "sauce (Worcestershire-style)",
+        "usage": "A different, thicker sauce",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "しょうゆ",
+    "meaning": "soy sauce",
+    "readings": [
+      "しょうゆ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "しょうゆ",
+    "meaning": "soy sauce",
+    "readings": [
+      "しょうゆ"
+    ],
+    "children": [
+      {
+        "word": "しょうゆをかける",
+        "readings": [
+          "しょうゆをかける"
+        ],
+        "meaning": "to pour soy sauce on",
+        "children": []
+      },
+      {
+        "word": "しょうゆ味",
+        "readings": [
+          "しょうゆあじ"
+        ],
+        "meaning": "soy-sauce flavor",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:04:46.088Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

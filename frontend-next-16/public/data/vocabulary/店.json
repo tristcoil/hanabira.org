@@ -1,0 +1,111 @@
+{
+  "word": "店",
+  "reading": "みせ",
+  "english": "shop, store",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_店.mp3",
+  "jmdict": {
+    "original": "店",
+    "hiragana": "みせ",
+    "englishTranslations": [
+      "shop, store",
+      "restaurant"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "店",
+      "meanings": [
+        "store",
+        "shop"
+      ],
+      "onReadings": [
+        "テン"
+      ],
+      "kunReadings": [
+        "みせ",
+        "たな"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は新しい店でシャツを買いました。",
+      "romaji": "Watashi wa atarashii mise de shatsu o kaimashita.",
+      "english": "I bought a shirt at the new store."
+    }
+  ],
+  "synonyms": {
+    "word": "店",
+    "meaning": "shop, store",
+    "readings": [
+      "みせ"
+    ],
+    "children": [
+      {
+        "word": "店屋",
+        "readings": [
+          "みせや"
+        ],
+        "meaning": "shop",
+        "usage": "Old-fashioned",
+        "children": []
+      },
+      {
+        "word": "スーパー",
+        "readings": [
+          "スーパー"
+        ],
+        "meaning": "supermarket",
+        "usage": "A large store for food and daily goods",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "店",
+    "meaning": "shop, store",
+    "readings": [
+      "みせ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "店",
+    "meaning": "shop, store",
+    "readings": [
+      "みせ"
+    ],
+    "children": [
+      {
+        "word": "店を開ける",
+        "readings": [
+          "みせをあける"
+        ],
+        "meaning": "to open the shop",
+        "children": []
+      },
+      {
+        "word": "店員",
+        "readings": [
+          "てんいん"
+        ],
+        "meaning": "shop clerk",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:11:45.696Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "word": "南",
+  "reading": "みなみ",
+  "english": "south",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_南.mp3",
+  "jmdict": {
+    "original": "南",
+    "hiragana": "みなみ",
+    "englishTranslations": [
+      "south"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "南",
+      "meanings": [
+        "south"
+      ],
+      "onReadings": [
+        "ナン",
+        "ナ"
+      ],
+      "kunReadings": [
+        "みなみ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は南の海を見に行きたいです。",
+      "romaji": "Watashi wa minami no umi o mi ni ikitai desu.",
+      "english": "I want to go see the southern sea."
+    }
+  ],
+  "synonyms": {
+    "word": "南",
+    "meaning": "south",
+    "readings": [
+      "みなみ"
+    ],
+    "children": [
+      {
+        "word": "南口",
+        "readings": [
+          "みなみぐち"
+        ],
+        "meaning": "south exit",
+        "usage": "The south exit of a station",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "南",
+    "meaning": "south",
+    "readings": [
+      "みなみ"
+    ],
+    "children": [
+      {
+        "word": "北",
+        "readings": [
+          "きた"
+        ],
+        "meaning": "north",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "南",
+    "meaning": "south",
+    "readings": [
+      "みなみ"
+    ],
+    "children": [
+      {
+        "word": "南の島",
+        "readings": [
+          "みなみのしま"
+        ],
+        "meaning": "a southern island",
+        "children": []
+      },
+      {
+        "word": "南向き",
+        "readings": [
+          "みなみむき"
+        ],
+        "meaning": "facing south",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:15:37.735Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

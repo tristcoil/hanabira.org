@@ -1,0 +1,100 @@
+{
+  "word": "ここ",
+  "reading": "ここ",
+  "english": "here, this place",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ここ.mp3",
+  "jmdict": {
+    "original": "ここ",
+    "hiragana": "ここ",
+    "englishTranslations": [
+      "here, this place"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "ここは私の好きなカフェです。",
+      "romaji": "Koko wa watashi no sukina kafe desu.",
+      "english": "This is my favorite café."
+    }
+  ],
+  "synonyms": {
+    "word": "ここ",
+    "meaning": "here, this place",
+    "readings": [
+      "ここ"
+    ],
+    "children": [
+      {
+        "word": "こちら",
+        "readings": [
+          "こちら"
+        ],
+        "meaning": "here, this way (polite)",
+        "usage": "Politer, and can point a direction",
+        "children": []
+      },
+      {
+        "word": "こっち",
+        "readings": [
+          "こっち"
+        ],
+        "meaning": "this way (casual)",
+        "usage": "Casual form of こちら",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ここ",
+    "meaning": "here, this place",
+    "readings": [
+      "ここ"
+    ],
+    "children": [
+      {
+        "word": "あそこ",
+        "readings": [
+          "あそこ"
+        ],
+        "meaning": "over there",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "ここ",
+    "meaning": "here, this place",
+    "readings": [
+      "ここ"
+    ],
+    "children": [
+      {
+        "word": "ここに座る",
+        "readings": [
+          "ここにすわる"
+        ],
+        "meaning": "to sit here",
+        "children": []
+      },
+      {
+        "word": "ここから",
+        "readings": [
+          "ここから"
+        ],
+        "meaning": "from here",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:19:30.068Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

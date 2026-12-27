@@ -1,0 +1,115 @@
+{
+  "word": "軽い",
+  "reading": "かるい",
+  "english": "light (not heavy)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_軽い.mp3",
+  "jmdict": {
+    "original": "軽い",
+    "hiragana": "かるい",
+    "englishTranslations": [
+      "light (not heavy)",
+      "slight, minor"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "軽",
+      "meanings": [
+        "lightly",
+        "trifling",
+        "unimportant"
+      ],
+      "onReadings": [
+        "ケイ",
+        "キョウ",
+        "キン"
+      ],
+      "kunReadings": [
+        "かる.い",
+        "かろ.やか",
+        "かろ.んじる"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "このバッグはとても軽いので持ち運びやすい。",
+      "romaji": "Kono baggu wa totemo karui node mochikarobiyasui.",
+      "english": "This bag is very light, making it easy to carry."
+    }
+  ],
+  "synonyms": {
+    "word": "軽い",
+    "meaning": "light (not heavy)",
+    "readings": [
+      "かるい"
+    ],
+    "children": [
+      {
+        "word": "簡単",
+        "readings": [
+          "かんたん"
+        ],
+        "meaning": "simple, easy",
+        "usage": "Easy to do rather than light in weight",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "軽い",
+    "meaning": "light (not heavy)",
+    "readings": [
+      "かるい"
+    ],
+    "children": [
+      {
+        "word": "重い",
+        "readings": [
+          "おもい"
+        ],
+        "meaning": "heavy",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "軽い",
+    "meaning": "light (not heavy)",
+    "readings": [
+      "かるい"
+    ],
+    "children": [
+      {
+        "word": "軽いかばん",
+        "readings": [
+          "かるいかばん"
+        ],
+        "meaning": "a light bag",
+        "children": []
+      },
+      {
+        "word": "軽い食事",
+        "readings": [
+          "かるいしょくじ"
+        ],
+        "meaning": "a light meal",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:33:12.168Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

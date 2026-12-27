@@ -1,2 +1,40 @@
+# --- user data and runtime state ---
 user_db/
-prod/user_db/
+subtitles/
+user_uploads/*
+!user_uploads/.gitkeep
+ichiran-cache/*
+!ichiran-cache/.gitkeep
+llm_cache/
+usage_logs/
+backend/flask/user_uploads/
+docker/pgdata/
+callCount.json
+deeplCallCount.json
+
+# --- LLM-generated word-relation caches (users regenerate them via the LLM API) ---
+**/vocab_json/
+**/vocab_json_o1/
+**/vocab_o1/
+
+# --- secrets: never commit real keys ---
+.env
+.env.*
+!.env.example
+!frontend-next-16/.env.production
+config.json
+config.json.*
+!config.json.example
+config.py
+# Holds no secrets (they come from the environment / .env).
+!backend/flask/config.py
+*.pem
+*.key
+*.p12
+*secret*.txt
+*password*.txt
+*token*.txt
+*credentials*
+id_rsa*
+# vendored Lisp library test fixtures (public test keys)
+!backend/ichiran/image/vendor/**

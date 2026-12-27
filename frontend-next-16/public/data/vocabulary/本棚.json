@@ -1,0 +1,118 @@
+{
+  "word": "本棚",
+  "reading": "ほんだな",
+  "english": "bookshelf, bookcase",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_本棚.mp3",
+  "jmdict": {
+    "original": "本棚",
+    "hiragana": "ほんだな",
+    "englishTranslations": [
+      "bookshelf, bookcase"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "本",
+      "meanings": [
+        "book",
+        "present",
+        "main",
+        "origin",
+        "true",
+        "real",
+        "counter for long cylindrical things"
+      ],
+      "onReadings": [
+        "ホン"
+      ],
+      "kunReadings": [
+        "もと"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "棚",
+      "meanings": [
+        "shelf",
+        "ledge",
+        "rack",
+        "mount",
+        "mantle",
+        "trellis"
+      ],
+      "onReadings": [
+        "ホウ"
+      ],
+      "kunReadings": [
+        "たな",
+        "-だな"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は新しい本棚を買いたいと思っています。",
+      "romaji": "Watashi wa atarashii hondana o kaitai to omotteimasu.",
+      "english": "I want to buy a new bookshelf."
+    }
+  ],
+  "synonyms": {
+    "word": "本棚",
+    "meaning": "bookshelf, bookcase",
+    "readings": [
+      "ほんだな"
+    ],
+    "children": [
+      {
+        "word": "棚",
+        "readings": [
+          "たな"
+        ],
+        "meaning": "shelf",
+        "usage": "Any shelf",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "本棚",
+    "meaning": "bookshelf, bookcase",
+    "readings": [
+      "ほんだな"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "本棚",
+    "meaning": "bookshelf, bookcase",
+    "readings": [
+      "ほんだな"
+    ],
+    "children": [
+      {
+        "word": "本棚に並べる",
+        "readings": [
+          "ほんだなにならべる"
+        ],
+        "meaning": "to arrange on a bookshelf",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:57:03.024Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

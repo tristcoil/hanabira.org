@@ -1,0 +1,139 @@
+{
+  "word": "切手",
+  "reading": "きって",
+  "english": "postage stamp",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_切手.mp3",
+  "jmdict": {
+    "original": "切手",
+    "hiragana": "きって",
+    "englishTranslations": [
+      "postage stamp"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "切",
+      "meanings": [
+        "cut",
+        "cutoff",
+        "be sharp"
+      ],
+      "onReadings": [
+        "セツ",
+        "サイ"
+      ],
+      "kunReadings": [
+        "き.る",
+        "-き.る",
+        "き.り",
+        "-き.り",
+        "-ぎ.り",
+        "き.れる",
+        "-き.れる",
+        "き.れ",
+        "-き.れ",
+        "-ぎ.れ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "手",
+      "meanings": [
+        "hand"
+      ],
+      "onReadings": [
+        "シュ",
+        "ズ"
+      ],
+      "kunReadings": [
+        "て",
+        "て-",
+        "-て",
+        "た-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "手紙を送るために切手を買いました。",
+      "romaji": "Tegami o okuru tame ni kitte o kaimashita.",
+      "english": "I bought a stamp to send a letter."
+    }
+  ],
+  "synonyms": {
+    "word": "切手",
+    "meaning": "postage stamp",
+    "readings": [
+      "きって"
+    ],
+    "children": [
+      {
+        "word": "はがき",
+        "readings": [
+          "はがき"
+        ],
+        "meaning": "postcard",
+        "usage": "Comes with postage already printed",
+        "children": []
+      },
+      {
+        "word": "封筒",
+        "readings": [
+          "ふうとう"
+        ],
+        "meaning": "envelope",
+        "usage": "Where the stamp goes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "切手",
+    "meaning": "postage stamp",
+    "readings": [
+      "きって"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "切手",
+    "meaning": "postage stamp",
+    "readings": [
+      "きって"
+    ],
+    "children": [
+      {
+        "word": "切手をはる",
+        "readings": [
+          "きってをはる"
+        ],
+        "meaning": "to put on a stamp",
+        "children": []
+      },
+      {
+        "word": "切手を買う",
+        "readings": [
+          "きってをかう"
+        ],
+        "meaning": "to buy stamps",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:43:40.117Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,142 @@
+{
+  "word": "動物",
+  "reading": "どうぶつ",
+  "english": "animal",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_動物.mp3",
+  "jmdict": {
+    "original": "動物",
+    "hiragana": "どうぶつ",
+    "englishTranslations": [
+      "animal"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "動",
+      "meanings": [
+        "move",
+        "motion",
+        "change",
+        "confusion",
+        "shift",
+        "shake"
+      ],
+      "onReadings": [
+        "ドウ"
+      ],
+      "kunReadings": [
+        "うご.く",
+        "うご.かす"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の家には動物がたくさんいます。",
+      "romaji": "Watashi no ie ni wa dōbutsu ga takusan imasu.",
+      "english": "There are many animals in my house."
+    }
+  ],
+  "synonyms": {
+    "word": "動物",
+    "meaning": "animal",
+    "readings": [
+      "どうぶつ"
+    ],
+    "children": [
+      {
+        "word": "ペット",
+        "readings": [
+          "ペット"
+        ],
+        "meaning": "pet",
+        "usage": "An animal kept at home",
+        "children": []
+      },
+      {
+        "word": "生き物",
+        "readings": [
+          "いきもの"
+        ],
+        "meaning": "living thing",
+        "usage": "Any living creature",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "動物",
+    "meaning": "animal",
+    "readings": [
+      "どうぶつ"
+    ],
+    "children": [
+      {
+        "word": "植物",
+        "readings": [
+          "しょくぶつ"
+        ],
+        "meaning": "plant",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "動物",
+    "meaning": "animal",
+    "readings": [
+      "どうぶつ"
+    ],
+    "children": [
+      {
+        "word": "動物園",
+        "readings": [
+          "どうぶつえん"
+        ],
+        "meaning": "zoo",
+        "children": []
+      },
+      {
+        "word": "動物が好き",
+        "readings": [
+          "どうぶつがすき"
+        ],
+        "meaning": "to like animals",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:22:28.380Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

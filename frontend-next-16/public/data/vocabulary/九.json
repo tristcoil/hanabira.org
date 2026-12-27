@@ -1,0 +1,101 @@
+{
+  "word": "九",
+  "reading": "きゅう / く",
+  "english": "nine",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_九.mp3",
+  "jmdict": {
+    "original": "九",
+    "hiragana": "きゅう / く",
+    "englishTranslations": [
+      "nine"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "九",
+      "meanings": [
+        "nine"
+      ],
+      "onReadings": [
+        "キュウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "ここの",
+        "ここの.つ"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の家には猫が九匹います。",
+      "romaji": "Watashi no ie ni wa neko ga kyuu hikiimasu.",
+      "english": "There are nine cats in my house."
+    }
+  ],
+  "synonyms": {
+    "word": "九",
+    "meaning": "nine",
+    "readings": [
+      "きゅう / く"
+    ],
+    "children": [
+      {
+        "word": "九つ",
+        "readings": [
+          "ここのつ"
+        ],
+        "meaning": "nine (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "九",
+    "meaning": "nine",
+    "readings": [
+      "きゅう / く"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "九",
+    "meaning": "nine",
+    "readings": [
+      "きゅう / く"
+    ],
+    "children": [
+      {
+        "word": "九時",
+        "readings": [
+          "くじ"
+        ],
+        "meaning": "nine o'clock",
+        "children": []
+      },
+      {
+        "word": "九月",
+        "readings": [
+          "くがつ"
+        ],
+        "meaning": "September",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:45:30.123Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

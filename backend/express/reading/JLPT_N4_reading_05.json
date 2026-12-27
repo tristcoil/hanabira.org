@@ -1,0 +1,169 @@
+{
+  "key": "jlpt_n4_reading_05",
+  "title": "Learning to Cook",
+  "titleRomaji": "Ryouri wo Narau",
+  "titleJp": "料理を習う",
+  "p_tag": "jlpt_n4",
+  "s_tag": "hobbies",
+  "shortDescription": "An elementary story about learning to cook. Practices 〜てもらう (receive a favor), 〜すぎる (too much), 〜なら (if), 〜やすい, and 〜てあげる.",
+  "shortDescriptionRomaji": "Haha ni ryouri wo narau hanashi desu.",
+  "shortDescriptionJp": "母に料理を習う話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_05/jlpt_n4_reading_05_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_05/jlpt_n4_reading_05_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_05/jlpt_n4_reading_05_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_05/jlpt_n4_reading_05_en_full.mp3",
+  "japaneseText": [
+    "最近、私は料理を習い始めました。母に和食の作り方を教えてもらいました。初めはとても難しかったです。野菜を切りすぎたり、塩を入れすぎたりしました。",
+    "でも、毎日練習して、少しずつ上手になりました。今では、簡単な料理なら作れます。みそ汁は、作りやすくて、おいしいです。週末には、家族のために夕ごはんを作ります。",
+    "先週、友達を家に呼んで、料理を作ってあげました。友達は「おいしい」と言って、全部食べました。私はとてもうれしくなりました。",
+    "料理をすると、気分がよくなります。これからも、いろいろな料理に挑戦したいです。いつか、レストランのような料理を作るのが私の夢です。"
+  ],
+  "romanizedText": [
+    "Saikin, watashi wa ryouri wo naraihajimemashita. Haha ni washoku no tsukurikata wo oshiete moraimashita. Hajime wa totemo muzukashikatta desu. Yasai wo kirisugitari, shio wo iresugitari shimashita.",
+    "Demo, mainichi renshuu shite, sukoshizutsu jouzu ni narimashita. Ima de wa, kantan na ryouri nara tsukuremasu. Misoshiru wa, tsukuriyasukute, oishii desu. Shuumatsu ni wa, kazoku no tame ni yuugohan wo tsukurimasu.",
+    "Senshuu, tomodachi wo ie ni yonde, ryouri wo tsukutte agemashita. Tomodachi wa 'oishii' to itte, zenbu tabemashita. Watashi wa totemo ureshiku narimashita.",
+    "Ryouri wo suru to, kibun ga yoku narimasu. Korekara mo, iroiro na ryouri ni chousen shitai desu. Itsuka, resutoran no you na ryouri wo tsukuru no ga watashi no yume desu."
+  ],
+  "englishTranslation": [
+    "Recently, I started learning to cook. I had my mother teach me how to make Japanese food. At first it was very difficult. I cut too many vegetables and added too much salt.",
+    "But I practiced every day and gradually got better. Now, if it is a simple dish, I can make it. Miso soup is easy to make and delicious. On weekends, I make dinner for my family.",
+    "Last week, I invited a friend over and cooked for them. My friend said 'delicious' and ate everything. I became very happy.",
+    "When I cook, I feel good. From now on, I want to try various dishes. Someday, making restaurant-like food is my dream."
+  ],
+  "readingVocabulary": [
+    "料理 (りょうり) - Ryouri - Cooking, dish",
+    "習います (ならいます) - Naraimasu - To learn (from a teacher)",
+    "和食 (わしょく) - Washoku - Japanese food",
+    "作り方 (つくりかた) - Tsukurikata - How to make",
+    "練習 (れんしゅう) - Renshuu - Practice",
+    "上手 (じょうず) - Jouzu - Skilled, good at",
+    "簡単 (かんたん) - Kantan - Simple, easy",
+    "挑戦 (ちょうせん) - Chousen - Challenge, attempt",
+    "気分 (きぶん) - Kibun - Feeling, mood",
+    "夢 (ゆめ) - Yume - Dream"
+  ],
+  "readingVocabularyEn": [
+    "cooking (料理) - I started learning to cook. Preparing food.",
+    "to learn (習います) - My mother taught me. To be taught a skill by someone.",
+    "Japanese food (和食) - I learned to make Japanese food. Traditional Japanese cooking.",
+    "how to make (作り方) - She taught me how to make it. The method of making something.",
+    "practice (練習) - I practiced every day. Repeating something to improve.",
+    "skilled (上手) - I gradually got good at it. Able to do something well.",
+    "simple (簡単) - I can make simple dishes. Easy to do.",
+    "challenge (挑戦) - I want to try various dishes. Attempting something difficult.",
+    "mood (気分) - When I cook, I feel good. A state of feeling.",
+    "dream (夢) - Cooking well is my dream. Something you hope to achieve."
+  ],
+  "readingGrammar": [
+    "〜てもらいます - te moraimasu - Receiving a favor (someone does something for you). Example: 母に教えてもらいました (I had my mother teach me).",
+    "〜すぎます - sugimasu - Means 'too much'. Example: 塩を入れすぎました (I added too much salt).",
+    "〜なら - nara - Means 'if it is the case that'. Example: 簡単な料理なら作れます (If it's simple, I can make it).",
+    "〜やすい - yasui - Means 'easy to do'. Example: みそ汁は作りやすいです (Miso soup is easy to make).",
+    "〜てあげます - te agemasu - Doing a favor for someone. Example: 料理を作ってあげました (I cooked for them)."
+  ],
+  "readingGrammarEn": [
+    "'My mother taught me' - 母に教えてもらいました - Using 〜てもらう to receive a favor.",
+    "'I added too much salt' - 塩を入れすぎました - Using 〜すぎる to express excess.",
+    "'Miso soup is easy to make' - みそ汁は作りやすいです - Using 〜やすい for 'easy to do'."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "最近、私は料理を習い始めました。",
+      "romanization": "Saikin, watashi wa ryouri wo naraihajimemashita.",
+      "translation": "Recently, I started learning to cook.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_01.mp3"
+    },
+    {
+      "japanese": "母に和食の作り方を教えてもらいました。",
+      "romanization": "Haha ni washoku no tsukurikata wo oshiete moraimashita.",
+      "translation": "I had my mother teach me how to make Japanese food.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_02.mp3"
+    },
+    {
+      "japanese": "初めはとても難しかったです。",
+      "romanization": "Hajime wa totemo muzukashikatta desu.",
+      "translation": "At first it was very difficult.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_03.mp3"
+    },
+    {
+      "japanese": "野菜を切りすぎたり、塩を入れすぎたりしました。",
+      "romanization": "Yasai wo kirisugitari, shio wo iresugitari shimashita.",
+      "translation": "I cut too many vegetables and added too much salt.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_04.mp3"
+    },
+    {
+      "japanese": "でも、毎日練習して、少しずつ上手になりました。",
+      "romanization": "Demo, mainichi renshuu shite, sukoshizutsu jouzu ni narimashita.",
+      "translation": "But I practiced every day and gradually got better.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_05.mp3"
+    },
+    {
+      "japanese": "今では、簡単な料理なら作れます。",
+      "romanization": "Ima de wa, kantan na ryouri nara tsukuremasu.",
+      "translation": "Now, if it is a simple dish, I can make it.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_06.mp3"
+    },
+    {
+      "japanese": "みそ汁は、作りやすくて、おいしいです。",
+      "romanization": "Misoshiru wa, tsukuriyasukute, oishii desu.",
+      "translation": "Miso soup is easy to make and delicious.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_07.mp3"
+    },
+    {
+      "japanese": "週末には、家族のために夕ごはんを作ります。",
+      "romanization": "Shuumatsu ni wa, kazoku no tame ni yuugohan wo tsukurimasu.",
+      "translation": "On weekends, I make dinner for my family.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_08.mp3"
+    },
+    {
+      "japanese": "先週、友達を家に呼んで、料理を作ってあげました。",
+      "romanization": "Senshuu, tomodachi wo ie ni yonde, ryouri wo tsukutte agemashita.",
+      "translation": "Last week, I invited a friend over and cooked for them.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_09.mp3"
+    },
+    {
+      "japanese": "友達は「おいしい」と言って、全部食べました。",
+      "romanization": "Tomodachi wa 'oishii' to itte, zenbu tabemashita.",
+      "translation": "My friend said 'delicious' and ate everything.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_10.mp3"
+    },
+    {
+      "japanese": "私はとてもうれしくなりました。",
+      "romanization": "Watashi wa totemo ureshiku narimashita.",
+      "translation": "I became very happy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_11.mp3"
+    },
+    {
+      "japanese": "料理をすると、気分がよくなります。",
+      "romanization": "Ryouri wo suru to, kibun ga yoku narimasu.",
+      "translation": "When I cook, I feel good.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_12.mp3"
+    },
+    {
+      "japanese": "これからも、いろいろな料理に挑戦したいです。",
+      "romanization": "Korekara mo, iroiro na ryouri ni chousen shitai desu.",
+      "translation": "From now on, I want to try various dishes.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_13.mp3"
+    },
+    {
+      "japanese": "いつか、レストランのような料理を作るのが私の夢です。",
+      "romanization": "Itsuka, resutoran no you na ryouri wo tsukuru no ga watashi no yume desu.",
+      "translation": "Someday, making restaurant-like food is my dream.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_05/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_05/r_en_14.mp3"
+    }
+  ]
+}

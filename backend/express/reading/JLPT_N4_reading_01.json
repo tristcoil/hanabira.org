@@ -1,0 +1,162 @@
+{
+  "key": "jlpt_n4_reading_01",
+  "title": "Weekend Shopping",
+  "titleRomaji": "Shuumatsu no Kaimono",
+  "titleJp": "週末の買い物",
+  "p_tag": "jlpt_n4",
+  "s_tag": "daily_life",
+  "shortDescription": "An elementary-level story about a weekend shopping trip with family, featuring て-form and past tense.",
+  "shortDescriptionRomaji": "Kazoku to no shuumatsu no kaimono ni tsuite no hanashi desu.",
+  "shortDescriptionJp": "家族との週末の買い物についての話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_01/jlpt_n4_reading_01_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_01/jlpt_n4_reading_01_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_01/jlpt_n4_reading_01_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_01/jlpt_n4_reading_01_en_full.mp3",
+  "japaneseText": [
+    "先週の土曜日、お母さんと一緒にスーパーに行きました。家から歩いて十分ぐらいです。天気がよかったので、散歩も楽しかったです。",
+    "スーパーに着いて、まず野菜を買いました。トマトとにんじんと玉ねぎを選びました。それから、お肉も買いました。今晩、カレーを作るからです。",
+    "買い物の後で、近くのカフェに入りました。私はオレンジジュースを飲みました。お母さんはコーヒーを飲みました。とても楽しい日でした。",
+    "家に帰ってから、一緒にカレーを作りました。お父さんも手伝ってくれました。みんなで食べたカレーはおいしかったです。"
+  ],
+  "romanizedText": [
+    "Senshuu no doyoubi, okaasan to issho ni suupaa ni ikimashita. Ie kara aruite juppun gurai desu. Tenki ga yokatta node, sanpo mo tanoshikatta desu.",
+    "Suupaa ni tsuite, mazu yasai wo kaimashita. Tomato to ninjin to tamanegi wo erabimashita. Sorekara, oniku mo kaimashita. Konban, karee wo tsukuru kara desu.",
+    "Kaimono no ato de, chikaku no kafe ni hairimashita. Watashi wa orenji juusu wo nomimashita. Okaasan wa koohii wo nomimashita. Totemo tanoshii hi deshita.",
+    "Ie ni kaette kara, issho ni karee wo tsukurimashita. Otousan mo tetsudatte kuremashita. Minna de tabeta karee wa oishikatta desu."
+  ],
+  "englishTranslation": [
+    "Last Saturday, I went to the supermarket with my mother. It's about a ten-minute walk from home. The weather was nice, so the walk was also enjoyable.",
+    "After arriving at the supermarket, we first bought vegetables. We chose tomatoes, carrots, and onions. Then, we also bought meat. Because we're making curry tonight.",
+    "After shopping, we went into a nearby café. I drank orange juice. My mother drank coffee. It was a very fun day.",
+    "After returning home, we made curry together. My father also helped. The curry we all ate together was delicious."
+  ],
+  "readingVocabulary": [
+    "週末 (しゅうまつ) - Shuumatsu - Weekend",
+    "一緒に (いっしょに) - Issho ni - Together",
+    "歩いて (あるいて) - Aruite - On foot, walking",
+    "天気 (てんき) - Tenki - Weather",
+    "野菜 (やさい) - Yasai - Vegetables",
+    "選びました (えらびました) - Erabimashita - Chose",
+    "買い物 (かいもの) - Kaimono - Shopping",
+    "近く (ちかく) - Chikaku - Nearby",
+    "帰って (かえって) - Kaette - Return (te-form)",
+    "手伝って (てつだって) - Tetsudatte - Help (te-form)"
+  ],
+  "readingVocabularyEn": [
+    "weekend (週末) - Last weekend I went shopping. Saturday and Sunday.",
+    "together (一緒に) - I went with my mother. Doing something as a group.",
+    "vegetables (野菜) - We bought vegetables. Edible plants like tomatoes and carrots."
+  ],
+  "readingGrammar": [
+    "〜ました - Mashita - Past tense polite form. Example: 行きました (went).",
+    "〜て、〜 - Te, - Te-form for connecting actions. Example: 着いて、買いました (arrived and bought).",
+    "〜の後で - No ato de - After doing something. Example: 買い物の後で (after shopping).",
+    "〜から - Kara - After doing, from. Example: 帰ってから (after returning).",
+    "〜てくれました - Te kuremashita - Someone did something for me. Example: 手伝ってくれました (helped me)."
+  ],
+  "readingGrammarEn": [
+    "'I went' - 行きました - Using past tense polite form.",
+    "'After shopping' - 買い物の後で - Using の後で to express 'after'.",
+    "'He helped me' - 手伝ってくれました - Using てくれる for favors received."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "先週の土曜日、お母さんと一緒にスーパーに行きました。",
+      "romanization": "Senshuu no doyoubi, okaasan to issho ni suupaa ni ikimashita.",
+      "translation": "Last Saturday, I went to the supermarket with my mother.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_01.mp3"
+    },
+    {
+      "japanese": "家から歩いて十分ぐらいです。",
+      "romanization": "Ie kara aruite juppun gurai desu.",
+      "translation": "It's about a ten-minute walk from home.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_02.mp3"
+    },
+    {
+      "japanese": "天気がよかったので、散歩も楽しかったです。",
+      "romanization": "Tenki ga yokatta node, sanpo mo tanoshikatta desu.",
+      "translation": "The weather was nice, so the walk was also enjoyable.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_03.mp3"
+    },
+    {
+      "japanese": "スーパーに着いて、まず野菜を買いました。",
+      "romanization": "Suupaa ni tsuite, mazu yasai wo kaimashita.",
+      "translation": "After arriving at the supermarket, we first bought vegetables.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_04.mp3"
+    },
+    {
+      "japanese": "トマトとにんじんと玉ねぎを選びました。",
+      "romanization": "Tomato to ninjin to tamanegi wo erabimashita.",
+      "translation": "We chose tomatoes, carrots, and onions.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_05.mp3"
+    },
+    {
+      "japanese": "それから、お肉も買いました。",
+      "romanization": "Sorekara, oniku mo kaimashita.",
+      "translation": "Then, we also bought meat.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_06.mp3"
+    },
+    {
+      "japanese": "今晩、カレーを作るからです。",
+      "romanization": "Konban, karee wo tsukuru kara desu.",
+      "translation": "Because we're making curry tonight.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_07.mp3"
+    },
+    {
+      "japanese": "買い物の後で、近くのカフェに入りました。",
+      "romanization": "Kaimono no ato de, chikaku no kafe ni hairimashita.",
+      "translation": "After shopping, we went into a nearby café.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_08.mp3"
+    },
+    {
+      "japanese": "私はオレンジジュースを飲みました。",
+      "romanization": "Watashi wa orenji juusu wo nomimashita.",
+      "translation": "I drank orange juice.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_09.mp3"
+    },
+    {
+      "japanese": "お母さんはコーヒーを飲みました。",
+      "romanization": "Okaasan wa koohii wo nomimashita.",
+      "translation": "My mother drank coffee.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_10.mp3"
+    },
+    {
+      "japanese": "とても楽しい日でした。",
+      "romanization": "Totemo tanoshii hi deshita.",
+      "translation": "It was a very fun day.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_11.mp3"
+    },
+    {
+      "japanese": "家に帰ってから、一緒にカレーを作りました。",
+      "romanization": "Ie ni kaette kara, issho ni karee wo tsukurimashita.",
+      "translation": "After returning home, we made curry together.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_12.mp3"
+    },
+    {
+      "japanese": "お父さんも手伝ってくれました。",
+      "romanization": "Otousan mo tetsudatte kuremashita.",
+      "translation": "My father also helped.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_13.mp3"
+    },
+    {
+      "japanese": "みんなで食べたカレーはおいしかったです。",
+      "romanization": "Minna de tabeta karee wa oishikatta desu.",
+      "translation": "The curry we all ate together was delicious.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_01/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_01/r_en_14.mp3"
+    }
+  ]
+}

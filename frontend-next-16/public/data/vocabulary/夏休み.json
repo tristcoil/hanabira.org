@@ -1,0 +1,121 @@
+{
+  "word": "夏休み",
+  "reading": "なつやすみ",
+  "english": "summer vacation",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_夏休み.mp3",
+  "jmdict": {
+    "original": "夏休み",
+    "hiragana": "なつやすみ",
+    "englishTranslations": [
+      "summer vacation"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "夏",
+      "meanings": [
+        "summer"
+      ],
+      "onReadings": [
+        "カ",
+        "ガ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "なつ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "休",
+      "meanings": [
+        "rest",
+        "day off",
+        "retire",
+        "sleep"
+      ],
+      "onReadings": [
+        "キュウ"
+      ],
+      "kunReadings": [
+        "やす.む",
+        "やす.まる",
+        "やす.める"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今年の夏休みは家族旅行を計画しています。",
+      "romaji": "Kotoshi no natsuyasumi wa kazoku ryokou o keikaku shiteimasu.",
+      "english": "This year's summer vacation, we are planning a family trip."
+    }
+  ],
+  "synonyms": {
+    "word": "夏休み",
+    "meaning": "summer vacation",
+    "readings": [
+      "なつやすみ"
+    ],
+    "children": [
+      {
+        "word": "休暇",
+        "readings": [
+          "きゅうか"
+        ],
+        "meaning": "holiday, leave",
+        "usage": "Formal; time off from work",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "夏休み",
+    "meaning": "summer vacation",
+    "readings": [
+      "なつやすみ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "夏休み",
+    "meaning": "summer vacation",
+    "readings": [
+      "なつやすみ"
+    ],
+    "children": [
+      {
+        "word": "夏休みの宿題",
+        "readings": [
+          "なつやすみのしゅくだい"
+        ],
+        "meaning": "summer homework",
+        "children": []
+      },
+      {
+        "word": "夏休みに行く",
+        "readings": [
+          "なつやすみにいく"
+        ],
+        "meaning": "to go during summer vacation",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:42:07.543Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

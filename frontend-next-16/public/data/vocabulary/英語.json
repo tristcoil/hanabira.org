@@ -1,0 +1,126 @@
+{
+  "word": "英語",
+  "reading": "えいご",
+  "english": "English (language)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_英語.mp3",
+  "jmdict": {
+    "original": "英語",
+    "hiragana": "えいご",
+    "englishTranslations": [
+      "English (language)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "英",
+      "meanings": [
+        "England",
+        "English",
+        "hero",
+        "outstanding",
+        "calyx"
+      ],
+      "onReadings": [
+        "エイ"
+      ],
+      "kunReadings": [
+        "はなぶさ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "4"
+    },
+    {
+      "character": "語",
+      "meanings": [
+        "word",
+        "speech",
+        "language"
+      ],
+      "onReadings": [
+        "ゴ"
+      ],
+      "kunReadings": [
+        "かた.る",
+        "かた.らう"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は英語を流暢に話すことができます。",
+      "romaji": "Kare wa eigo o ryūchō ni hanasu koto ga dekimasu.",
+      "english": "He can speak English fluently."
+    },
+    {
+      "japanese": "私は英語を勉強するのが大好きです。",
+      "romaji": "Watashi wa eigo o benkyou suru no ga daisuki desu.",
+      "english": "I love studying English."
+    }
+  ],
+  "synonyms": {
+    "word": "英語",
+    "meaning": "English (language)",
+    "readings": [
+      "えいご"
+    ],
+    "children": [
+      {
+        "word": "外国語",
+        "readings": [
+          "がいこくご"
+        ],
+        "meaning": "foreign language",
+        "usage": "Any foreign language",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "英語",
+    "meaning": "English (language)",
+    "readings": [
+      "えいご"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "英語",
+    "meaning": "English (language)",
+    "readings": [
+      "えいご"
+    ],
+    "children": [
+      {
+        "word": "英語を話す",
+        "readings": [
+          "えいごをはなす"
+        ],
+        "meaning": "to speak English",
+        "children": []
+      },
+      {
+        "word": "英語の先生",
+        "readings": [
+          "えいごのせんせい"
+        ],
+        "meaning": "English teacher",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:37:41.576Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

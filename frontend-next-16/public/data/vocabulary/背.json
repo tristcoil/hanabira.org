@@ -1,0 +1,119 @@
+{
+  "word": "背",
+  "reading": "せ",
+  "english": "height (of a person)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_背.mp3",
+  "jmdict": {
+    "original": "背",
+    "hiragana": "せ",
+    "englishTranslations": [
+      "height (of a person)",
+      "back"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "背",
+      "meanings": [
+        "stature",
+        "height",
+        "back",
+        "behind",
+        "disobey",
+        "defy",
+        "go back on",
+        "rebel"
+      ],
+      "onReadings": [
+        "ハイ"
+      ],
+      "kunReadings": [
+        "せ",
+        "せい",
+        "そむ.く",
+        "そむ.ける"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は背が高いので、バスケットボールが得意です。",
+      "romaji": "Kare wa se ga takai node, basukettobōru ga tokui desu.",
+      "english": "He is tall, so he is good at basketball."
+    }
+  ],
+  "synonyms": {
+    "word": "背",
+    "meaning": "height (of a person)",
+    "readings": [
+      "せ"
+    ],
+    "children": [
+      {
+        "word": "身長",
+        "readings": [
+          "しんちょう"
+        ],
+        "meaning": "height",
+        "usage": "Formal, measured height",
+        "children": []
+      },
+      {
+        "word": "背中",
+        "readings": [
+          "せなか"
+        ],
+        "meaning": "back (of the body)",
+        "usage": "The back itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "背",
+    "meaning": "height (of a person)",
+    "readings": [
+      "せ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "背",
+    "meaning": "height (of a person)",
+    "readings": [
+      "せ"
+    ],
+    "children": [
+      {
+        "word": "背が高い",
+        "readings": [
+          "せがたかい"
+        ],
+        "meaning": "tall",
+        "children": []
+      },
+      {
+        "word": "背が低い",
+        "readings": [
+          "せがひくい"
+        ],
+        "meaning": "short",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:20:08.492Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

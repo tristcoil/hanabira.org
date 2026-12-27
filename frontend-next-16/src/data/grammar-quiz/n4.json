@@ -1,0 +1,2637 @@
+[
+  {
+    "id": "gp3",
+    "grammarPointJP": "〜たり〜たり",
+    "grammarPointEn": "listing alternating actions",
+    "exercises": [
+      {
+        "id": "ex3a",
+        "hints": {
+          "english": "On my days off I watch movies, hang out with friends, and read books.",
+          "romaji": "Kyūjitsu wa eiga o mitari, tomodachi to asondari, dokusho o shitari shite sugosu koto ga ōi.",
+          "full": "休日は映画を見たり、友達と遊んだり、読書をしたりして過ごすことが多い。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "休日は映画を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、友達と"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "、読書を"
+          },
+          {
+            "id": "b3",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank3",
+            "isCorrect": false
+          },
+          {
+            "id": "w4",
+            "type": "text",
+            "content": "して過ごすことが多い。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "見たり"
+          },
+          {
+            "id": "bank2",
+            "content": "遊んだり"
+          },
+          {
+            "id": "bank3",
+            "content": "したり"
+          },
+          {
+            "id": "bankX",
+            "content": "見るたり"
+          },
+          {
+            "id": "bankY",
+            "content": "遊びたり"
+          },
+          {
+            "id": "bankZ",
+            "content": "するたり"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex3a.mp3"
+      },
+      {
+        "id": "ex3b",
+        "hints": {
+          "english": "Sometimes I go drinking or do shopping, too.",
+          "romaji": "Tokidoki nomi ni ittari, kaimono o shitari suru koto mo aru.",
+          "full": "時々飲みに行ったり、買い物をしたりすることもある。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "時々"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "することもある。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "飲みに行ったり"
+          },
+          {
+            "id": "bank2",
+            "content": "買い物をしたり"
+          },
+          {
+            "id": "bankX",
+            "content": "飲みに行くたり"
+          },
+          {
+            "id": "bankY",
+            "content": "買い物をするたり"
+          },
+          {
+            "id": "bankZ",
+            "content": "飲みに行きたり"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex3b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～たり～たり (〜tari 〜tari)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "100"
+    },
+    "explanation": "Used to list multiple actions or states; 'doing things like', 'and so on', 'etc.'"
+  },
+  {
+    "id": "gp4",
+    "grammarPointJP": "〜なければならない",
+    "grammarPointEn": "expressing necessity",
+    "exercises": [
+      {
+        "id": "ex4a",
+        "hints": {
+          "english": "Tomorrow I have to wake up early and then go to school in the afternoon.",
+          "romaji": "Ashita wa hayaku okinakereba naranai shi, gogo wa gakkō ni ikanakereba naranai.",
+          "full": "明日は早く起きなければならないし、午後は学校に行かなければならない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "明日は早く"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "し、午後は学校に"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "起きなければならない"
+          },
+          {
+            "id": "bank2",
+            "content": "行かなければならない"
+          },
+          {
+            "id": "bankX",
+            "content": "起きればならない"
+          },
+          {
+            "id": "bankY",
+            "content": "起きなけばならない"
+          },
+          {
+            "id": "bankZ",
+            "content": "行くなければならない"
+          },
+          {
+            "id": "bankA",
+            "content": "寝なければならない"
+          },
+          {
+            "id": "bankB",
+            "content": "帰らなければならない"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex4a.mp3"
+      },
+      {
+        "id": "ex4b",
+        "hints": {
+          "english": "If it rains, I must take the bus to get there.",
+          "romaji": "Moshi ame ga futtara, basu ni noranakereba naranai.",
+          "full": "もし雨が降ったら、バスに乗らなければならない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "もし"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、バスに"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "雨が降ったら"
+          },
+          {
+            "id": "bank2",
+            "content": "乗らなければならない"
+          },
+          {
+            "id": "bankX",
+            "content": "雨が降るたら"
+          },
+          {
+            "id": "bankY",
+            "content": "乗るなければならない"
+          },
+          {
+            "id": "bankZ",
+            "content": "乗らなけばならない"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex4b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～なければ ならない (〜nakereba naranai)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "125"
+    },
+    "explanation": "Express obligation or necessity; 'must', 'have to', 'need to'."
+  },
+  {
+    "id": "gp5",
+    "grammarPointJP": "〜なくちゃ",
+    "grammarPointEn": "casual necessity",
+    "exercises": [
+      {
+        "id": "ex2a",
+        "hints": {
+          "english": "I have to finish my homework, otherwise I can't watch TV.",
+          "romaji": "Shukudai o owarasenakucha, terebi o mite wa ikenai.",
+          "full": "宿題を終わらせなくちゃ、テレビを見てはいけない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "宿題を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、テレビを"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "終わらせなくちゃ"
+          },
+          {
+            "id": "bank2",
+            "content": "見てはいけない"
+          },
+          {
+            "id": "bankX",
+            "content": "終わらせないくちゃ"
+          },
+          {
+            "id": "bankY",
+            "content": "見るはいけない"
+          },
+          {
+            "id": "bankZ",
+            "content": "見てはいけるない"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex2a.mp3"
+      },
+      {
+        "id": "ex2b",
+        "hints": {
+          "english": "If I don’t finish my homework, the teacher might scold me, so I must start right away.",
+          "romaji": "Moshi shukudai o owarasenakucha, sensei ni shikarareru kamo shirenai kara, ima sugu hajimenakucha.",
+          "full": "もし宿題を終わらせなくちゃ、先生に叱られるかもしれないから、今すぐ始めなくちゃ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "もし宿題を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、先生に叱られるかもしれないから、今すぐ"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "終わらせなくちゃ"
+          },
+          {
+            "id": "bank2",
+            "content": "始めなくちゃ"
+          },
+          {
+            "id": "bankX",
+            "content": "終わらせるなくちゃ"
+          },
+          {
+            "id": "bankY",
+            "content": "始めるなくちゃ"
+          },
+          {
+            "id": "bankZ",
+            "content": "始めなくちゃない"
+          },
+          {
+            "id": "bankA",
+            "content": "片付けなくちゃ"
+          },
+          {
+            "id": "bankB",
+            "content": "提出しなくちゃ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex2b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～なくちゃいけない (〜naku cha ikenai)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "125"
+    },
+    "explanation": "Express the obligation to do something; 'have to', 'must', 'need to'."
+  },
+  {
+    "id": "gp7",
+    "grammarPointJP": "〜たことがある",
+    "grammarPointEn": "have (done) ~ before",
+    "exercises": [
+      {
+        "id": "n4ex7a",
+        "hints": {
+          "english": "I have been to Kyoto once. It was a very beautiful city, so I want to go again.",
+          "romaji": "Watashi wa ichido, Kyōto e itta koto ga arimasu. Totemo kirei na machi deshita kara, mata ikitai desu.",
+          "full": "私は一度、京都へ行ったことがあります。とてもきれいな町でしたから、また行きたいです。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "私は一度、京都へ"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。とてもきれいな町でしたから、また"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "行ったことがあります"
+          },
+          {
+            "id": "bank2",
+            "content": "行きたいです"
+          },
+          {
+            "id": "bankX",
+            "content": "行くことがあります"
+          },
+          {
+            "id": "bankY",
+            "content": "行ったことがありました"
+          },
+          {
+            "id": "bankZ",
+            "content": "行きたくないです"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex7a.mp3"
+      },
+      {
+        "id": "n4ex7b",
+        "hints": {
+          "english": "\"Have you ever ridden a horse?\" \"No, not even once.\"",
+          "romaji": "\"Uma ni notta koto ga arimasu ka.\" \"Iie, ichido mo arimasen.\"",
+          "full": "「馬に乗ったことがありますか。」「いいえ、一度もありません。」"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "「馬に"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。」「いいえ、一度も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。」"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "乗ったことがありますか"
+          },
+          {
+            "id": "bank2",
+            "content": "ありません"
+          },
+          {
+            "id": "bankX",
+            "content": "乗ることがありますか"
+          },
+          {
+            "id": "bankY",
+            "content": "乗りたことがありますか"
+          },
+          {
+            "id": "bankZ",
+            "content": "あります"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex7b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "Verb た ことがある (Verb ta koto ga aru)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "25"
+    },
+    "explanation": "Expresses the experience of having done something in the past."
+  },
+  {
+    "id": "gp8",
+    "grammarPointJP": "〜たほうがいい",
+    "grammarPointEn": "had better ~ / should ~",
+    "exercises": [
+      {
+        "id": "n4ex8a",
+        "hints": {
+          "english": "You have a fever. You had better go to bed early today. Please go to the hospital tomorrow.",
+          "romaji": "Netsu ga arimasu ne. Kyō wa hayaku neta hō ga ii desu yo. Ashita, byōin e itte kudasai.",
+          "full": "熱がありますね。今日は早く寝たほうがいいですよ。明日、病院へ行ってください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "熱がありますね。今日は早く"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。明日、病院へ"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "寝たほうがいいですよ"
+          },
+          {
+            "id": "bank2",
+            "content": "行ってください"
+          },
+          {
+            "id": "bankX",
+            "content": "寝たのほうがいいですよ"
+          },
+          {
+            "id": "bankY",
+            "content": "寝たほうがよかったですよ"
+          },
+          {
+            "id": "bankZ",
+            "content": "行かないでください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex8a.mp3"
+      },
+      {
+        "id": "n4ex8b",
+        "hints": {
+          "english": "I hear it will rain heavily tomorrow. You had better take an umbrella. You should also shut your house windows.",
+          "romaji": "Ashita wa ōame da sō desu. Kasa o motte itta hō ga ii desu yo. Ie no mado mo shimete oita hō ga ii desu.",
+          "full": "明日は大雨だそうです。傘を持って行ったほうがいいですよ。家の窓も閉めておいたほうがいいです。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "明日は大雨だそうです。傘を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。家の窓も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "持って行ったほうがいいですよ"
+          },
+          {
+            "id": "bank2",
+            "content": "閉めておいたほうがいいです"
+          },
+          {
+            "id": "bankX",
+            "content": "持って行くたほうがいいですよ"
+          },
+          {
+            "id": "bankY",
+            "content": "持って行きほうがいいですよ"
+          },
+          {
+            "id": "bankZ",
+            "content": "開けておいたほうがいいです"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex8b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "Verb たほうがいい (〜ta hou ga ii)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "25"
+    },
+    "explanation": "Used to give advice or make a suggestion to someone - 'it's better if...'"
+  },
+  {
+    "id": "gp9",
+    "grammarPointJP": "〜しか〜ない",
+    "grammarPointEn": "nothing but / only ~ (+negative)",
+    "exercises": [
+      {
+        "id": "n4ex9a",
+        "hints": {
+          "english": "I have only 100 yen in my wallet. I can't buy lunch.",
+          "romaji": "Saifu no naka ni hyakuen shika arimasen. Hirugohan ga kaemasen.",
+          "full": "さいふの中に百円しかありません。昼ごはんが買えません。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "さいふの中に百円"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "ありません。昼ごはんが"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "しか"
+          },
+          {
+            "id": "bank2",
+            "content": "買えません"
+          },
+          {
+            "id": "bankX",
+            "content": "だけ"
+          },
+          {
+            "id": "bankY",
+            "content": "ばかり"
+          },
+          {
+            "id": "bankZ",
+            "content": "買います"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex9a.mp3"
+      },
+      {
+        "id": "n4ex9b",
+        "hints": {
+          "english": "On Sunday mornings, the train comes only once an hour. You'd better be careful.",
+          "romaji": "Nichiyōbi no asa wa, densha ga ichijikan ni ippon shika kimasen. Ki o tsuketa hō ga ii desu yo.",
+          "full": "日曜日の朝は、電車が一時間に一本しか来ません。気をつけたほうがいいですよ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "日曜日の朝は、電車が一時間に一本"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "来ません。気をつけた"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "しか"
+          },
+          {
+            "id": "bank2",
+            "content": "ほうがいいですよ"
+          },
+          {
+            "id": "bankX",
+            "content": "だけ"
+          },
+          {
+            "id": "bankY",
+            "content": "ごろ"
+          },
+          {
+            "id": "bankZ",
+            "content": "ほうがよかったですよ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex9b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "Noun しか～ない (Noun shika~nai)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "25"
+    },
+    "explanation": "Expresses 'only', 'nothing but', or 'no other'."
+  },
+  {
+    "id": "gp10",
+    "grammarPointJP": "〜つもり",
+    "grammarPointEn": "intend to ~",
+    "exercises": [
+      {
+        "id": "n4ex10a",
+        "hints": {
+          "english": "After graduating from university, I intend to return to my country and become a teacher. For that, I study hard every day.",
+          "romaji": "Daigaku o detara, kuni e kaette sensei ni naru tsumori desu. Sono tame ni, mainichi isshōkenmei benkyō shite imasu.",
+          "full": "大学を出たら、国へ帰って先生になるつもりです。そのために、毎日一生けんめい勉強しています。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "大学を出たら、国へ帰って先生に"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。そのために、毎日一生けんめい"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "なるつもりです"
+          },
+          {
+            "id": "bank2",
+            "content": "勉強しています"
+          },
+          {
+            "id": "bankX",
+            "content": "なったつもりです"
+          },
+          {
+            "id": "bankY",
+            "content": "なるつもりました"
+          },
+          {
+            "id": "bankZ",
+            "content": "勉強しません"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex10a.mp3"
+      },
+      {
+        "id": "n4ex10b",
+        "hints": {
+          "english": "\"What will you do during summer vacation?\" \"I plan to work part-time and buy a new computer. And I plan to travel all over Japan.\"",
+          "romaji": "\"Natsuyasumi wa nani o shimasu ka.\" \"Arubaito o shite, atarashii pasokon o kau tsumori desu. Nihonjū o ryokō suru tsumori desu.\"",
+          "full": "「夏休みは何をしますか。」「アルバイトをして、新しいパソコンを買うつもりです。日本中を旅行するつもりです。」"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "「夏休みは何をしますか。」「アルバイトをして、新しいパソコンを"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。日本中を"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。」"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "買うつもりです"
+          },
+          {
+            "id": "bank2",
+            "content": "旅行するつもりです"
+          },
+          {
+            "id": "bankX",
+            "content": "買いつもりです"
+          },
+          {
+            "id": "bankY",
+            "content": "買ったつもりです"
+          },
+          {
+            "id": "bankZ",
+            "content": "旅行するつもりでした"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex10b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "Verb つもり (〜tsumori)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "50"
+    },
+    "explanation": "Express the intention, plan, or determination to do something; 'I intend to', 'I plan to', 'I'm determined to'."
+  },
+  {
+    "id": "gp11",
+    "grammarPointJP": "〜ておく",
+    "grammarPointEn": "do ~ in advance",
+    "exercises": [
+      {
+        "id": "n4ex11a",
+        "hints": {
+          "english": "Next week, a friend is coming to my house. Before that, I'll clean my room in advance. I'll also buy drinks in advance.",
+          "romaji": "Raishū, tomodachi ga ie ni kimasu. Sono mae ni, heya o sōji shite okimasu. Nomimono mo katte okimasu.",
+          "full": "来週、友達が家に来ます。その前に、部屋をそうじしておきます。飲み物も買っておきます。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "来週、友達が家に来ます。その前に、部屋を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。飲み物も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "そうじしておきます"
+          },
+          {
+            "id": "bank2",
+            "content": "買っておきます"
+          },
+          {
+            "id": "bankX",
+            "content": "そうじしおきます"
+          },
+          {
+            "id": "bankY",
+            "content": "そうじしてあきます"
+          },
+          {
+            "id": "bankZ",
+            "content": "売っておきます"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex11a.mp3"
+      },
+      {
+        "id": "n4ex11b",
+        "hints": {
+          "english": "Before the meeting, please read this material in advance. Please underline the important parts.",
+          "romaji": "Kaigi no mae ni, kono shiryō o yonde oite kudasai. Daiji na tokoro ni sen o hiite oite kudasai.",
+          "full": "会議の前に、この資料を読んでおいてください。大事なところに線を引いておいてください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "会議の前に、この資料を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。大事なところに線を"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "読んでおいてください"
+          },
+          {
+            "id": "bank2",
+            "content": "引いておいてください"
+          },
+          {
+            "id": "bankX",
+            "content": "読みておいてください"
+          },
+          {
+            "id": "bankY",
+            "content": "読んでおくてください"
+          },
+          {
+            "id": "bankZ",
+            "content": "消しておいてください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex11b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "Verb ておく (〜te oku)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "50"
+    },
+    "explanation": "Perform an action in preparation for a future situation; 'to do something in advance'."
+  },
+  {
+    "id": "gp12",
+    "grammarPointJP": "〜てしまう",
+    "grammarPointEn": "end up doing / do completely (often regret)",
+    "exercises": [
+      {
+        "id": "n4ex12a",
+        "hints": {
+          "english": "I ended up leaving my umbrella on the train. I have to buy a new one.",
+          "romaji": "Densha no naka ni kasa o wasurete shimaimashita. Atarashii no o kawanakereba narimasen.",
+          "full": "電車の中にかさを忘れてしまいました。新しいのを買わなければなりません。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "電車の中にかさを"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。新しいのを"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "忘れてしまいました"
+          },
+          {
+            "id": "bank2",
+            "content": "買わなければなりません"
+          },
+          {
+            "id": "bankX",
+            "content": "忘れてしまします"
+          },
+          {
+            "id": "bankY",
+            "content": "忘れるしまいました"
+          },
+          {
+            "id": "bankZ",
+            "content": "買ってはいけません"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex12a.mp3"
+      },
+      {
+        "id": "n4ex12b",
+        "hints": {
+          "english": "I ate the whole cake (completely). So my stomach started to hurt.",
+          "romaji": "Kēki o zenbu tabete shimaimashita. Dakara, onaka ga itaku narimashita.",
+          "full": "ケーキを全部食べてしまいました。だから、おなかが痛くなりました。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "ケーキを全部"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。だから、おなかが"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "食べてしまいました"
+          },
+          {
+            "id": "bank2",
+            "content": "痛くなりました"
+          },
+          {
+            "id": "bankX",
+            "content": "食べているしまいました"
+          },
+          {
+            "id": "bankY",
+            "content": "食べてしまうでした"
+          },
+          {
+            "id": "bankZ",
+            "content": "よくなりました"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex12b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "Verb てしまう (〜te shimau)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "50"
+    },
+    "explanation": "Expresses unintentional actions or actions with regrettable outcomes; 'to end up doing', 'to accidentally do'."
+  },
+  {
+    "id": "gp13",
+    "grammarPointJP": "〜かもしれない",
+    "grammarPointEn": "might ~ / may ~",
+    "exercises": [
+      {
+        "id": "n4ex13a",
+        "hints": {
+          "english": "The sky has gotten dark. It might rain in the afternoon. Let's take umbrellas.",
+          "romaji": "Sora ga kuraku narimashita ne. Gogo wa ame ga furu kamoshiremasen. Kasa o motte ikimashō.",
+          "full": "空が暗くなりましたね。午後は雨が降るかもしれません。かさを持って行きましょう。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "空が暗くなりましたね。午後は雨が"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。かさを"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "降るかもしれません"
+          },
+          {
+            "id": "bank2",
+            "content": "持って行きましょう"
+          },
+          {
+            "id": "bankX",
+            "content": "降るかもしれました"
+          },
+          {
+            "id": "bankY",
+            "content": "降るでしょうかもしれません"
+          },
+          {
+            "id": "bankZ",
+            "content": "置いて行きましょう"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex13a.mp3"
+      },
+      {
+        "id": "n4ex13b",
+        "hints": {
+          "english": "Tanaka might be a little down today. I'll ask him later whether something happened.",
+          "romaji": "Tanaka-san wa kyō, sukoshi genki ga nai kamoshiremasen. Nanika atta no ka, ato de kiite mimasu.",
+          "full": "田中さんは今日、少し元気がないかもしれません。何かあったのか、あとで聞いてみます。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "田中さんは今日、少し元気が"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。何かあったのか、あとで"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "ないかもしれません"
+          },
+          {
+            "id": "bank2",
+            "content": "聞いてみます"
+          },
+          {
+            "id": "bankX",
+            "content": "ないかもします"
+          },
+          {
+            "id": "bankY",
+            "content": "ないもしれません"
+          },
+          {
+            "id": "bankZ",
+            "content": "忘れてみます"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex13b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～かもしれない (〜kamoshirenai)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "100"
+    },
+    "explanation": "Express uncertainty; 'maybe', 'might', 'possibly'."
+  },
+  {
+    "id": "gp14",
+    "grammarPointJP": "〜すぎる",
+    "grammarPointEn": "too much / excessively ~",
+    "exercises": [
+      {
+        "id": "n4ex14a",
+        "hints": {
+          "english": "I ate too much last night. This morning I don't want to eat anything.",
+          "romaji": "Yūbe, tabesugimashita. Kesa wa nani mo tabetakunai desu.",
+          "full": "ゆうべ、食べすぎました。今朝は何も食べたくないです。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "ゆうべ、"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。今朝は何も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "食べすぎました"
+          },
+          {
+            "id": "bank2",
+            "content": "食べたくないです"
+          },
+          {
+            "id": "bankX",
+            "content": "食べますすぎました"
+          },
+          {
+            "id": "bankY",
+            "content": "食べるすぎました"
+          },
+          {
+            "id": "bankZ",
+            "content": "食べたいです"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex14a.mp3"
+      },
+      {
+        "id": "n4ex14b",
+        "hints": {
+          "english": "This problem is too difficult. Nobody could solve it.",
+          "romaji": "Kono mondai wa muzukashisugimasu. Dare mo dekimasen deshita.",
+          "full": "この問題は難しすぎます。誰もできませんでした。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "この問題は"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。誰も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "難しすぎます"
+          },
+          {
+            "id": "bank2",
+            "content": "できませんでした"
+          },
+          {
+            "id": "bankX",
+            "content": "難しいすぎます"
+          },
+          {
+            "id": "bankY",
+            "content": "難しくすぎます"
+          },
+          {
+            "id": "bankZ",
+            "content": "できました"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex14b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～すぎる (〜sugiru)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "100"
+    },
+    "explanation": "Expresses that something is excessive or overdone; 'too much', 'too', 'over'."
+  },
+  {
+    "id": "gp15",
+    "grammarPointJP": "〜そうだ",
+    "grammarPointEn": "looks like / seems ~",
+    "exercises": [
+      {
+        "id": "n4ex15a",
+        "hints": {
+          "english": "The sky is dark, isn't it? It looks like it's going to rain any minute. Let's go home quickly.",
+          "romaji": "Sora ga kurai desu ne. Ima ni mo ame ga furisō desu. Hayaku ie e kaerimashō.",
+          "full": "空が暗いですね。今にも雨が降りそうです。早く家へ帰りましょう。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "空が暗いですね。今にも雨が"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。早く家へ"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "降りそうです"
+          },
+          {
+            "id": "bank2",
+            "content": "帰りましょう"
+          },
+          {
+            "id": "bankX",
+            "content": "降るそうです"
+          },
+          {
+            "id": "bankY",
+            "content": "降りそうました"
+          },
+          {
+            "id": "bankZ",
+            "content": "出かけましょう"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex15a.mp3"
+      },
+      {
+        "id": "n4ex15b",
+        "hints": {
+          "english": "This cake looks very delicious. May I eat a little?",
+          "romaji": "Kono kēki, totemo oishisō desu ne. Sukoshi tabete mo ii desu ka.",
+          "full": "このケーキ、とてもおいしそうですね。少し食べてもいいですか。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "このケーキ、とても"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "ね。少し"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "おいしそうです"
+          },
+          {
+            "id": "bank2",
+            "content": "食べてもいいですか"
+          },
+          {
+            "id": "bankX",
+            "content": "おいしいそうです"
+          },
+          {
+            "id": "bankY",
+            "content": "おいしくそうです"
+          },
+          {
+            "id": "bankZ",
+            "content": "すててもいいですか"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex15b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～そうだ (〜sou da)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "100"
+    },
+    "explanation": "Express the appearance, seeming, or feeling of something; 'looks like', 'seems', 'appears'."
+  },
+  {
+    "id": "gp16",
+    "grammarPointJP": "〜てもいい",
+    "grammarPointEn": "may ~ / it's okay to ~",
+    "exercises": [
+      {
+        "id": "n4ex16a",
+        "hints": {
+          "english": "\"Teacher, may I write in pencil?\" \"Yes, that's fine.\"",
+          "romaji": "\"Sensei, enpitsu de kaite mo ii desu ka.\" \"Hai, ii desu yo.\"",
+          "full": "「先生、鉛筆で書いてもいいですか。」「はい、いいですよ。」"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "「先生、鉛筆で"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。」「はい、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。」"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "書いてもいいですか"
+          },
+          {
+            "id": "bank2",
+            "content": "いいですよ"
+          },
+          {
+            "id": "bankX",
+            "content": "書いてもいいでしたか"
+          },
+          {
+            "id": "bankY",
+            "content": "書くてもいいですか"
+          },
+          {
+            "id": "bankZ",
+            "content": "だめですよ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex16a.mp3"
+      },
+      {
+        "id": "n4ex16b",
+        "hints": {
+          "english": "In this room, you may take photos. But you must not speak in a loud voice.",
+          "romaji": "Kono heya wa, shashin o totte mo ii desu. Demo, ōkii koe de hanashite wa ikemasen.",
+          "full": "この部屋は、写真をとってもいいです。でも、大きい声で話してはいけません。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "この部屋は、写真を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。でも、大きい声で"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "とってもいいです"
+          },
+          {
+            "id": "bank2",
+            "content": "話してはいけません"
+          },
+          {
+            "id": "bankX",
+            "content": "とるてもいいです"
+          },
+          {
+            "id": "bankY",
+            "content": "とってはいいです"
+          },
+          {
+            "id": "bankZ",
+            "content": "話してもいいです"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex16b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～てもいい (〜temo ii)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "100"
+    },
+    "explanation": "To give or ask permission; 'it's okay to', 'may', 'can'."
+  },
+  {
+    "id": "gp17",
+    "grammarPointJP": "〜てはいけない",
+    "grammarPointEn": "must not ~",
+    "exercises": [
+      {
+        "id": "n4ex17a",
+        "hints": {
+          "english": "This is a hospital, so you must not smoke. Please use the smoking area outside.",
+          "romaji": "Koko wa byōin desu kara, tabako o sutte wa ikemasen. Soto no kitsuenjo o tsukatte kudasai.",
+          "full": "ここは病院ですから、たばこを吸ってはいけません。外の喫煙所を使ってください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "ここは病院ですから、たばこを"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。外の喫煙所を"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "吸ってはいけません"
+          },
+          {
+            "id": "bank2",
+            "content": "使ってください"
+          },
+          {
+            "id": "bankX",
+            "content": "吸うてはいけません"
+          },
+          {
+            "id": "bankY",
+            "content": "吸ってもいけません"
+          },
+          {
+            "id": "bankZ",
+            "content": "使わないでください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex17a.mp3"
+      },
+      {
+        "id": "n4ex17b",
+        "hints": {
+          "english": "During the test, you must not use a dictionary. Please put it in your bag.",
+          "romaji": "Tesuto no toki, jisho o tsukatte wa ikemasen. Kaban no naka ni irete kudasai.",
+          "full": "テストの時、辞書を使ってはいけません。かばんの中に入れてください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "テストの時、辞書を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。かばんの中に"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "使ってはいけません"
+          },
+          {
+            "id": "bank2",
+            "content": "入れてください"
+          },
+          {
+            "id": "bankX",
+            "content": "使ってはいけました"
+          },
+          {
+            "id": "bankY",
+            "content": "使ってはいけるです"
+          },
+          {
+            "id": "bankZ",
+            "content": "出してください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex17b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～てはいけない (〜te wa ikenai)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "100"
+    },
+    "explanation": "Expresses prohibition; 'must not', 'cannot'."
+  },
+  {
+    "id": "gp18",
+    "grammarPointJP": "〜かどうか",
+    "grammarPointEn": "whether or not ~",
+    "exercises": [
+      {
+        "id": "n4ex18a",
+        "hints": {
+          "english": "I don't know yet whether Tanaka will come to tomorrow's party. I'll ask him later by email.",
+          "romaji": "Tanaka-san ga ashita no pātī ni kuru ka dō ka, mada wakarimasen. Ato de mēru de kiite mimasu.",
+          "full": "田中さんが明日のパーティーに来るかどうか、まだわかりません。あとでメールで聞いてみます。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "田中さんが明日のパーティーに"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、まだわかりません。あとでメールで"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "来るかどうか"
+          },
+          {
+            "id": "bank2",
+            "content": "聞いてみます"
+          },
+          {
+            "id": "bankX",
+            "content": "来るかどうかか"
+          },
+          {
+            "id": "bankY",
+            "content": "来るのかどうの"
+          },
+          {
+            "id": "bankZ",
+            "content": "答えてみます"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex18a.mp3"
+      },
+      {
+        "id": "n4ex18b",
+        "hints": {
+          "english": "Please check in the dictionary whether or not this kanji is correct.",
+          "romaji": "Kono kanji ga tadashii ka dō ka, jisho de shirabete kudasai.",
+          "full": "この漢字が正しいかどうか、辞書で調べてください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "この漢字が正しい"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、辞書で"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "かどうか"
+          },
+          {
+            "id": "bank2",
+            "content": "調べてください"
+          },
+          {
+            "id": "bankX",
+            "content": "かどうでも"
+          },
+          {
+            "id": "bankY",
+            "content": "かとうか"
+          },
+          {
+            "id": "bankZ",
+            "content": "忘れてください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex18b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～かどうか (〜ka dou ka)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "75"
+    },
+    "explanation": "Used to express 'whether' or 'if' in indirect questions or statements."
+  },
+  {
+    "id": "gp19",
+    "grammarPointJP": "〜なくてもいい",
+    "grammarPointEn": "don't have to ~",
+    "exercises": [
+      {
+        "id": "n4ex19a",
+        "hints": {
+          "english": "Tomorrow is a day off, so I don't have to get up early. I can sleep in.",
+          "romaji": "Ashita wa yasumi desu kara, hayaku okinakute mo ii desu. Yukkuri neraremasu.",
+          "full": "明日は休みですから、早く起きなくてもいいです。ゆっくり寝られます。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "明日は休みですから、早く"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。ゆっくり"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "起きなくてもいいです"
+          },
+          {
+            "id": "bank2",
+            "content": "寝られます"
+          },
+          {
+            "id": "bankX",
+            "content": "起きないてもいいです"
+          },
+          {
+            "id": "bankY",
+            "content": "起きなくてはいいです"
+          },
+          {
+            "id": "bankZ",
+            "content": "寝られません"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex19a.mp3"
+      },
+      {
+        "id": "n4ex19b",
+        "hints": {
+          "english": "Please come to the party in casual clothes. You don't have to wear a tie. But please come wearing shoes.",
+          "romaji": "Pātī wa jiyū na fuku de kite kudasai. Nekutai wa shinakute mo ii desu. Demo, kutsu wa haite kite kudasai.",
+          "full": "パーティーは自由な服で来てください。ネクタイはしなくてもいいです。でも、くつははいてきてください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "パーティーは自由な服で来てください。ネクタイは"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。でも、くつは"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "しなくてもいいです"
+          },
+          {
+            "id": "bank2",
+            "content": "はいてきてください"
+          },
+          {
+            "id": "bankX",
+            "content": "しなくたもいいです"
+          },
+          {
+            "id": "bankY",
+            "content": "しなくてもよかったです"
+          },
+          {
+            "id": "bankZ",
+            "content": "ぬいできてください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex19b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～なくてもいい (〜nakutemo ii)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "125"
+    },
+    "explanation": "Expresses that something is not necessary to do; 'it's okay if not', 'don't have to'."
+  },
+  {
+    "id": "gp20",
+    "grammarPointJP": "〜ので",
+    "grammarPointEn": "because ~ (soft reason)",
+    "exercises": [
+      {
+        "id": "n4ex20a",
+        "hints": {
+          "english": "Because I have a fever, I will be absent from school today.",
+          "romaji": "Netsu ga aru node, kyō wa gakkō o yasumimasu.",
+          "full": "熱があるので、今日は学校を休みます。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "熱がある"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、今日は学校を"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "ので"
+          },
+          {
+            "id": "bank2",
+            "content": "休みます"
+          },
+          {
+            "id": "bankX",
+            "content": "のに"
+          },
+          {
+            "id": "bankY",
+            "content": "のので"
+          },
+          {
+            "id": "bankZ",
+            "content": "休みません"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex20a.mp3"
+      },
+      {
+        "id": "n4ex20b",
+        "hints": {
+          "english": "Because the train was delayed, I wasn't in time for the meeting.",
+          "romaji": "Densha ga okureta node, kaigi ni maniaimasen deshita.",
+          "full": "電車が遅れたので、会議に間に合いませんでした。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "電車が遅れた"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、会議に"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "ので"
+          },
+          {
+            "id": "bank2",
+            "content": "間に合いませんでした"
+          },
+          {
+            "id": "bankX",
+            "content": "のでは"
+          },
+          {
+            "id": "bankY",
+            "content": "まで"
+          },
+          {
+            "id": "bankZ",
+            "content": "間に合いました"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex20b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ので (〜node)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "125"
+    },
+    "explanation": "Express a reason or a cause for something; 'because', 'since', 'so'."
+  },
+  {
+    "id": "gp21",
+    "grammarPointJP": "〜のに",
+    "grammarPointEn": "even though ~",
+    "exercises": [
+      {
+        "id": "n4ex21a",
+        "hints": {
+          "english": "Even though I studied a lot, my test score was bad.",
+          "romaji": "Takusan benkyō shita noni, tesuto no ten ga warukatta desu.",
+          "full": "たくさん勉強したのに、テストの点が悪かったです。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "たくさん勉強した"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、テストの点が"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "のに"
+          },
+          {
+            "id": "bank2",
+            "content": "悪かったです"
+          },
+          {
+            "id": "bankX",
+            "content": "ので"
+          },
+          {
+            "id": "bankY",
+            "content": "のにで"
+          },
+          {
+            "id": "bankZ",
+            "content": "よかったです"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex21a.mp3"
+      },
+      {
+        "id": "n4ex21b",
+        "hints": {
+          "english": "Even though he promised, he didn't come.",
+          "romaji": "Yakusoku shita noni, kare wa kimasen deshita.",
+          "full": "約束したのに、彼は来ませんでした。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "約束した"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、彼は"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "のに"
+          },
+          {
+            "id": "bank2",
+            "content": "来ませんでした"
+          },
+          {
+            "id": "bankX",
+            "content": "のでは"
+          },
+          {
+            "id": "bankY",
+            "content": "のにに"
+          },
+          {
+            "id": "bankZ",
+            "content": "来ました"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex21b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～のに (〜no ni)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "125"
+    },
+    "explanation": "Used to express contrast between expectation and reality, or to indicate a purpose for doing something"
+  },
+  {
+    "id": "gp22",
+    "grammarPointJP": "〜までに",
+    "grammarPointEn": "by ~ (deadline)",
+    "exercises": [
+      {
+        "id": "n4ex22a",
+        "hints": {
+          "english": "Please return this book by Friday.",
+          "romaji": "Kin'yōbi made ni, kono hon o kaeshite kudasai.",
+          "full": "金曜日までに、この本を返してください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "金曜日"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、この本を"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "までに"
+          },
+          {
+            "id": "bank2",
+            "content": "返してください"
+          },
+          {
+            "id": "bankX",
+            "content": "まで"
+          },
+          {
+            "id": "bankY",
+            "content": "までも"
+          },
+          {
+            "id": "bankZ",
+            "content": "借りてください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex22a.mp3"
+      },
+      {
+        "id": "n4ex22b",
+        "hints": {
+          "english": "The meeting starts at ten. Please come to the meeting room by 9:50.",
+          "romaji": "Kaigi wa jūji ni hajimarimasu. Kuji gojuppun made ni, kaigishitsu ni kite kudasai.",
+          "full": "会議は十時に始まります。九時五十分までに、会議室に来てください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "会議は十時に始まります。九時五十分"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、会議室に"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "までに"
+          },
+          {
+            "id": "bank2",
+            "content": "来てください"
+          },
+          {
+            "id": "bankX",
+            "content": "まで"
+          },
+          {
+            "id": "bankY",
+            "content": "までにに"
+          },
+          {
+            "id": "bankZ",
+            "content": "帰ってください"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/n4ex22b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～までに (〜made ni)",
+      "p_tag": "JLPT_N4",
+      "s_tag": "125"
+    },
+    "explanation": "Express 'by' or 'before' a certain time or action."
+  }
+]

@@ -1,0 +1,92 @@
+{
+  "word": "そば",
+  "reading": "そば",
+  "english": "near, beside",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_そば.mp3",
+  "jmdict": {
+    "original": "側",
+    "hiragana": "そば",
+    "englishTranslations": [
+      "near, beside",
+      "side"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "駅のそばに住んでいます。",
+      "romaji": "Eki no soba ni sunde imasu.",
+      "english": "I live near the station."
+    }
+  ],
+  "synonyms": {
+    "word": "そば",
+    "meaning": "near, beside",
+    "readings": [
+      "そば"
+    ],
+    "children": [
+      {
+        "word": "近く",
+        "readings": [
+          "ちかく"
+        ],
+        "meaning": "nearby",
+        "usage": "A wider area; そば is right next to",
+        "children": []
+      },
+      {
+        "word": "横",
+        "readings": [
+          "よこ"
+        ],
+        "meaning": "side, next to",
+        "usage": "Directly at the side",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "そば",
+    "meaning": "near, beside",
+    "readings": [
+      "そば"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "そば",
+    "meaning": "near, beside",
+    "readings": [
+      "そば"
+    ],
+    "children": [
+      {
+        "word": "駅のそば",
+        "readings": [
+          "えきのそば"
+        ],
+        "meaning": "near the station",
+        "children": []
+      },
+      {
+        "word": "そばにいる",
+        "readings": [
+          "そばにいる"
+        ],
+        "meaning": "to be by someone's side",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:33:17.904Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

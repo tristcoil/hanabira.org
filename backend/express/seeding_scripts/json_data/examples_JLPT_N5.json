@@ -1,0 +1,5969 @@
+[
+ {
+  "vocabulary_original": "あっち",
+  "vocabulary_simplified": "あっち",
+  "example_jp": "地図を見て、駅はあっちだと店員が言った。",
+  "example_en": "Looking at the map, the clerk said, “The station is over there.”",
+  "example_romaji": "Chizu o mite, eki wa acchi da to ten'in ga itta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "後",
+  "vocabulary_simplified": "あと",
+  "example_jp": "授業の後、図書館で宿題をします。",
+  "example_en": "After class, I do my homework at the library.",
+  "example_romaji": "Jugyō no ato, toshokan de shukudai o shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あなた",
+  "vocabulary_simplified": "あなた",
+  "example_jp": "アンケートですので、あなたのねんれいを教えてください。",
+  "example_en": "This is a survey, so please tell me your age.",
+  "example_romaji": "Ankēto desu node, anata no nenrei o oshiete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "兄",
+  "vocabulary_simplified": "あに",
+  "example_jp": "兄は東京の会社で働いています。",
+  "example_en": "My older brother works at a company in Tokyo.",
+  "example_romaji": "Ani wa Tōkyō no kaisha de hataraite imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "姉",
+  "vocabulary_simplified": "あね",
+  "example_jp": "姉は毎朝六時に起きて、公園を走ります。",
+  "example_en": "My older sister gets up at six every morning and runs in the park.",
+  "example_romaji": "Ane wa mai asa roku-ji ni okite, kōen o hashirimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あの",
+  "vocabulary_simplified": "あの",
+  "example_jp": "遠くに見えるあの青い家が先生の家です。",
+  "example_en": "That blue house you can see in the distance is my teacher’s house.",
+  "example_romaji": "Tōku ni mieru ano aoi ie ga sensei no ie desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "アパート",
+  "vocabulary_simplified": "アパート",
+  "example_jp": "私は駅の近くのアパートに一人で住んでいます。",
+  "example_en": "I live alone in an apartment near the station.",
+  "example_romaji": "Watashi wa eki no chikaku no apāto ni hitori de sunde imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あびる",
+  "vocabulary_simplified": "あびる",
+  "example_jp": "朝はシャワーをあびる人が多いです。",
+  "example_en": "In the morning, many people take a shower.",
+  "example_romaji": "Asa wa shawā o abiru hito ga ōi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "危ない",
+  "vocabulary_simplified": "あぶない",
+  "example_jp": "ここは車が多くて危ないから、気をつけてね。",
+  "example_en": "It’s dangerous here because there are many cars, so be careful.",
+  "example_romaji": "Koko wa kuruma ga ōkute abunai kara, ki o tsukete ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "甘い",
+  "vocabulary_simplified": "あまい",
+  "example_jp": "このいちごはとても甘いので、子どもが好きです。",
+  "example_en": "These strawberries are very sweet, so children like them.",
+  "example_romaji": "Kono ichigo wa totemo amai no de, kodomo ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あまり",
+  "vocabulary_simplified": "あまり",
+  "example_jp": "この店はあまり安くないので、別の店へ行きます。",
+  "example_en": "This store isn’t very cheap, so I’ll go to another store.",
+  "example_romaji": "Kono mise wa amari yasukunai no de, betsu no mise e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "雨",
+  "vocabulary_simplified": "あめ",
+  "example_jp": "今日は雨だから、外でサッカーはできません。",
+  "example_en": "Because it’s raining today, we can’t play soccer outside.",
+  "example_romaji": "Kyō wa ame da kara, soto de sakkā wa dekimasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あさって",
+  "vocabulary_simplified": "あさって",
+  "example_jp": "明日は休みで、あさっては学校が始まります。",
+  "example_en": "Tomorrow is a day off, and the day after tomorrow school starts.",
+  "example_romaji": "Ashita wa yasumi de, asatte wa gakkō ga hajimarimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "足",
+  "vocabulary_simplified": "あし",
+  "example_jp": "サッカーで足をけがして、今日は歩けません。",
+  "example_en": "I hurt my leg playing soccer, so I can’t walk today.",
+  "example_romaji": "Sakkā de ashi o kegashite, kyō wa arukemasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "明日",
+  "vocabulary_simplified": "あした",
+  "example_jp": "明日はテストで、あさっては休みです。",
+  "example_en": "There’s a test tomorrow, and the day after tomorrow is a day off.",
+  "example_romaji": "Ashita wa tesuto de, asatte wa yasumi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あそこ",
+  "vocabulary_simplified": "あそこ",
+  "example_jp": "ここではなく、そこでもなく、出口はあそこです。",
+  "example_en": "Not here or there; the exit is over there.",
+  "example_romaji": "Koko de wa naku, soko de mo naku, deguchi wa asoko desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "遊ぶ",
+  "vocabulary_simplified": "あそぶ",
+  "example_jp": "今日は宿題がないから、友だちと遊ぶつもりです。",
+  "example_en": "I have no homework today, so I plan to play with friends.",
+  "example_romaji": "Kyō wa shukudai ga nai kara, tomodachi to asobu tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "暖かい",
+  "vocabulary_simplified": "あたたかい",
+  "example_jp": "冬なのに、外はとても暖かいですね。",
+  "example_en": "Even though it’s winter, it’s very warm outside, isn’t it?",
+  "example_romaji": "Fuyu na no ni, soto wa totemo atatakai desu ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "頭",
+  "vocabulary_simplified": "あたま",
+  "example_jp": "朝から頭が痛いので、早く寝ます。",
+  "example_en": "My head has hurt since morning, so I’ll go to bed early.",
+  "example_romaji": "Asa kara atama ga itai no de, hayaku nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "新しい",
+  "vocabulary_simplified": "あたらしい",
+  "example_jp": "昨日、新しい靴を買って、とてもうれしいです。",
+  "example_en": "I bought new shoes yesterday, and I’m very happy.",
+  "example_romaji": "Kinō, atarashii kutsu o katte, totemo ureshii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あちら",
+  "vocabulary_simplified": "あちら",
+  "example_jp": "入口はあちらの右のドアです。",
+  "example_en": "The entrance is that door on the right.",
+  "example_romaji": "Iriguchi wa achira no migi no doa desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "暑い",
+  "vocabulary_simplified": "あつい",
+  "example_jp": "外は三十五度で、とても暑いです。",
+  "example_en": "It’s 35 degrees outside, so it’s very hot.",
+  "example_romaji": "Soto wa sanjūgo-do de, totemo atsui desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "熱い",
+  "vocabulary_simplified": "あつい",
+  "example_jp": "カップが熱いから、机に置いてください。",
+  "example_en": "The cup is hot, so please put it on the desk.",
+  "example_romaji": "Kappu ga atsui kara, tsukue ni oite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "厚い",
+  "vocabulary_simplified": "あつい",
+  "example_jp": "このノートは厚いので、かばんが重いです。",
+  "example_en": "This notebook is thick, so my bag is heavy.",
+  "example_romaji": "Kono nōto wa atsui no de, kaban ga omoi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "会う",
+  "vocabulary_simplified": "あう",
+  "example_jp": "あした、公園で友だちに会うつもりです。",
+  "example_en": "Tomorrow, I plan to meet my friend at the park.",
+  "example_romaji": "Ashita, kōen de tomodachi ni au tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "青",
+  "vocabulary_simplified": "あお",
+  "example_jp": "信号が青になったから、渡りましょう。",
+  "example_en": "The light turned blue, so let’s cross.",
+  "example_romaji": "Shingō ga ao ni natta kara, watarimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "青い",
+  "vocabulary_simplified": "あおい",
+  "example_jp": "空が青いので、外で遊びたいです。",
+  "example_en": "The sky is blue, so I want to play outside.",
+  "example_romaji": "Sora ga aoi no de, soto de asobitai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "赤",
+  "vocabulary_simplified": "あか",
+  "example_jp": "今は赤だから、道を渡ってはいけません。",
+  "example_en": "It’s red now, so you must not cross the road.",
+  "example_romaji": "Ima wa aka dakara, michi o watatte wa ikemasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "赤い",
+  "vocabulary_simplified": "あかい",
+  "example_jp": "赤いりんごを二つください、ケーキを作ります。",
+  "example_en": "Please give me two red apples; I’ll make a cake.",
+  "example_romaji": "Akai ringo o futatsu kudasai, kēki o tsukurimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "明い",
+  "vocabulary_simplified": "あかるい",
+  "example_jp": "この部屋は朝は明るいので、本がよく読めます。",
+  "example_en": "This room is bright in the morning, so I can read well.",
+  "example_romaji": "Kono heya wa asa wa akarui node, hon ga yoku yomemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "秋",
+  "vocabulary_simplified": "あき",
+  "example_jp": "木の色が赤くなる季節は秋です。",
+  "example_en": "The season when the trees turn red is autumn.",
+  "example_romaji": "Ki no iro ga akaku naru kisetsu wa aki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "開く",
+  "vocabulary_simplified": "あく",
+  "example_jp": "朝七時になると、店のドアが開く。",
+  "example_en": "At seven in the morning, the shop’s door opens.",
+  "example_romaji": "Asa shichiji ni naru to, mise no doa ga aku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "開ける",
+  "vocabulary_simplified": "あける",
+  "example_jp": "暑いから、窓を開けると風が入る。",
+  "example_en": "Because it’s hot, when I open the window, the wind comes in.",
+  "example_romaji": "Atsui kara, mado o akeru to kaze ga hairu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "上げる",
+  "vocabulary_simplified": "あげる",
+  "example_jp": "あした、妹に本を上げるつもりです。",
+  "example_en": "Tomorrow, I plan to give a book to my younger sister.",
+  "example_romaji": "Ashita, imōto ni hon o ageru tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "朝",
+  "vocabulary_simplified": "あさ",
+  "example_jp": "毎日、朝は七時に起きて散歩します。",
+  "example_en": "Every day, in the morning I get up at seven and take a walk.",
+  "example_romaji": "Mainichi, asa wa shichiji ni okite sanpo shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "朝御飯",
+  "vocabulary_simplified": "あさごはん",
+  "example_jp": "学校に行く前に、朝御飯を食べませんでした。",
+  "example_en": "Before going to school, I didn’t eat breakfast.",
+  "example_romaji": "Gakkō ni iku mae ni, asagohan o tabemasen deshita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "飴",
+  "vocabulary_simplified": "あめ",
+  "example_jp": "のどが痛いので、母が飴を一つくれた。",
+  "example_en": "Because my throat hurts, my mother gave me a candy.",
+  "example_romaji": "Nodo ga itai no de, haha ga ame o hitotsu kureta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "洗う",
+  "vocabulary_simplified": "あらう",
+  "example_jp": "学校から帰ったら、すぐ手を洗う。",
+  "example_en": "When I get home from school, I wash my hands right away.",
+  "example_romaji": "Gakkō kara kaettara, sugu te o arau.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "ある",
+  "vocabulary_simplified": "ある",
+  "example_jp": "机の上に本が三つあるが、古い。",
+  "example_en": "There are three books on the desk, and they’re old.",
+  "example_romaji": "Tsukue no ue ni hon ga mittsu aru ga, furui.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "歩く",
+  "vocabulary_simplified": "あるく",
+  "example_jp": "駅まで川のそばをゆっくり歩く。",
+  "example_en": "I walk slowly along the river to the station.",
+  "example_romaji": "Eki made kawa no soba o yukkuri aruku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "あれ",
+  "vocabulary_simplified": "あれ",
+  "example_jp": "山の上に見える白い家、あれは誰のですか。",
+  "example_en": "That white house you can see on the hill - whose is it?",
+  "example_romaji": "Yama no ue ni mieru shiroi ie, are wa dare no desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いい",
+  "vocabulary_simplified": "いい",
+  "example_jp": "子どもがいるので、この席でいいですか。",
+  "example_en": "I have a child with me; is this seat okay?",
+  "example_romaji": "Kodomo ga iru no de, kono seki de ii desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いいえ",
+  "vocabulary_simplified": "いいえ",
+  "example_jp": "店の人に『袋はいりますか』と聞かれ、いいえと答えた。",
+  "example_en": "When the store clerk asked, “Do you need a bag?”, I answered, “No.”",
+  "example_romaji": "Mise no hito ni 'fukuro wa irimasu ka' to kikare, iie to kotaeta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "言う",
+  "vocabulary_simplified": "いう",
+  "example_jp": "父は毎晩『早く寝なさい』と言う。",
+  "example_en": "Every night my father says, “Go to bed early.”",
+  "example_romaji": "Chichi wa maiban 'hayaku nenasai' to iu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "家",
+  "vocabulary_simplified": "いえ",
+  "example_jp": "家の前に小さい庭があり、花がきれいだ。",
+  "example_en": "There is a small garden in front of the house, and the flowers are pretty.",
+  "example_romaji": "Ie no mae ni chiisai niwa ga ari, hana ga kirei da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いかが",
+  "vocabulary_simplified": "いかが",
+  "example_jp": "寒いですね、温かいお茶、いかがですか。",
+  "example_en": "It’s cold, isn’t it? How about some hot tea?",
+  "example_romaji": "Samui desu ne, atatakai ocha, ikaga desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "行く",
+  "vocabulary_simplified": "いく",
+  "example_jp": "明日の朝、友だちと動物園へ行く。",
+  "example_en": "Tomorrow morning I’m going to the zoo with my friend.",
+  "example_romaji": "Ashita no asa, tomodachi to dōbutsuen e iku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いくつ",
+  "vocabulary_simplified": "いくつ",
+  "example_jp": "その卵、いくつ買えば足りますか。",
+  "example_en": "How many eggs should I buy to have enough?",
+  "example_romaji": "Sono tamago, ikutsu kaeba tarimasu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "五つ",
+  "vocabulary_simplified": "いつつ",
+  "example_jp": "テーブルの上に赤いりんごが五つあります。",
+  "example_en": "There are five red apples on the table.",
+  "example_romaji": "Tēburu no ue ni akai ringo ga itsutsu arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いつも",
+  "vocabulary_simplified": "いつも",
+  "example_jp": "私はいつも七時に学校へ行きます。",
+  "example_en": "I always go to school at seven o’clock.",
+  "example_romaji": "Watashi wa itsumo shichi-ji ni gakkō e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "犬",
+  "vocabulary_simplified": "いぬ",
+  "example_jp": "兄は毎朝、犬を散歩に連れて行きます。",
+  "example_en": "My older brother takes the dog for a walk every morning.",
+  "example_romaji": "Ani wa mai asa, inu o sanpo ni tsurete ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "今",
+  "vocabulary_simplified": "いま",
+  "example_jp": "今は雨ですから、傘を持って行きます。",
+  "example_en": "Since it’s raining now, I’ll take an umbrella.",
+  "example_romaji": "Ima wa ame desu kara, kasa o motte ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "意味",
+  "vocabulary_simplified": "いみ",
+  "example_jp": "この言葉の意味が分からないので、先生に聞きます。",
+  "example_en": "I don’t understand the meaning of this word, so I’ll ask the teacher.",
+  "example_romaji": "Kono kotoba no imi ga wakaranai node, sensei ni kikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "妹",
+  "vocabulary_simplified": "いもうと",
+  "example_jp": "私より二歳下の妹が東京にいます。",
+  "example_en": "My younger sister, two years below me, is in Tokyo.",
+  "example_romaji": "Watashi yori nisai shita no imōto ga Tōkyō ni imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "嫌",
+  "vocabulary_simplified": "いや",
+  "example_jp": "辛い食べ物は嫌、甘い物が好きです。",
+  "example_en": "I dislike spicy food; I like sweet things.",
+  "example_romaji": "Karai tabemono wa iya, amai mono ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "入口",
+  "vocabulary_simplified": "いりぐち",
+  "example_jp": "こちらは入口です、出口はあちらですよ。",
+  "example_en": "This is the entrance; the exit is over there.",
+  "example_romaji": "Kochira wa iriguchi desu, deguchi wa achira desu yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "居る",
+  "vocabulary_simplified": "いる",
+  "example_jp": "うちには黒い猫が居るので、毛が落ちます。",
+  "example_en": "We have a black cat at home, so fur gets everywhere.",
+  "example_romaji": "Uchi ni wa kuroi neko ga iru node, ke ga ochimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "要る",
+  "vocabulary_simplified": "いる",
+  "example_jp": "図書館で本を借りるには、カードが要るんです。",
+  "example_en": "To borrow books at the library, you need a card.",
+  "example_romaji": "Toshokan de hon o kariru ni wa, kādo ga iru n desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "入れる",
+  "vocabulary_simplified": "いれる",
+  "example_jp": "私はコーヒーに砂糖を入れるのが好きです。",
+  "example_en": "I like to put sugar in my coffee.",
+  "example_romaji": "Watashi wa kōhī ni satō o ireru no ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "色",
+  "vocabulary_simplified": "いろ",
+  "example_jp": "このシャツの色がとてもきれいですね。",
+  "example_en": "The color of this shirt is very pretty, isn’t it?",
+  "example_romaji": "Kono shatsu no iro ga totemo kirei desu ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いくら",
+  "vocabulary_simplified": "いくら",
+  "example_jp": "この赤いかばん、いくらですか。",
+  "example_en": "How much is this red bag?",
+  "example_romaji": "Kono akai kaban, ikura desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "池",
+  "vocabulary_simplified": "いけ",
+  "example_jp": "公園の池に魚がたくさんいます。",
+  "example_en": "There are many fish in the park pond.",
+  "example_romaji": "Kōen no ike ni sakana ga takusan imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "医者",
+  "vocabulary_simplified": "いしゃ",
+  "example_jp": "白いコートを着て、病院で働く人は医者です。",
+  "example_en": "A person who wears a white coat and works at a hospital is a doctor.",
+  "example_romaji": "Shiroi kōto o kite, byōin de hataraku hito wa isha desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いす",
+  "vocabulary_simplified": "いす",
+  "example_jp": "机の前にいすを置いてください。",
+  "example_en": "Please put a chair in front of the desk.",
+  "example_romaji": "Tsukue no mae ni isu o oite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "忙しい",
+  "vocabulary_simplified": "いそがしい",
+  "example_jp": "電話できなくてごめん、今日は忙しいです。",
+  "example_en": "Sorry I couldn’t call; I’m busy today.",
+  "example_romaji": "Denwa dekinakute gomen, kyō wa isogashii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "痛い",
+  "vocabulary_simplified": "いたい",
+  "example_jp": "頭が痛いので、今日は学校を休みます。",
+  "example_en": "My head hurts, so I’ll take the day off from school today.",
+  "example_romaji": "Atama ga itai no de, kyō wa gakkō o yasumimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "一",
+  "vocabulary_simplified": "いち",
+  "example_jp": "この問題の答えは一ですよ、先生。",
+  "example_en": "The answer to this question is one, teacher.",
+  "example_romaji": "Kono mondai no kotae wa ichi desu yo, sensei.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "一日",
+  "vocabulary_simplified": "いちにち",
+  "example_jp": "今日は一日雨でしたから、家で本を読みました。",
+  "example_en": "It rained all day today, so I read a book at home.",
+  "example_romaji": "Kyō wa ichinichi ame deshita kara, ie de hon o yomimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いちばん",
+  "vocabulary_simplified": "いちばん",
+  "example_jp": "テストでいちばんになりました。",
+  "example_en": "I came in first on the test.",
+  "example_romaji": "Tesuto de ichiban ni narimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いつ",
+  "vocabulary_simplified": "いつ",
+  "example_jp": "あなたはいつ日本へ行きますか。",
+  "example_en": "When are you going to Japan?",
+  "example_romaji": "Anata wa itsu Nihon e ikimasu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "五日",
+  "vocabulary_simplified": "いつか",
+  "example_jp": "四日から六日まで休みで、五日は家にいます。",
+  "example_en": "I’m off from the 4th to the 6th, and on the 5th I’ll be at home.",
+  "example_romaji": "Yokka kara muika made yasumi de, itsuka wa ie ni imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "一緒",
+  "vocabulary_simplified": "いっしょ",
+  "example_jp": "友だちと一緒に駅まで歩きました。",
+  "example_en": "I walked to the station together with my friend.",
+  "example_romaji": "Tomodachi to issho ni eki made arukimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "いろいろ",
+  "vocabulary_simplified": "いろいろ",
+  "example_jp": "旅行で、カレーや寿司など町の食べ物をいろいろ食べて歩きました。",
+  "example_en": "On my trip, I walked around and ate various local foods like curry and sushi.",
+  "example_romaji": "Ryokō de, karē ya sushi nado machi no tabemono o iroiro tabete arukimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "上",
+  "vocabulary_simplified": "うえ",
+  "example_jp": "机の上に白い猫が静かに寝ています。",
+  "example_en": "A white cat is sleeping quietly on the desk.",
+  "example_romaji": "Tsukue no ue ni shiroi neko ga shizuka ni nete imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "後ろ",
+  "vocabulary_simplified": "うしろ",
+  "example_jp": "学校の後ろに広い川が流れています。",
+  "example_en": "Behind the school, a wide river is flowing.",
+  "example_romaji": "Gakkō no ushiro ni hiroi kawa ga nagarete imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "薄い",
+  "vocabulary_simplified": "うすい",
+  "example_jp": "このスープは薄いので、塩を少し入れます。",
+  "example_en": "This soup is weak, so I’ll add a little salt.",
+  "example_romaji": "Kono sūpu wa usui node, shio o sukoshi iremasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "歌",
+  "vocabulary_simplified": "うた",
+  "example_jp": "子どもはこの歌をテレビで覚えました。",
+  "example_en": "The child learned this song from TV.",
+  "example_romaji": "Kodomo wa kono uta o terebi de oboemashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "歌う",
+  "vocabulary_simplified": "うたう",
+  "example_jp": "毎週日曜日は、家で家族と歌うのが楽しみです。",
+  "example_en": "Every Sunday, I look forward to singing with my family at home.",
+  "example_romaji": "Maishū nichiyōbi wa, ie de kazoku to utau no ga tanoshimi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "生まれる",
+  "vocabulary_simplified": "うまれる",
+  "example_jp": "人はみんな母の体から生まれる。",
+  "example_en": "All people are born from their mother’s body.",
+  "example_romaji": "Hito wa minna haha no karada kara umareru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "海",
+  "vocabulary_simplified": "うみ",
+  "example_jp": "夏休みに家族と海へ泳ぎに行きます。",
+  "example_en": "I will go to the sea to swim with my family during summer vacation.",
+  "example_romaji": "Natsuyasumi ni kazoku to umi e oyogi ni ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "売る",
+  "vocabulary_simplified": "うる",
+  "example_jp": "日曜日に公園で古いおもちゃを売る予定です。",
+  "example_en": "On Sunday, I plan to sell old toys at the park.",
+  "example_romaji": "Nichiyōbi ni kōen de furui omocha o uru yotei desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "煩い",
+  "vocabulary_simplified": "うるさい",
+  "example_jp": "赤ちゃんが寝ているから、テレビの音が煩い。",
+  "example_en": "The baby is sleeping, so the TV is noisy.",
+  "example_romaji": "Akachan ga nete iru kara, terebi no oto ga urusai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "上着",
+  "vocabulary_simplified": "うわぎ",
+  "example_jp": "寒いから上着を持って行ってください。",
+  "example_en": "It’s cold, so please take a jacket with you.",
+  "example_romaji": "Samui kara uwagi o motte itte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "絵",
+  "vocabulary_simplified": "え",
+  "example_jp": "私は動物の絵を見るのが好きです。",
+  "example_en": "I like looking at pictures of animals.",
+  "example_romaji": "Watashi wa dōbutsu no e o miru no ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "映画",
+  "vocabulary_simplified": "えいが",
+  "example_jp": "この映画は三時間で、とても長いです。",
+  "example_en": "This movie is three hours long; it's very long.",
+  "example_romaji": "Kono eiga wa sanjikan de, totemo nagai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "映画館",
+  "vocabulary_simplified": "えいがかん",
+  "example_jp": "駅前の映画館で席に座って見ます。",
+  "example_en": "At the cinema in front of the station, I sit in my seat and watch.",
+  "example_romaji": "Ekimae no eigakan de seki ni suwatte mimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "英語",
+  "vocabulary_simplified": "えいご",
+  "example_jp": "アメリカの友だちと英語でよく話します。",
+  "example_en": "I often talk with my American friend in English.",
+  "example_romaji": "Amerika no tomodachi to eigo de yoku hanashimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "ええ",
+  "vocabulary_simplified": "ええ",
+  "example_jp": "先生に「宿題はした？」と聞かれ、私はええと言った。",
+  "example_en": "When the teacher asked, “Did you do the homework?”, I said “yes.”",
+  "example_romaji": "Sensei ni \"shukudai wa shita?\" to kikare, watashi wa ee to itta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "駅",
+  "vocabulary_simplified": "えき",
+  "example_jp": "電車に乗るため、駅で友だちを待ちます。",
+  "example_en": "To take the train, I wait for my friend at the station.",
+  "example_romaji": "Densha ni noru tame, eki de tomodachi o machimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "エレベーター",
+  "vocabulary_simplified": "エレベーター",
+  "example_jp": "ボタンを押してエレベーターに乗りました。",
+  "example_en": "I pressed the button and rode the elevator.",
+  "example_romaji": "Botan o oshite erebētā ni norimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "鉛筆",
+  "vocabulary_simplified": "えんぴつ",
+  "example_jp": "間違えても消せるように、鉛筆で書きます。",
+  "example_en": "So I can erase mistakes, I write with a pencil.",
+  "example_romaji": "Machigaete mo keseru yō ni, enpitsu de kakimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "おいしい",
+  "vocabulary_simplified": "おいしい",
+  "example_jp": "このラーメンは安くておいしいです。",
+  "example_en": "This ramen is cheap and delicious.",
+  "example_romaji": "Kono rāmen wa yasukute oishii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "多い",
+  "vocabulary_simplified": "おおい",
+  "example_jp": "この店は人が多いので、並びます。",
+  "example_en": "This shop is crowded, so I line up.",
+  "example_romaji": "Kono mise wa hito ga ōi no de, narabimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "大きい",
+  "vocabulary_simplified": "おおきい",
+  "example_jp": "あの犬は大きいけれど、やさしいです。",
+  "example_en": "That dog is big but gentle.",
+  "example_romaji": "Ano inu wa ōkii keredo, yasashii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "大きな",
+  "vocabulary_simplified": "おおきな",
+  "example_jp": "公園に大きな木が一本あります。",
+  "example_en": "There is one big tree in the park.",
+  "example_romaji": "Kōen ni ōkina ki ga ippon arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "大勢",
+  "vocabulary_simplified": "おおぜい",
+  "example_jp": "休みの日は公園に大勢の人がいます。",
+  "example_en": "On days off, there are a lot of people in the park.",
+  "example_romaji": "Yasumi no hi wa kōen ni ōzei no hito ga imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "お母さん",
+  "vocabulary_simplified": "おかあさん",
+  "example_jp": "朝、弁当を作ってくれるのは、いつもお母さんだ。",
+  "example_en": "In the morning, the one who makes my bento is always Mom.",
+  "example_romaji": "Asa, bentō o tsukutte kureru no wa, itsumo okāsan da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "お菓子",
+  "vocabulary_simplified": "おかし",
+  "example_jp": "お土産に、京都の有名なお菓子を買います。",
+  "example_en": "As a souvenir, I will buy Kyoto's famous sweets.",
+  "example_romaji": "Omiyage ni, Kyōto no yūmei na okashi o kaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "お金",
+  "vocabulary_simplified": "おかね",
+  "example_jp": "チケットを買うには、お金がいります。",
+  "example_en": "You need money to buy a ticket.",
+  "example_romaji": "Chiketto o kau ni wa, okane ga irimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "100"
+ },
+ {
+  "vocabulary_original": "起きる",
+  "vocabulary_simplified": "おきる",
+  "example_jp": "明日は六時に起きるので、今日は早く寝ます。",
+  "example_en": "Since I will get up at six tomorrow, I’ll go to bed early today.",
+  "example_romaji": "Ashita wa roku-ji ni okiru no de, kyō wa hayaku nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "置く",
+  "vocabulary_simplified": "おく",
+  "example_jp": "ここにカバンを置く場所はありません。",
+  "example_en": "There isn’t a place here to put a bag.",
+  "example_romaji": "Koko ni kaban o oku basho wa arimasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "奥さん",
+  "vocabulary_simplified": "おくさん",
+  "example_jp": "友だちの奥さんは、中国から来た人です。",
+  "example_en": "My friend's wife came from China.",
+  "example_romaji": "Tomodachi no okusan wa, Chūgoku kara kita hito desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お酒",
+  "vocabulary_simplified": "おさけ",
+  "example_jp": "私は強くないので、お酒はあまり飲みません。",
+  "example_en": "I’m not strong, so I don’t drink much alcohol.",
+  "example_romaji": "Watashi wa tsuyokunai no de, osake wa amari nomimasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お皿",
+  "vocabulary_simplified": "おさら",
+  "example_jp": "カレーを食べるので、お皿を二まいください。",
+  "example_en": "We’re having curry, so please give me two plates.",
+  "example_romaji": "Karē o taberu no de, osara o nimai kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お祖父さん",
+  "vocabulary_simplified": "おじいさん",
+  "example_jp": "私のお祖父さんは毎朝ゆっくり散歩します。",
+  "example_en": "My grandfather takes a slow walk every morning.",
+  "example_romaji": "Watashi no ojīsan wa maiasa yukkuri sanpo shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "教える",
+  "vocabulary_simplified": "おしえる",
+  "example_jp": "この漢字の読み方を教えるのはむずかしい。",
+  "example_en": "It’s difficult to teach how to read this kanji.",
+  "example_romaji": "Kono kanji no yomikata o oshieru no wa muzukashii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "叔父さん",
+  "vocabulary_simplified": "おじさん",
+  "example_jp": "来月、東京の叔父さんの家に泊まります。",
+  "example_en": "Next month, I will stay at my uncle’s house in Tokyo.",
+  "example_romaji": "Raigetsu, Tōkyō no ojisan no ie ni tomarimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "押す",
+  "vocabulary_simplified": "おす",
+  "example_jp": "この赤いボタンを押すと、ドアが開きます。",
+  "example_en": "If you press this red button, the door will open.",
+  "example_romaji": "Kono akai botan o osu to, doa ga akimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "遅い",
+  "vocabulary_simplified": "おそい",
+  "example_jp": "学校は八時からなのに、田中さんは来るのが遅い。",
+  "example_en": "School starts at eight, but Mr. Tanaka comes late.",
+  "example_romaji": "Gakkō wa hachi-ji kara na no ni, Tanaka-san wa kuru no ga osoi.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お茶",
+  "vocabulary_simplified": "おちゃ",
+  "example_jp": "父は朝、コーヒーよりお茶をよく飲みます。",
+  "example_en": "In the morning, my father drinks tea more often than coffee.",
+  "example_romaji": "Chichi wa asa, kōhī yori ocha o yoku nomimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お手洗い",
+  "vocabulary_simplified": "おてあらい",
+  "example_jp": "すみません、お手洗いはどこですか。",
+  "example_en": "Excuse me, where is the restroom?",
+  "example_romaji": "Sumimasen, otearai wa doko desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お父さん",
+  "vocabulary_simplified": "おとうさん",
+  "example_jp": "山田さんの家には、お父さんとお母さんがいます。",
+  "example_en": "At Mr. Yamada’s house, there are his father and mother.",
+  "example_romaji": "Yamada-san no ie ni wa, otōsan to okāsan ga imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "弟",
+  "vocabulary_simplified": "おとうと",
+  "example_jp": "私には弟はいますが、妹はいません。",
+  "example_en": "I have a younger brother, but I don’t have a younger sister.",
+  "example_romaji": "Watashi ni wa otōto wa imasu ga, imōto wa imasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "男",
+  "vocabulary_simplified": "おとこ",
+  "example_jp": "トイレのドアに男と女の絵があります。",
+  "example_en": "There are man and woman signs on the restroom door.",
+  "example_romaji": "Toire no doa ni otoko to onna no e ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "男の子",
+  "vocabulary_simplified": "おとこのこ",
+  "example_jp": "公園で男の子がサッカーをしている。",
+  "example_en": "A boy is playing soccer in the park.",
+  "example_romaji": "Kōen de otokonoko ga sakkā o shite iru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "一昨日",
+  "vocabulary_simplified": "おととい",
+  "example_jp": "一昨日、図書館でこの本を借りました。",
+  "example_en": "The day before yesterday, I borrowed this book at the library.",
+  "example_romaji": "Ototoi, toshokan de kono hon o karimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "一昨年",
+  "vocabulary_simplified": "おととし",
+  "example_jp": "一昨年、家族と日本へ旅行に行きました。",
+  "example_en": "The year before last, I traveled to Japan with my family.",
+  "example_romaji": "Ototoshi, kazoku to Nihon e ryokō ni ikimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "大人",
+  "vocabulary_simplified": "おとな",
+  "example_jp": "チケットは大人1000円、子ども500円です。",
+  "example_en": "Tickets are 1000 yen for adults and 500 yen for children.",
+  "example_romaji": "Chiketto wa otona 1000-en, kodomo 500-en desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "おなか",
+  "vocabulary_simplified": "おなか",
+  "example_jp": "おなかがすいて、早く昼ごはんを食べたい。",
+  "example_en": "I’m hungry and want to eat lunch soon.",
+  "example_romaji": "Onaka ga suite, hayaku hirugohan o tabetai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "同じ",
+  "vocabulary_simplified": "おなじ",
+  "example_jp": "私と姉は同じ誕生日で、四月三日です。",
+  "example_en": "My older sister and I have the same birthday; it’s April 3rd.",
+  "example_romaji": "Watashi to ane wa onaji tanjōbi de, shigatsu mikka desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お兄さん",
+  "vocabulary_simplified": "おにいさん",
+  "example_jp": "ゆみさんのお兄さんは大学生です。",
+  "example_en": "Yumi's older brother is a university student.",
+  "example_romaji": "Yumi-san no onīsan wa daigakusei desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お姉さん",
+  "vocabulary_simplified": "おねえさん",
+  "example_jp": "たけしの年上の女のきょうだいはお姉さんです。",
+  "example_en": "Takeshi’s older female sibling is his older sister.",
+  "example_romaji": "Takeshi no toshiue no onna no kyōdai wa onēsan desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "おばあさん",
+  "vocabulary_simplified": "おばあさん",
+  "example_jp": "うちの七十さいの女の人はおばあさんで、料理が上手です。",
+  "example_en": "In our home, the seventy-year-old woman is my grandmother, and she is good at cooking.",
+  "example_romaji": "Uchi no nanajussai no onna no hito wa obāsan de, ryōri ga jōzu desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "叔母さん",
+  "vocabulary_simplified": "おばさん",
+  "example_jp": "母の妹は叔母さんで、やさしい人です。",
+  "example_en": "My mother’s younger sister is my aunt, and she is kind.",
+  "example_romaji": "Haha no imōto wa obasan de, yasashii hito desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お風呂",
+  "vocabulary_simplified": "おふろ",
+  "example_jp": "サッカーのあと、お風呂に入ってから晩ごはんを食べます。",
+  "example_en": "After soccer, I take a bath and then eat dinner.",
+  "example_romaji": "Sakkā no ato, ofuro ni haitte kara bangohan o tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "お弁当",
+  "vocabulary_simplified": "おべんとう",
+  "example_jp": "駅前でお弁当を二つ買って、公園で食べました。",
+  "example_en": "I bought two boxed lunches in front of the station and ate them in the park.",
+  "example_romaji": "Ekimae de obentō o futatsu katte, kōen de tabemashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "覚える",
+  "vocabulary_simplified": "おぼえる",
+  "example_jp": "明日のテストまでに漢字を覚える時間がない。",
+  "example_en": "I don’t have time to memorize the kanji by tomorrow’s test.",
+  "example_romaji": "Ashita no tesuto made ni kanji o oboeru jikan ga nai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "おまわりさん",
+  "vocabulary_simplified": "おまわりさん",
+  "example_jp": "駅までの道を、おまわりさんに聞きました。",
+  "example_en": "I asked a policeman for directions to the station.",
+  "example_romaji": "Eki made no michi o, omawari-san ni kikimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "重い",
+  "vocabulary_simplified": "おもい",
+  "example_jp": "この荷物は重いから、一人では持てません。",
+  "example_en": "This luggage is heavy, so I can’t carry it by myself.",
+  "example_romaji": "Kono nimotsu wa omoi kara, hitori de wa motemasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "おもしろい",
+  "vocabulary_simplified": "おもしろい",
+  "example_jp": "この映画はおもしろいけれど、少し長いです。",
+  "example_en": "This movie is interesting but a little long.",
+  "example_romaji": "Kono eiga wa omoshiroi keredo, sukoshi nagai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "泳ぐ",
+  "vocabulary_simplified": "およぐ",
+  "example_jp": "私は夏に海で友だちと泳ぐのが大好きです。",
+  "example_en": "I love swimming in the sea with friends in summer.",
+  "example_romaji": "Watashi wa natsu ni umi de tomodachi to oyogu no ga daisuki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "降りる",
+  "vocabulary_simplified": "おりる",
+  "example_jp": "次の駅で電車を降りるので、ドアの近くに行きます。",
+  "example_en": "Since I get off the train at the next station, I’ll go near the door.",
+  "example_romaji": "Tsugi no eki de densha o oriru no de, doa no chikaku ni ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "終る",
+  "vocabulary_simplified": "おわる",
+  "example_jp": "九時になったら授業が終るので帰ります。",
+  "example_en": "I'll go home because class ends at nine.",
+  "example_romaji": "Kuji ni nattara jugyō ga owaru node kaerimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "音楽",
+  "vocabulary_simplified": "おんがく",
+  "example_jp": "寝る前に静かな音楽を小さくかけます。",
+  "example_en": "I play some quiet music softly before bed.",
+  "example_romaji": "Neru mae ni shizukana ongaku o chiisaku kakemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "女",
+  "vocabulary_simplified": "おんな",
+  "example_jp": "新しい先生は女で、三十歳ぐらいです。",
+  "example_en": "The new teacher is a woman, about thirty years old.",
+  "example_romaji": "Atarashii sensei wa onna de, sanjussai gurai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "女の子",
+  "vocabulary_simplified": "おんなのこ",
+  "example_jp": "五歳の女の子はひらがなが読めます。",
+  "example_en": "The five-year-old girl can read hiragana.",
+  "example_romaji": "Gosai no onnanoko wa hiragana ga yomemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "外国",
+  "vocabulary_simplified": "がいこく",
+  "example_jp": "夏休みに外国へ行きたいです。",
+  "example_en": "I want to go to a foreign country during summer vacation.",
+  "example_romaji": "Natsuyasumi ni gaikoku e ikitai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "外国人",
+  "vocabulary_simplified": "がいこくじん",
+  "example_jp": "駅の前で外国人が道を聞いていました。",
+  "example_en": "In front of the station, a foreigner was asking for directions.",
+  "example_romaji": "Eki no mae de gaikokujin ga michi o kiite imashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "会社",
+  "vocabulary_simplified": "かいしゃ",
+  "example_jp": "兄は小さい会社で毎日九時まで働きます。",
+  "example_en": "My older brother works at a small company until nine every day.",
+  "example_romaji": "Ani wa chiisai kaisha de mainichi kuji made hatarakimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "階段",
+  "vocabulary_simplified": "かいだん",
+  "example_jp": "荷物が重いですが、階段をゆっくり上ります。",
+  "example_en": "The luggage is heavy, but I'll go up the stairs slowly.",
+  "example_romaji": "Nimotsu ga omoi desu ga, kaidan o yukkuri noborimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "買い物",
+  "vocabulary_simplified": "かいもの",
+  "example_jp": "日曜日は母と買い物に行きます。",
+  "example_en": "On Sundays, I go shopping with my mother.",
+  "example_romaji": "Nichiyōbi wa haha to kaimono ni ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "買う",
+  "vocabulary_simplified": "かう",
+  "example_jp": "お金をためて新しい自転車を買うつもりです。",
+  "example_en": "I'm saving money and plan to buy a new bicycle.",
+  "example_romaji": "Okane o tamete atarashii jitensha o kau tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "返す",
+  "vocabulary_simplified": "かえす",
+  "example_jp": "図書館の本は明日返すつもりです。",
+  "example_en": "I plan to return the library book tomorrow.",
+  "example_romaji": "Toshokan no hon wa ashita kaesu tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "帰る",
+  "vocabulary_simplified": "かえる",
+  "example_jp": "もう暗いから家に帰るつもりです。",
+  "example_en": "It's already dark, so I plan to go home.",
+  "example_romaji": "Mō kurai kara ie ni kaeru tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "カップ",
+  "vocabulary_simplified": "カップ",
+  "example_jp": "アイスはカップでお願いします。",
+  "example_en": "Ice cream in a cup, please.",
+  "example_romaji": "Aisu wa kappu de onegai shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "家庭",
+  "vocabulary_simplified": "かてい",
+  "example_jp": "家庭のごみは火曜日に出します。",
+  "example_en": "Household trash is put out on Tuesday.",
+  "example_romaji": "Katei no gomi wa kayōbi ni dashimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "角",
+  "vocabulary_simplified": "かど",
+  "example_jp": "駅を出て、最初の角を右に曲がります。",
+  "example_en": "Exit the station and turn right at the first corner.",
+  "example_romaji": "Eki o dete, saisho no kado o migi ni magarimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "かばん",
+  "vocabulary_simplified": "かばん",
+  "example_jp": "教科書はかばんに入れてください。",
+  "example_en": "Please put the textbooks in the bag.",
+  "example_romaji": "Kyōkasho wa kaban ni irete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "花瓶",
+  "vocabulary_simplified": "かびん",
+  "example_jp": "テーブルの花瓶に赤い花を入れます。",
+  "example_en": "Put the red flowers in the vase on the table.",
+  "example_romaji": "Tēburu no kabin ni akai hana o iremasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "紙",
+  "vocabulary_simplified": "かみ",
+  "example_jp": "一枚の紙に名前を書いてください。",
+  "example_en": "Please write your name on one sheet of paper.",
+  "example_romaji": "Ichimai no kami ni namae o kaite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "カメラ",
+  "vocabulary_simplified": "カメラ",
+  "example_jp": "カメラで家族の写真を撮ります。",
+  "example_en": "I take family photos with a camera.",
+  "example_romaji": "Kamera de kazoku no shashin o torimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "火曜日",
+  "vocabulary_simplified": "かようび",
+  "example_jp": "日本語のクラスは火曜日と木曜日です。",
+  "example_en": "The Japanese class is on Tuesday and Thursday.",
+  "example_romaji": "Nihongo no kurasu wa kayōbi to mokuyōbi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "辛い",
+  "vocabulary_simplified": "からい",
+  "example_jp": "このカレーはとても辛いです、気をつけて。",
+  "example_en": "This curry is very spicy, so be careful.",
+  "example_romaji": "Kono karē wa totemo karai desu, ki o tsukete.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "体",
+  "vocabulary_simplified": "からだ",
+  "example_jp": "体にいいから、毎日野菜を食べます。",
+  "example_en": "Because it’s good for the body, I eat vegetables every day.",
+  "example_romaji": "Karada ni ii kara, mainichi yasai o tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "借りる",
+  "vocabulary_simplified": "かりる",
+  "example_jp": "図書館で本を借りるつもりです。",
+  "example_en": "I plan to borrow a book at the library.",
+  "example_romaji": "Toshokan de hon o kariru tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "軽い",
+  "vocabulary_simplified": "かるい",
+  "example_jp": "このかばんは軽いですから、旅行にいいです。",
+  "example_en": "Since this bag is light, it’s good for travel.",
+  "example_romaji": "Kono kaban wa karui desu kara, ryokō ni ii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "かかる",
+  "vocabulary_simplified": "かかる",
+  "example_jp": "この料理は作るのに三時間もかかる。",
+  "example_en": "It takes as long as three hours to make this dish.",
+  "example_romaji": "Kono ryōri wa tsukuru no ni sanjikan mo kakaru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "かぎ",
+  "vocabulary_simplified": "かぎ",
+  "example_jp": "ドアの前で、かばんの中からかぎを探す。",
+  "example_en": "At the door, I look for the key in my bag.",
+  "example_romaji": "Doa no mae de, kaban no naka kara kagi o sagasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "書く",
+  "vocabulary_simplified": "かく",
+  "example_jp": "明日、先生に日本語で手紙を書く。",
+  "example_en": "Tomorrow, I will write a letter in Japanese to my teacher.",
+  "example_romaji": "Ashita, sensei ni nihongo de tegami o kaku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "学生",
+  "vocabulary_simplified": "がくせい",
+  "example_jp": "父は先生ですが、私は学生です。",
+  "example_en": "My father is a teacher, but I am a student.",
+  "example_romaji": "Chichi wa sensei desu ga, watashi wa gakusei desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "かける",
+  "vocabulary_simplified": "かける",
+  "example_jp": "忘れ物があるから、今すぐ母に電話をかける。",
+  "example_en": "I forgot something, so I'll call my mother right now.",
+  "example_romaji": "Wasuremono ga aru kara, ima sugu haha ni denwa o kakeru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "傘",
+  "vocabulary_simplified": "かさ",
+  "example_jp": "今日は雨ですから、傘を持って行ってください。",
+  "example_en": "Since it’s raining today, please take an umbrella with you.",
+  "example_romaji": "Kyō wa ame desu kara, kasa o motte itte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "貸す",
+  "vocabulary_simplified": "かす",
+  "example_jp": "明日、友だちにこの辞書を貸す。",
+  "example_en": "Tomorrow, I'll lend this dictionary to a friend.",
+  "example_romaji": "Ashita, tomodachi ni kono jisho o kasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "風",
+  "vocabulary_simplified": "かぜ",
+  "example_jp": "今日は風が強いので、窓を閉める。",
+  "example_en": "It's windy today, so I will close the window.",
+  "example_romaji": "Kyō wa kaze ga tsuyoi no de, mado o shimeru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "風邪",
+  "vocabulary_simplified": "かぜ",
+  "example_jp": "のどが痛くて熱もあるから、たぶん風邪だ。",
+  "example_en": "My throat hurts and I have a fever, so it's probably a cold.",
+  "example_romaji": "Nodo ga itakute netsu mo aru kara, tabun kaze da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "家族",
+  "vocabulary_simplified": "かぞく",
+  "example_jp": "週末は家族といっしょに映画を見る。",
+  "example_en": "On the weekend, I watch a movie with my family.",
+  "example_romaji": "Shūmatsu wa kazoku to issho ni eiga o miru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "方",
+  "vocabulary_simplified": "かた",
+  "example_jp": "こちらの中で、どの方が田中先生ですか。",
+  "example_en": "Among these people here, which person is Mr. Tanaka?",
+  "example_romaji": "Kochira no naka de, dono kata ga Tanaka-sensei desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "学校",
+  "vocabulary_simplified": "がっこう",
+  "example_jp": "明日は休みだから、学校に行かない。",
+  "example_en": "Tomorrow is a day off, so I won't go to school.",
+  "example_romaji": "Ashita wa yasumi da kara, gakkō ni ikanai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "汚い",
+  "vocabulary_simplified": "きたない",
+  "example_jp": "机の上にごみが多くて、部屋は汚い。",
+  "example_en": "There is a lot of trash on the desk, and the room is dirty.",
+  "example_romaji": "Tsukue no ue ni gomi ga ōkute, heya wa kitanai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "喫茶店",
+  "vocabulary_simplified": "きっさてん",
+  "example_jp": "駅の近くの喫茶店で母とコーヒーを飲みました。",
+  "example_en": "I drank coffee with my mother at a café near the station.",
+  "example_romaji": "Eki no chikaku no kissaten de haha to kōhī o nomimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "切手",
+  "vocabulary_simplified": "きって",
+  "example_jp": "手紙を出すので、郵便局で切手を買います。",
+  "example_en": "I'm sending a letter, so I'll buy stamps at the post office.",
+  "example_romaji": "Tegami o dasu no de, yūbinkyoku de kitte o kaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "切符",
+  "vocabulary_simplified": "きっぷ",
+  "example_jp": "電車に乗るから、駅で切符を買います。",
+  "example_en": "I'm taking the train, so I'll buy a ticket at the station.",
+  "example_romaji": "Densha ni noru kara, eki de kippu o kaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "昨日",
+  "vocabulary_simplified": "きのう",
+  "example_jp": "昨日は雨で、サッカーの練習は休みでした。",
+  "example_en": "It rained yesterday, so soccer practice was canceled.",
+  "example_romaji": "Kinō wa ame de, sakkā no renshū wa yasumi deshita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "九",
+  "vocabulary_simplified": "きゅう / く",
+  "example_jp": "三と六を足すと、答えは九です。",
+  "example_en": "If you add three and six, the answer is nine.",
+  "example_romaji": "San to roku o tasu to, kotae wa kyū desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "牛肉",
+  "vocabulary_simplified": "ぎゅうにく",
+  "example_jp": "スーパーで牛肉を買って、ステーキを作る。",
+  "example_en": "I'll buy beef at the supermarket and make steak.",
+  "example_romaji": "Sūpā de gyūniku o katte, sutēki o tsukuru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "牛乳",
+  "vocabulary_simplified": "ぎゅうにゅう",
+  "example_jp": "朝ごはんにパンを食べて、牛乳を飲みます。",
+  "example_en": "For breakfast, I eat bread and drink milk.",
+  "example_romaji": "Asagohan ni pan o tabete, gyūnyū o nomimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "今日",
+  "vocabulary_simplified": "きょう",
+  "example_jp": "今日はテストがあるので、早く学校へ行く。",
+  "example_en": "I have a test today, so I'll go to school early.",
+  "example_romaji": "Kyō wa tesuto ga aru no de, hayaku gakkō e iku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "教室",
+  "vocabulary_simplified": "きょうしつ",
+  "example_jp": "昼休みに教室で友だちと弁当を食べた。",
+  "example_en": "During lunch break, I ate a boxed lunch with friends in the classroom.",
+  "example_romaji": "Hiruyasumi ni kyōshitsu de tomodachi to bentō o tabeta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "兄弟",
+  "vocabulary_simplified": "きょうだい",
+  "example_jp": "私は兄弟が二人いて、兄と妹です。",
+  "example_en": "I have two siblings: an older brother and a younger sister.",
+  "example_romaji": "Watashi wa kyōdai ga futari ite, ani to imōto desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "去年",
+  "vocabulary_simplified": "きょねん",
+  "example_jp": "去年の夏は暑くて、川でよく遊びました。",
+  "example_en": "Last summer was hot, so we often played at the river.",
+  "example_romaji": "Kyonen no natsu wa atsukute, kawa de yoku asobimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "カレー",
+  "vocabulary_simplified": "カレー",
+  "example_jp": "今日の昼ごはんは、じゃがいもとにんじんのカレーにします。",
+  "example_en": "For today’s lunch, I’ll have curry with potatoes and carrots.",
+  "example_romaji": "Kyō no hirugohan wa, jagaimo to ninjin no karē ni shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "カレンダー",
+  "vocabulary_simplified": "カレンダー",
+  "example_jp": "壁のカレンダーに休みの日に丸をつけておきます。",
+  "example_en": "I mark holidays with circles on the wall calendar.",
+  "example_romaji": "Kabe no karendā ni yasumi no hi ni maru o tsukete okimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "川",
+  "vocabulary_simplified": "かわ",
+  "example_jp": "駅の西の橋を渡ると、広い川が右に見えます。",
+  "example_en": "Cross the bridge west of the station, and you can see a wide river on the right.",
+  "example_romaji": "Eki no nishi no hashi o wataru to, hiroi kawa ga migi ni miemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "かわいい",
+  "vocabulary_simplified": "かわいい",
+  "example_jp": "小さいねこの目は、とてもかわいいです。",
+  "example_en": "The small cat’s eyes are very cute.",
+  "example_romaji": "Chīsai neko no me wa, totemo kawaii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "漢字",
+  "vocabulary_simplified": "かんじ",
+  "example_jp": "先生は毎朝、漢字の読み方をゆっくり教えます。",
+  "example_en": "Every morning, the teacher slowly teaches how to read kanji.",
+  "example_romaji": "Sensei wa maiasa, kanji no yomikata o yukkuri oshiemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "木",
+  "vocabulary_simplified": "き",
+  "example_jp": "公園のまんなかに大きな木が一本あります。",
+  "example_en": "There is one big tree in the middle of the park.",
+  "example_romaji": "Kōen no mannaka ni ōkina ki ga ippon arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "黄色",
+  "vocabulary_simplified": "きいろ",
+  "example_jp": "信号が黄色になったら、車は止まってください。",
+  "example_en": "When the traffic light turns yellow, please stop the car.",
+  "example_romaji": "Shingō ga kiiro ni nattara, kuruma wa tomatte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "黄色い",
+  "vocabulary_simplified": "きいろい",
+  "example_jp": "あのドレスはレモンの色で、とても黄色いですね。",
+  "example_en": "That dress is lemon-colored and very yellow, isn’t it?",
+  "example_romaji": "Ano doresu wa remon no iro de, totemo kiiroi desu ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "消える",
+  "vocabulary_simplified": "きえる",
+  "example_jp": "教室の電気が急に消えると、みんな少しこわいです。",
+  "example_en": "When the classroom lights suddenly go out, everyone feels a bit scared.",
+  "example_romaji": "Kyōshitsu no denki ga kyū ni kieru to, minna sukoshi kowai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "聞く",
+  "vocabulary_simplified": "きく",
+  "example_jp": "道が分からないときは、駅員に聞くのが一番早いです。",
+  "example_en": "When you don’t know the way, asking a station clerk is the fastest.",
+  "example_romaji": "Michi ga wakaranai toki wa, ekiin ni kiku no ga ichiban hayai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "北",
+  "vocabulary_simplified": "きた",
+  "example_jp": "この地図では、上が北で、右が東です。",
+  "example_en": "On this map, the top is north and the right is east.",
+  "example_romaji": "Kono chizu de wa, ue ga kita de, migi ga higashi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "ギター",
+  "vocabulary_simplified": "ギター",
+  "example_jp": "兄は毎晩ギターをひいて、やさしい歌を歌います。",
+  "example_en": "My older brother plays the guitar every night and sings gentle songs.",
+  "example_romaji": "Ani wa maiban gitā o hiite, yasashii uta o utaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "靴",
+  "vocabulary_simplified": "くつ",
+  "example_jp": "玄関で靴をぬいで、スリッパをはく。",
+  "example_en": "At the entrance, I take off my shoes and put on slippers.",
+  "example_romaji": "Genkan de kutsu o nuide, surippa o haku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "靴下",
+  "vocabulary_simplified": "くつした",
+  "example_jp": "夜は寒いから、寝る前に厚い靴下をはく。",
+  "example_en": "Because nights are cold, I wear thick socks before sleeping.",
+  "example_romaji": "Yoru wa samui kara, neru mae ni atsui kutsushita o haku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "国",
+  "vocabulary_simplified": "くに",
+  "example_jp": "夏休みに母の国へ行って、祖母に会います。",
+  "example_en": "During summer vacation, I go to my mother's country and see my grandmother.",
+  "example_romaji": "Natsuyasumi ni haha no kuni e itte, sobo ni aimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "曇り",
+  "vocabulary_simplified": "くもり",
+  "example_jp": "今日は午後から曇りで、雨になりそう。",
+  "example_en": "From this afternoon it will be cloudy, and it looks like rain.",
+  "example_romaji": "Kyō wa gogo kara kumori de, ame ni narisō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "曇る",
+  "vocabulary_simplified": "くもる",
+  "example_jp": "寒い朝は、バスの窓がすぐ曇るから、ふく。",
+  "example_en": "On cold mornings, the bus window fogs up quickly, so I wipe it.",
+  "example_romaji": "Samui asa wa, basu no mado ga sugu kumoru kara, fuku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "暗い",
+  "vocabulary_simplified": "くらい",
+  "example_jp": "部屋が暗いので、電気をつけてください。",
+  "example_en": "The room is dark, so please turn on the light.",
+  "example_romaji": "Heya ga kurai no de, denki o tsukete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "クラス",
+  "vocabulary_simplified": "クラス",
+  "example_jp": "私のクラスは二十五人で、みんな仲がいい。",
+  "example_en": "My class has twenty-five students, and everyone gets along.",
+  "example_romaji": "Watashi no kurasu wa nijūgo-nin de, minna naka ga ii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "グラム",
+  "vocabulary_simplified": "グラム",
+  "example_jp": "この肉を二百グラムだけください。",
+  "example_en": "Please give me only 200 grams of this meat.",
+  "example_romaji": "Kono niku o nihyaku guramu dake kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "来る",
+  "vocabulary_simplified": "くる",
+  "example_jp": "明日、先生が来るので、早く学校へ行く。",
+  "example_en": "Since the teacher will come tomorrow, I’ll go to school early.",
+  "example_romaji": "Ashita, sensei ga kuru no de, hayaku gakkō e iku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "車",
+  "vocabulary_simplified": "くるま",
+  "example_jp": "父は車を運転して、私を駅まで送る。",
+  "example_en": "My father drives a car and takes me to the station.",
+  "example_romaji": "Chichi wa kuruma o unten shite, watashi o eki made okuru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "黒",
+  "vocabulary_simplified": "くろ",
+  "example_jp": "このネクタイの色は黒ですから、仕事に合う。",
+  "example_en": "This tie’s color is black, so it suits work.",
+  "example_romaji": "Kono nekutai no iro wa kuro desu kara, shigoto ni au.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "黒い",
+  "vocabulary_simplified": "くろい",
+  "example_jp": "新しいズボンには、黒いベルトがよく合う。",
+  "example_en": "A black belt goes well with the new pants.",
+  "example_romaji": "Atarashii zubon ni wa, kuroi beruto ga yoku au.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "嫌い",
+  "vocabulary_simplified": "きらい",
+  "example_jp": "私の弟はトマトなどの野菜が嫌い。",
+  "example_en": "My younger brother dislikes vegetables like tomatoes.",
+  "example_romaji": "Watashi no otōto wa tomato nado no yasai ga kirai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "切る",
+  "vocabulary_simplified": "きる",
+  "example_jp": "はさみで紙を切ると、形が変わる。",
+  "example_en": "If you cut paper with scissors, the shape changes.",
+  "example_romaji": "Hasami de kami o kiru to, katachi ga kawaru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "着る",
+  "vocabulary_simplified": "きる",
+  "example_jp": "朝、学校へ行くときは服を着る。",
+  "example_en": "In the morning, I wear clothes when going to school.",
+  "example_romaji": "Asa, gakkō e iku toki wa fuku o kiru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "きれい",
+  "vocabulary_simplified": "きれい",
+  "example_jp": "海の水は青くて、砂も白くて、きれい。",
+  "example_en": "The sea water is blue, the sand is white, and it's beautiful.",
+  "example_romaji": "Umi no mizu wa aokute, suna mo shirokute, kirei.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "キログラム",
+  "vocabulary_simplified": "キログラム",
+  "example_jp": "このスイカは三キログラムあります。",
+  "example_en": "This watermelon weighs three kilograms.",
+  "example_romaji": "Kono suika wa san kiroguramu arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "キロメートル",
+  "vocabulary_simplified": "キロメートル",
+  "example_jp": "駅まで二キロメートル歩きました。",
+  "example_en": "I walked two kilometers to the station.",
+  "example_romaji": "Eki made ni kiromētoru arukimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "銀行",
+  "vocabulary_simplified": "ぎんこう",
+  "example_jp": "父は銀行で働いていて、とても忙しい。",
+  "example_en": "My father works at a bank and is very busy.",
+  "example_romaji": "Chichi wa ginkō de hataraite ite, totemo isogashii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "200"
+ },
+ {
+  "vocabulary_original": "金曜日",
+  "vocabulary_simplified": "きんようび",
+  "example_jp": "テストは金曜日の午後三時からです。",
+  "example_en": "The test is from 3 p.m. on Friday.",
+  "example_romaji": "Tesuto wa kin'yōbi no gogo san-ji kara desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "薬",
+  "vocabulary_simplified": "くすり",
+  "example_jp": "熱があるから、薬を飲んで早く寝ます。",
+  "example_en": "I have a fever, so I take medicine and go to bed early.",
+  "example_romaji": "Netsu ga aru kara, kusuri o nonde hayaku nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "ください",
+  "vocabulary_simplified": "ください",
+  "example_jp": "すみません、水を一杯ください。",
+  "example_en": "Excuse me, please give me a glass of water.",
+  "example_romaji": "Sumimasen, mizu o ippai kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "果物",
+  "vocabulary_simplified": "くだもの",
+  "example_jp": "私は毎日、果物を一つ食べます。",
+  "example_en": "I eat one piece of fruit every day.",
+  "example_romaji": "Watashi wa mainichi, kudamono o hitotsu tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "口",
+  "vocabulary_simplified": "くち",
+  "example_jp": "大きく口を開けて、あーと言って。",
+  "example_en": "Open your mouth wide and say \"ah.\"",
+  "example_romaji": "Ōkiku kuchi o akete, ā to itte.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "交番",
+  "vocabulary_simplified": "こうばん",
+  "example_jp": "駅を出て右にまがると、青い小さな交番があります。",
+  "example_en": "Exit the station and turn right; there’s a small blue police box.",
+  "example_romaji": "Eki o dete migi ni magaru to, aoi chiisana kōban ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "声",
+  "vocabulary_simplified": "こえ",
+  "example_jp": "ラジオじゃなくて、人の声がします。",
+  "example_en": "It’s not the radio; I hear a person’s voice.",
+  "example_romaji": "Rajio janakute, hito no koe ga shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "コート",
+  "vocabulary_simplified": "コート",
+  "example_jp": "今日は風が強いから、コートを着ます。",
+  "example_en": "It’s windy today, so I’ll wear a coat.",
+  "example_romaji": "Kyō wa kaze ga tsuyoi kara, kōto o kimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "コーヒー",
+  "vocabulary_simplified": "コーヒー",
+  "example_jp": "朝はパンとコーヒーを飲みます。",
+  "example_en": "In the morning I have bread and coffee.",
+  "example_romaji": "Asa wa pan to kōhī o nomimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "ここ",
+  "vocabulary_simplified": "ここ",
+  "example_jp": "集合はここです、駅前の時計の下です。",
+  "example_en": "We meet here - under the clock in front of the station.",
+  "example_romaji": "Shūgō wa koko desu, ekimae no tokei no shita desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "午後",
+  "vocabulary_simplified": "ごご",
+  "example_jp": "映画は午後三時から四時までです。",
+  "example_en": "The movie is from 3 p.m. to 4 p.m.",
+  "example_romaji": "Eiga wa gogo san-ji kara yo-ji made desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "九日",
+  "vocabulary_simplified": "ここのか",
+  "example_jp": "テストは九日の午後にあります。",
+  "example_en": "The test is on the afternoon of the ninth.",
+  "example_romaji": "Tesuto wa kokonoka no gogo ni arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "九つ",
+  "vocabulary_simplified": "ここのつ",
+  "example_jp": "小さいみかんを九つください、お願いします。",
+  "example_en": "Please give me nine small mandarins.",
+  "example_romaji": "Chīsai mikan o kokonotsu kudasai, onegai shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "午前",
+  "vocabulary_simplified": "ごぜん",
+  "example_jp": "図書館は午前九時に開きますよ。",
+  "example_en": "The library opens at 9 a.m.",
+  "example_romaji": "Toshokan wa gozen ku-ji ni akimasu yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "答える",
+  "vocabulary_simplified": "こたえる",
+  "example_jp": "先生が質問し、「はい」と答える人が多い。",
+  "example_en": "The teacher asks a question, and many people answer “yes.”",
+  "example_romaji": "Sensei ga shitsumon shi, \"hai\" to kotaeru hito ga ōi.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "こちら",
+  "vocabulary_simplified": "こちら",
+  "example_jp": "お手洗いは、こちらですからどうぞ。",
+  "example_en": "The restroom is this way, please go ahead.",
+  "example_romaji": "Otearai wa, kochira desu kara dōzo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "こっち",
+  "vocabulary_simplified": "こっち",
+  "example_jp": "写真を撮るよ、みんなはこっちを見て。",
+  "example_en": "I’m taking a photo - everyone, look this way.",
+  "example_romaji": "Shashin o toru yo, minna wa kocchi o mite.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "コップ",
+  "vocabulary_simplified": "コップ",
+  "example_jp": "水を入れるコップが足りないので、もう一つください。",
+  "example_en": "We’re short on glasses for water, so please give me one more.",
+  "example_romaji": "Mizu o ireru koppu ga tarinai node, mō hitotsu kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "今年",
+  "vocabulary_simplified": "ことし",
+  "example_jp": "去年は雨が多かったが、今年はよく晴れる。",
+  "example_en": "Last year had a lot of rain, but this year it’s often sunny.",
+  "example_romaji": "Kyonen wa ame ga ōkatta ga, kotoshi wa yoku hareru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "言葉",
+  "vocabulary_simplified": "ことば",
+  "example_jp": "分からない言葉は先生に聞きます。",
+  "example_en": "I ask the teacher about words I don’t understand.",
+  "example_romaji": "Wakaranai kotoba wa sensei ni kikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "子供",
+  "vocabulary_simplified": "こども",
+  "example_jp": "小さい子供は九時までに家へ帰ります。",
+  "example_en": "Small children go home by nine o’clock.",
+  "example_romaji": "Chīsai kodomo wa kuji made ni ie e kaerimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "この",
+  "vocabulary_simplified": "この",
+  "example_jp": "私が今持っているこの本はやさしいです。",
+  "example_en": "This book I’m holding now is easy.",
+  "example_romaji": "Watashi ga ima motte iru kono hon wa yasashii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "御飯",
+  "vocabulary_simplified": "ごはん",
+  "example_jp": "御飯を食べたら、学校へ行きます。",
+  "example_en": "After I eat a meal, I go to school.",
+  "example_romaji": "Gohan o tabetara, gakkō e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "コピーする",
+  "vocabulary_simplified": "コピーする",
+  "example_jp": "このプリントをコピーする時間がありません。",
+  "example_en": "I don’t have time to copy this handout.",
+  "example_romaji": "Kono purinto o kopī suru jikan ga arimasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "困る",
+  "vocabulary_simplified": "こまる",
+  "example_jp": "傘がないと雨の日は困るから、借ります。",
+  "example_en": "I’ll be in trouble on rainy days without an umbrella, so I’ll borrow one.",
+  "example_romaji": "Kasa ga nai to ame no hi wa komaru kara, karimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "これ",
+  "vocabulary_simplified": "これ",
+  "example_jp": "これは私の机の上にあった手紙です。",
+  "example_en": "This is the letter that was on my desk.",
+  "example_romaji": "Kore wa watashi no tsukue no ue ni atta tegami desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "今月",
+  "vocabulary_simplified": "こんげつ",
+  "example_jp": "今月はテストが三回ありますから、よく勉強します。",
+  "example_en": "There are three tests this month, so I’ll study a lot.",
+  "example_romaji": "Kongetsu wa tesuto ga sankai arimasu kara, yoku benkyō shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "今週",
+  "vocabulary_simplified": "こんしゅう",
+  "example_jp": "今週の金曜日は、学校で先生に会います。",
+  "example_en": "This Friday, I will meet the teacher at school.",
+  "example_romaji": "Konshū no kin'yōbi wa, gakkō de sensei ni aimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "こんな",
+  "vocabulary_simplified": "こんな",
+  "example_jp": "こんな天気では、山に行けません。",
+  "example_en": "In weather like this, we can’t go to the mountains.",
+  "example_romaji": "Konna tenki de wa, yama ni ikemasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "警官",
+  "vocabulary_simplified": "けいかん",
+  "example_jp": "交番の前で道を聞いたら、警官が教えてくれた。",
+  "example_en": "In front of the police box, I asked for directions, and a policeman told me.",
+  "example_romaji": "Kōban no mae de michi o kiitara, keikan ga oshiete kureta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "今朝",
+  "vocabulary_simplified": "けさ",
+  "example_jp": "今朝は寝坊して、朝ごはんを食べられなかった。",
+  "example_en": "This morning I overslept and couldn’t eat breakfast.",
+  "example_romaji": "Kesa wa nebō shite, asagohan o taberarenakatta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "消す",
+  "vocabulary_simplified": "けす",
+  "example_jp": "夜の勉強が終わったら、電気を消す。",
+  "example_en": "When I finish studying at night, I turn off the light.",
+  "example_romaji": "Yoru no benkyō ga owattara, denki o kesu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "結構",
+  "vocabulary_simplified": "けっこう",
+  "example_jp": "もうおなかいっぱいなので、ケーキは結構です。",
+  "example_en": "I’m already full, so no cake for me, thank you.",
+  "example_romaji": "Mō onaka ippai na no de, kēki wa kekkō desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "結婚",
+  "vocabulary_simplified": "けっこん",
+  "example_jp": "兄は来年、結婚の予定です、うれしい。",
+  "example_en": "My older brother plans to get married next year; I’m happy.",
+  "example_romaji": "Ani wa rainen, kekkon no yotei desu, ureshii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "月曜日",
+  "vocabulary_simplified": "げつようび",
+  "example_jp": "この店の休みは毎週月曜日です。",
+  "example_en": "This shop is closed every Monday.",
+  "example_romaji": "Kono mise no yasumi wa maishū getsuyōbi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "玄関",
+  "vocabulary_simplified": "げんかん",
+  "example_jp": "ぬれたかさは玄関に置いてください。",
+  "example_en": "Please leave wet umbrellas in the entryway.",
+  "example_romaji": "Nureta kasa wa genkan ni oite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "元気",
+  "vocabulary_simplified": "げんき",
+  "example_jp": "おばあさんは今も元気で、毎朝公園を歩いている。",
+  "example_en": "My grandmother is still well and walks in the park every morning.",
+  "example_romaji": "Obāsan wa ima mo genki de, maiasa kōen o aruite iru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "五",
+  "vocabulary_simplified": "ご",
+  "example_jp": "四の次の数字は五です、忘れないでね。",
+  "example_en": "The number after four is five - don’t forget.",
+  "example_romaji": "Yon no tsugi no sūji wa go desu, wasurenaide ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "公園",
+  "vocabulary_simplified": "こうえん",
+  "example_jp": "学校の近くの公園で、友だちとサッカーをした。",
+  "example_en": "I played soccer with friends at the park near the school.",
+  "example_romaji": "Gakkō no chikaku no kōen de, tomodachi to sakkā o shita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "交差点",
+  "vocabulary_simplified": "こうさてん",
+  "example_jp": "あの交差点では、右に曲がらないでください。",
+  "example_en": "At that intersection, please do not turn right.",
+  "example_romaji": "Ano kōsaten de wa, migi ni magaranaide kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "紅茶",
+  "vocabulary_simplified": "こうちゃ",
+  "example_jp": "朝はコーヒーより紅茶をよく飲みます。",
+  "example_en": "In the morning I drink black tea more often than coffee.",
+  "example_romaji": "Asa wa kōhī yori kōcha o yoku nomimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "今晩",
+  "vocabulary_simplified": "こんばん",
+  "example_jp": "今晩、友だちと晩ご飯を食べます。",
+  "example_en": "I'm having dinner with a friend this evening.",
+  "example_romaji": "Konban, tomodachi to bangohan o tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "さあ",
+  "vocabulary_simplified": "さあ",
+  "example_jp": "さあ、時間がありませんから、始めましょう。",
+  "example_en": "Well, let’s begin, because we don’t have time.",
+  "example_romaji": "Saa, jikan ga arimasen kara, hajimemashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "財布",
+  "vocabulary_simplified": "さいふ",
+  "example_jp": "駅で財布を落として、とても困った。",
+  "example_en": "I dropped my wallet at the station and was in trouble.",
+  "example_romaji": "Eki de saifu o otoshite, totemo komatta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "魚",
+  "vocabulary_simplified": "さかな",
+  "example_jp": "父は肉が好きだが、母は魚だけ食べます。",
+  "example_en": "My father likes meat, but my mother eats only fish.",
+  "example_romaji": "Chichi wa niku ga suki da ga, haha wa sakana dake tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "先",
+  "vocabulary_simplified": "さき",
+  "example_jp": "この先は危ないから、行かないでください。",
+  "example_en": "It’s dangerous ahead, so please don’t go.",
+  "example_romaji": "Kono saki wa abunai kara, ikanaide kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "咲く",
+  "vocabulary_simplified": "さく",
+  "example_jp": "春になると、庭で花が咲くのが楽しみだ。",
+  "example_en": "When spring comes, I look forward to the flowers that bloom in the garden.",
+  "example_romaji": "Haru ni naru to, niwa de hana ga saku no ga tanoshimi da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "作文",
+  "vocabulary_simplified": "さくぶん",
+  "example_jp": "日本語の授業で、夏休みの作文を書きます。",
+  "example_en": "In Japanese class, I will write a composition about summer vacation.",
+  "example_romaji": "Nihongo no jugyō de, natsuyasumi no sakubun o kakimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "差す",
+  "vocabulary_simplified": "さす",
+  "example_jp": "雨が降ったら、傘を差す人が多い。",
+  "example_en": "If it rains, many people use umbrellas.",
+  "example_romaji": "Ame ga futtara, kasa o sasu hito ga ōi.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "雑誌",
+  "vocabulary_simplified": "ざっし",
+  "example_jp": "毎月出る雑誌を、電車でよく読みます。",
+  "example_en": "I often read monthly magazines on the train.",
+  "example_romaji": "Maigetsu deru zasshi o, densha de yoku yomimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "砂糖",
+  "vocabulary_simplified": "さとう",
+  "example_jp": "コーヒーに砂糖を二つ入れてください。",
+  "example_en": "Please put two sugars in the coffee.",
+  "example_romaji": "Kōhī ni satō o futatsu irete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "寒い",
+  "vocabulary_simplified": "さむい",
+  "example_jp": "今日は風が強くて、とても寒い。",
+  "example_en": "The wind is strong today, and it’s very cold.",
+  "example_romaji": "Kyō wa kaze ga tsuyokute, totemo samui.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "さ来年",
+  "vocabulary_simplified": "さらいねん",
+  "example_jp": "さ来年、姉が結婚して新しい家に住みます。",
+  "example_en": "The year after next, my older sister will get married and live in a new house.",
+  "example_romaji": "Sarainen, ane ga kekkon shite atarashii ie ni sumimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "三",
+  "vocabulary_simplified": "さん",
+  "example_jp": "二の次の数は三ですから、声に出して言ってください。",
+  "example_en": "Since the number after two is three, please say it aloud.",
+  "example_romaji": "Ni no tsugi no kazu wa san desu kara, koe ni dashite itte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "散歩",
+  "vocabulary_simplified": "さんぽする",
+  "example_jp": "朝ごはんの前に散歩に行くのが好きです。",
+  "example_en": "I like to go for a walk before breakfast.",
+  "example_romaji": "Asa gohan no mae ni sanpo ni iku no ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "四",
+  "vocabulary_simplified": "し / よん",
+  "example_jp": "三の次の数は四ですから、覚えてください。",
+  "example_en": "Since the number after three is four, please remember it.",
+  "example_romaji": "San no tsugi no kazu wa yon desu kara, oboete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "塩",
+  "vocabulary_simplified": "しお",
+  "example_jp": "スープが薄いので、塩を少し入れてください。",
+  "example_en": "The soup is bland, so please add a little salt.",
+  "example_romaji": "Sūpu ga usui no de, shio o sukoshi irete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "しかし",
+  "vocabulary_simplified": "しかし",
+  "example_jp": "「しかし」は反対のことを言うときに使います。",
+  "example_en": "“However” is used when saying something in contrast.",
+  "example_romaji": "\"Shikashi\" wa hantai no koto o iu toki ni tsukaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "時間",
+  "vocabulary_simplified": "じかん",
+  "example_jp": "今日は時間がないので、また来ます。",
+  "example_en": "I don't have time today, so I'll come again.",
+  "example_romaji": "Kyō wa jikan ga nai no de, mata kimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "仕事",
+  "vocabulary_simplified": "しごと",
+  "example_jp": "父は病院で仕事をしていて、夜は帰りが遅いです。",
+  "example_en": "My father works at a hospital, and he gets home late at night.",
+  "example_romaji": "Chichi wa byōin de shigoto o shite ite, yoru wa kaeri ga osoi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "辞書",
+  "vocabulary_simplified": "じしょ",
+  "example_jp": "わからない言葉は辞書で調べます。",
+  "example_en": "If there are words you don't understand, look them up in a dictionary.",
+  "example_romaji": "Wakaranai kotoba wa jisho de shirabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "静か",
+  "vocabulary_simplified": "しずか",
+  "example_jp": "図書館は静かですから、ここで勉強しましょう。",
+  "example_en": "Since it's quiet in the library, let's study here.",
+  "example_romaji": "Toshokan wa shizuka desu kara, koko de benkyō shimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "下",
+  "vocabulary_simplified": "した",
+  "example_jp": "机の下に猫がいますから、気をつけてください。",
+  "example_en": "There's a cat under the desk, so please be careful.",
+  "example_romaji": "Tsukue no shita ni neko ga imasu kara, ki o tsukete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "七",
+  "vocabulary_simplified": "しち / なな",
+  "example_jp": "ラッキーセブンの数字、七と書いてください。",
+  "example_en": "Please write the number from “lucky seven”: seven.",
+  "example_romaji": "Rakkī Sebun no sūji, nana to kaite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "質問",
+  "vocabulary_simplified": "しつもん",
+  "example_jp": "何か質問があれば、手を上げてください。",
+  "example_en": "If you have any questions, please raise your hand.",
+  "example_romaji": "Nanika shitsumon ga areba, te o agete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "自転車",
+  "vocabulary_simplified": "じてんしゃ",
+  "example_jp": "雨じゃない日だけ、自転車を学校に持っていく。",
+  "example_en": "Only on days without rain, I bring my bicycle to school.",
+  "example_romaji": "Ame janai hi dake, jitensha o gakkō ni motte iku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "自動車",
+  "vocabulary_simplified": "じどうしゃ",
+  "example_jp": "父は自動車を運転して、私を駅へ送る。",
+  "example_en": "My father drives a car and takes me to the station.",
+  "example_romaji": "Chichi wa jidōsha o unten shite, watashi o eki e okuru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "死ぬ",
+  "vocabulary_simplified": "しぬ",
+  "example_jp": "その花に水をやらないと、すぐ死ぬ。",
+  "example_en": "If you don’t water that flower, it will die quickly.",
+  "example_romaji": "Sono hana ni mizu o yaranai to, sugu shinu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "字引",
+  "vocabulary_simplified": "じびき",
+  "example_jp": "古い字引で、わからない言葉の意味を調べた。",
+  "example_en": "I looked up the meaning of an unfamiliar word in an old dictionary.",
+  "example_romaji": "Furui jibiki de, wakaranai kotoba no imi o shirabeta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "自分",
+  "vocabulary_simplified": "じぶん",
+  "example_jp": "この箱は自分で作ったから、とても大切だ。",
+  "example_en": "I made this box myself, so it’s very important to me.",
+  "example_romaji": "Kono hako wa jibun de tsukutta kara, totemo taisetsu da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "閉まる",
+  "vocabulary_simplified": "しまる",
+  "example_jp": "この店は九時になると、ドアが閉まる。",
+  "example_en": "At this shop, the door closes at nine o’clock.",
+  "example_romaji": "Kono mise wa kuji ni naru to, doa ga shimaru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "閉める",
+  "vocabulary_simplified": "しめる",
+  "example_jp": "今から店を閉めるので、また来てください。",
+  "example_en": "We’re closing the shop now, so please come again.",
+  "example_romaji": "Ima kara mise o shimeru no de, mata kite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "締める",
+  "vocabulary_simplified": "しめる",
+  "example_jp": "出かける前に、ネクタイを締める。",
+  "example_en": "Before going out, I tie my necktie.",
+  "example_romaji": "Dekakeru mae ni, nekutai o shimeru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "じゃ",
+  "vocabulary_simplified": "じゃ",
+  "example_jp": "もう遅いね、じゃ、また明日電話するよ。",
+  "example_en": "It’s already late, so well then, I’ll call you tomorrow.",
+  "example_romaji": "Mō osoi ne, ja, mata ashita denwa suru yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "写真",
+  "vocabulary_simplified": "しゃしん",
+  "example_jp": "京都で撮った写真を、家族に見せました。",
+  "example_en": "I showed my family the photos I took in Kyoto.",
+  "example_romaji": "Kyōto de totta shashin o, kazoku ni misemashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "シャツ",
+  "vocabulary_simplified": "シャツ",
+  "example_jp": "今日は新しいシャツを着て、学校へ行く。",
+  "example_en": "I’ll wear a new shirt today and go to school.",
+  "example_romaji": "Kyō wa atarashii shatsu o kite, gakkō e iku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "シャワー",
+  "vocabulary_simplified": "シャワー",
+  "example_jp": "暑いので、帰ったらすぐシャワーを浴びる。",
+  "example_en": "It’s hot, so I’ll take a shower as soon as I get home.",
+  "example_romaji": "Atsui no de, kaettara sugu shawā o abiru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "十",
+  "vocabulary_simplified": "じゅう とお",
+  "example_jp": "数を一から数えると、九の次に言うのは十です。",
+  "example_en": "When you count from one, the next after nine is ten.",
+  "example_romaji": "Kazu o ichi kara kazoeru to, kyū no tsugi ni iu no wa jū desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "授業",
+  "vocabulary_simplified": "じゅぎょう",
+  "example_jp": "田中先生の授業はやさしいです。",
+  "example_en": "Mr. Tanaka’s class is easy.",
+  "example_romaji": "Tanaka sensei no jugyō wa yasashii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "宿題",
+  "vocabulary_simplified": "しゅくだい",
+  "example_jp": "先生が「宿題を家でやってきてください」と言った。",
+  "example_en": "The teacher said, “Please do the homework at home.”",
+  "example_romaji": "Sensei ga 「shukudai o ie de yatte kite kudasai」 to itta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "上手",
+  "vocabulary_simplified": "じょうず",
+  "example_jp": "彼は料理が上手で、家族に人気があります。",
+  "example_en": "He is good at cooking and is popular with his family.",
+  "example_romaji": "Kare wa ryōri ga jōzu de, kazoku ni ninki ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "丈夫",
+  "vocabulary_simplified": "じょうぶ",
+  "example_jp": "この靴は丈夫だから、毎日たくさん歩けます。",
+  "example_en": "These shoes are sturdy, so I can walk a lot every day.",
+  "example_romaji": "Kono kutsu wa jōbu da kara, mainichi takusan arukemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "しょうゆ",
+  "vocabulary_simplified": "しょうゆ",
+  "example_jp": "すしにはしょうゆを少しつけて食べます。",
+  "example_en": "I eat sushi with a little soy sauce.",
+  "example_romaji": "Sushi ni wa shōyu o sukoshi tsukete tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "食堂",
+  "vocabulary_simplified": "しょくどう",
+  "example_jp": "学校の食堂は安くて、席も広いです。",
+  "example_en": "The school cafeteria is cheap, and the seating is spacious.",
+  "example_romaji": "Gakkō no shokudō wa yasukute, seki mo hiroi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "知る",
+  "vocabulary_simplified": "しる",
+  "example_jp": "彼の名前を知る学生は一人だけです。",
+  "example_en": "Only one student knows his name.",
+  "example_romaji": "Kare no namae o shiru gakusei wa hitori dake desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "白",
+  "vocabulary_simplified": "しろ",
+  "example_jp": "このシャツの色は白と黒の二つから選べます。",
+  "example_en": "For this shirt, you can choose between white and black.",
+  "example_romaji": "Kono shatsu no iro wa shiro to kuro no futatsu kara erabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "白い",
+  "vocabulary_simplified": "しろい",
+  "example_jp": "雪は白いから、夜でも明るく見える。",
+  "example_en": "Snow is white, so it looks bright even at night.",
+  "example_romaji": "Yuki wa shiroi kara, yoru demo akaruku mieru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "新聞",
+  "vocabulary_simplified": "しんぶん",
+  "example_jp": "毎朝、新聞を駅の売店で買います。",
+  "example_en": "Every morning, I buy a newspaper at the station kiosk.",
+  "example_romaji": "Maiasa, shinbun o eki no baiten de kaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "300"
+ },
+ {
+  "vocabulary_original": "水曜日",
+  "vocabulary_simplified": "すいようび",
+  "example_jp": "来週の水曜日にテストがあります。",
+  "example_en": "There is a test next Wednesday.",
+  "example_romaji": "Raishū no suiyōbi ni tesuto ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "吸う",
+  "vocabulary_simplified": "すう",
+  "example_jp": "ここではたばこを吸う人は外に出てください。",
+  "example_en": "If you smoke here, please step outside.",
+  "example_romaji": "Koko de wa tabako o sū hito wa soto ni dete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "スカート",
+  "vocabulary_simplified": "スカート",
+  "example_jp": "明日は赤いスカートをはいて学校へ行きます。",
+  "example_en": "Tomorrow I will wear a red skirt to school.",
+  "example_romaji": "Ashita wa akai sukāto o haite gakkō e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "好き",
+  "vocabulary_simplified": "すき",
+  "example_jp": "私は犬が好きですが、猫もかわいいです。",
+  "example_en": "I like dogs, but cats are cute too.",
+  "example_romaji": "Watashi wa inu ga suki desu ga, neko mo kawaii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "少ない",
+  "vocabulary_simplified": "すくない",
+  "example_jp": "朝の電車は人が少ないから静かです。",
+  "example_en": "There are few people on the morning train, so it’s quiet.",
+  "example_romaji": "Asa no densha wa hito ga sukunai kara shizuka desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "すぐに",
+  "vocabulary_simplified": "すぐに",
+  "example_jp": "雨が降りそうだから、すぐに帰りましょう。",
+  "example_en": "It looks like rain, so let’s go home right away.",
+  "example_romaji": "Ame ga furisō da kara, sugu ni kaerimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "少し",
+  "vocabulary_simplified": "すこし",
+  "example_jp": "おなかが少し痛いので、早く寝ます。",
+  "example_en": "My stomach hurts a little, so I’ll go to bed early.",
+  "example_romaji": "Onaka ga sukoshi itai no de, hayaku nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "涼しい",
+  "vocabulary_simplified": "すずしい",
+  "example_jp": "木の下は風があって涼しいです。",
+  "example_en": "It’s cool under the tree because there’s a breeze.",
+  "example_romaji": "Ki no shita wa kaze ga atte suzushii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "ストーブ",
+  "vocabulary_simplified": "ストーブ",
+  "example_jp": "冬はストーブをつけて部屋をあたたかくします。",
+  "example_en": "In winter, we turn on the heater to make the room warm.",
+  "example_romaji": "Fuyu wa sutōbu o tsukete heya o atatakaku shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "スプーン",
+  "vocabulary_simplified": "スプーン",
+  "example_jp": "カレーだからスプーンをください。",
+  "example_en": "It’s curry, so please give me a spoon.",
+  "example_romaji": "Karē da kara supūn o kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "スポーツ",
+  "vocabulary_simplified": "スポーツ",
+  "example_jp": "サッカーやテニスなどのスポーツが好きです。",
+  "example_en": "I like sports such as soccer and tennis.",
+  "example_romaji": "Sakkā ya tenisu nado no supōtsu ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "ズボン",
+  "vocabulary_simplified": "ズボン",
+  "example_jp": "寒いのでズボンをはいて出かけます。",
+  "example_en": "It’s cold, so I’ll put on pants and go out.",
+  "example_romaji": "Samui no de zubon o haite dekakemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "住む",
+  "vocabulary_simplified": "すむ",
+  "example_jp": "いつか海の近くに住むつもりです。",
+  "example_en": "Someday I plan to live near the sea.",
+  "example_romaji": "Itsuka umi no chikaku ni sumu tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "スリッパ",
+  "vocabulary_simplified": "スリッパ",
+  "example_jp": "玄関でくつをぬいで、スリッパにはきかえます。",
+  "example_en": "At the entrance, I take off my shoes and change into slippers.",
+  "example_romaji": "Genkan de kutsu o nuide, surippa ni hakikaemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "する",
+  "vocabulary_simplified": "する",
+  "example_jp": "今日は部屋のそうじをするつもりです。",
+  "example_en": "Today I plan to clean my room.",
+  "example_romaji": "Kyō wa heya no sōji o suru tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "座る",
+  "vocabulary_simplified": "すわる",
+  "example_jp": "図書館では静かな窓ぎわに座る人が多いです。",
+  "example_en": "In the library, many people sit by the quiet window.",
+  "example_romaji": "Toshokan de wa shizukana madogiwa ni suwaru hito ga ōi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "背",
+  "vocabulary_simplified": "せ",
+  "example_jp": "妹は背が高いので、上の本もとれます。",
+  "example_en": "My younger sister is tall, so she can take the books on the top.",
+  "example_romaji": "Imōto wa se ga takai no de, ue no hon mo toremasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "生徒",
+  "vocabulary_simplified": "せいと",
+  "example_jp": "この中学校の生徒は毎朝そうじをします。",
+  "example_en": "The students of this junior high clean every morning.",
+  "example_romaji": "Kono chūgakkō no seito wa maiasa sōji o shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "セーター",
+  "vocabulary_simplified": "セーター",
+  "example_jp": "寒いから、コートの下にセーターを着ます。",
+  "example_en": "It’s cold, so I wear a sweater under my coat.",
+  "example_romaji": "Samui kara, kōto no shita ni sētā o kimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "せっけん",
+  "vocabulary_simplified": "せっけん",
+  "example_jp": "手をあらうときは、せっけんを使ってください。",
+  "example_en": "When you wash your hands, please use soap.",
+  "example_romaji": "Te o arau toki wa, sekken o tsukatte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "背広",
+  "vocabulary_simplified": "せびろ",
+  "example_jp": "会社に行く日は、黒い背広を着ます。",
+  "example_en": "On days I go to the company, I wear a black business suit.",
+  "example_romaji": "Kaisha ni iku hi wa, kuroi sebiro o kimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "狭い",
+  "vocabulary_simplified": "せまい",
+  "example_jp": "この道は狭いので、車が二台通れません。",
+  "example_en": "This road is narrow, so two cars cannot pass.",
+  "example_romaji": "Kono michi wa semai no de, kuruma ga nidai tōremasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "ゼロ",
+  "vocabulary_simplified": "ゼロ",
+  "example_jp": "テストの点がゼロで、とてもくやしかったです。",
+  "example_en": "My test score was zero, and I was very frustrated.",
+  "example_romaji": "Tesuto no ten ga zero de, totemo kuyashikatta desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "千",
+  "vocabulary_simplified": "せん",
+  "example_jp": "この学校は生徒が千人いて、とてもにぎやかです。",
+  "example_en": "This school has a thousand students, so it’s very lively.",
+  "example_romaji": "Kono gakkō wa seito ga sen-nin ite, totemo nigiyaka desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "先月",
+  "vocabulary_simplified": "せんげつ",
+  "example_jp": "先月は仕事がいそがしくて、旅行に行けませんでした。",
+  "example_en": "Last month I was busy with work and couldn’t go on a trip.",
+  "example_romaji": "Sengetsu wa shigoto ga isogashikute, ryokō ni ikemasen deshita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "たくさん",
+  "vocabulary_simplified": "たくさん",
+  "example_jp": "この本は絵がたくさんあって読みやすい。",
+  "example_en": "This book has many pictures, so it’s easy to read.",
+  "example_romaji": "Kono hon wa e ga takusan atte yomiyasui.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "タクシー",
+  "vocabulary_simplified": "タクシー",
+  "example_jp": "荷物が重いので、駅からタクシーで帰る。",
+  "example_en": "My luggage is heavy, so I’ll take a taxi from the station to go home.",
+  "example_romaji": "Nimotsu ga omoi no de, eki kara takushī de kaeru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "出す",
+  "vocabulary_simplified": "だす",
+  "example_jp": "明日、ポストに手紙を出すつもりです。",
+  "example_en": "I plan to mail a letter tomorrow.",
+  "example_romaji": "Ashita, posuto ni tegami o dasu tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "立つ",
+  "vocabulary_simplified": "たつ",
+  "example_jp": "電車は混んでいて席がないので、私は立つ。",
+  "example_en": "The train is crowded and there are no seats, so I will stand.",
+  "example_romaji": "Densha wa konde ite seki ga nai node, watashi wa tatsu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "たて",
+  "vocabulary_simplified": "たて",
+  "example_jp": "この箱のたては三十センチくらいです。",
+  "example_en": "The height of this box is about thirty centimeters.",
+  "example_romaji": "Kono hako no tate wa sanjū senchi kurai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "建物",
+  "vocabulary_simplified": "たてもの",
+  "example_jp": "あの大きい建物は市の図書館です。",
+  "example_en": "That big building is the city library.",
+  "example_romaji": "Ano ōkii tatemono wa shi no toshokan desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "楽しい",
+  "vocabulary_simplified": "たのしい",
+  "example_jp": "友だちとゲームをするのは楽しい。",
+  "example_en": "Playing games with friends is fun.",
+  "example_romaji": "Tomodachi to gēmu o suru no wa tanoshii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "頼む",
+  "vocabulary_simplified": "たのむ",
+  "example_jp": "先生にもう一度ゆっくり説明を頼む。",
+  "example_en": "I’ll ask the teacher to explain slowly one more time.",
+  "example_romaji": "Sensei ni mō ichido yukkuri setsumei o tanomu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "たばこ",
+  "vocabulary_simplified": "たばこ",
+  "example_jp": "ここではたばこを吸わないでください。",
+  "example_en": "Please do not smoke here.",
+  "example_romaji": "Koko de wa tabako o suwanaide kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "たぶん",
+  "vocabulary_simplified": "たぶん",
+  "example_jp": "たぶん午後から雨が降るでしょう。",
+  "example_en": "It will probably rain in the afternoon.",
+  "example_romaji": "Tabun gogo kara ame ga furu deshō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "食べ物",
+  "vocabulary_simplified": "たべもの",
+  "example_jp": "この店の食べ物は安くておいしい。",
+  "example_en": "The food at this shop is cheap and tasty.",
+  "example_romaji": "Kono mise no tabemono wa yasukute oishii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "食べる",
+  "vocabulary_simplified": "たべる",
+  "example_jp": "私は晩ごはんは六時ごろに食べる。",
+  "example_en": "I eat dinner around six o’clock.",
+  "example_romaji": "Watashi wa bangohan wa roku-ji goro ni taberu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "先週",
+  "vocabulary_simplified": "せんしゅう",
+  "example_jp": "先週の金曜日、英語のテストがありました。",
+  "example_en": "Last Friday, we had an English test.",
+  "example_romaji": "Senshū no kin'yōbi, Eigo no tesuto ga arimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "先生",
+  "vocabulary_simplified": "せんせい",
+  "example_jp": "明日は学校の先生に質問します。",
+  "example_en": "Tomorrow I will ask the teacher a question at school.",
+  "example_romaji": "Ashita wa gakkō no sensei ni shitsumon shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "洗濯",
+  "vocabulary_simplified": "せんたく",
+  "example_jp": "シャツがたくさんあるので、洗濯は日曜日にします。",
+  "example_en": "Since there are many shirts, I do the laundry on Sunday.",
+  "example_romaji": "Shatsu ga takusan aru no de, sentaku wa nichiyōbi ni shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "全部",
+  "vocabulary_simplified": "ぜんぶ",
+  "example_jp": "宿題は全部終わりましたから、寝ます。",
+  "example_en": "I’ve finished all my homework, so I’m going to sleep.",
+  "example_romaji": "Shukudai wa zenbu owarimashita kara, nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "掃除",
+  "vocabulary_simplified": "そうじする",
+  "example_jp": "部屋がきたないので、今日は部屋の掃除をします。",
+  "example_en": "The room is dirty, so today I’ll clean the room.",
+  "example_romaji": "Heya ga kitanai node, kyō wa heya no sōji o shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "そして",
+  "vocabulary_simplified": "そして",
+  "example_jp": "今日は雨です、そして寒いです。",
+  "example_en": "It’s rainy today, and it’s cold.",
+  "example_romaji": "Kyō wa ame desu, soshite samui desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "そこ",
+  "vocabulary_simplified": "そこ",
+  "example_jp": "そこは入ってはいけませんから、戻ってください。",
+  "example_en": "You must not enter there, so please go back.",
+  "example_romaji": "Soko wa haitte wa ikemasen kara, modotte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "そちら",
+  "vocabulary_simplified": "そちら",
+  "example_jp": "そちらの会社は土日も開いていますか。",
+  "example_en": "Is your company open on weekends too?",
+  "example_romaji": "Sochira no kaisha wa donichi mo aite imasu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "そっち",
+  "vocabulary_simplified": "そっち",
+  "example_jp": "今忙しいなら、後でそっちに電話するね。",
+  "example_en": "If you’re busy now, I’ll call you later.",
+  "example_romaji": "Ima isogashii nara, ato de sotchi ni denwa suru ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "外",
+  "vocabulary_simplified": "そと",
+  "example_jp": "外は風が強いですから、ドアを閉めてください。",
+  "example_en": "It’s very windy outside, so please close the door.",
+  "example_romaji": "Soto wa kaze ga tsuyoi desu kara, doa o shimete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "その",
+  "vocabulary_simplified": "その",
+  "example_jp": "そのペン、ちょっとだけ貸してください。",
+  "example_en": "Please lend me that pen for a moment.",
+  "example_romaji": "Sono pen, chotto dake kashite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "そば",
+  "vocabulary_simplified": "そば",
+  "example_jp": "川のそばに小さな公園があります。",
+  "example_en": "There is a small park by the river.",
+  "example_romaji": "Kawa no soba ni chīsana kōen ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "空",
+  "vocabulary_simplified": "そら",
+  "example_jp": "雨のあと、雲がなくなり、空がとても青い。",
+  "example_en": "After the rain, the clouds cleared and the sky is very blue.",
+  "example_romaji": "Ame no ato, kumo ga nakunari, sora ga totemo aoi.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "それ",
+  "vocabulary_simplified": "それ",
+  "example_jp": "先生が持っている写真、それを見せてください。",
+  "example_en": "Teacher, please show me that photo you are holding.",
+  "example_romaji": "Sensei ga motte iru shashin, sore o misete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "それから",
+  "vocabulary_simplified": "それから",
+  "example_jp": "まず朝ごはんを食べて、それから学校へ行きます。",
+  "example_en": "First I eat breakfast, and after that I go to school.",
+  "example_romaji": "Mazu asagohan o tabete, sorekara gakkō e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "それでは",
+  "vocabulary_simplified": "それでは",
+  "example_jp": "雨ですか、それでは家で映画を見ましょう。",
+  "example_en": "Is it raining? In that case, let's watch a movie at home.",
+  "example_romaji": "Ame desu ka, soredewa ie de eiga o mimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "大学",
+  "vocabulary_simplified": "だいがく",
+  "example_jp": "十八さいになったら、大学に行きます。",
+  "example_en": "When I turn eighteen, I will go to university.",
+  "example_romaji": "Jūhassai ni nattara, daigaku ni ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "大使館",
+  "vocabulary_simplified": "たいしかん",
+  "example_jp": "パスポートをなくして、大使館へ行きました。",
+  "example_en": "I lost my passport, so I went to the embassy.",
+  "example_romaji": "Pasupōto o nakushite, taishikan e ikimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "大丈夫",
+  "vocabulary_simplified": "だいじょうぶ",
+  "example_jp": "ゆっくり休めば大丈夫ですから、心配しないでください。",
+  "example_en": "If you rest, you'll be fine, so please don't worry.",
+  "example_romaji": "Yukkuri yasumeba daijōbu desu kara, shinpai shinaide kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "大好き",
+  "vocabulary_simplified": "だいすき",
+  "example_jp": "妹は犬が大好きですから、毎日いっしょに遊びます。",
+  "example_en": "My little sister loves dogs, so she plays with them every day.",
+  "example_romaji": "Imōto wa inu ga daisuki desu kara, mainichi issho ni asobimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "大切",
+  "vocabulary_simplified": "たいせつ",
+  "example_jp": "家族は大切ですから、毎日電話します。",
+  "example_en": "Family is important, so I call every day.",
+  "example_romaji": "Kazoku wa taisetsu desu kara, mainichi denwa shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "台所",
+  "vocabulary_simplified": "だいどころ",
+  "example_jp": "母は毎朝台所で朝ごはんを作ります。",
+  "example_en": "Every morning, my mother makes breakfast in the kitchen.",
+  "example_romaji": "Haha wa maiasa daidokoro de asagohan o tsukurimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "たいへん",
+  "vocabulary_simplified": "たいへん",
+  "example_jp": "今朝はたいへん寒いので、コートを着ます。",
+  "example_en": "It's very cold this morning, so I'll wear a coat.",
+  "example_romaji": "Kesa wa taihen samui node, kōto o kimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "高い",
+  "vocabulary_simplified": "たかい",
+  "example_jp": "この店のケーキは少し高いけどおいしい。",
+  "example_en": "The cakes at this shop are a little expensive but tasty.",
+  "example_romaji": "Kono mise no kēki wa sukoshi takai kedo oishii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "卵",
+  "vocabulary_simplified": "たまご",
+  "example_jp": "冷蔵庫に卵がないから、スーパーで買う。",
+  "example_en": "There are no eggs in the fridge, so I'll buy some at the supermarket.",
+  "example_romaji": "Reizōko ni tamago ga nai kara, sūpā de kau.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "誰",
+  "vocabulary_simplified": "だれ",
+  "example_jp": "入り口で私の名前を呼んだのは誰ですか。",
+  "example_en": "Who called my name at the entrance?",
+  "example_romaji": "Iriguchi de watashi no namae o yonda no wa dare desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "誕生日",
+  "vocabulary_simplified": "たんじょうび",
+  "example_jp": "明日は父の誕生日だから、手紙を書きます。",
+  "example_en": "It's my father's birthday tomorrow, so I'll write a letter.",
+  "example_romaji": "Ashita wa chichi no tanjōbi dakara, tegami o kakimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "だんだん",
+  "vocabulary_simplified": "だんだん",
+  "example_jp": "だんだん寒くなってきたから、窓を閉める。",
+  "example_en": "It's getting colder and colder, so I'll close the window.",
+  "example_romaji": "Dandan samuku natte kita kara, mado o shimeru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "小さい",
+  "vocabulary_simplified": "ちいさい",
+  "example_jp": "この箱は小さいから、おもちゃは入らない。",
+  "example_en": "This box is small, so the toy won't fit.",
+  "example_romaji": "Kono hako wa chiisai kara, omocha wa hairanai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "小さな",
+  "vocabulary_simplified": "ちいさな",
+  "example_jp": "小さな町だけど、人がやさしくて好きだ。",
+  "example_en": "It's a small town, and people are kind, so I like it.",
+  "example_romaji": "Chīsana machi da kedo, hito ga yasashikute suki da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "近い",
+  "vocabulary_simplified": "ちかい",
+  "example_jp": "駅は家に近いから、歩いて行ける。",
+  "example_en": "The station is near my house, so I can walk.",
+  "example_romaji": "Eki wa ie ni chikai kara, aruite ikeru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "違う",
+  "vocabulary_simplified": "ちがう",
+  "example_jp": "この答えは違うから、もう一度書いて。",
+  "example_en": "This answer is wrong, so write it again.",
+  "example_romaji": "Kono kotae wa chigau kara, mō ichido kaite.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "近く",
+  "vocabulary_simplified": "ちかく",
+  "example_jp": "近くの公園で、犬と朝の散歩をする。",
+  "example_en": "I take a morning walk with my dog at the nearby park.",
+  "example_romaji": "Chikaku no kōen de, inu to asa no sanpo o suru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "地下鉄",
+  "vocabulary_simplified": "ちかてつ",
+  "example_jp": "雨だから、地下鉄で会社まで行きます。",
+  "example_en": "Since it's raining, I'll go to the office by subway.",
+  "example_romaji": "Ame dakara, chikatetsu de kaisha made ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "地図",
+  "vocabulary_simplified": "ちず",
+  "example_jp": "道に迷ったので、地図を見せてください。",
+  "example_en": "I'm lost, so please show me a map.",
+  "example_romaji": "Michi ni mayotta node, chizu o misete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "茶色",
+  "vocabulary_simplified": "ちゃいろ",
+  "example_jp": "茶色のかばんは、その白い服に合うよ。",
+  "example_en": "The brown bag goes well with those white clothes.",
+  "example_romaji": "Chairo no kaban wa, sono shiroi fuku ni au yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "ちゃわん",
+  "vocabulary_simplified": "ちゃわん",
+  "example_jp": "ちゃわんに白いごはんを入れて、食べましょう。",
+  "example_en": "Put rice into the rice bowl, and let's eat.",
+  "example_romaji": "Chawan ni shiroi gohan o irete, tabemashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "ちょうど",
+  "vocabulary_simplified": "ちょうど",
+  "example_jp": "今ちょうど十二時ですから、昼ごはんにしましょう。",
+  "example_en": "It's exactly twelve o'clock now, so let's have lunch.",
+  "example_romaji": "Ima chōdo jūni-ji desu kara, hirugohan ni shimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "ちょっと",
+  "vocabulary_simplified": "ちょっと",
+  "example_jp": "今日はちょっと行けませんから、また明日お願いします。",
+  "example_en": "I can't go today, so let's do it tomorrow, please.",
+  "example_romaji": "Kyō wa chotto ikemasen kara, mata ashita onegai shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "使う",
+  "vocabulary_simplified": "つかう",
+  "example_jp": "このパソコンを使う前に、先生に聞いてください。",
+  "example_en": "Before you use this computer, please ask the teacher.",
+  "example_romaji": "Kono pasokon o tsukau mae ni, sensei ni kiite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "疲れる",
+  "vocabulary_simplified": "つかれる",
+  "example_jp": "山を歩いて、すぐ疲れるので、水を飲みます。",
+  "example_en": "I get tired quickly when walking in the mountains, so I drink water.",
+  "example_romaji": "Yama o aruite, sugu tsukareru node, mizu o nomimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "次",
+  "vocabulary_simplified": "つぎ",
+  "example_jp": "次のバスは五分後にここへ来ます。",
+  "example_en": "The next bus will come here in five minutes.",
+  "example_romaji": "Tsugi no basu wa gofun-go ni koko e kimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "着く",
+  "vocabulary_simplified": "つく",
+  "example_jp": "東京駅に着くのは八時ごろです。",
+  "example_en": "We'll arrive at Tokyo Station around eight o'clock.",
+  "example_romaji": "Tōkyō-eki ni tsuku no wa hachi-ji goro desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "机",
+  "vocabulary_simplified": "つくえ",
+  "example_jp": "机の上にノートとえんぴつを置きました。",
+  "example_en": "I put a notebook and a pencil on the desk.",
+  "example_romaji": "Tsukue no ue ni nōto to enpitsu o okimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "作る",
+  "vocabulary_simplified": "つくる",
+  "example_jp": "母は朝ごはんを作るのがとても上手です。",
+  "example_en": "My mother is very good at making breakfast.",
+  "example_romaji": "Haha wa asa-gohan o tsukuru no ga totemo jōzu desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "つける",
+  "vocabulary_simplified": "つける",
+  "example_jp": "暗いので電気をつけると、本が読めます。",
+  "example_en": "It's dark, so if I turn on the light, I can read.",
+  "example_romaji": "Kurai node denki o tsukeru to, hon ga yomemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "勤める",
+  "vocabulary_simplified": "つとめる",
+  "example_jp": "父は東京の会社に勤める人です。",
+  "example_en": "My father works at a company in Tokyo.",
+  "example_romaji": "Chichi wa Tōkyō no kaisha ni tsutomeru hito desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "つまらない",
+  "vocabulary_simplified": "つまらない",
+  "example_jp": "その本はつまらないから、図書館へ返します。",
+  "example_en": "That book is boring, so I will return it to the library.",
+  "example_romaji": "Sono hon wa tsumaranai kara, toshokan e kaeshimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "冷たい",
+  "vocabulary_simplified": "つめたい",
+  "example_jp": "冷蔵庫から出したジュースはとても冷たいです。",
+  "example_en": "The juice I took out of the fridge is very cold.",
+  "example_romaji": "Reizōko kara dashita jūsu wa totemo tsumetai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "強い",
+  "vocabulary_simplified": "つよい",
+  "example_jp": "今日は風が強いから、帽子がとびますよ。",
+  "example_en": "The wind is strong today, so your hat will fly off.",
+  "example_romaji": "Kyō wa kaze ga tsuyoi kara, bōshi ga tobimasu yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "手",
+  "vocabulary_simplified": "て",
+  "example_jp": "ごはんの前に手を洗ってください。",
+  "example_en": "Please wash your hands before the meal.",
+  "example_romaji": "Gohan no mae ni te o aratte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "テープ",
+  "vocabulary_simplified": "テープ",
+  "example_jp": "ふたを閉めて、テープでしっかりとめます。",
+  "example_en": "Close the lid and fasten it firmly with tape.",
+  "example_romaji": "Futa o shimete, tēpu de shikkari tomemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "テーブル",
+  "vocabulary_simplified": "テーブル",
+  "example_jp": "食事の前にテーブルをふきます。",
+  "example_en": "I wipe the table before meals.",
+  "example_romaji": "Shokuji no mae ni tēburu o fukimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "テープレコーダー",
+  "vocabulary_simplified": "テープレコーダー",
+  "example_jp": "父の古いテープレコーダーで歌を聞きます。",
+  "example_en": "I listen to songs on my father’s old tape recorder.",
+  "example_romaji": "Chichi no furui tēpurekōdā de uta o kikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "出かける",
+  "vocabulary_simplified": "でかける",
+  "example_jp": "午後に母と買い物に出かけるつもりです。",
+  "example_en": "I plan to go out shopping with my mother this afternoon.",
+  "example_romaji": "Gogo ni haha to kaimono ni dekakeru tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "手紙",
+  "vocabulary_simplified": "てがみ",
+  "example_jp": "昨日、遠くの友だちに手紙を書いた。",
+  "example_en": "Yesterday, I wrote a letter to a friend who lives far away.",
+  "example_romaji": "Kinō, tōku no tomodachi ni tegami o kaita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "できる",
+  "vocabulary_simplified": "できる",
+  "example_jp": "私は少し日本語で話すことができる。",
+  "example_en": "I can speak a little in Japanese.",
+  "example_romaji": "Watashi wa sukoshi nihongo de hanasu koto ga dekiru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "出口",
+  "vocabulary_simplified": "でぐち",
+  "example_jp": "駅の出口はあちらの小さいドアです。",
+  "example_en": "The station exit is that small door over there.",
+  "example_romaji": "Eki no deguchi wa achira no chiisai doa desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "テスト",
+  "vocabulary_simplified": "テスト",
+  "example_jp": "明日はテストがあるので、早く寝ます。",
+  "example_en": "I have a test tomorrow, so I’m going to bed early.",
+  "example_romaji": "Ashita wa tesuto ga aru no de, hayaku nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "では",
+  "vocabulary_simplified": "では",
+  "example_jp": "みなさん、準備はいいですか、では始めましょう。",
+  "example_en": "Everyone, are you ready? Well then, let’s begin.",
+  "example_romaji": "Minasan, junbi wa ii desu ka, dewa hajimemashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "400"
+ },
+ {
+  "vocabulary_original": "デパート",
+  "vocabulary_simplified": "デパート",
+  "example_jp": "日曜日は駅前のデパートで母の服を買う。",
+  "example_en": "On Sunday, I buy clothes for my mother at the department store.",
+  "example_romaji": "Nichiyōbi wa ekimae no depāto de haha no fuku o kau.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "でも",
+  "vocabulary_simplified": "でも",
+  "example_jp": "雨です、でも友だちの誕生日だから行きます。",
+  "example_en": "It’s raining, but I’ll go because it’s my friend’s birthday.",
+  "example_romaji": "Ame desu, demo tomodachi no tanjōbi dakara ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "出る",
+  "vocabulary_simplified": "でる",
+  "example_jp": "毎日、朝ごはんを食べてから家を出る。",
+  "example_en": "Every day, I eat breakfast and then leave the house.",
+  "example_romaji": "Mainichi, asagohan o tabete kara ie o deru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "テレビ",
+  "vocabulary_simplified": "テレビ",
+  "example_jp": "夜は家族とテレビを見てから寝ます。",
+  "example_en": "At night, I watch TV with my family and then go to bed.",
+  "example_romaji": "Yoru wa kazoku to terebi o mite kara nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "天気",
+  "vocabulary_simplified": "てんき",
+  "example_jp": "今日は天気がいいから、公園で遊びましょう。",
+  "example_en": "The weather is nice today, so let’s play at the park.",
+  "example_romaji": "Kyō wa tenki ga ii kara, kōen de asobimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "電気",
+  "vocabulary_simplified": "でんき",
+  "example_jp": "もう暗いから電気をつけてください。",
+  "example_en": "It’s already dark, so please turn on the light.",
+  "example_romaji": "Mō kurai kara denki o tsukete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "電車",
+  "vocabulary_simplified": "でんしゃ",
+  "example_jp": "電車で行くと、駅まで10分で着きます。",
+  "example_en": "If you go by train, it takes ten minutes to the station.",
+  "example_romaji": "Densha de iku to, eki made juppun de tsukimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "電話",
+  "vocabulary_simplified": "でんわ",
+  "example_jp": "家に着いたら、母に電話をします。",
+  "example_en": "When I get home, I’ll call my mother.",
+  "example_romaji": "Ie ni tsuitara, haha ni denwa o shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "戸",
+  "vocabulary_simplified": "と",
+  "example_jp": "赤ちゃんが寝ているから、戸を横に静かに開けてください。",
+  "example_en": "The baby is sleeping, so please slide the door open to the side quietly.",
+  "example_romaji": "Akachan ga nete iru kara, to o yoko ni shizuka ni akete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "ドア",
+  "vocabulary_simplified": "ドア",
+  "example_jp": "このドアは引かないで、押して開けてください。",
+  "example_en": "Don’t pull this door; push it to open.",
+  "example_romaji": "Kono doa wa hikanaide, oshite akete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "トイレ",
+  "vocabulary_simplified": "トイレ",
+  "example_jp": "トイレは二階のいちばん奥にあります。",
+  "example_en": "The toilet is at the very back on the second floor.",
+  "example_romaji": "Toire wa nikai no ichiban oku ni arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どう",
+  "vocabulary_simplified": "どう",
+  "example_jp": "このボタンはどう使いますか、教えてください。",
+  "example_en": "How do you use this button? Please tell me.",
+  "example_romaji": "Kono botan wa dō tsukaimasu ka, oshiete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どうして",
+  "vocabulary_simplified": "どうして",
+  "example_jp": "昨日、どうして宿題を出しませんでしたか。",
+  "example_en": "Why didn’t you hand in your homework yesterday?",
+  "example_romaji": "Kinō, dōshite shukudai o dashimasen deshita ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どうぞ",
+  "vocabulary_simplified": "どうぞ",
+  "example_jp": "お茶をどうぞ。熱いので気をつけてください。",
+  "example_en": "Here's some tea. It's hot, so please be careful.",
+  "example_romaji": "Ocha o dōzo. Atsui node ki o tsukete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "動物",
+  "vocabulary_simplified": "どうぶつ",
+  "example_jp": "この本は動物についてのやさしい絵本です。",
+  "example_en": "This book is an easy picture book about animals.",
+  "example_romaji": "Kono hon wa dōbutsu ni tsuite no yasashii ehon desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どうも",
+  "vocabulary_simplified": "どうも",
+  "example_jp": "駅までの道を教えてくれて、どうも。",
+  "example_en": "Thanks for telling me the way to the station.",
+  "example_romaji": "Eki made no michi o oshiete kurete, dōmo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "遠い",
+  "vocabulary_simplified": "とおい",
+  "example_jp": "家から駅まで遠いですから、バスに乗ります。",
+  "example_en": "It’s far from my house to the station, so I take the bus.",
+  "example_romaji": "Ie kara eki made tōi desu kara, basu ni norimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "十日",
+  "vocabulary_simplified": "とおか",
+  "example_jp": "来月の十日に家族で海へ行きます。",
+  "example_en": "My family will go to the beach on the 10th of next month.",
+  "example_romaji": "Raigetsu no tōka ni kazoku de umi e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "時々",
+  "vocabulary_simplified": "ときどき",
+  "example_jp": "時々雨が降るから、傘を持っていきます。",
+  "example_en": "It sometimes rains, so I bring an umbrella.",
+  "example_romaji": "Tokidoki ame ga furu kara, kasa o motte ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "時計",
+  "vocabulary_simplified": "とけい",
+  "example_jp": "時計を見たら、もう七時でした。",
+  "example_en": "When I looked at the clock, it was already seven o’clock.",
+  "example_romaji": "Tokei o mitara, mō shichi-ji deshita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どこ",
+  "vocabulary_simplified": "どこ",
+  "example_jp": "駅のトイレはどこですか、教えてください。",
+  "example_en": "Where is the station restroom? Please tell me.",
+  "example_romaji": "Eki no toire wa doko desu ka, oshiete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "所",
+  "vocabulary_simplified": "ところ",
+  "example_jp": "静かな所で本をゆっくり読みたいです。",
+  "example_en": "I want to read a book slowly in a quiet place.",
+  "example_romaji": "Shizukana tokoro de hon o yukkuri yomitai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "年",
+  "vocabulary_simplified": "とし",
+  "example_jp": "年のはじめに新しいノートを買います。",
+  "example_en": "At the start of the year, I buy a new notebook.",
+  "example_romaji": "Toshi no hajime ni atarashii nōto o kaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "図書館",
+  "vocabulary_simplified": "としょかん",
+  "example_jp": "図書館で本を借りて、家で読みます。",
+  "example_en": "I’ll borrow a book at the library and read it at home.",
+  "example_romaji": "Toshokan de hon o karite, ie de yomimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "取る",
+  "vocabulary_simplified": "とる",
+  "example_jp": "手が届かないから、椅子に乗って箱を取る。",
+  "example_en": "I can’t reach, so I stand on a chair and take the box.",
+  "example_romaji": "Te ga todokanai kara, isu ni notte hako o toru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "撮る",
+  "vocabulary_simplified": "とる",
+  "example_jp": "祭りで友だちの写真をたくさん撮る。",
+  "example_en": "At the festival, I take many photos of my friends.",
+  "example_romaji": "Matsuri de tomodachi no shashin o takusan toru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どれ",
+  "vocabulary_simplified": "どれ",
+  "example_jp": "赤、青、白の中で、どれが好きですか。",
+  "example_en": "Among red, blue, and white, which do you like?",
+  "example_romaji": "Aka, ao, shiro no naka de, dore ga suki desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "ナイフ",
+  "vocabulary_simplified": "ナイフ",
+  "example_jp": "パンを切るならナイフを使ってください。",
+  "example_en": "If you cut bread, please use a knife.",
+  "example_romaji": "Pan o kiru nara naifu o tsukatte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "中",
+  "vocabulary_simplified": "なか",
+  "example_jp": "図書館の中で、静かに本を読みましょう。",
+  "example_en": "In the library, let's read quietly.",
+  "example_romaji": "Toshokan no naka de, shizuka ni hon o yomimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "長い",
+  "vocabulary_simplified": "ながい",
+  "example_jp": "この橋はとても長いから、走ると危ない。",
+  "example_en": "This bridge is very long, so it's dangerous to run.",
+  "example_romaji": "Kono hashi wa totemo nagai kara, hashiru to abunai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "鳴く",
+  "vocabulary_simplified": "なく",
+  "example_jp": "朝、広い公園で小鳥が元気に鳴く。",
+  "example_en": "In the morning, little birds chirp in the big park.",
+  "example_romaji": "Asa, hiroi kōen de kotori ga genki ni naku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "無くす",
+  "vocabulary_simplified": "なくす",
+  "example_jp": "私はよく家のかぎを無くすから、ポケットに入れる。",
+  "example_en": "I often lose my house key, so I put it in my pocket.",
+  "example_romaji": "Watashi wa yoku ie no kagi o nakusu kara, poketto ni ireru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "なぜ",
+  "vocabulary_simplified": "なぜ",
+  "example_jp": "なぜ今日も宿題をしないのですか。",
+  "example_en": "Why are you not doing your homework today as well?",
+  "example_romaji": "Naze kyō mo shukudai o shinai no desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "夏",
+  "vocabulary_simplified": "なつ",
+  "example_jp": "日本の夏はとても暑いから、水をよく飲む。",
+  "example_en": "Japan's summer is very hot, so I often drink water.",
+  "example_romaji": "Nihon no natsu wa totemo atsui kara, mizu o yoku nomu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "夏休み",
+  "vocabulary_simplified": "なつやすみ",
+  "example_jp": "夏休みに家族と海へ行って、毎日泳ぐ。",
+  "example_en": "During summer vacation, I go to the sea with my family and swim every day.",
+  "example_romaji": "Natsuyasumi ni kazoku to umi e itte, mainichi oyogu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "など",
+  "vocabulary_simplified": "など",
+  "example_jp": "机には本、ノート、えんぴつなどがある。",
+  "example_en": "On the desk there are books, notebooks, pencils, etc.",
+  "example_romaji": "Tsukue ni wa hon, nōto, enpitsu nado ga aru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どちら",
+  "vocabulary_simplified": "どちら",
+  "example_jp": "紅茶とコーヒーはどちらがお好きですか。",
+  "example_en": "Which do you prefer, black tea or coffee?",
+  "example_romaji": "Kōcha to kōhī wa dochira ga osuki desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どっち",
+  "vocabulary_simplified": "どっち",
+  "example_jp": "映画とカラオケ、どっちがいいんだよ。",
+  "example_en": "Which is better, a movie or karaoke?",
+  "example_romaji": "Eiga to karaoke, docchi ga iin da yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "とても",
+  "vocabulary_simplified": "とても",
+  "example_jp": "このかばんは重くて、とても持てない。",
+  "example_en": "This bag is heavy; I just can’t carry it.",
+  "example_romaji": "Kono kaban wa omokute, totemo motenai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どなた",
+  "vocabulary_simplified": "どなた",
+  "example_jp": "すみません、こちらはどなたですか。",
+  "example_en": "Excuse me, who is this (person)?",
+  "example_romaji": "Sumimasen, kochira wa donata desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "隣",
+  "vocabulary_simplified": "となり",
+  "example_jp": "隣の部屋から音楽が聞こえてきた。",
+  "example_en": "Music came from the room next door.",
+  "example_romaji": "Tonari no heya kara ongaku ga kikoete kita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "どの",
+  "vocabulary_simplified": "どの",
+  "example_jp": "教室で、どの人が田中さんですか。",
+  "example_en": "In the classroom, which person is Mr. Tanaka?",
+  "example_romaji": "Kyōshitsu de, dono hito ga Tanaka-san desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "飛ぶ",
+  "vocabulary_simplified": "とぶ",
+  "example_jp": "昨日、青い空を鳥が高く飛ぶのを見た。",
+  "example_en": "Yesterday I saw a bird flying high in the blue sky.",
+  "example_romaji": "Kinō, aoi sora o tori ga takaku tobu no o mita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "止まる",
+  "vocabulary_simplified": "とまる",
+  "example_jp": "赤い信号なので、車は必ず止まる。",
+  "example_en": "Since the light is red, cars must stop.",
+  "example_romaji": "Akai shingō na node, kuruma wa kanarazu tomaru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "友達",
+  "vocabulary_simplified": "ともだち",
+  "example_jp": "私たちは同じクラスで、すぐ友達になった。",
+  "example_en": "We were in the same class and soon became friends.",
+  "example_romaji": "Watashitachi wa onaji kurasu de, sugu tomodachi ni natta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "土曜日",
+  "vocabulary_simplified": "どようび",
+  "example_jp": "今度の土曜日に映画を見に行きます。",
+  "example_en": "I’m going to see a movie this Saturday.",
+  "example_romaji": "Kondo no doyōbi ni eiga o mi ni ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "鳥",
+  "vocabulary_simplified": "とり",
+  "example_jp": "鳥が朝早く、木の上で歌っている。",
+  "example_en": "A bird is singing on top of the tree early in the morning.",
+  "example_romaji": "Tori ga asa hayaku, ki no ue de utatte iru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "とり肉",
+  "vocabulary_simplified": "とりにく",
+  "example_jp": "夕ごはんは、とり肉と野菜のスープです。",
+  "example_en": "Dinner is chicken and vegetable soup.",
+  "example_romaji": "Yūgohan wa, toriniku to yasai no sūpu desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "七つ",
+  "vocabulary_simplified": "ななつ",
+  "example_jp": "りんごを七つ買って、家族で分けました。",
+  "example_en": "I bought seven apples and shared them with my family.",
+  "example_romaji": "Ringo o nanatsu katte, kazoku de wakemashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "七日",
+  "vocabulary_simplified": "なのか",
+  "example_jp": "今月七日は父の誕生日で、家に集まります。",
+  "example_en": "The 7th of this month is my father's birthday, so we gather at home.",
+  "example_romaji": "Kongetsu nanoka wa chichi no tanjōbi de, ie ni atsumarimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "名前",
+  "vocabulary_simplified": "なまえ",
+  "example_jp": "テストの紙に名前を書いてから始めてください。",
+  "example_en": "Please write your name on the test paper before you begin.",
+  "example_romaji": "Tesuto no kami ni namae o kaite kara hajimete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "習う",
+  "vocabulary_simplified": "ならう",
+  "example_jp": "来月からピアノを習うので、毎日練習します。",
+  "example_en": "Since I will start learning piano next month, I practice every day.",
+  "example_romaji": "Raigetsu kara piano o narau node, mainichi renshū shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "並ぶ",
+  "vocabulary_simplified": "ならぶ",
+  "example_jp": "人気のパン屋に、朝から人が並ぶ。",
+  "example_en": "At the popular bakery, people line up from the morning.",
+  "example_romaji": "Ninki no panya ni, asa kara hito ga narabu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "並べる",
+  "vocabulary_simplified": "ならべる",
+  "example_jp": "子どもは本を大きさで並べるのが好きです。",
+  "example_en": "Children like to line up books by size.",
+  "example_romaji": "Kodomo wa hon o ōkisa de naraberu no ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "なる",
+  "vocabulary_simplified": "なる",
+  "example_jp": "春になると公園のさくらがきれいです。",
+  "example_en": "When spring comes, the cherry blossoms in the park are beautiful.",
+  "example_romaji": "Haru ni naru to kōen no sakura ga kirei desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "何",
+  "vocabulary_simplified": "なん/なに",
+  "example_jp": "昼ごはんは何にしますか、うどんですか。",
+  "example_en": "What will you have for lunch - udon?",
+  "example_romaji": "Hirugohan wa nani ni shimasu ka, udon desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "二",
+  "vocabulary_simplified": "に",
+  "example_jp": "三から一を引くと答えは「二」になります。",
+  "example_en": "Subtracting one from three, the answer becomes “two.”",
+  "example_romaji": "San kara ichi o hiku to kotae wa \"ni\" ni narimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "賑やか",
+  "vocabulary_simplified": "にぎやか",
+  "example_jp": "この通りは夜になっても賑やかです。",
+  "example_en": "This street is lively even at night.",
+  "example_romaji": "Kono tōri wa yoru ni natte mo nigiyaka desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "肉",
+  "vocabulary_simplified": "にく",
+  "example_jp": "夕ごはんは肉より魚を食べたいです。",
+  "example_en": "For dinner, I’d rather eat fish than meat.",
+  "example_romaji": "Yūgohan wa niku yori sakana o tabetai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "西",
+  "vocabulary_simplified": "にし",
+  "example_jp": "この地図では左が西で、上が北です。",
+  "example_en": "On this map, the left is west and the top is north.",
+  "example_romaji": "Kono chizu de wa hidari ga nishi de, ue ga kita desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "日曜日",
+  "vocabulary_simplified": "にちようび",
+  "example_jp": "家族で教会へ行くのは日曜日です。",
+  "example_en": "We go to church as a family on Sunday.",
+  "example_romaji": "Kazoku de kyōkai e iku no wa nichiyōbi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "荷物",
+  "vocabulary_simplified": "にもつ",
+  "example_jp": "旅行で大きい荷物を持って行きます。",
+  "example_en": "On a trip, I take my big luggage with me.",
+  "example_romaji": "Ryokō de ōkii nimotsu o motte ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "ニュース",
+  "vocabulary_simplified": "ニュース",
+  "example_jp": "朝ごはんを食べながらテレビのニュースを見ます。",
+  "example_en": "I watch the news on TV while eating breakfast.",
+  "example_romaji": "Asagohan o tabenagara terebi no nyūsu o mimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "庭",
+  "vocabulary_simplified": "にわ",
+  "example_jp": "うちの庭で花を育てていて、毎日水をやります。",
+  "example_en": "I grow flowers in our garden and water them every day.",
+  "example_romaji": "Uchi no niwa de hana o sodatete ite, mainichi mizu o yarimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "脱ぐ",
+  "vocabulary_simplified": "ぬぐ",
+  "example_jp": "日本の家では、入る前に靴を脱ぐ。",
+  "example_en": "In Japanese homes, you take off your shoes before entering.",
+  "example_romaji": "Nihon no ie de wa, hairu mae ni kutsu o nugu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "温い",
+  "vocabulary_simplified": "ぬるい",
+  "example_jp": "お風呂の水が温いから、お湯を足します。",
+  "example_en": "The bathwater is lukewarm, so I’ll add hot water.",
+  "example_romaji": "Ofuro no mizu ga nurui kara, oyu o tashimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "ネクタイ",
+  "vocabulary_simplified": "ネクタイ",
+  "example_jp": "父は会社へ行くときネクタイをします。",
+  "example_en": "When my father goes to the office, he wears a tie.",
+  "example_romaji": "Chichi wa kaisha e iku toki nekutai o shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "猫",
+  "vocabulary_simplified": "ねこ",
+  "example_jp": "庭でにゃーと鳴くのは猫でした。",
+  "example_en": "The one meowing in the yard was a cat.",
+  "example_romaji": "Niwa de nyā to naku no wa neko deshita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "寝る",
+  "vocabulary_simplified": "ねる",
+  "example_jp": "明日は早いから、十一時に寝る。",
+  "example_en": "Tomorrow’s an early day, so I’ll go to bed at eleven.",
+  "example_romaji": "Ashita wa hayai kara, jūichi-ji ni neru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "ノート",
+  "vocabulary_simplified": "ノート",
+  "example_jp": "授業でノートに大事な言葉を書きます。",
+  "example_en": "In class, I write important words in my notebook.",
+  "example_romaji": "Jugyō de nōto ni daijina kotoba o kakimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "登る",
+  "vocabulary_simplified": "のぼる",
+  "example_jp": "子どもは低い山に登るのが好きです。",
+  "example_en": "Children like to climb low mountains.",
+  "example_romaji": "Kodomo wa hikui yama ni noboru no ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "飲み物",
+  "vocabulary_simplified": "のみもの",
+  "example_jp": "レストランでまず飲み物を注文します。",
+  "example_en": "At the restaurant, we order drinks first.",
+  "example_romaji": "Resutoran de mazu nomimono o chūmon shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "飲む",
+  "vocabulary_simplified": "のむ",
+  "example_jp": "熱があるので、今日は薬を飲むつもりです。",
+  "example_en": "I have a fever, so I plan to take medicine today.",
+  "example_romaji": "Netsu ga aru node, kyō wa kusuri o nomu tsumori desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "乗る",
+  "vocabulary_simplified": "のる",
+  "example_jp": "雨だから、駅から学校までバスに乗るよ。",
+  "example_en": "Because it’s raining, I’ll take the bus to school.",
+  "example_romaji": "Ame dakara, eki kara gakkō made basu ni noru yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "歯",
+  "vocabulary_simplified": "は",
+  "example_jp": "毎朝、歯をみがいてから朝ごはんを食べる。",
+  "example_en": "Every morning, I brush my teeth and then eat breakfast.",
+  "example_romaji": "Maiasa, ha o migaite kara asagohan o taberu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "パーティー",
+  "vocabulary_simplified": "パーティー",
+  "example_jp": "明日のパーティーは七時から、家でします。",
+  "example_en": "Tomorrow’s party starts at seven and will be at my house.",
+  "example_romaji": "Ashita no pātī wa shichiji kara, ie de shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "はい",
+  "vocabulary_simplified": "はい",
+  "example_jp": "先生に名前を呼ばれて、「はい」と答えた。",
+  "example_en": "The teacher called my name, and I answered, “Yes.”",
+  "example_romaji": "Sensei ni namae o yobarete, \"hai\" to kotaeta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "灰皿",
+  "vocabulary_simplified": "はいざら",
+  "example_jp": "たばこを吸う人のとなりに灰皿を置いた。",
+  "example_en": "I put an ashtray next to the person who smokes.",
+  "example_romaji": "Tabako o suu hito no tonari ni haizara o oita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "入る",
+  "vocabulary_simplified": "はいる",
+  "example_jp": "この教室には十人だけ入ることができます。",
+  "example_en": "Only ten people can enter this classroom.",
+  "example_romaji": "Kono kyōshitsu ni wa jūnin dake hairu koto ga dekimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "葉書",
+  "vocabulary_simplified": "はがき",
+  "example_jp": "夏休みにおばあさんへ葉書を一枚書きました。",
+  "example_en": "During summer vacation, I wrote one postcard to my grandmother.",
+  "example_romaji": "Natsuyasumi ni obāsan e hagaki o ichimai kakimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "はく",
+  "vocabulary_simplified": "はく",
+  "example_jp": "明日は新しいズボンをはくつもりだ。",
+  "example_en": "Tomorrow I plan to wear new pants.",
+  "example_romaji": "Ashita wa atarashii zubon o haku tsumori da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "箱",
+  "vocabulary_simplified": "はこ",
+  "example_jp": "お菓子はこの箱に入れて、友だちにあげた。",
+  "example_en": "I put the sweets in this box and gave them to a friend.",
+  "example_romaji": "Okashi wa kono hako ni irete, tomodachi ni ageta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "橋",
+  "vocabulary_simplified": "はし",
+  "example_jp": "川の向こうへ行くには、この橋を渡ります。",
+  "example_en": "To go to the other side of the river, cross this bridge.",
+  "example_romaji": "Kawa no mukō e iku ni wa, kono hashi o watarimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "はし",
+  "vocabulary_simplified": "はし",
+  "example_jp": "カレーをはしで食べるのはむずかしい。",
+  "example_en": "It’s hard to eat curry with chopsticks.",
+  "example_romaji": "Karē o hashi de taberu no wa muzukashii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "始まる",
+  "vocabulary_simplified": "はじまる",
+  "example_jp": "授業は九時に始まるので、八時半に学校へ行きます。",
+  "example_en": "Class begins at nine, so I go to school at eight-thirty.",
+  "example_romaji": "Jugyō wa kuji ni hajimaru node, hachiji han ni gakkō e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "始め",
+  "vocabulary_simplified": "はじめ",
+  "example_jp": "授業の始め、先生が今日の予定を言いました。",
+  "example_en": "At the beginning of class, the teacher told today's plan.",
+  "example_romaji": "Jugyō no hajime, sensei ga kyō no yotei o iimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "初めて",
+  "vocabulary_simplified": "はじめて",
+  "example_jp": "昨日、初めて一人で電車に乗りました。",
+  "example_en": "Yesterday, I rode the train alone for the first time.",
+  "example_romaji": "Kinō, hajimete hitori de densha ni norimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "走る",
+  "vocabulary_simplified": "はしる",
+  "example_jp": "朝、公園で走るのが体にいいと聞きました。",
+  "example_en": "I heard that running in the park in the morning is good for your health.",
+  "example_romaji": "Asa, kōen de hashiru no ga karada ni ii to kikimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "バス",
+  "vocabulary_simplified": "バス",
+  "example_jp": "雨の日はバスで学校へ行きます。",
+  "example_en": "On rainy days, I go to school by bus.",
+  "example_romaji": "Ame no hi wa basu de gakkō e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "バター",
+  "vocabulary_simplified": "バター",
+  "example_jp": "朝はパンにバターをつけて食べます。",
+  "example_en": "In the morning I put butter on bread and eat it.",
+  "example_romaji": "Asa wa pan ni batā o tsukete tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "二十歳",
+  "vocabulary_simplified": "はたち",
+  "example_jp": "私は二十歳になって、お酒を少し飲みました。",
+  "example_en": "I turned twenty and had a little alcohol.",
+  "example_romaji": "Watashi wa hatachi ni natte, osake o sukoshi nomimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "働く",
+  "vocabulary_simplified": "はたらく",
+  "example_jp": "父は病院で働くので、夜も忙しいです。",
+  "example_en": "My father works at a hospital, so he is busy at night too.",
+  "example_romaji": "Chichi wa byōin de hataraku node, yoru mo isogashii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "八",
+  "vocabulary_simplified": "はち",
+  "example_jp": "三と五を足すと八になりますよ。",
+  "example_en": "Adding three and five makes eight.",
+  "example_romaji": "San to go o tasu to hachi ni narimasu yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "二十日",
+  "vocabulary_simplified": "はつか",
+  "example_jp": "会議は今月の二十日にあります。",
+  "example_en": "The meeting is on the twentieth of this month.",
+  "example_romaji": "Kaigi wa kongetsu no hatsuka ni arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "花",
+  "vocabulary_simplified": "はな",
+  "example_jp": "庭で花がきれいに咲いています。",
+  "example_en": "Flowers are blooming beautifully in the garden.",
+  "example_romaji": "Niwa de hana ga kirei ni saite imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "鼻",
+  "vocabulary_simplified": "はな",
+  "example_jp": "風邪で鼻をかむから、紙を持っていきます。",
+  "example_en": "I have a cold, so I’ll bring paper to blow my nose.",
+  "example_romaji": "Kaze de hana o kamu kara, kami o motte ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "話",
+  "vocabulary_simplified": "はなし",
+  "example_jp": "寝る前におばあさんの話を聞くのが好きだ。",
+  "example_en": "I like listening to my grandmother’s stories before bed.",
+  "example_romaji": "Neru mae ni obāsan no hanashi o kiku no ga suki da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "話す",
+  "vocabulary_simplified": "はなす",
+  "example_jp": "日本語で話す練習を毎日しています。",
+  "example_en": "I practice speaking in Japanese every day.",
+  "example_romaji": "Nihongo de hanasu renshū o mainichi shite imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "早い",
+  "vocabulary_simplified": "はやい",
+  "example_jp": "明日のバスは早いから、六時に起きます。",
+  "example_en": "Tomorrow’s bus is early, so I’ll get up at six.",
+  "example_romaji": "Ashita no basu wa hayai kara, roku-ji ni okimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "速い",
+  "vocabulary_simplified": "はやい",
+  "example_jp": "この車は速いけど、私はゆっくり行きたい。",
+  "example_en": "This car is fast, but I want to go slowly.",
+  "example_romaji": "Kono kuruma wa hayai kedo, watashi wa yukkuri ikitai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "500"
+ },
+ {
+  "vocabulary_original": "春",
+  "vocabulary_simplified": "はる",
+  "example_jp": "春になると花がたくさん咲きます。",
+  "example_en": "When spring comes, many flowers bloom.",
+  "example_romaji": "Haru ni naru to hana ga takusan sakimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "貼る",
+  "vocabulary_simplified": "はる",
+  "example_jp": "壁にポスターを貼るから、テープを貸して。",
+  "example_en": "I’m going to put up a poster on the wall, so lend me some tape.",
+  "example_romaji": "Kabe ni posutā o haru kara, tēpu o kashite.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "晴れ",
+  "vocabulary_simplified": "はれ",
+  "example_jp": "今日は晴れだから、公園でお弁当を食べます。",
+  "example_en": "Since it’s sunny today, I’ll eat lunch in the park.",
+  "example_romaji": "Kyō wa hare dakara, kōen de obentō o tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "晴れる",
+  "vocabulary_simplified": "はれる",
+  "example_jp": "明日は晴れるから、洗濯をします。",
+  "example_en": "It will be sunny tomorrow, so I’ll do the laundry.",
+  "example_romaji": "Ashita wa hareru kara, sentaku o shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "半",
+  "vocabulary_simplified": "はん",
+  "example_jp": "明日は七時半に駅で会いましょう。",
+  "example_en": "Let’s meet at the station at seven-thirty tomorrow.",
+  "example_romaji": "Ashita wa shichi-ji han ni eki de aimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "晩",
+  "vocabulary_simplified": "ばん",
+  "example_jp": "朝と昼は外で食べるが、晩は家で食べる。",
+  "example_en": "I eat out in the morning and at noon, but in the evening I eat at home.",
+  "example_romaji": "Asa to hiru wa soto de taberu ga, ban wa ie de taberu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "パン",
+  "vocabulary_simplified": "パン",
+  "example_jp": "朝ごはんにパンと卵を食べました。",
+  "example_en": "I ate bread and eggs for breakfast.",
+  "example_romaji": "Asagohan ni pan to tamago o tabemashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ハンカチ",
+  "vocabulary_simplified": "ハンカチ",
+  "example_jp": "出かける前に、ハンカチをカバンに入れた。",
+  "example_en": "Before going out, I put a handkerchief in my bag.",
+  "example_romaji": "Dekakeru mae ni, hankachi o kaban ni ireta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "番号",
+  "vocabulary_simplified": "ばんごう",
+  "example_jp": "チケットの番号をここに書いてください。",
+  "example_en": "Please write your ticket number here.",
+  "example_romaji": "Chiketto no bangō o koko ni kaite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "晩御飯",
+  "vocabulary_simplified": "ばんごはん",
+  "example_jp": "今日の晩御飯はカレーにしましょう。",
+  "example_en": "Let’s have curry for dinner today.",
+  "example_romaji": "Kyō no bangohan wa karē ni shimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "半分",
+  "vocabulary_simplified": "はんぶん",
+  "example_jp": "ケーキを半分に切って、みんなで食べよう。",
+  "example_en": "Let’s cut the cake in half and eat it together.",
+  "example_romaji": "Kēki o hanbun ni kitte, minna de tabeyō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "東",
+  "vocabulary_simplified": "ひがし",
+  "example_jp": "朝、日は東から出て、町が明るくなります。",
+  "example_en": "In the morning, the sun rises in the east and the town gets bright.",
+  "example_romaji": "Asa, hi wa higashi kara dete, machi ga akaruku narimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "引く",
+  "vocabulary_simplified": "ひく",
+  "example_jp": "このドアは引くと開きますが、押すと開きません。",
+  "example_en": "This door opens when you pull it, but not when you push it.",
+  "example_romaji": "Kono doa wa hiku to akimasu ga, osu to akimasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "弾く",
+  "vocabulary_simplified": "ひく",
+  "example_jp": "妹は毎朝ピアノを弾くので、家がにぎやかです。",
+  "example_en": "My younger sister plays the piano every morning, so the house is lively.",
+  "example_romaji": "Imōto wa mai asa piano o hiku no de, ie ga nigiyaka desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "低い",
+  "vocabulary_simplified": "ひくい",
+  "example_jp": "このいすは低いので、子どもも座りやすいです。",
+  "example_en": "This chair is low, so it’s easy for children to sit.",
+  "example_romaji": "Kono isu wa hikui no de, kodomo mo suwariyasui desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "飛行機",
+  "vocabulary_simplified": "ひこうき",
+  "example_jp": "来週は飛行機で大阪へ、友だちに会いに行きます。",
+  "example_en": "Next week I’m going to Ōsaka by plane to see a friend.",
+  "example_romaji": "Raishū wa hikōki de Ōsaka e, tomodachi ni ai ni ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "左",
+  "vocabulary_simplified": "ひだり",
+  "example_jp": "次の角を左に曲がって、まっすぐ行ってください。",
+  "example_en": "Turn left at the next corner and go straight.",
+  "example_romaji": "Tsugi no kado o hidari ni magatte, massugu itte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "人",
+  "vocabulary_simplified": "ひと",
+  "example_jp": "学校の前に人がたくさん並んでいます。",
+  "example_en": "There are many people lined up in front of the school.",
+  "example_romaji": "Gakkō no mae ni hito ga takusan narande imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "一つ",
+  "vocabulary_simplified": "ひとつ",
+  "example_jp": "りんごを一つください、赤いのがいいです。",
+  "example_en": "One apple, please; I’d like a red one.",
+  "example_romaji": "Ringo o hitotsu kudasai, akai no ga ii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "一月",
+  "vocabulary_simplified": "ひとつき",
+  "example_jp": "私はこの店で一月だけアルバイトしました。",
+  "example_en": "I worked part-time at this shop for one month only.",
+  "example_romaji": "Watashi wa kono mise de hitotsuki dake arubaito shimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "吹く",
+  "vocabulary_simplified": "ふく",
+  "example_jp": "強い風が吹くと、海の波が高くなる。",
+  "example_en": "When a strong wind blows, the waves in the sea get high.",
+  "example_romaji": "Tsuyoi kaze ga fuku to, umi no nami ga takaku naru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "服",
+  "vocabulary_simplified": "ふく",
+  "example_jp": "新しい服を買いにデパートへ行きます。",
+  "example_en": "I'm going to the department store to buy new clothes.",
+  "example_romaji": "Atarashii fuku o kai ni depāto e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "二つ",
+  "vocabulary_simplified": "ふたつ",
+  "example_jp": "ケーキを作るので、赤いりんごを二つください。",
+  "example_en": "Since I'm making a cake, please give me two red apples.",
+  "example_romaji": "Kēki o tsukuru no de, akai ringo o futatsu kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "豚肉",
+  "vocabulary_simplified": "ぶたにく",
+  "example_jp": "私は豚肉が食べられません、魚なら大丈夫です。",
+  "example_en": "I can't eat pork; fish is okay.",
+  "example_romaji": "Watashi wa butaniku ga taberaremasen, sakana nara daijōbu desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "二人",
+  "vocabulary_simplified": "ふたり",
+  "example_jp": "二人で公園へ行って、写真を撮りました。",
+  "example_en": "The two of us went to the park and took photos.",
+  "example_romaji": "Futari de kōen e itte, shashin o torimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "二日",
+  "vocabulary_simplified": "ふつか",
+  "example_jp": "来月の二日は母の誕生日で、休みます。",
+  "example_en": "The second of next month is my mother's birthday, so I'll take the day off.",
+  "example_romaji": "Raigetsu no futsuka wa haha no tanjōbi de, yasumimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "太い",
+  "vocabulary_simplified": "ふとい",
+  "example_jp": "太いペンで大きく名前を書いてください。",
+  "example_en": "Please write your name in large letters with a thick pen.",
+  "example_romaji": "Futoi pen de ōkiku namae o kaite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "冬",
+  "vocabulary_simplified": "ふゆ",
+  "example_jp": "冬は早く暗くなるから、手袋を持っていく。",
+  "example_en": "In winter it gets dark early, so I'll take gloves with me.",
+  "example_romaji": "Fuyu wa hayaku kuraku naru kara, tebukuro o motte iku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "降る",
+  "vocabulary_simplified": "ふる",
+  "example_jp": "空が暗いから、雨が降ると思います。",
+  "example_en": "Since the sky is dark, I think it will rain.",
+  "example_romaji": "Sora ga kurai kara, ame ga furu to omoimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "古い",
+  "vocabulary_simplified": "ふるい",
+  "example_jp": "この古いカメラは父からもらいました。",
+  "example_en": "I got this old camera from my father.",
+  "example_romaji": "Kono furui kamera wa chichi kara moraimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ふろ",
+  "vocabulary_simplified": "ふろ",
+  "example_jp": "練習で汗をかいたから、今夜はふろに入る。",
+  "example_en": "I sweated from practice, so I'll take a bath tonight.",
+  "example_romaji": "Renshū de ase o kaita kara, kon'ya wa furo ni hairu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "文章",
+  "vocabulary_simplified": "ぶんしょう",
+  "example_jp": "テストの文章を読んで、質問に答えてください。",
+  "example_en": "Read the passage on the test and answer the questions.",
+  "example_romaji": "Tesuto no bunshō o yonde, shitsumon ni kotaete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "一人",
+  "vocabulary_simplified": "ひとり",
+  "example_jp": "今日は映画館に一人で行きます。",
+  "example_en": "I’m going to the movie theater alone today.",
+  "example_romaji": "Kyō wa eigakan ni hitori de ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "暇",
+  "vocabulary_simplified": "ひま",
+  "example_jp": "午後は暇ですから、駅であなたを待ちます。",
+  "example_en": "I’m free this afternoon, so I’ll wait for you at the station.",
+  "example_romaji": "Gogo wa hima desu kara, eki de anata o machimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "百",
+  "vocabulary_simplified": "ひゃく",
+  "example_jp": "百まで数えてから、友だちを探します。",
+  "example_en": "I’ll count to one hundred, then look for my friend.",
+  "example_romaji": "Hyaku made kazoete kara, tomodachi o sagashimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "病院",
+  "vocabulary_simplified": "びょういん",
+  "example_jp": "父は朝から病院へ行きますが、元気です。",
+  "example_en": "My father is going to the hospital this morning, but he’s fine.",
+  "example_romaji": "Chichi wa asa kara byōin e ikimasu ga, genki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "病気",
+  "vocabulary_simplified": "びょうき",
+  "example_jp": "妹は病気で、今日は学校を休みます。",
+  "example_en": "My little sister is sick, so she’ll be absent from school today.",
+  "example_romaji": "Imōto wa byōki de, kyō wa gakkō o yasumimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "昼",
+  "vocabulary_simplified": "ひる",
+  "example_jp": "昼は学校で授業があり、夜は家で勉強します。",
+  "example_en": "During the day, there are classes at school, and at night I study at home.",
+  "example_romaji": "Hiru wa gakkō de jugyō ga ari, yoru wa ie de benkyō shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "昼御飯",
+  "vocabulary_simplified": "ひるごはん",
+  "example_jp": "昼御飯は友だちと公園で食べます。",
+  "example_en": "I eat lunch in the park with my friends.",
+  "example_romaji": "Hirugohan wa tomodachi to kōen de tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "広い",
+  "vocabulary_simplified": "ひろい",
+  "example_jp": "この道は広いので、車がたくさん通ります。",
+  "example_en": "This road is wide, so many cars pass through.",
+  "example_romaji": "Kono michi wa hiroi no de, kuruma ga takusan tōrimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "フィルム",
+  "vocabulary_simplified": "フィルム",
+  "example_jp": "このカメラは古いから、フィルムがいります。",
+  "example_en": "This camera is old, so it needs film.",
+  "example_romaji": "Kono kamera wa furui kara, firumu ga irimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "封筒",
+  "vocabulary_simplified": "ふうとう",
+  "example_jp": "写真を送るので、大きい封筒をください。",
+  "example_en": "I’m sending photos, so please give me a large envelope.",
+  "example_romaji": "Shashin o okuru no de, ōkii fūtō o kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "プール",
+  "vocabulary_simplified": "プール",
+  "example_jp": "夏休みは学校のプールで友だちと泳ぎます。",
+  "example_en": "During summer vacation, I swim with friends in the school pool.",
+  "example_romaji": "Natsuyasumi wa gakkō no pūru de tomodachi to oyogimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "フォーク",
+  "vocabulary_simplified": "フォーク",
+  "example_jp": "ケーキはフォークで食べてください。",
+  "example_en": "Please eat cake with a fork.",
+  "example_romaji": "Kēki wa fōku de tabete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ページ",
+  "vocabulary_simplified": "ページ",
+  "example_jp": "ノートの次のページを見てください。",
+  "example_en": "Please look at the next page of your notebook.",
+  "example_romaji": "Nōto no tsugi no pēji o mite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "下手",
+  "vocabulary_simplified": "へた",
+  "example_jp": "私は料理が下手だから、外で食べます。",
+  "example_en": "I'm bad at cooking, so I eat out.",
+  "example_romaji": "Watashi wa ryōri ga heta da kara, soto de tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ベッド",
+  "vocabulary_simplified": "ベッド",
+  "example_jp": "熱があるので、ベッドで休みます。",
+  "example_en": "I have a fever, so I'll rest in bed.",
+  "example_romaji": "Netsu ga aru no de, beddo de yasumimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ペット",
+  "vocabulary_simplified": "ペット",
+  "example_jp": "アパートではペットを飼えません。",
+  "example_en": "Pets are not allowed in the apartment.",
+  "example_romaji": "Apāto de wa petto o kaemasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "部屋",
+  "vocabulary_simplified": "へや",
+  "example_jp": "私の部屋は二階にあって、とても明るいです。",
+  "example_en": "My room is on the second floor and is very bright.",
+  "example_romaji": "Watashi no heya wa nikai ni atte, totemo akarui desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "辺",
+  "vocabulary_simplified": "へん",
+  "example_jp": "この辺に安い店がたくさんあります。",
+  "example_en": "There are many cheap shops around here.",
+  "example_romaji": "Kono hen ni yasui mise ga takusan arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ペン",
+  "vocabulary_simplified": "ペン",
+  "example_jp": "赤いペンで名前を書いてください。",
+  "example_en": "Please write your name with a red pen.",
+  "example_romaji": "Akai pen de namae o kaite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "勉強",
+  "vocabulary_simplified": "べんきょうする",
+  "example_jp": "夜は図書館で勉強をして、九時に帰ります。",
+  "example_en": "At night I study at the library and go home at nine.",
+  "example_romaji": "Yoru wa toshokan de benkyō o shite, kuji ni kaerimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "便利",
+  "vocabulary_simplified": "べんり",
+  "example_jp": "この部屋は駅に近いので、とても便利です。",
+  "example_en": "This room is close to the station, so it's very convenient.",
+  "example_romaji": "Kono heya wa eki ni chikai no de, totemo benri desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "帽子",
+  "vocabulary_simplified": "ぼうし",
+  "example_jp": "外は暑いので、帽子をかぶってください。",
+  "example_en": "It's hot outside, so please wear a hat.",
+  "example_romaji": "Soto wa atsui no de, bōshi o kabutte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ボールペン",
+  "vocabulary_simplified": "ボールペン",
+  "example_jp": "テストはボールペンで書きます。",
+  "example_en": "For the test, we write with a ballpoint pen.",
+  "example_romaji": "Tesuto wa bōrupen de kakimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ほか",
+  "vocabulary_simplified": "ほか",
+  "example_jp": "りんごのほかに、みかんも買います。",
+  "example_en": "Besides apples, I'll buy mandarins too.",
+  "example_romaji": "Ringo no hoka ni, mikan mo kaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ポケット",
+  "vocabulary_simplified": "ポケット",
+  "example_jp": "ズボンのポケットにコインが一枚だけある。",
+  "example_en": "There is only one coin in my pants pocket.",
+  "example_romaji": "Zubon no poketto ni koin ga ichi-mai dake aru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "欲しい",
+  "vocabulary_simplified": "ほしい",
+  "example_jp": "今は新しいかばんが欲しいです。",
+  "example_en": "Right now I want a new bag.",
+  "example_romaji": "Ima wa atarashii kaban ga hoshii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ポスト",
+  "vocabulary_simplified": "ポスト",
+  "example_jp": "手紙をポストに入れてから、学校へ行く。",
+  "example_en": "After putting the letter in the post box, I go to school.",
+  "example_romaji": "Tegami o posuto ni irete kara, gakkō e iku.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "細い",
+  "vocabulary_simplified": "ほそい",
+  "example_jp": "この糸は細いから、すぐ切れます。",
+  "example_en": "This thread is thin, so it breaks easily.",
+  "example_romaji": "Kono ito wa hosoi kara, sugu kiremasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ボタン",
+  "vocabulary_simplified": "ボタン",
+  "example_jp": "エレベーターのボタンを押してください。",
+  "example_en": "Please press the elevator button.",
+  "example_romaji": "Erebētā no botan o oshite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ホテル",
+  "vocabulary_simplified": "ホテル",
+  "example_jp": "駅の前に新しいホテルがあります。",
+  "example_en": "There is a new hotel in front of the station.",
+  "example_romaji": "Eki no mae ni atarashii hoteru ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "本",
+  "vocabulary_simplified": "ほん",
+  "example_jp": "母は毎晩、私に本を読んでくれます。",
+  "example_en": "Every night, my mother reads a book to me.",
+  "example_romaji": "Haha wa maiban, watashi ni hon o yonde kuremasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "本棚",
+  "vocabulary_simplified": "ほんだな",
+  "example_jp": "図書館の部屋に高い本棚がならんでいます。",
+  "example_en": "Tall bookshelves are lined up in the library room.",
+  "example_romaji": "Toshokan no heya ni takai hondana ga narande imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "ほんとう",
+  "vocabulary_simplified": "ほんとう",
+  "example_jp": "友だちが言ったことは、ほんとうですか。",
+  "example_en": "Is what my friend said true?",
+  "example_romaji": "Tomodachi ga itta koto wa, hontō desu ka.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "毎朝",
+  "vocabulary_simplified": "まいあさ",
+  "example_jp": "毎朝六時に起きて、近くを走ります。",
+  "example_en": "I get up at six every morning and run nearby.",
+  "example_romaji": "Maiasa roku-ji ni okite, chikaku o hashirimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "毎月",
+  "vocabulary_simplified": "まいげつ/まいつき",
+  "example_jp": "私は毎月家に手紙を送りますが、電話もします。",
+  "example_en": "I send a letter home every month, and I also call.",
+  "example_romaji": "Watashi wa maitsuki ie ni tegami o okurimasu ga, denwa mo shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "毎週",
+  "vocabulary_simplified": "まいしゅう",
+  "example_jp": "兄は毎週土曜日にサッカーをします。",
+  "example_en": "My older brother plays soccer every Saturday.",
+  "example_romaji": "Ani wa maishū doyōbi ni sakkā o shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "窓",
+  "vocabulary_simplified": "まど",
+  "example_jp": "雨が強いので、窓をしっかり閉めてください。",
+  "example_en": "The rain is heavy, so please close the window tightly.",
+  "example_romaji": "Ame ga tsuyoi no de, mado o shikkari shimete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "丸い",
+  "vocabulary_simplified": "まるい",
+  "example_jp": "西の空に、丸い月がゆっくり出てきた。",
+  "example_en": "In the western sky, a round moon slowly appeared.",
+  "example_romaji": "Nishi no sora ni, marui tsuki ga yukkuri dete kita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "万",
+  "vocabulary_simplified": "まん",
+  "example_jp": "先生は十の次は百、その次は千、その次は万と教えた。",
+  "example_en": "The teacher taught that after ten comes a hundred, then a thousand, then ten thousand.",
+  "example_romaji": "Sensei wa jū no tsugi wa hyaku, sono tsugi wa sen, sono tsugi wa man to oshieta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "万年筆",
+  "vocabulary_simplified": "まんねんひつ",
+  "example_jp": "父はインクを入れて使う万年筆を大事にしている。",
+  "example_en": "My father cherishes the fountain pen that you fill with ink.",
+  "example_romaji": "Chichi wa inku o irete tsukau mannenhitsu o daiji ni shite iru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "磨く",
+  "vocabulary_simplified": "みがく",
+  "example_jp": "毎朝、歯を磨くことを子どもに教えています。",
+  "example_en": "I teach my children to brush their teeth every morning.",
+  "example_romaji": "Maiasa, ha o migaku koto o kodomo ni oshiete imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "右",
+  "vocabulary_simplified": "みぎ",
+  "example_jp": "駅を出て左ではなく右にトイレがあります。",
+  "example_en": "Exit the station; the restroom is on the right, not the left.",
+  "example_romaji": "Eki o dete hidari de wa naku migi ni toire ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "短い",
+  "vocabulary_simplified": "みじかい",
+  "example_jp": "この鉛筆は短いから、新しいのを出そう。",
+  "example_en": "This pencil is short, so let's take out a new one.",
+  "example_romaji": "Kono enpitsu wa mijikai kara, atarashii no o dasō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "水",
+  "vocabulary_simplified": "みず",
+  "example_jp": "スポーツの後は水をたくさん飲みましょう。",
+  "example_en": "After sports, let's drink plenty of water.",
+  "example_romaji": "Supōtsu no ato wa mizu o takusan nomimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "店",
+  "vocabulary_simplified": "みせ",
+  "example_jp": "駅前の古い店で、母の誕生日のケーキを買った。",
+  "example_en": "At the old shop in front of the station, I bought a cake for my mother's birthday.",
+  "example_romaji": "Ekimae no furui mise de, haha no tanjōbi no kēki o katta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "見せる",
+  "vocabulary_simplified": "みせる",
+  "example_jp": "後で旅行の写真を見せるから、ここで待ってね。",
+  "example_en": "I'll show you the travel photos later, so wait here, okay.",
+  "example_romaji": "Ato de ryokō no shashin o miseru kara, koko de matte ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "道",
+  "vocabulary_simplified": "みち",
+  "example_jp": "この道はせまくて、車が二台は通れない。",
+  "example_en": "This road is narrow, so two cars can't pass.",
+  "example_romaji": "Kono michi wa semakute, kuruma ga nidai wa tōrenai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "三日",
+  "vocabulary_simplified": "みっか",
+  "example_jp": "旅行は三日だけで、すぐに家へ帰ります。",
+  "example_en": "The trip is only three days, and I'll return home soon.",
+  "example_romaji": "Ryokō wa mikka dake de, sugu ni ie e kaerimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "毎日",
+  "vocabulary_simplified": "まいにち",
+  "example_jp": "母は毎日会社へ行って、六時に帰ります。",
+  "example_en": "My mother goes to the office every day and comes home at six.",
+  "example_romaji": "Haha wa mainichi kaisha e itte, rokuji ni kaerimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "毎年",
+  "vocabulary_simplified": "まいねん/まいとし",
+  "example_jp": "この町では毎年四月に大きい祭りがあります。",
+  "example_en": "In this town, there is a big festival every April.",
+  "example_romaji": "Kono machi de wa maitoshi shigatsu ni ōkii matsuri ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "毎晩",
+  "vocabulary_simplified": "まいばん",
+  "example_jp": "私は毎晩十時にねて、六時におきます。",
+  "example_en": "I go to bed at ten every night and get up at six.",
+  "example_romaji": "Watashi wa maiban jūji ni nete, rokuji ni okimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "前",
+  "vocabulary_simplified": "まえ",
+  "example_jp": "テストの前に、ノートをもう一度見ます。",
+  "example_en": "Before the test, I look over my notes once more.",
+  "example_romaji": "Tesuto no mae ni, nōto o mō ichido mimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "曲る",
+  "vocabulary_simplified": "まがる",
+  "example_jp": "角を右に曲ると、コンビニがあります。",
+  "example_en": "If you turn right at the corner, there’s a convenience store.",
+  "example_romaji": "Kado o migi ni magaru to, konbini ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "まずい",
+  "vocabulary_simplified": "まずい",
+  "example_jp": "この店のカレーは冷たくて、まずい。",
+  "example_en": "The curry at this shop is cold and tastes bad.",
+  "example_romaji": "Kono mise no karē wa tsumetakute, mazui.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "また",
+  "vocabulary_simplified": "また",
+  "example_jp": "明日またここで三時に会いましょう。",
+  "example_en": "Let’s meet here again at three tomorrow.",
+  "example_romaji": "Ashita mata koko de sanji ni aimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "まだ",
+  "vocabulary_simplified": "まだ",
+  "example_jp": "まだ宿題が終わっていませんから、出かけません。",
+  "example_en": "I haven’t finished my homework yet, so I won’t go out.",
+  "example_romaji": "Mada shukudai ga owatte imasen kara, dekakemasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "町",
+  "vocabulary_simplified": "まち",
+  "example_jp": "この町は小さいけれど、人がとても親切です。",
+  "example_en": "This town is small, but people are very kind.",
+  "example_romaji": "Kono machi wa chiisai keredo, hito ga totemo shinsetsu desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "待つ",
+  "vocabulary_simplified": "まつ",
+  "example_jp": "バスが来るまで、ここで友だちと待つ。",
+  "example_en": "I’ll wait here with my friend until the bus comes.",
+  "example_romaji": "Basu ga kuru made, koko de tomodachi to matsu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "まっすぐ",
+  "vocabulary_simplified": "まっすぐ",
+  "example_jp": "この道をまっすぐ行くと、駅に着きます。",
+  "example_en": "If you go straight on this road, you’ll arrive at the station.",
+  "example_romaji": "Kono michi o massugu iku to, eki ni tsukimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "マッチ",
+  "vocabulary_simplified": "マッチ",
+  "example_jp": "火をつけたいので、マッチを買いました。",
+  "example_en": "I want to light a fire, so I bought matches.",
+  "example_romaji": "Hi o tsuketai no de, macchi o kaimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "三つ",
+  "vocabulary_simplified": "みっつ",
+  "example_jp": "赤いりんごを三つください、家で食べます。",
+  "example_en": "Please give me three red apples; I’ll eat them at home.",
+  "example_romaji": "Akai ringo o mittsu kudasai, ie de tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "緑",
+  "vocabulary_simplified": "みどり",
+  "example_jp": "山が多いこの町は、春になると緑がきれいです。",
+  "example_en": "In this town with many mountains, the green is beautiful in spring.",
+  "example_romaji": "Yama ga ōi kono machi wa, haru ni naru to midori ga kirei desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "皆さん",
+  "vocabulary_simplified": "みなさん",
+  "example_jp": "皆さん、静かに座って先生を見てください。",
+  "example_en": "Everyone, please sit quietly and look at the teacher.",
+  "example_romaji": "Minasan, shizuka ni suwatte sensei o mite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "南",
+  "vocabulary_simplified": "みなみ",
+  "example_jp": "この地図では上が北、下が南です。",
+  "example_en": "On this map, the top is north and the bottom is south.",
+  "example_romaji": "Kono chizu de wa ue ga kita, shita ga minami desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "耳",
+  "vocabulary_simplified": "みみ",
+  "example_jp": "大きい音で耳がとても痛くなりました。",
+  "example_en": "Because of the loud sound, my ears became very painful.",
+  "example_romaji": "Ōkii oto de mimi ga totemo itaku narimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "見る 観る",
+  "vocabulary_simplified": "みる",
+  "example_jp": "映画は見る 観るのが好きで、友だちとも話します。",
+  "example_en": "I like to watch movies, and I also talk with friends.",
+  "example_romaji": "Eiga wa miru miru no ga suki de, tomodachi to mo hanashimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "みんな",
+  "vocabulary_simplified": "みんな",
+  "example_jp": "みんなは公園で昼ごはんを食べています。",
+  "example_en": "Everyone is eating lunch at the park.",
+  "example_romaji": "Minna wa kōen de hirugohan o tabete imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "六日",
+  "vocabulary_simplified": "むいか",
+  "example_jp": "来週の六日にテストがあり、早く起きます。",
+  "example_en": "There is a test on the sixth next week, so I’ll get up early.",
+  "example_romaji": "Raishū no muika ni tesuto ga ari, hayaku okimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "600"
+ },
+ {
+  "vocabulary_original": "向こう",
+  "vocabulary_simplified": "むこう",
+  "example_jp": "駅の向こうに大きい公園があります。",
+  "example_en": "There is a big park on the other side of the station.",
+  "example_romaji": "Eki no mukō ni ōkii kōen ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "難しい",
+  "vocabulary_simplified": "むずかしい",
+  "example_jp": "この問題はとても難しいので、先生に聞きます。",
+  "example_en": "This problem is very difficult, so I will ask the teacher.",
+  "example_romaji": "Kono mondai wa totemo muzukashii no de, sensei ni kikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "六つ",
+  "vocabulary_simplified": "むっつ",
+  "example_jp": "テーブルにコップを六つ並べてください。",
+  "example_en": "Please line up six cups on the table.",
+  "example_romaji": "Tēburu ni koppu o muttsu narabete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "村",
+  "vocabulary_simplified": "むら",
+  "example_jp": "小さな村に友だちの家があります。",
+  "example_en": "My friend’s house is in a small village.",
+  "example_romaji": "Chīsana mura ni tomodachi no ie ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "目",
+  "vocabulary_simplified": "め",
+  "example_jp": "ごみが入って、右の目がとても痛いです。",
+  "example_en": "Some dust got in, and my right eye really hurts.",
+  "example_romaji": "Gomi ga haitte, migi no me ga totemo itai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "メートル",
+  "vocabulary_simplified": "メートル",
+  "example_jp": "この道は一メートルしかなくて、二人は通れません。",
+  "example_en": "This path is only one meter wide, so two people can’t pass.",
+  "example_romaji": "Kono michi wa ichi mētoru shika nakute, futari wa tōremasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "眼鏡",
+  "vocabulary_simplified": "めがね",
+  "example_jp": "小さい字が見えないので、眼鏡をかけます。",
+  "example_en": "I can’t see small letters, so I’ll put on my glasses.",
+  "example_romaji": "Chīsai ji ga mienai no de, megane o kakemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "もう",
+  "vocabulary_simplified": "もう",
+  "example_jp": "もう宿題は終わったから、遊びに行こう。",
+  "example_en": "I’ve already finished my homework, so let’s go out and play.",
+  "example_romaji": "Mō shukudai wa owatta kara, asobi ni ikō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "もう一度",
+  "vocabulary_simplified": "もういちど",
+  "example_jp": "すみません、もう一度ゆっくり言ってください。",
+  "example_en": "Excuse me, please say it slowly one more time.",
+  "example_romaji": "Sumimasen, mō ichido yukkuri itte kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "木曜日",
+  "vocabulary_simplified": "もくようび",
+  "example_jp": "木曜日はテストがあるので、早く寝ます。",
+  "example_en": "I have a test on Thursday, so I’ll go to bed early.",
+  "example_romaji": "Mokuyōbi wa tesuto ga aru no de, hayaku nemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "持つ",
+  "vocabulary_simplified": "もつ",
+  "example_jp": "重い箱を持つのは大変だから、手伝って。",
+  "example_en": "It’s hard to carry a heavy box, so please help.",
+  "example_romaji": "Omoi hako o motsu no wa taihen dakara, tetsudatte.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "もっと",
+  "vocabulary_simplified": "もっと",
+  "example_jp": "テストはよかったけど、もっと練習したいです。",
+  "example_en": "The test went well, but I want to practice more.",
+  "example_romaji": "Tesuto wa yokatta kedo, motto renshū shitai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "物",
+  "vocabulary_simplified": "もの",
+  "example_jp": "この棚には人ではなく、物だけを置いてください。",
+  "example_en": "Please put only objects on this shelf, not people.",
+  "example_romaji": "Kono tana ni wa hito de wa naku, mono dake o oite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "門",
+  "vocabulary_simplified": "もん",
+  "example_jp": "学校の門の前で先生にあいさつしました。",
+  "example_en": "I greeted the teacher in front of the school gate.",
+  "example_romaji": "Gakkō no mon no mae de sensei ni aisatsu shimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "問題",
+  "vocabulary_simplified": "もんだい",
+  "example_jp": "テストの問題をよく読んでから、書いてください。",
+  "example_en": "Read the test questions carefully before writing.",
+  "example_romaji": "Tesuto no mondai o yoku yonde kara, kaite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "八百屋",
+  "vocabulary_simplified": "やおや",
+  "example_jp": "夕方、八百屋で新しいトマトを買いました。",
+  "example_en": "In the evening, I bought fresh tomatoes at the greengrocer’s.",
+  "example_romaji": "Yūgata, yaoya de atarashii tomato o kaimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "野菜",
+  "vocabulary_simplified": "やさい",
+  "example_jp": "サラダには野菜だけを入れてください。",
+  "example_en": "Please put only vegetables in the salad.",
+  "example_romaji": "Sarada ni wa yasai dake o irete kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "易しい",
+  "vocabulary_simplified": "やさしい",
+  "example_jp": "この問題はとても易しいです、子どもでもできる。",
+  "example_en": "This problem is very easy; even a child can do it.",
+  "example_romaji": "Kono mondai wa totemo yasashii desu, kodomo demo dekiru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "安い",
+  "vocabulary_simplified": "やすい",
+  "example_jp": "この靴は高く見えるけど、とても安い。",
+  "example_en": "These shoes look expensive, but they are very cheap.",
+  "example_romaji": "Kono kutsu wa takaku mieru kedo, totemo yasui.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "休み",
+  "vocabulary_simplified": "やすみ",
+  "example_jp": "学校は金曜日から三日の休みです。",
+  "example_en": "The school has a three-day break starting Friday.",
+  "example_romaji": "Gakkō wa kin'yōbi kara mikka no yasumi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "休む",
+  "vocabulary_simplified": "やすむ",
+  "example_jp": "おなかが痛いから、今日は学校を休む。",
+  "example_en": "My stomach hurts, so I will take the day off from school today.",
+  "example_romaji": "Onaka ga itai kara, kyō wa gakkō o yasumu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "八つ",
+  "vocabulary_simplified": "やっつ",
+  "example_jp": "小さいりんごを八つくださいね。",
+  "example_en": "Please give me eight small apples.",
+  "example_romaji": "Chīsai ringo o yattsu kudasai ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "山",
+  "vocabulary_simplified": "やま",
+  "example_jp": "土曜日に山に登って、弁当を食べた。",
+  "example_en": "On Saturday I climbed a mountain and ate a bento.",
+  "example_romaji": "Doyōbi ni yama ni nobotte, bentō o tabeta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "やる",
+  "vocabulary_simplified": "やる",
+  "example_jp": "父は毎朝、庭で犬にえさをやる。",
+  "example_en": "My father gives food to the dog in the yard every morning.",
+  "example_romaji": "Chichi wa mai asa, niwa de inu ni esa o yaru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "夕方",
+  "vocabulary_simplified": "ゆうがた",
+  "example_jp": "夕方になると、空が赤くなります。",
+  "example_en": "In the evening, the sky turns red.",
+  "example_romaji": "Yūgata ni naru to, sora ga akaku narimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "夕飯",
+  "vocabulary_simplified": "ゆうはん",
+  "example_jp": "今日は家で七時に夕飯を食べます。",
+  "example_en": "Today we will eat dinner at home at seven o’clock.",
+  "example_romaji": "Kyō wa ie de shichiji ni yūhan o tabemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "郵便局",
+  "vocabulary_simplified": "ゆうびんきょく",
+  "example_jp": "切手を買うために郵便局へ行きます。",
+  "example_en": "I’m going to the post office to buy stamps.",
+  "example_romaji": "Kitte o kau tame ni yūbinkyoku e ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "昨夜",
+  "vocabulary_simplified": "ゆうべ",
+  "example_jp": "昨夜は雨が強くて、眠れなかった。",
+  "example_en": "Last night the rain was heavy, and I couldn’t sleep.",
+  "example_romaji": "Yūbe wa ame ga tsuyokute, nemurenakatta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "有名",
+  "vocabulary_simplified": "ゆうめい",
+  "example_jp": "この町は歴史でとても有名です。",
+  "example_en": "This town is very famous for its history.",
+  "example_romaji": "Kono machi wa rekishi de totemo yūmei desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "雪",
+  "vocabulary_simplified": "ゆき",
+  "example_jp": "昨日の夜、雪が少し降りました。",
+  "example_en": "It snowed a little last night.",
+  "example_romaji": "Kinō no yoru, yuki ga sukoshi furimashita.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "ゆっくりと",
+  "vocabulary_simplified": "ゆっくりと",
+  "example_jp": "おばあさんはゆっくりと歩きます。",
+  "example_en": "Grandma walks slowly.",
+  "example_romaji": "Obāsan wa yukkuri to arukimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "八日",
+  "vocabulary_simplified": "ようか",
+  "example_jp": "来週の八日は母の誕生日ですよ。",
+  "example_en": "The 8th next week is my mother's birthday.",
+  "example_romaji": "Raishū no yōka wa haha no tanjōbi desu yo.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "洋服",
+  "vocabulary_simplified": "ようふく",
+  "example_jp": "この店は着物ではなく洋服を売ります。",
+  "example_en": "This shop sells Western clothes, not kimonos.",
+  "example_romaji": "Kono mise wa kimono de wa naku yōfuku o urimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "よく",
+  "vocabulary_simplified": "よく",
+  "example_jp": "この町は冬に雨がよく降ります。",
+  "example_en": "It often rains in this town in winter.",
+  "example_romaji": "Kono machi wa fuyu ni ame ga yoku furimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "横",
+  "vocabulary_simplified": "よこ",
+  "example_jp": "疲れたので横になって少し休みます。",
+  "example_en": "I'm tired, so I'll lie down and rest a little.",
+  "example_romaji": "Tsukareta no de yoko ni natte sukoshi yasumimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "四日",
+  "vocabulary_simplified": "よっか",
+  "example_jp": "来月の四日は友だちの誕生日です。",
+  "example_en": "The 4th of next month is my friend's birthday.",
+  "example_romaji": "Raigetsu no yokka wa tomodachi no tanjōbi desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "四つ",
+  "vocabulary_simplified": "よっつ",
+  "example_jp": "すみません、りんごを四つください。",
+  "example_en": "Excuse me, please give me four apples.",
+  "example_romaji": "Sumimasen, ringo o yottsu kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "呼ぶ",
+  "vocabulary_simplified": "よぶ",
+  "example_jp": "危ないときは大きな声で人を呼ぶ。",
+  "example_en": "When it's dangerous, call someone in a loud voice.",
+  "example_romaji": "Abunai toki wa ōkina koe de hito o yobu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "読む",
+  "vocabulary_simplified": "よむ",
+  "example_jp": "寝る前に本を読むのが好きです。",
+  "example_en": "I like to read books before going to bed.",
+  "example_romaji": "Neru mae ni hon o yomu no ga suki desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "夜",
+  "vocabulary_simplified": "よる",
+  "example_jp": "夜はとても静かで、星がきれいです。",
+  "example_en": "At night it's very quiet, and the stars are beautiful.",
+  "example_romaji": "Yoru wa totemo shizuka de, hoshi ga kirei desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "渡る",
+  "vocabulary_simplified": "わたる",
+  "example_jp": "毎朝、川にかかる古い橋を渡る。",
+  "example_en": "Every morning, I cross the old bridge over the river.",
+  "example_romaji": "Maiasa, kawa ni kakaru furui hashi o wataru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "悪い",
+  "vocabulary_simplified": "わるい",
+  "example_jp": "気分が悪いので、先に帰って休みます。",
+  "example_en": "I feel sick, so I'll head home first and rest.",
+  "example_romaji": "Kibun ga warui node, saki ni kaette yasumimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "より、ほう",
+  "vocabulary_simplified": "より、ほう",
+  "example_jp": "「より、ほう」を使って文を作りましょう。",
+  "example_en": "Let's make a sentence using \"yori, hō.\"",
+  "example_romaji": "\"Yori, hō\" o tsukatte bun o tsukurimashō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "冷蔵庫",
+  "vocabulary_simplified": "れいぞうこ",
+  "example_jp": "冷蔵庫に入れなかった肉が悪くなった。",
+  "example_en": "The meat I didn’t put in the refrigerator went bad.",
+  "example_romaji": "Reizōko ni irenakatta niku ga waruku natta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "レコード",
+  "vocabulary_simplified": "レコード",
+  "example_jp": "父は古いレコードを聞いて掃除する。",
+  "example_en": "My dad listens to old records and cleans.",
+  "example_romaji": "Chichi wa furui rekōdo o kiite sōji suru.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "レストラン",
+  "vocabulary_simplified": "レストラン",
+  "example_jp": "駅の前のレストランは安くておいしい。",
+  "example_en": "The restaurant in front of the station is cheap and tasty.",
+  "example_romaji": "Eki no mae no resutoran wa yasukute oishii.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "練習",
+  "vocabulary_simplified": "れんしゅうする",
+  "example_jp": "毎朝、ピアノの練習を三十分します。",
+  "example_en": "I practice piano for thirty minutes every morning.",
+  "example_romaji": "Maiasa, piano no renshū o sanjuppun shimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "廊下",
+  "vocabulary_simplified": "ろうか",
+  "example_jp": "雨の日は、ぬれた靴で廊下を走らないで。",
+  "example_en": "On rainy days, don’t run in the hallway with wet shoes.",
+  "example_romaji": "Ame no hi wa, nureta kutsu de rōka o hashiranaide.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "六",
+  "vocabulary_simplified": "ろく",
+  "example_jp": "答えは六です。ノートに大きく書いてください。",
+  "example_en": "The answer is six. Please write it big in your notebook.",
+  "example_romaji": "Kotae wa roku desu. Nōto ni ōkiku kaite kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "ワイシャツ",
+  "vocabulary_simplified": "ワイシャツ",
+  "example_jp": "仕事の前に白いワイシャツに着替えた。",
+  "example_en": "I changed into a white dress shirt before work.",
+  "example_romaji": "Shigoto no mae ni shiroi waishatsu ni kigaeta.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "若い",
+  "vocabulary_simplified": "わかい",
+  "example_jp": "あの若い先生はサッカーが上手だ。",
+  "example_en": "That young teacher is good at soccer.",
+  "example_romaji": "Ano wakai sensei wa sakkā ga jōzu da.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "分かる",
+  "vocabulary_simplified": "わかる",
+  "example_jp": "この話なら、子どもでも分かると思う。",
+  "example_en": "If it’s this story, even kids can understand, I think.",
+  "example_romaji": "Kono hanashi nara, kodomo demo wakaru to omō.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "忘れる",
+  "vocabulary_simplified": "わすれる",
+  "example_jp": "宿題を忘れると、先生に怒られます。",
+  "example_en": "If you forget your homework, you will be scolded by the teacher.",
+  "example_romaji": "Shukudai o wasureru to, sensei ni okoraremasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "私",
+  "vocabulary_simplified": "わたくし",
+  "example_jp": "こんにちは、私は田中と申します。",
+  "example_en": "Hello, I am Tanaka.",
+  "example_romaji": "Konnichiwa, watakushi wa Tanaka to mōshimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "渡す",
+  "vocabulary_simplified": "わたす",
+  "example_jp": "明日、駅でチケットを渡すから来てね。",
+  "example_en": "I’ll hand you the ticket at the station tomorrow, so come, okay?",
+  "example_romaji": "Ashita, eki de chiketto o watasu kara kite ne.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "弱い",
+  "vocabulary_simplified": "よわい",
+  "example_jp": "この薬は弱いから、痛みがまだ消えません。",
+  "example_en": "This medicine is weak, so the pain still hasn’t gone away.",
+  "example_romaji": "Kono kusuri wa yowai kara, itami ga mada kiemasen.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "来月",
+  "vocabulary_simplified": "らいげつ",
+  "example_jp": "国へ帰る日は来月三日の午前です。",
+  "example_en": "The day I go back to my country is the morning of the 3rd next month.",
+  "example_romaji": "Kuni e kaeru hi wa raigetsu mikka no gozen desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "来週",
+  "vocabulary_simplified": "らいしゅう",
+  "example_jp": "来週の火曜日に漢字のテストがあります。",
+  "example_en": "There is a kanji test next Tuesday.",
+  "example_romaji": "Raishū no kayōbi ni kanji no tesuto ga arimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "来年",
+  "vocabulary_simplified": "らいねん",
+  "example_jp": "来年の一月に新しい仕事を始めます。",
+  "example_en": "I will start a new job in January next year.",
+  "example_romaji": "Rainen no ichigatsu ni atarashii shigoto o hajimemasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "ラジオ",
+  "vocabulary_simplified": "ラジオ",
+  "example_jp": "車ではラジオをつけて、天気のニュースを聞きます。",
+  "example_en": "In the car, I turn on the radio and listen to the weather news.",
+  "example_romaji": "Kuruma de wa rajio o tsukete, tenki no nyūsu o kikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "ラジカセ",
+  "vocabulary_simplified": "ラジカセ",
+  "example_jp": "父の古いテープを聞くために、ラジカセを使います。",
+  "example_en": "I use a radio-cassette player to listen to my father’s old tapes.",
+  "example_romaji": "Chichi no furui tēpu o kiku tame ni, rajikase o tsukaimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "りっぱ",
+  "vocabulary_simplified": "りっぱ",
+  "example_jp": "この図書館はりっぱですから、写真を撮りたいです。",
+  "example_en": "This library is splendid, so I want to take photos.",
+  "example_romaji": "Kono toshokan wa rippa desu kara, shashin o toritai desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "留学生",
+  "vocabulary_simplified": "りゅうがくせい",
+  "example_jp": "私のクラスには中国からの留学生が二人います。",
+  "example_en": "There are two international students from China in my class.",
+  "example_romaji": "Watashi no kurasu ni wa Chūgoku kara no ryūgakusei ga futari imasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "両親",
+  "vocabulary_simplified": "りょうしん",
+  "example_jp": "両親は東京に住んでいて、月に一度会います。",
+  "example_en": "My parents live in Tokyo, and I see them once a month.",
+  "example_romaji": "Ryōshin wa Tōkyō ni sunde ite, tsuki ni ichido aimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "料理",
+  "vocabulary_simplified": "りょうり",
+  "example_jp": "休みの日は料理を作るのがいちばん楽しいです。",
+  "example_en": "On my days off, I enjoy cooking the most.",
+  "example_romaji": "Yasumi no hi wa ryōri o tsukuru no ga ichiban tanoshii desu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "旅行",
+  "vocabulary_simplified": "りょこう",
+  "example_jp": "夏休みに家族と山へ旅行に行きます。",
+  "example_en": "During summer vacation, I will go on a trip to the mountains with my family.",
+  "example_romaji": "Natsuyasumi ni kazoku to yama e ryokō ni ikimasu.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ },
+ {
+  "vocabulary_original": "零",
+  "vocabulary_simplified": "れい",
+  "example_jp": "この問題の正しい答えは零ですから、忘れないでください。",
+  "example_en": "The correct answer to this problem is zero, so please don’t forget it.",
+  "example_romaji": "Kono mondai no tadashii kotae wa rei desu kara, wasurenaide kudasai.",
+  "p_tag": "JLPT_N5",
+  "s_tag": "700"
+ }
+]

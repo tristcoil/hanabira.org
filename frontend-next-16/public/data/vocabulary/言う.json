@@ -1,0 +1,228 @@
+{
+  "word": "言う",
+  "reading": "いう",
+  "english": "to say, to tell",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_言う.mp3",
+  "jmdict": {
+    "original": "言う",
+    "hiragana": "いう",
+    "englishTranslations": [
+      "to say, to tell"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "言",
+      "meanings": [
+        "say",
+        "word"
+      ],
+      "onReadings": [
+        "ゲン",
+        "ゴン"
+      ],
+      "kunReadings": [
+        "い.う",
+        "こと"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は私にありがとうと言いました。",
+      "romaji": "Kare wa watashi ni arigatou to iimashita.",
+      "english": "He said thank you to me."
+    }
+  ],
+  "synonyms": {
+    "word": "言う",
+    "meaning": "to say, to tell",
+    "readings": [
+      "いう"
+    ],
+    "children": [
+      {
+        "word": "話す",
+        "readings": [
+          "はなす"
+        ],
+        "meaning": "to talk, to speak",
+        "usage": "Having a conversation",
+        "children": []
+      },
+      {
+        "word": "おっしゃる",
+        "readings": [
+          "おっしゃる"
+        ],
+        "meaning": "to say (honorific)",
+        "usage": "Respectful form",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "言う",
+    "meaning": "to say, to tell",
+    "readings": [
+      "いう"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "言う",
+    "readings": [
+      "いう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "言います",
+        "readings": [
+          "いいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "言いました",
+            "readings": [
+              "いいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "言いません",
+            "readings": [
+              "いいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "言いませんでした",
+            "readings": [
+              "いいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "言う",
+        "readings": [
+          "いう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "言った",
+            "readings": [
+              "いった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "言わない",
+            "readings": [
+              "いわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "言わなかった",
+            "readings": [
+              "いわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "言って",
+        "readings": [
+          "いって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "言っている",
+            "readings": [
+              "いっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "言える",
+        "readings": [
+          "いえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "言おう",
+        "readings": [
+          "いおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "言えば",
+        "readings": [
+          "いえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "言う",
+    "meaning": "to say, to tell",
+    "readings": [
+      "いう"
+    ],
+    "children": [
+      {
+        "word": "ありがとうと言う",
+        "readings": [
+          "ありがとうという"
+        ],
+        "meaning": "to say thank you",
+        "children": []
+      },
+      {
+        "word": "何と言う",
+        "readings": [
+          "なんという"
+        ],
+        "meaning": "what do you call ~?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:08:02.071Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

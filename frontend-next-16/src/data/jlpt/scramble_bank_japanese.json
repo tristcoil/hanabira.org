@@ -1,0 +1,1724 @@
+[
+  {
+    "id": "N5-001",
+    "level": "N5",
+    "pieces": [
+      "仕事が簡単に",
+      "なるように、",
+      "やり方を",
+      "早くします"
+    ],
+    "suffix": "。",
+    "translation": "I will make the way of doing things faster so that the work becomes easier.",
+    "grammar": "い-Adjective く します (i-Adjective ku shimasu)",
+    "audio": "/audio/japanese/grammar/s_い-Adjective_く_します_i-Adjective_ku_shimasu_20250209_仕事が簡単になるようにやり方を早くします.mp3"
+  },
+  {
+    "id": "N5-002",
+    "level": "N5",
+    "pieces": [
+      "彼は",
+      "綺麗で",
+      "優しい女性が",
+      "好きです"
+    ],
+    "suffix": "。",
+    "translation": "He likes women who are beautiful and kind.",
+    "grammar": "な-Adjective で～ (na-Adjective de~)",
+    "audio": "/audio/japanese/grammar/s_な-Adjective_で～_na-Adjective_de_20250209_彼は綺麗で優しい女性が好きです.mp3"
+  },
+  {
+    "id": "N5-003",
+    "level": "N5",
+    "pieces": [
+      "電車かバスを",
+      "使って、",
+      "学校に",
+      "行くつもりです"
+    ],
+    "suffix": "。",
+    "translation": "I plan to go to school using either the train or the bus.",
+    "grammar": "Noun か Noun か～ (Noun ka Noun ka～)",
+    "audio": "/audio/japanese/grammar/s_Noun_か_Noun_か～_Noun_ka_Noun_ka～_20250209_電車かバスを使って学校に行くつもりです.mp3"
+  },
+  {
+    "id": "N5-005",
+    "level": "N5",
+    "pieces": [
+      "買い物を",
+      "終えたら、",
+      "家に",
+      "帰ります"
+    ],
+    "suffix": "。",
+    "translation": "After finishing shopping, I will go back home.",
+    "grammar": "Noun に 帰ります (Noun ni kaerimasu)",
+    "audio": "/audio/japanese/grammar/s_Noun_に_帰ります_Noun_ni_kaerimasu_20250209_買い物を終えたら家に帰ります.mp3"
+  },
+  {
+    "id": "N5-006",
+    "level": "N5",
+    "pieces": [
+      "この靴を",
+      "買うか迷っていますが、",
+      "赤い色の方に",
+      "します"
+    ],
+    "suffix": "。",
+    "translation": "I'm wondering whether to buy these shoes, but I'll go with the red ones.",
+    "grammar": "Noun に します (Noun ni shimasu)",
+    "audio": "/audio/japanese/grammar/s_Noun_に_します_Noun_ni_shimasu_20250209_この靴を買うか迷っていますが赤い色の方にします.mp3"
+  },
+  {
+    "id": "N5-007",
+    "level": "N5",
+    "pieces": [
+      "今晩、",
+      "父が",
+      "駅に",
+      "迎えに来ます"
+    ],
+    "suffix": "。",
+    "translation": "Tonight, my father will come to pick me up at the station.",
+    "grammar": "Noun に 来ます (Noun ni kimasu)",
+    "audio": "/audio/japanese/grammar/s_Noun_に_来ます_Noun_ni_kimasu_20250209_今晩父が駅に迎えに来ます.mp3",
+    "alsoAccept": [
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N5-008",
+    "level": "N5",
+    "pieces": [
+      "映画のあとで、",
+      "レストランで",
+      "夕食を",
+      "食べました"
+    ],
+    "suffix": "。",
+    "translation": "After the movie, we ate dinner at a restaurant.",
+    "grammar": "Noun の あとで (Noun no atode)",
+    "audio": "/audio/japanese/grammar/s_Noun_の_あとで_Noun_no_atode_20250209_映画のあとでレストランで夕食を食べました.mp3"
+  },
+  {
+    "id": "N5-011",
+    "level": "N5",
+    "pieces": [
+      "宿題を",
+      "したあとで、",
+      "テレビを",
+      "見ました"
+    ],
+    "suffix": "。",
+    "translation": "After doing my homework, I watched TV.",
+    "grammar": "Verb た あとで (ta ato de)",
+    "audio": "/audio/japanese/grammar/s_Verb_た_あとで_ta_ato_de_20250209_宿題をしたあとでテレビを見ました.mp3"
+  },
+  {
+    "id": "N5-012",
+    "level": "N5",
+    "pieces": [
+      "買い物を",
+      "して、",
+      "家に",
+      "帰りましょう"
+    ],
+    "suffix": "。",
+    "translation": "Let's go shopping and then go home.",
+    "grammar": "Verb て～ (Verb + te～)",
+    "audio": "/audio/japanese/grammar/s_Verb_て～_Verb_+_te～_20250209_買い物をして家に帰りましょう.mp3"
+  },
+  {
+    "id": "N5-013",
+    "level": "N5",
+    "pieces": [
+      "宿題を",
+      "してから、",
+      "テレビを",
+      "見ました"
+    ],
+    "suffix": "。",
+    "translation": "I watched TV after doing my homework.",
+    "grammar": "Verb てから～ (〜te kara)",
+    "audio": "/audio/japanese/grammar/s_Verb_てから～_te_kara_20250209_宿題をしてからテレビを見ました.mp3"
+  },
+  {
+    "id": "N5-014",
+    "level": "N5",
+    "pieces": [
+      "冷蔵庫に入れると、",
+      "溶けたアイスクリームは",
+      "固体に",
+      "戻ります"
+    ],
+    "suffix": "。",
+    "translation": "When put in the refrigerator, the melted ice cream returns to its solid state.",
+    "grammar": "Noun に 戻ります (Noun ni modorimasu)",
+    "audio": "/audio/japanese/grammar/s_Noun_に_戻ります_Noun_ni_modorimasu_20250209_冷蔵庫に入れると溶けたアイスクリームは固体に戻ります.mp3"
+  },
+  {
+    "id": "N5-015",
+    "level": "N5",
+    "pieces": [
+      "映画館に",
+      "映画を",
+      "見に",
+      "行きます"
+    ],
+    "suffix": "。",
+    "translation": "I will go to the movie theater to watch a movie.",
+    "grammar": "Verb に 行きます (Verb ni ikimasu)",
+    "audio": "/audio/japanese/grammar/s_Verb_に_行きます_Verb_ni_ikimasu_20250209_映画館に映画を見に行きます.mp3",
+    "alsoAccept": [
+      [
+        1,
+        2,
+        0,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N5-016",
+    "level": "N5",
+    "pieces": [
+      "一緒に",
+      "映画を",
+      "見に",
+      "行きましょうか"
+    ],
+    "suffix": "。",
+    "translation": "Shall we go see a movie together?",
+    "grammar": "Verb ましょうか。 (〜mashou ka.)",
+    "audio": "/audio/japanese/grammar/s_Verb_ましょうか_mashou_ka_20250209_一緒に映画を見に行きましょうか.mp3"
+  },
+  {
+    "id": "N5-019",
+    "level": "N5",
+    "pieces": [
+      "彼は頭が",
+      "いいが、",
+      "性格が",
+      "悪い"
+    ],
+    "suffix": "。",
+    "translation": "He is smart but has a bad personality.",
+    "grammar": "～が (〜ga)",
+    "audio": "/audio/japanese/grammar/s_～が_ga_20250209_彼は頭がいいが性格が悪い.mp3"
+  },
+  {
+    "id": "N5-020",
+    "level": "N5",
+    "pieces": [
+      "デザートは",
+      "美味しいが、",
+      "カロリーが",
+      "高い"
+    ],
+    "suffix": "。",
+    "translation": "The dessert is delicious, but it is high in calories.",
+    "grammar": "～が、～ (〜ga, 〜)",
+    "audio": "/audio/japanese/grammar/s_～が～_ga__20250209_デザートは美味しいがカロリーが高い.mp3"
+  },
+  {
+    "id": "N5-021",
+    "level": "N5",
+    "pieces": [
+      "この部屋は",
+      "狭いから、",
+      "もっと大きい部屋を",
+      "探しています"
+    ],
+    "suffix": "。",
+    "translation": "Since this room is small, I am looking for a bigger one.",
+    "grammar": "～から、～ (〜kara、～)",
+    "audio": "/audio/japanese/grammar/s_～から～_kara～_20250209_この部屋は狭いからもっと大きい部屋を探しています.mp3"
+  },
+  {
+    "id": "N5-023",
+    "level": "N5",
+    "pieces": [
+      "授業に",
+      "出たけど、",
+      "まだ宿題を",
+      "しないといけない"
+    ],
+    "suffix": "。",
+    "translation": "I attended the class, but I still have to do my homework.",
+    "grammar": "～けど、～ (〜kedo、～)",
+    "audio": "/audio/japanese/grammar/s_～けど～_kedo～_20250209_授業に出たけどまだ宿題をしないといけない.mp3"
+  },
+  {
+    "id": "N5-024",
+    "level": "N5",
+    "pieces": [
+      "今日は",
+      "寒いけれど、",
+      "散歩に",
+      "行きます"
+    ],
+    "suffix": "。",
+    "translation": "Even though it's cold today, I'll go for a walk.",
+    "grammar": "～けれど、～ (〜keredo、～)",
+    "audio": "/audio/japanese/grammar/s_～けれど～_keredo～_20250209_今日は寒いけれど散歩に行きます.mp3"
+  },
+  {
+    "id": "N5-026",
+    "level": "N5",
+    "pieces": [
+      "友達が",
+      "来たら、",
+      "すぐに電話を",
+      "かけてください"
+    ],
+    "suffix": "。",
+    "translation": "When my friend arrives, please call me right away.",
+    "grammar": "すぐに～ (sugu ni～)",
+    "audio": "/audio/japanese/grammar/s_すぐに～_sugu_ni～_20250209_友達が来たらすぐに電話をかけてください.mp3"
+  },
+  {
+    "id": "N5-027",
+    "level": "N5",
+    "pieces": [
+      "コーヒーを",
+      "飲んで、",
+      "そして新聞を",
+      "読みました"
+    ],
+    "suffix": "。",
+    "translation": "I drank coffee and then read the newspaper.",
+    "grammar": "そして、～ (soshite、～)",
+    "audio": "/audio/japanese/grammar/s_そして～_soshite～_20250209_コーヒーを飲んでそして新聞を読みました.mp3"
+  },
+  {
+    "id": "N5-028",
+    "level": "N5",
+    "pieces": [
+      "コーヒーを",
+      "飲んで、",
+      "それから家を",
+      "出ました"
+    ],
+    "suffix": "。",
+    "translation": "I drank coffee, and then I left the house.",
+    "grammar": "それから、～ (sorekara、～)",
+    "audio": "/audio/japanese/grammar/s_それから～_sorekara～_20250209_コーヒーを飲んでそれから家を出ました.mp3"
+  },
+  {
+    "id": "N5-029",
+    "level": "N5",
+    "pieces": [
+      "彼女は",
+      "だいたい２時間で",
+      "その仕事を",
+      "終えます"
+    ],
+    "suffix": "。",
+    "translation": "She finishes that work in roughly two hours.",
+    "grammar": "だいたい〜 (daitai〜)",
+    "audio": "/audio/japanese/grammar/s_だいたい_daitai_20250209_彼女はだいたい２時間でその仕事を終えます.mp3",
+    "alsoAccept": [
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N5-030",
+    "level": "N5",
+    "pieces": [
+      "彼は",
+      "病気だから、",
+      "学校に",
+      "行けません"
+    ],
+    "suffix": "。",
+    "translation": "Because he is sick, he cannot go to school.",
+    "grammar": "だから、～ (dakara、～)",
+    "audio": "/audio/japanese/grammar/s_だから～_dakara～_20250209_彼は病気だから学校に行けません.mp3"
+  },
+  {
+    "id": "N5-031",
+    "level": "N5",
+    "pieces": [
+      "だれでも",
+      "無料で",
+      "このイベントに",
+      "参加できます"
+    ],
+    "suffix": "。",
+    "translation": "Anyone can participate in this event for free.",
+    "grammar": "だれでも～ (dare demo～)",
+    "audio": "/audio/japanese/grammar/s_だれでも～_dare_demo～_20250209_だれでも無料でこのイベントに参加できます.mp3",
+    "alsoAccept": [
+      [
+        0,
+        2,
+        1,
+        3
+      ],
+      [
+        1,
+        0,
+        2,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N5-032",
+    "level": "N5",
+    "pieces": [
+      "公園で",
+      "遊ぶとき、",
+      "帽子を",
+      "かぶりましょう"
+    ],
+    "suffix": "。",
+    "translation": "When playing in the park, let's wear a hat.",
+    "grammar": "～とき (〜toki)",
+    "audio": "/audio/japanese/grammar/s_～とき_toki_20250209_公園で遊ぶとき帽子をかぶりましょう.mp3"
+  },
+  {
+    "id": "N5-033",
+    "level": "N5",
+    "pieces": [
+      "この地域では、",
+      "どこも",
+      "インターネットに",
+      "接続できません"
+    ],
+    "suffix": "。",
+    "translation": "In this area, nowhere can connect to the internet.",
+    "grammar": "どこも Verb ません (dokomo + Verb + masen)",
+    "audio": "/audio/japanese/grammar/s_どこも_Verb_ません_dokomo_+_Verb_+_masen_20250209_この地域ではどこもインターネットに接続できません.mp3"
+  },
+  {
+    "id": "N5-034",
+    "level": "N5",
+    "pieces": [
+      "私は",
+      "友達に",
+      "本を",
+      "あげました"
+    ],
+    "suffix": "。",
+    "translation": "I gave a book to my friend.",
+    "grammar": "～に あげます (〜 ni agemasu)",
+    "audio": "/audio/japanese/grammar/s_～に_あげます__ni_agemasu_20250209_私は友達に本をあげました.mp3",
+    "alsoAccept": [
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N5-035",
+    "level": "N5",
+    "pieces": [
+      "彼女は",
+      "病気の時、",
+      "生活は",
+      "たいへんです"
+    ],
+    "suffix": "。",
+    "translation": "When she is sick, life is tough.",
+    "grammar": "～はたいへんです (〜wa taihen desu)",
+    "audio": "/audio/japanese/grammar/s_～はたいへんです_wa_taihen_desu_20250209_彼女は病気の時生活はたいへんです.mp3"
+  },
+  {
+    "id": "N4-002",
+    "level": "N4",
+    "pieces": [
+      "彼は",
+      "私ほど上手に",
+      "英語を",
+      "話せません"
+    ],
+    "suffix": "。",
+    "translation": "He cannot speak English as well as I can.",
+    "grammar": "A は B ほど～ありません (A wa B hodo ～ arimasen)",
+    "audio": "/audio/japanese/grammar/s_A_は_B_ほど～ありません_A_wa_B_hodo_～_arimasen_20250209_彼は私ほど上手に英語を話せません.mp3"
+  },
+  {
+    "id": "N4-003",
+    "level": "N4",
+    "pieces": [
+      "雨が",
+      "降ると、",
+      "道が",
+      "滑りやすくなります"
+    ],
+    "suffix": "。",
+    "translation": "When it rains, the road becomes slippery.",
+    "grammar": "い-Adjective く する/なる (i-Adjective kusuru/naru)",
+    "audio": "/audio/japanese/grammar/s_い-Adjective_く_するなる_i-Adjective_kusurunaru_20250209_雨が降ると道が滑りやすくなります.mp3"
+  },
+  {
+    "id": "N4-005",
+    "level": "N4",
+    "pieces": [
+      "子供の頃、",
+      "私は",
+      "先生に",
+      "なりたかったです"
+    ],
+    "suffix": "。",
+    "translation": "When I was a child, I wanted to become a teacher.",
+    "grammar": "Noun に なる (Noun ni naru)",
+    "audio": "/audio/japanese/grammar/s_Noun_に_なる_Noun_ni_naru_20250209_子供の頃私は先生になりたかったです.mp3"
+  },
+  {
+    "id": "N4-006",
+    "level": "N4",
+    "pieces": [
+      "勉強のために、",
+      "図書館で",
+      "静かな場所を",
+      "探しています"
+    ],
+    "suffix": "。",
+    "translation": "In order to study, I am looking for a quiet place in the library.",
+    "grammar": "のために (no tame ni)",
+    "audio": "/audio/japanese/grammar/s_のために_no_tame_ni_20250209_勉強のために図書館で静かな場所を探しています.mp3"
+  },
+  {
+    "id": "N4-007",
+    "level": "N4",
+    "pieces": [
+      "友達が",
+      "私に",
+      "プレゼントを",
+      "くれました"
+    ],
+    "suffix": "。",
+    "translation": "My friend gave me a present.",
+    "grammar": "Noun を くれる (Noun wo kureru)",
+    "audio": "/audio/japanese/grammar/s_Noun_を_くれる_Noun_wo_kureru_20250209_友達が私にプレゼントをくれました.mp3",
+    "alsoAccept": [
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N4-008",
+    "level": "N4",
+    "pieces": [
+      "先輩に",
+      "プレゼントを",
+      "さしあげたら、",
+      "喜んでいました"
+    ],
+    "suffix": "。",
+    "translation": "When I gave a present to my senior, they were delighted.",
+    "grammar": "Noun を さしあげる (Noun wo sashiageru)",
+    "audio": "/audio/japanese/grammar/s_Noun_を_さしあげる_Noun_wo_sashiageru_20250209_先輩にプレゼントをさしあげたら喜んでいました.mp3"
+  },
+  {
+    "id": "N4-009",
+    "level": "N4",
+    "pieces": [
+      "映画を",
+      "観ている最中に、",
+      "彼は",
+      "泣き始めました"
+    ],
+    "suffix": "。",
+    "translation": "In the middle of watching the movie, he started to cry.",
+    "grammar": "Noun + 中 (Noun + ちゅう)",
+    "audio": "/audio/japanese/grammar/s_Noun_+_中_Noun_+_ちゅう_20250209_映画を観ている最中に彼は泣き始めました.mp3"
+  },
+  {
+    "id": "N4-010",
+    "level": "N4",
+    "pieces": [
+      "私は",
+      "友達に",
+      "その機密を",
+      "話させられました"
+    ],
+    "suffix": "。",
+    "translation": "I was made to reveal that secret by my friend.",
+    "grammar": "Verb させられる (Verb-saserareru)",
+    "audio": "/audio/japanese/grammar/s_Verb_させられる_Verb-saserareru_20250209_私は友達にその機密を話させられました.mp3"
+  },
+  {
+    "id": "N4-011",
+    "level": "N4",
+    "pieces": [
+      "先生が",
+      "生徒に",
+      "宿題を",
+      "させました"
+    ],
+    "suffix": "。",
+    "translation": "The teacher made the students do homework.",
+    "grammar": "Verb させる (Verb-saseru)",
+    "audio": "/audio/japanese/grammar/s_Verb_させる_Verb-saseru_20250209_先生が生徒に宿題をさせました.mp3",
+    "alsoAccept": [
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N4-012",
+    "level": "N4",
+    "pieces": [
+      "日本へ",
+      "行ったときに、",
+      "たくさんの写真を",
+      "撮りました"
+    ],
+    "suffix": "。",
+    "translation": "When I went to Japan, I took a lot of photos.",
+    "grammar": "Verb た ときに (Verb た ときに)",
+    "audio": "/audio/japanese/grammar/s_Verb_た_ときに_Verb_た_ときに_20250209_日本へ行ったときにたくさんの写真を撮りました.mp3"
+  },
+  {
+    "id": "N4-013",
+    "level": "N4",
+    "pieces": [
+      "ドアを",
+      "開けたところ、",
+      "猫が",
+      "飛び出してきた"
+    ],
+    "suffix": "。",
+    "translation": "When I opened the door, a cat came jumping out.",
+    "grammar": "Verb た ところ (Verb ta tokoro)",
+    "audio": "/audio/japanese/grammar/s_Verb_た_ところ_Verb_ta_tokoro_20250209_ドアを開けたところ猫が飛び出してきた.mp3"
+  },
+  {
+    "id": "N4-014",
+    "level": "N4",
+    "pieces": [
+      "仕事が",
+      "忙しいために、",
+      "友達と会う時間が",
+      "ありません"
+    ],
+    "suffix": "。",
+    "translation": "Because my work is busy, I don't have time to meet friends.",
+    "grammar": "Verb ために (tame ni)",
+    "audio": "/audio/japanese/grammar/s_Verb_ために_tame_ni_20250209_仕事が忙しいために友達と会う時間がありません.mp3"
+  },
+  {
+    "id": "N4-015",
+    "level": "N4",
+    "pieces": [
+      "友達が",
+      "疲れていたから、",
+      "荷物を",
+      "持ってあげた"
+    ],
+    "suffix": "。",
+    "translation": "Since my friend was tired, I carried their luggage for them.",
+    "grammar": "Verb てあげる (Verb te ageru)",
+    "audio": "/audio/japanese/grammar/s_Verb_てあげる_Verb_te_ageru_20250209_友達が疲れていたから荷物を持ってあげた.mp3"
+  },
+  {
+    "id": "N4-016",
+    "level": "N4",
+    "pieces": [
+      "彼は",
+      "成長していくうちに、",
+      "自立心が",
+      "強くなった"
+    ],
+    "suffix": "。",
+    "translation": "As he grew up, his independence became stronger.",
+    "grammar": "Verb て いく (Verb-te iku)",
+    "audio": "/audio/japanese/grammar/s_Verb_て_いく_Verb-te_iku_20250209_彼は成長していくうちに自立心が強くなった.mp3"
+  },
+  {
+    "id": "N4-018",
+    "level": "N4",
+    "pieces": [
+      "映画を",
+      "見ている間に、",
+      "彼は",
+      "寝てしまった"
+    ],
+    "suffix": "。",
+    "translation": "While watching the movie, he fell asleep.",
+    "grammar": "Verb ている間に (te iru aida ni)",
+    "audio": "/audio/japanese/grammar/s_Verb_ている間に_te_iru_aida_ni_20250209_映画を見ている間に彼は寝てしまった.mp3"
+  },
+  {
+    "id": "N4-020",
+    "level": "N4",
+    "pieces": [
+      "彼に",
+      "秘密を",
+      "知られたくなければ、",
+      "話さないほうがいい"
+    ],
+    "suffix": "。",
+    "translation": "If you don't want him to know your secret, it's better not to tell him.",
+    "grammar": "Verb ないほうがいい (Verb nai hou ga ii)",
+    "audio": "/audio/japanese/grammar/s_Verb_ないほうがいい_Verb_nai_hou_ga_ii_20250209_彼に秘密を知られたくなければ話さないほうがいい.mp3"
+  },
+  {
+    "id": "N4-021",
+    "level": "N4",
+    "pieces": [
+      "歌手に",
+      "なるように、",
+      "毎日歌の練習を",
+      "しています"
+    ],
+    "suffix": "。",
+    "translation": "In order to become a singer, I practice singing every day.",
+    "grammar": "Verb ように (〜you ni)",
+    "audio": "/audio/japanese/grammar/s_Verb_ように_you_ni_20250209_歌手になるように毎日歌の練習をしています.mp3"
+  },
+  {
+    "id": "N4-022",
+    "level": "N4",
+    "pieces": [
+      "母は",
+      "弟に",
+      "部屋を",
+      "片付けるように言いました"
+    ],
+    "suffix": "。",
+    "translation": "My mother told my younger brother to clean his room.",
+    "grammar": "Verb ように言う (Verb-you ni iu)",
+    "audio": "/audio/japanese/grammar/s_Verb_ように言う_Verb-you_ni_iu_20250209_母は弟に部屋を片付けるように言いました.mp3"
+  },
+  {
+    "id": "N4-023",
+    "level": "N4",
+    "pieces": [
+      "彼女は",
+      "犬を",
+      "泳がせることが",
+      "できます"
+    ],
+    "suffix": "。",
+    "translation": "She can make the dog swim.",
+    "grammar": "Verb ることができる (〜ru koto ga dekiru)",
+    "audio": "/audio/japanese/grammar/s_Verb_ることができる_ru_koto_ga_dekiru_20250209_彼女は犬を泳がせることができます.mp3"
+  },
+  {
+    "id": "N4-024",
+    "level": "N4",
+    "pieces": [
+      "急に",
+      "仕事が",
+      "入ったので、",
+      "休みを取ることになった"
+    ],
+    "suffix": "。",
+    "translation": "Due to sudden work, it has been decided that I will take a day off.",
+    "grammar": "Verb る ことになる (〜ru koto ni naru)",
+    "audio": "/audio/japanese/grammar/s_Verb_る_ことになる_ru_koto_ni_naru_20250209_急に仕事が入ったので休みを取ることになった.mp3"
+  },
+  {
+    "id": "N4-025",
+    "level": "N4",
+    "pieces": [
+      "映画を",
+      "見るときに、",
+      "ポップコーンを",
+      "食べます"
+    ],
+    "suffix": "。",
+    "translation": "When I watch a movie, I eat popcorn.",
+    "grammar": "Verb るときに (〜ru toki ni)",
+    "audio": "/audio/japanese/grammar/s_Verb_るときに_ru_toki_ni_20250209_映画を見るときにポップコーンを食べます.mp3"
+  },
+  {
+    "id": "N4-026",
+    "level": "N4",
+    "pieces": [
+      "授業が",
+      "始まる前に",
+      "宿題を",
+      "出してください"
+    ],
+    "suffix": "。",
+    "translation": "Submit your homework before class starts.",
+    "grammar": "Verb 出す (~dasu)",
+    "audio": "/audio/japanese/grammar/s_Verb_出す_dasu_20250209_授業が始まる前に宿題を出してください.mp3"
+  },
+  {
+    "id": "N4-027",
+    "level": "N4",
+    "pieces": [
+      "映画が",
+      "終わったら、",
+      "家に",
+      "帰ります"
+    ],
+    "suffix": "。",
+    "translation": "When the movie finishes, I'll go home.",
+    "grammar": "Verb 終わる (〜owaru)",
+    "audio": "/audio/japanese/grammar/s_Verb_終わる_owaru_20250209_映画が終わったら家に帰ります.mp3"
+  },
+  {
+    "id": "N4-028",
+    "level": "N4",
+    "pieces": [
+      "彼は",
+      "毎日ジムで",
+      "運動を",
+      "続けています"
+    ],
+    "suffix": "。",
+    "translation": "He continues to exercise at the gym every day.",
+    "grammar": "Verb + 続ける (つづける, tsuzukeru)",
+    "audio": "/audio/japanese/grammar/s_Verb_+_続ける_つづける_tsuzukeru_20250209_彼は毎日ジムで運動を続けています.mp3"
+  },
+  {
+    "id": "N4-029",
+    "level": "N4",
+    "pieces": [
+      "雨が",
+      "降るから、",
+      "傘を",
+      "持って行ってください"
+    ],
+    "suffix": "。",
+    "translation": "Because it's raining, please bring an umbrella.",
+    "grammar": "～から (〜kara)",
+    "audio": "/audio/japanese/grammar/s_～から_kara_20250209_雨が降るから傘を持って行ってください.mp3"
+  },
+  {
+    "id": "N4-030",
+    "level": "N4",
+    "pieces": [
+      "今日は",
+      "忙しいけれど、",
+      "明日はもっと時間が",
+      "ある"
+    ],
+    "suffix": "。",
+    "translation": "I'm busy today, but I have more time tomorrow.",
+    "grammar": "～けれど (〜keredo)",
+    "audio": "/audio/japanese/grammar/s_～けれど_keredo_20250209_今日は忙しいけれど明日はもっと時間がある.mp3"
+  },
+  {
+    "id": "N4-031",
+    "level": "N4",
+    "pieces": [
+      "週末は映画を",
+      "観たり、",
+      "本を",
+      "読んだりする"
+    ],
+    "suffix": "。",
+    "translation": "On weekends, I do things like watching movies and reading books.",
+    "grammar": "～たり～たり (〜tari 〜tari)",
+    "audio": "/audio/japanese/grammar/s_～たり～たり_tari_tari_20250209_週末は映画を観たり本を読んだりする.mp3"
+  },
+  {
+    "id": "N4-033",
+    "level": "N4",
+    "pieces": [
+      "雨が",
+      "降っても、",
+      "学校に",
+      "行きます"
+    ],
+    "suffix": "。",
+    "translation": "Even if it rains, I will go to school.",
+    "grammar": "～ても/でも (〜te mo/demo)",
+    "audio": "/audio/japanese/grammar/s_～てもでも_te_modemo_20250209_雨が降っても学校に行きます.mp3"
+  },
+  {
+    "id": "N4-034",
+    "level": "N4",
+    "pieces": [
+      "有名な",
+      "歌手という彼女は、",
+      "たくさんのファンが",
+      "います"
+    ],
+    "suffix": "。",
+    "translation": "She, who is called a famous singer, has many fans.",
+    "grammar": "～という (〜to iu) Noun",
+    "audio": "/audio/japanese/grammar/s_～という_to_iu_Noun_20250209_有名な歌手という彼女はたくさんのファンがいます.mp3"
+  },
+  {
+    "id": "N4-035",
+    "level": "N4",
+    "pieces": [
+      "風邪を",
+      "ひかないように、",
+      "手を",
+      "よく洗わないといけない"
+    ],
+    "suffix": "。",
+    "translation": "To avoid catching a cold, we have to wash our hands well.",
+    "grammar": "～ないといけない (〜nai to ikenai)",
+    "audio": "/audio/japanese/grammar/s_～ないといけない_nai_to_ikenai_20250209_風邪をひかないように手をよく洗わないといけない.mp3"
+  },
+  {
+    "id": "N4-036",
+    "level": "N4",
+    "pieces": [
+      "電車に",
+      "乗る前に、",
+      "切符を",
+      "買わなきゃいけない"
+    ],
+    "suffix": "。",
+    "translation": "I have to buy a ticket before getting on the train.",
+    "grammar": "～なきゃいけない (〜nakya ikenai)",
+    "audio": "/audio/japanese/grammar/s_～なきゃいけない_nakya_ikenai_20250209_電車に乗る前に切符を買わなきゃいけない.mp3"
+  },
+  {
+    "id": "N4-037",
+    "level": "N4",
+    "pieces": [
+      "旅行に",
+      "行く前に",
+      "切符を",
+      "買わなければならない"
+    ],
+    "suffix": "。",
+    "translation": "I have to buy a ticket before going on a trip.",
+    "grammar": "～なければ ならない (〜nakereba naranai)",
+    "audio": "/audio/japanese/grammar/s_～なければ_ならない_nakereba_naranai_20250209_旅行に行く前に切符を買わなければならない.mp3"
+  },
+  {
+    "id": "N4-038",
+    "level": "N4",
+    "pieces": [
+      "母は",
+      "私に",
+      "ケーキを",
+      "作りました"
+    ],
+    "suffix": "。",
+    "translation": "My mother made a cake for me.",
+    "grammar": "～に (〜ni)",
+    "audio": "/audio/japanese/grammar/s_～に_ni_20250209_母は私にケーキを作りました.mp3"
+  },
+  {
+    "id": "N4-039",
+    "level": "N4",
+    "pieces": [
+      "雨が",
+      "降っているので、",
+      "外に出ない方が",
+      "いいですよ"
+    ],
+    "suffix": "。",
+    "translation": "It is better not to go outside because it is raining.",
+    "grammar": "～ので (〜node)",
+    "audio": "/audio/japanese/grammar/s_～ので_node_20250209_雨が降っているので外に出ない方がいいですよ.mp3"
+  },
+  {
+    "id": "N3-001",
+    "level": "N3",
+    "pieces": [
+      "雨が",
+      "降っていないうちに、",
+      "買い物に",
+      "行こう"
+    ],
+    "suffix": "。",
+    "translation": "Let's go shopping before it starts raining.",
+    "grammar": "～うちに (〜uchi ni)",
+    "audio": "/audio/japanese/grammar/s_～うちに_uchi_ni_20250209_雨が降っていないうちに買い物に行こう.mp3"
+  },
+  {
+    "id": "N3-002",
+    "level": "N3",
+    "pieces": [
+      "電話に",
+      "出ようとしたが、",
+      "相手は",
+      "切ってしまった"
+    ],
+    "suffix": "。",
+    "translation": "I tried to answer the phone, but the other person hung up.",
+    "grammar": "～うとした (〜uto shita)",
+    "audio": "/audio/japanese/grammar/s_～うとした_uto_shita_20250209_電話に出ようとしたが相手は切ってしまった.mp3"
+  },
+  {
+    "id": "N3-003",
+    "level": "N3",
+    "pieces": [
+      "お母さんのおかげで、",
+      "私は",
+      "元気に",
+      "なりました"
+    ],
+    "suffix": "。",
+    "translation": "Thanks to my mother, I became healthy.",
+    "grammar": "～おかげで (〜okagede)",
+    "audio": "/audio/japanese/grammar/s_～おかげで_okagede_20250209_お母さんのおかげで私は元気になりました.mp3"
+  },
+  {
+    "id": "N3-005",
+    "level": "N3",
+    "pieces": [
+      "今年の夏は、",
+      "６月から８月にかけて",
+      "雨が",
+      "多かった"
+    ],
+    "suffix": "。",
+    "translation": "This summer, there was a lot of rain from June to August.",
+    "grammar": "～から～にかけて (〜kara 〜ni kakete)",
+    "audio": "/audio/japanese/grammar/s_～から～にかけて_kara_ni_kakete_20250209_今年の夏は６月から８月にかけて雨が多かった.mp3"
+  },
+  {
+    "id": "N3-006",
+    "level": "N3",
+    "pieces": [
+      "映画を",
+      "見るかわりに、",
+      "本を",
+      "読んだ"
+    ],
+    "suffix": "。",
+    "translation": "Instead of watching a movie, I read a book.",
+    "grammar": "～かわりに (〜kawari ni)",
+    "audio": "/audio/japanese/grammar/s_～かわりに_kawari_ni_20250209_映画を見るかわりに本を読んだ.mp3"
+  },
+  {
+    "id": "N3-009",
+    "level": "N3",
+    "pieces": [
+      "辞書を",
+      "使って、",
+      "新しい言葉を",
+      "覚えることだ"
+    ],
+    "suffix": "。",
+    "translation": "You should use a dictionary to learn new words.",
+    "grammar": "～ことだ (〜koto da)",
+    "audio": "/audio/japanese/grammar/s_～ことだ_koto_da_20250209_辞書を使って新しい言葉を覚えることだ.mp3"
+  },
+  {
+    "id": "N3-010",
+    "level": "N3",
+    "pieces": [
+      "日本では、",
+      "18歳以上の人が",
+      "選挙に",
+      "投票することになっている"
+    ],
+    "suffix": "。",
+    "translation": "In Japan, it is decided that people 18 years old and above will vote in elections.",
+    "grammar": "～ことになっている (〜koto ni natte iru)",
+    "audio": "/audio/japanese/grammar/s_～ことになっている_koto_ni_natte_iru_20250209_日本では18歳以上の人が選挙に投票することになっている.mp3"
+  },
+  {
+    "id": "N3-011",
+    "level": "N3",
+    "pieces": [
+      "お金が",
+      "あるから、",
+      "無理に",
+      "貯金することはない"
+    ],
+    "suffix": "。",
+    "translation": "Since I have enough money, there's no need to force myself to save.",
+    "grammar": "～ことはない (〜koto wa nai)",
+    "audio": "/audio/japanese/grammar/s_～ことはない_koto_wa_nai_20250209_お金があるから無理に貯金することはない.mp3"
+  },
+  {
+    "id": "N3-012",
+    "level": "N3",
+    "pieces": [
+      "お金さえ",
+      "あれば、",
+      "世界中を",
+      "旅行できる"
+    ],
+    "suffix": "。",
+    "translation": "If only I have money, I can travel around the world.",
+    "grammar": "～さえ (～sae)",
+    "audio": "/audio/japanese/grammar/s_～さえ_～sae_20250209_お金さえあれば世界中を旅行できる.mp3"
+  },
+  {
+    "id": "N3-013",
+    "level": "N3",
+    "pieces": [
+      "仕事が",
+      "忙しくて",
+      "寝不足なせいで、",
+      "集中できない"
+    ],
+    "suffix": "。",
+    "translation": "I can't concentrate because I'm sleep-deprived due to busy work.",
+    "grammar": "～せいで (〜sei de)",
+    "audio": "/audio/japanese/grammar/s_～せいで_sei_de_20250209_仕事が忙しくて寝不足なせいで集中できない.mp3"
+  },
+  {
+    "id": "N3-014",
+    "level": "N3",
+    "pieces": [
+      "この部屋は",
+      "広いけど、",
+      "家賃が",
+      "高いです"
+    ],
+    "suffix": "。",
+    "translation": "This room is spacious, but the rent is high.",
+    "grammar": "だけど (dakedo)",
+    "audio": "/audio/japanese/grammar/s_だけど_dakedo_20250209_この部屋は広いけど家賃が高いです.mp3"
+  },
+  {
+    "id": "N3-015",
+    "level": "N3",
+    "pieces": [
+      "彼女は",
+      "切りたての野菜を",
+      "サラダに",
+      "入れました"
+    ],
+    "suffix": "。",
+    "translation": "She added freshly cut vegetables to the salad.",
+    "grammar": "～たて (～tate)",
+    "audio": "/audio/japanese/grammar/s_～たて_～tate_20250209_彼女は切りたての野菜をサラダに入れました.mp3",
+    "alsoAccept": [
+      [
+        0,
+        2,
+        1,
+        3
+      ]
+    ]
+  },
+  {
+    "id": "N3-016",
+    "level": "N3",
+    "pieces": [
+      "たとえ彼が",
+      "有名であっても、",
+      "彼には興味が",
+      "ありません"
+    ],
+    "suffix": "。",
+    "translation": "Even if he's famous, I'm not interested in him.",
+    "grammar": "～たとえ～ても (〜tatoe〜temo)",
+    "audio": "/audio/japanese/grammar/s_～たとえ～ても_tatoetemo_20250209_たとえ彼が有名であっても彼には興味がありません.mp3"
+  },
+  {
+    "id": "N3-017",
+    "level": "N3",
+    "pieces": [
+      "宿題を",
+      "したところ、",
+      "先生からもう一つ課題が",
+      "出された"
+    ],
+    "suffix": "。",
+    "translation": "Just when I finished my homework, the teacher gave us another assignment.",
+    "grammar": "～たところ (〜ta tokoro)",
+    "audio": "/audio/japanese/grammar/s_～たところ_ta_tokoro_20250209_宿題をしたところ先生からもう一つ課題が出された.mp3"
+  },
+  {
+    "id": "N3-018",
+    "level": "N3",
+    "pieces": [
+      "ドアを",
+      "開けたとたん、",
+      "猫が",
+      "逃げ出した"
+    ],
+    "suffix": "。",
+    "translation": "As soon as I opened the door, the cat ran away.",
+    "grammar": "～たとたん (〜ta totan)",
+    "audio": "/audio/japanese/grammar/s_～たとたん_ta_totan_20250209_ドアを開けたとたん猫が逃げ出した.mp3"
+  },
+  {
+    "id": "N3-019",
+    "level": "N3",
+    "pieces": [
+      "彼女に",
+      "会うたびに、",
+      "心が",
+      "弾む"
+    ],
+    "suffix": "。",
+    "translation": "Every time I meet her, my heart leaps.",
+    "grammar": "～たびに (〜tabi ni)",
+    "audio": "/audio/japanese/grammar/s_～たびに_tabi_ni_20250209_彼女に会うたびに心が弾む.mp3"
+  },
+  {
+    "id": "N3-021",
+    "level": "N3",
+    "pieces": [
+      "買い物に",
+      "行くついでに、",
+      "郵便局で手紙を",
+      "出しましょう"
+    ],
+    "suffix": "。",
+    "translation": "Let's drop off a letter at the post office while going shopping.",
+    "grammar": "～ついでに (〜tsuide ni)",
+    "audio": "/audio/japanese/grammar/s_～ついでに_tsuide_ni_20250209_買い物に行くついでに郵便局で手紙を出しましょう.mp3"
+  },
+  {
+    "id": "N3-022",
+    "level": "N3",
+    "pieces": [
+      "窓を",
+      "開けっぱなしにすると、",
+      "虫が",
+      "入ってくる"
+    ],
+    "suffix": "。",
+    "translation": "If you leave the window open, bugs will come in.",
+    "grammar": "～っぱなし (〜ppanashi)",
+    "audio": "/audio/japanese/grammar/s_～っぱなし_ppanashi_20250209_窓を開けっぱなしにすると虫が入ってくる.mp3"
+  },
+  {
+    "id": "N3-023",
+    "level": "N3",
+    "pieces": [
+      "昨日は友達に",
+      "会うつもりでしたが、",
+      "風邪を",
+      "引いてしまいました"
+    ],
+    "suffix": "。",
+    "translation": "I was planning to meet my friend yesterday, but I caught a cold.",
+    "grammar": "～つもりでした (〜tsumori deshita)",
+    "audio": "/audio/japanese/grammar/s_～つもりでした_tsumori_deshita_20250209_昨日は友達に会うつもりでしたが風邪を引いてしまいました.mp3"
+  },
+  {
+    "id": "N3-024",
+    "level": "N3",
+    "pieces": [
+      "今日は",
+      "寒いですから、",
+      "コートを",
+      "着てください"
+    ],
+    "suffix": "。",
+    "translation": "It's cold today, so please wear a coat.",
+    "grammar": "ですから～ (desu kara)",
+    "audio": "/audio/japanese/grammar/s_ですから～_desu_kara_20250209_今日は寒いですからコートを着てください.mp3"
+  },
+  {
+    "id": "N3-025",
+    "level": "N3",
+    "pieces": [
+      "雨が",
+      "降っても、",
+      "運動会は",
+      "開催されます"
+    ],
+    "suffix": "。",
+    "translation": "Even if it rains, the sports festival will be held.",
+    "grammar": "～ても (〜temo)",
+    "audio": "/audio/japanese/grammar/s_～ても_temo_20250209_雨が降っても運動会は開催されます.mp3"
+  },
+  {
+    "id": "N3-026",
+    "level": "N3",
+    "pieces": [
+      "日本料理と",
+      "いうと、",
+      "寿司が",
+      "思い浮かぶ"
+    ],
+    "suffix": "。",
+    "translation": "When it comes to Japanese cuisine, sushi comes to mind.",
+    "grammar": "～というと (〜to iu to)",
+    "audio": "/audio/japanese/grammar/s_～というと_to_iu_to_20250209_日本料理というと寿司が思い浮かぶ.mp3"
+  },
+  {
+    "id": "N3-028",
+    "level": "N3",
+    "pieces": [
+      "この部屋は",
+      "狭いというより、",
+      "居心地が",
+      "いい"
+    ],
+    "suffix": "。",
+    "translation": "Rather than saying this room is small, it's more like it's cozy.",
+    "grammar": "～というより (〜to iu yori)",
+    "audio": "/audio/japanese/grammar/s_～というより_to_iu_yori_20250209_この部屋は狭いというより居心地がいい.mp3"
+  },
+  {
+    "id": "N3-029",
+    "level": "N3",
+    "pieces": [
+      "明日は",
+      "忙しいので、",
+      "洗濯を",
+      "しとく"
+    ],
+    "suffix": "。",
+    "translation": "Since I'll be busy tomorrow, I'll do the laundry in advance.",
+    "grammar": "～とく (〜toku)",
+    "audio": "/audio/japanese/grammar/s_～とく_toku_20250209_明日は忙しいので洗濯をしとく.mp3"
+  },
+  {
+    "id": "N3-031",
+    "level": "N3",
+    "pieces": [
+      "電車に",
+      "乗るところだったが、",
+      "ドアが",
+      "閉まってしまった"
+    ],
+    "suffix": "。",
+    "translation": "I was just about to get on the train, but the door closed.",
+    "grammar": "～ところだった (〜tokoro datta)",
+    "audio": "/audio/japanese/grammar/s_～ところだった_tokoro_datta_20250209_電車に乗るところだったがドアが閉まってしまった.mp3"
+  },
+  {
+    "id": "N3-032",
+    "level": "N3",
+    "pieces": [
+      "明日雨が",
+      "降るとしたら、",
+      "傘を",
+      "持って行きましょう"
+    ],
+    "suffix": "。",
+    "translation": "If it rains tomorrow, let's bring an umbrella.",
+    "grammar": "～としたら (〜to shitara)",
+    "audio": "/audio/japanese/grammar/s_～としたら_to_shitara_20250209_明日雨が降るとしたら傘を持って行きましょう.mp3"
+  },
+  {
+    "id": "N3-033",
+    "level": "N3",
+    "pieces": [
+      "この問題を",
+      "解けないことはないが、",
+      "時間が",
+      "かかりそうだ"
+    ],
+    "suffix": "。",
+    "translation": "It's not that I can't solve this problem, but it seems like it will take time.",
+    "grammar": "～ないことはない (〜nai koto wa nai)",
+    "audio": "/audio/japanese/grammar/s_～ないことはない_nai_koto_wa_nai_20250209_この問題を解けないことはないが時間がかかりそうだ.mp3"
+  },
+  {
+    "id": "N3-034",
+    "level": "N3",
+    "pieces": [
+      "朝食を",
+      "食べないと、",
+      "お腹が",
+      "空く"
+    ],
+    "suffix": "。",
+    "translation": "If I don't eat breakfast, I will be hungry.",
+    "grammar": "～ないと (〜nai to)",
+    "audio": "/audio/japanese/grammar/s_～ないと_nai_to_20250209_朝食を食べないとお腹が空く.mp3"
+  },
+  {
+    "id": "N3-035",
+    "level": "N3",
+    "pieces": [
+      "会議において、",
+      "彼の意見が",
+      "一番説得力が",
+      "ありました"
+    ],
+    "suffix": "。",
+    "translation": "In the meeting, his opinion was the most persuasive.",
+    "grammar": "～において (〜ni oite)",
+    "audio": "/audio/japanese/grammar/s_～において_ni_oite_20250209_会議において彼の意見が一番説得力がありました.mp3"
+  },
+  {
+    "id": "N3-036",
+    "level": "N3",
+    "pieces": [
+      "母は忙しいので、",
+      "私が",
+      "母にかわって",
+      "料理を作ります"
+    ],
+    "suffix": "。",
+    "translation": "My mother is busy, so I will cook the meal instead of her.",
+    "grammar": "～にかわって (〜ni kawatte)",
+    "audio": "/audio/japanese/grammar/s_～にかわって_ni_kawatte_20250209_母は忙しいので私が母にかわって料理を作ります.mp3"
+  },
+  {
+    "id": "N3-037",
+    "level": "N3",
+    "pieces": [
+      "彼女は",
+      "初心者にしては、",
+      "上手に",
+      "水泳ができる"
+    ],
+    "suffix": "。",
+    "translation": "Considering she is a beginner, she can swim well.",
+    "grammar": "～にしては (〜ni shite wa)",
+    "audio": "/audio/japanese/grammar/s_～にしては_ni_shite_wa_20250209_彼女は初心者にしては上手に水泳ができる.mp3"
+  },
+  {
+    "id": "N3-038",
+    "level": "N3",
+    "pieces": [
+      "雨が",
+      "降るにしても、",
+      "学校へ",
+      "行かなければなりません"
+    ],
+    "suffix": "。",
+    "translation": "Even if it rains, I have to go to school.",
+    "grammar": "～にしても (〜ni shitemo)",
+    "audio": "/audio/japanese/grammar/s_～にしても_ni_shitemo_20250209_雨が降るにしても学校へ行かなければなりません.mp3"
+  },
+  {
+    "id": "N3-039",
+    "level": "N3",
+    "pieces": [
+      "あの会社にとって、",
+      "このプロジェクトは",
+      "重要な意味が",
+      "あります"
+    ],
+    "suffix": "。",
+    "translation": "For that company, this project has significant meaning.",
+    "grammar": "～にとって (〜ni totte)",
+    "audio": "/audio/japanese/grammar/s_～にとって_ni_totte_20250209_あの会社にとってこのプロジェクトは重要な意味があります.mp3"
+  },
+  {
+    "id": "N3-040",
+    "level": "N3",
+    "pieces": [
+      "生活習慣",
+      "によって、",
+      "健康状態が",
+      "変わります"
+    ],
+    "suffix": "。",
+    "translation": "Health conditions change depending on lifestyle habits.",
+    "grammar": "～によって (〜ni yotte)",
+    "audio": "/audio/japanese/grammar/s_～によって_ni_yotte_20250209_生活習慣によって健康状態が変わります.mp3"
+  },
+  {
+    "id": "N3-041",
+    "level": "N3",
+    "pieces": [
+      "天気予報",
+      "によれば、",
+      "明日は",
+      "晴れるでしょう"
+    ],
+    "suffix": "。",
+    "translation": "According to the weather forecast, it will be sunny tomorrow.",
+    "grammar": "～によれば (〜ni yoreba)",
+    "audio": "/audio/japanese/grammar/s_～によれば_ni_yoreba_20250209_天気予報によれば明日は晴れるでしょう.mp3"
+  },
+  {
+    "id": "N3-042",
+    "level": "N3",
+    "pieces": [
+      "彼は",
+      "質問に対して",
+      "正直に",
+      "答えました"
+    ],
+    "suffix": "。",
+    "translation": "He answered the questions honestly.",
+    "grammar": "～に対して (～ni taishite)",
+    "audio": "/audio/japanese/grammar/s_～に対して_～ni_taishite_20250209_彼は質問に対して正直に答えました.mp3"
+  },
+  {
+    "id": "N3-043",
+    "level": "N3",
+    "pieces": [
+      "夏に",
+      "比べて、",
+      "冬は",
+      "寒いです"
+    ],
+    "suffix": "。",
+    "translation": "Winter is cold compared to summer.",
+    "grammar": "～に比べて (〜ni kurabete)",
+    "audio": "/audio/japanese/grammar/s_～に比べて_ni_kurabete_20250209_夏に比べて冬は寒いです.mp3"
+  },
+  {
+    "id": "N3-044",
+    "level": "N3",
+    "pieces": [
+      "彼女は",
+      "勉強ばかりしていて、",
+      "遊んでいる暇が",
+      "ない"
+    ],
+    "suffix": "。",
+    "translation": "She is always studying and has no time to play.",
+    "grammar": "～ばかり (〜bakari)",
+    "audio": "/audio/japanese/grammar/s_～ばかり_bakari_20250209_彼女は勉強ばかりしていて遊んでいる暇がない.mp3"
+  },
+  {
+    "id": "N3-045",
+    "level": "N3",
+    "pieces": [
+      "彼女は",
+      "英語ばかりか、",
+      "フランス語も",
+      "話せます"
+    ],
+    "suffix": "。",
+    "translation": "Not only can she speak English, but she can also speak French.",
+    "grammar": "～ばかりか (〜bakarika) ～も (mo)",
+    "audio": "/audio/japanese/grammar/s_～ばかりか_bakarika_～も_mo_20250209_彼女は英語ばかりかフランス語も話せます.mp3"
+  },
+  {
+    "id": "N3-046",
+    "level": "N3",
+    "pieces": [
+      "もっと早く",
+      "来れば、",
+      "電車に",
+      "間に合ったのに"
+    ],
+    "suffix": "。",
+    "translation": "If only I had come earlier, I would have made it to the train.",
+    "grammar": "～ば～のに (〜ba 〜noni)",
+    "audio": "/audio/japanese/grammar/s_～ば～のに_ba_noni_20250209_もっと早く来れば電車に間に合ったのに.mp3"
+  },
+  {
+    "id": "N3-047",
+    "level": "N3",
+    "pieces": [
+      "日本語が",
+      "上手であれば上手なほど、",
+      "日本の生活が",
+      "楽になります"
+    ],
+    "suffix": "。",
+    "translation": "The better your Japanese is, the easier life in Japan will be.",
+    "grammar": "～ば～ほど (〜ba 〜hodo)",
+    "audio": "/audio/japanese/grammar/s_～ば～ほど_ba_hodo_20250209_日本語が上手であれば上手なほど日本の生活が楽になります.mp3"
+  },
+  {
+    "id": "N3-048",
+    "level": "N3",
+    "pieces": [
+      "彼は",
+      "数学はもちろん、",
+      "英語も",
+      "得意です"
+    ],
+    "suffix": "。",
+    "translation": "Not only is he good at math, but he is also good at English.",
+    "grammar": "～はもちろん～も (〜wa mochiron 〜mo)",
+    "audio": "/audio/japanese/grammar/s_～はもちろん～も_wa_mochiron_mo_20250209_彼は数学はもちろん英語も得意です.mp3"
+  },
+  {
+    "id": "N3-049",
+    "level": "N3",
+    "pieces": [
+      "彼女は",
+      "病気のふりをして、",
+      "学校を",
+      "休みました"
+    ],
+    "suffix": "。",
+    "translation": "She pretended to be sick and skipped school.",
+    "grammar": "～ふりをする (〜furi wo suru)",
+    "audio": "/audio/japanese/grammar/s_～ふりをする_furi_wo_suru_20250209_彼女は病気のふりをして学校を休みました.mp3"
+  },
+  {
+    "id": "N3-050",
+    "level": "N3",
+    "pieces": [
+      "熱いままの",
+      "コーヒーを",
+      "飲んで、",
+      "舌を焦がしました"
+    ],
+    "suffix": "。",
+    "translation": "I drank the coffee while it was still hot and burned my tongue.",
+    "grammar": "～まま (〜mama)",
+    "audio": "/audio/japanese/grammar/s_～まま_mama_20250209_熱いままのコーヒーを飲んで舌を焦がしました.mp3"
+  },
+  {
+    "id": "N3-051",
+    "level": "N3",
+    "pieces": [
+      "彼は",
+      "走ってみたが、",
+      "まだ膝が",
+      "痛いと感じた"
+    ],
+    "suffix": "。",
+    "translation": "He tried running, but he still felt pain in his knee.",
+    "grammar": "～てみる (〜te miru)",
+    "audio": "/audio/japanese/grammar/s_～てみる_te_miru_20250209_彼は走ってみたがまだ膝が痛いと感じた.mp3"
+  },
+  {
+    "id": "N3-052",
+    "level": "N3",
+    "pieces": [
+      "もし雨が",
+      "降ったなら、",
+      "傘を",
+      "持って行きましょう"
+    ],
+    "suffix": "。",
+    "translation": "If it rains, let's bring an umbrella.",
+    "grammar": "もし～たなら (moshi ~ tanara)",
+    "audio": "/audio/japanese/grammar/s_もし～たなら_moshi__tanara_20250209_もし雨が降ったなら傘を持って行きましょう.mp3"
+  },
+  {
+    "id": "N3-053",
+    "level": "N3",
+    "pieces": [
+      "もし雨が",
+      "降っても、",
+      "ピクニックに",
+      "行きます"
+    ],
+    "suffix": "。",
+    "translation": "Even if it rains, we will go on a picnic.",
+    "grammar": "もし～ても (moshi ~ temo)",
+    "audio": "/audio/japanese/grammar/s_もし～ても_moshi__temo_20250209_もし雨が降ってもピクニックに行きます.mp3"
+  },
+  {
+    "id": "N3-054",
+    "level": "N3",
+    "pieces": [
+      "もしも彼が",
+      "来なかったなら、",
+      "私たちだけでパーティーを",
+      "します"
+    ],
+    "suffix": "。",
+    "translation": "If he doesn't come, we'll have the party just by ourselves.",
+    "grammar": "もしも～なら (moshimo ~ nara)",
+    "audio": "/audio/japanese/grammar/s_もしも～なら_moshimo__nara_20250209_もしも彼が来なかったなら私たちだけでパーティーをします.mp3"
+  },
+  {
+    "id": "N3-055",
+    "level": "N3",
+    "pieces": [
+      "早く家に",
+      "帰るように、",
+      "仕事を",
+      "急いで終わらせました"
+    ],
+    "suffix": "。",
+    "translation": "In order to get home early, I hurried to finish my work.",
+    "grammar": "～ように (〜you ni)",
+    "audio": "/audio/japanese/grammar/s_～ように_you_ni_20250209_早く家に帰るように仕事を急いで終わらせました.mp3"
+  },
+  {
+    "id": "N3-056",
+    "level": "N3",
+    "pieces": [
+      "子供が安全に",
+      "過ごせるように、",
+      "家の中を",
+      "整理します"
+    ],
+    "suffix": "。",
+    "translation": "I will organize the inside of the house so that the children can spend time safely.",
+    "grammar": "～ように (〜you ni)",
+    "audio": "/audio/japanese/grammar/s_～ように_you_ni_20250209_子供が安全に過ごせるように家の中を整理します.mp3"
+  },
+  {
+    "id": "N3-057",
+    "level": "N3",
+    "pieces": [
+      "母は",
+      "私に",
+      "部屋を",
+      "片付けるように言いました"
+    ],
+    "suffix": "。",
+    "translation": "My mother told me to clean my room.",
+    "grammar": "～ように言う (〜you ni iu)",
+    "audio": "/audio/japanese/grammar/s_～ように言う_you_ni_iu_20250209_母は私に部屋を片付けるように言いました.mp3"
+  },
+  {
+    "id": "N3-058",
+    "level": "N3",
+    "pieces": [
+      "彼が",
+      "忙しいからといって、",
+      "友達が",
+      "いないわけではない"
+    ],
+    "suffix": "。",
+    "translation": "Just because he's busy doesn't mean he has no friends.",
+    "grammar": "～わけではない (〜wake dewa nai)",
+    "audio": "/audio/japanese/grammar/s_～わけではない_wake_dewa_nai_20250209_彼が忙しいからといって友達がいないわけではない.mp3"
+  },
+  {
+    "id": "N3-059",
+    "level": "N3",
+    "pieces": [
+      "体調が",
+      "悪いから、",
+      "パーティーに",
+      "参加するわけにはいかない"
+    ],
+    "suffix": "。",
+    "translation": "Since I'm not feeling well, I can't attend the party.",
+    "grammar": "～わけにはいかない (〜wake ni wa ikanai)",
+    "audio": "/audio/japanese/grammar/s_～わけにはいかない_wake_ni_wa_ikanai_20250209_体調が悪いからパーティーに参加するわけにはいかない.mp3"
+  },
+  {
+    "id": "N3-060",
+    "level": "N3",
+    "pieces": [
+      "この料理は",
+      "見た目が",
+      "悪いわりには、",
+      "味は美味しいです"
+    ],
+    "suffix": "。",
+    "translation": "Even though this dish doesn't look good, it tastes delicious.",
+    "grammar": "～わりには (〜wari ni wa)",
+    "audio": "/audio/japanese/grammar/s_～わりには_wari_ni_wa_20250209_この料理は見た目が悪いわりには味は美味しいです.mp3"
+  },
+  {
+    "id": "N3-062",
+    "level": "N3",
+    "pieces": [
+      "外国語が",
+      "話せる人が",
+      "必ずしも英語が",
+      "得意とは限らない"
+    ],
+    "suffix": "。",
+    "translation": "People who can speak a foreign language are not always good at English.",
+    "grammar": "必ずしも～とは限らない (kanarazushimo ～ towa kagiranai)",
+    "audio": "/audio/japanese/grammar/s_必ずしも～とは限らない_kanarazushimo_～_towa_kagiranai_20250209_外国語が話せる人が必ずしも英語が得意とは限らない.mp3"
+  },
+  {
+    "id": "N3-063",
+    "level": "N3",
+    "pieces": [
+      "昼寝を",
+      "している最中に",
+      "電話が",
+      "鳴った"
+    ],
+    "suffix": "。",
+    "translation": "The phone rang while I was taking a nap.",
+    "grammar": "～最中に (～saichuu ni)",
+    "audio": "/audio/japanese/grammar/s_～最中に_～saichuu_ni_20250209_昼寝をしている最中に電話が鳴った.mp3"
+  }
+]

@@ -1,0 +1,148 @@
+{
+  "word": "丈夫",
+  "reading": "じょうぶ",
+  "english": "strong, sturdy, durable",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_丈夫.mp3",
+  "jmdict": {
+    "original": "丈夫",
+    "hiragana": "じょうぶ",
+    "englishTranslations": [
+      "strong, sturdy, durable",
+      "healthy"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "丈",
+      "meanings": [
+        "length",
+        "ten shaku",
+        "measure",
+        "Mr.",
+        "Ms.",
+        "height",
+        "stature",
+        "all (one has)",
+        "only",
+        "that's all",
+        "merely"
+      ],
+      "onReadings": [
+        "ジョウ"
+      ],
+      "kunReadings": [
+        "たけ",
+        "だけ"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "1",
+      "grade": "8"
+    },
+    {
+      "character": "夫",
+      "meanings": [
+        "husband",
+        "man"
+      ],
+      "onReadings": [
+        "フ",
+        "フウ",
+        "ブ"
+      ],
+      "kunReadings": [
+        "おっと",
+        "それ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の体はとても丈夫で、スポーツが得意です。",
+      "romaji": "Kare no karada wa totemo jōbu de, supōtsu ga tokui desu.",
+      "english": "His body is very strong, and he excels in sports."
+    }
+  ],
+  "synonyms": {
+    "word": "丈夫",
+    "meaning": "strong, sturdy, durable",
+    "readings": [
+      "じょうぶ"
+    ],
+    "children": [
+      {
+        "word": "元気",
+        "readings": [
+          "げんき"
+        ],
+        "meaning": "healthy, energetic",
+        "usage": "Energy and mood; 丈夫 is a strong body or build",
+        "children": []
+      },
+      {
+        "word": "強い",
+        "readings": [
+          "つよい"
+        ],
+        "meaning": "strong",
+        "usage": "Strength or power",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "丈夫",
+    "meaning": "strong, sturdy, durable",
+    "readings": [
+      "じょうぶ"
+    ],
+    "children": [
+      {
+        "word": "弱い",
+        "readings": [
+          "よわい"
+        ],
+        "meaning": "weak",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "丈夫",
+    "meaning": "strong, sturdy, durable",
+    "readings": [
+      "じょうぶ"
+    ],
+    "children": [
+      {
+        "word": "丈夫な体",
+        "readings": [
+          "じょうぶなからだ"
+        ],
+        "meaning": "a strong, healthy body",
+        "children": []
+      },
+      {
+        "word": "丈夫なかばん",
+        "readings": [
+          "じょうぶなかばん"
+        ],
+        "meaning": "a sturdy bag",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:04:00.965Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "word": "雨",
+  "reading": "あめ",
+  "english": "rain",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_雨.mp3",
+  "jmdict": {
+    "original": "雨",
+    "hiragana": "あめ",
+    "englishTranslations": [
+      "rain"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "雨",
+      "meanings": [
+        "rain"
+      ],
+      "onReadings": [
+        "ウ"
+      ],
+      "kunReadings": [
+        "あめ",
+        "あま-",
+        "-さめ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は雨が降るので、傘を持って行きます。",
+      "romaji": "Kyou wa ame ga furu node, kasa o motte ikimasu.",
+      "english": "It will rain today, so I will take an umbrella."
+    }
+  ],
+  "synonyms": {
+    "word": "雨",
+    "meaning": "rain",
+    "readings": [
+      "あめ"
+    ],
+    "children": [
+      {
+        "word": "大雨",
+        "readings": [
+          "おおあめ"
+        ],
+        "meaning": "heavy rain",
+        "usage": "A lot of rain",
+        "children": []
+      },
+      {
+        "word": "梅雨",
+        "readings": [
+          "つゆ"
+        ],
+        "meaning": "rainy season",
+        "usage": "The early-summer rainy season",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "雨",
+    "meaning": "rain",
+    "readings": [
+      "あめ"
+    ],
+    "children": [
+      {
+        "word": "晴れ",
+        "readings": [
+          "はれ"
+        ],
+        "meaning": "sunny weather",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "雨",
+    "meaning": "rain",
+    "readings": [
+      "あめ"
+    ],
+    "children": [
+      {
+        "word": "雨が降る",
+        "readings": [
+          "あめがふる"
+        ],
+        "meaning": "it rains",
+        "children": []
+      },
+      {
+        "word": "雨がやむ",
+        "readings": [
+          "あめがやむ"
+        ],
+        "meaning": "the rain stops",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:01:49.174Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

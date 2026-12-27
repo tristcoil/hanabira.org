@@ -1,0 +1,169 @@
+{
+  "key": "jlpt_n4_reading_07",
+  "title": "Moving to a New Town",
+  "titleRomaji": "Hikkoshi",
+  "titleJp": "引っ越し",
+  "p_tag": "jlpt_n4",
+  "s_tag": "daily_life",
+  "shortDescription": "An elementary story about moving to a new town. Practices comparison (〜より〜のほうが), 〜ので, 〜たら, and 〜てくれる.",
+  "shortDescriptionRomaji": "Atarashii machi ni hikkosu hanashi desu.",
+  "shortDescriptionJp": "新しい町に引っ越す話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_07/jlpt_n4_reading_07_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_07/jlpt_n4_reading_07_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_07/jlpt_n4_reading_07_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_07/jlpt_n4_reading_07_en_full.mp3",
+  "japaneseText": [
+    "先月、私は新しい町に引っ越しました。前の町より、ここのほうがにぎやかです。駅の近くなので、買い物がとても便利です。でも、最初は知っている人が一人もいませんでした。",
+    "引っ越しの日は、荷物が多くて大変でした。友達が手伝いに来てくれました。部屋がきれいになったら、気分もよくなりました。夜は、みんなでピザを食べました。",
+    "次の日、近所の人にあいさつに行きました。みんな親切で、すぐに仲よくなりました。近くにおいしいパン屋があることも教えてもらいました。",
+    "今、私はこの町がとても好きになりました。新しい生活は、毎日が楽しいです。引っ越して、本当によかったと思います。"
+  ],
+  "romanizedText": [
+    "Sengetsu, watashi wa atarashii machi ni hikkoshimashita. Mae no machi yori, koko no hou ga nigiyaka desu. Eki no chikaku na node, kaimono ga totemo benri desu. Demo, saisho wa shitte iru hito ga hitori mo imasen deshita.",
+    "Hikkoshi no hi wa, nimotsu ga ookute taihen deshita. Tomodachi ga tetsudai ni kite kuremashita. Heya ga kirei ni nattara, kibun mo yoku narimashita. Yoru wa, minna de piza wo tabemashita.",
+    "Tsugi no hi, kinjo no hito ni aisatsu ni ikimashita. Minna shinsetsu de, sugu ni nakayoku narimashita. Chikaku ni oishii pan'ya ga aru koto mo oshiete moraimashita.",
+    "Ima, watashi wa kono machi ga totemo suki ni narimashita. Atarashii seikatsu wa, mainichi ga tanoshii desu. Hikkoshite, hontou ni yokatta to omoimasu."
+  ],
+  "englishTranslation": [
+    "Last month, I moved to a new town. This place is livelier than my previous town. Because it is near the station, shopping is very convenient. But at first, I didn't know a single person.",
+    "On moving day, there was a lot of luggage and it was tough. My friend came to help me. Once the room became clean, I felt better too. At night, we all ate pizza together.",
+    "The next day, I went to greet the neighbors. Everyone was kind, and I quickly became friends with them. They also told me there is a delicious bakery nearby.",
+    "Now, I have come to really like this town. In my new life, every day is fun. I think moving was really a good thing."
+  ],
+  "readingVocabulary": [
+    "引っ越します (ひっこします) - Hikkoshimasu - To move (house)",
+    "町 (まち) - Machi - Town",
+    "便利 (べんり) - Benri - Convenient",
+    "にぎやか (にぎやか) - Nigiyaka - Lively, bustling",
+    "荷物 (にもつ) - Nimotsu - Luggage, baggage",
+    "手伝います (てつだいます) - Tetsudaimasu - To help",
+    "近所 (きんじょ) - Kinjo - Neighborhood",
+    "親切 (しんせつ) - Shinsetsu - Kind",
+    "生活 (せいかつ) - Seikatsu - Life, living",
+    "仲よく (なかよく) - Nakayoku - On good terms"
+  ],
+  "readingVocabularyEn": [
+    "to move (引っ越します) - I moved to a new town. To change where you live.",
+    "town (町) - I moved to a new town. A place where people live, smaller than a city.",
+    "convenient (便利) - Shopping is convenient. Useful and easy to do.",
+    "lively (にぎやか) - This place is livelier than before. Busy and full of life.",
+    "luggage (荷物) - There was a lot of luggage. Bags and boxes you carry.",
+    "to help (手伝います) - My friend came to help me. To assist someone.",
+    "neighborhood (近所) - I greeted the neighbors. The area near where you live.",
+    "kind (親切) - Everyone was kind. Caring and friendly toward others.",
+    "life (生活) - My new life is fun. The way you live each day.",
+    "on good terms (仲よく) - I quickly became friends with them. Being friendly with others."
+  ],
+  "readingGrammar": [
+    "〜より〜のほうが - yori ~ no hou ga - Compares two things ('B is more ~ than A'). Example: 前の町より、ここのほうがにぎやかです (Here is livelier than the old town).",
+    "〜ので - node - Gives a reason ('because'). Example: 駅の近くなので、便利です (It's convenient because it's near the station).",
+    "〜たら - tara - Means 'when / after / if'. Example: きれいになったら、気分もよくなりました (Once it was clean, I felt better).",
+    "〜てくれます - te kuremasu - Someone does a favor for me. Example: 手伝いに来てくれました (They came to help me).",
+    "〜になります - ni narimasu - Indicates a change of state. Example: 好きになりました (I came to like it)."
+  ],
+  "readingGrammarEn": [
+    "'Here is livelier than the old town' - 前の町より、ここのほうがにぎやかです - Using 〜より〜のほうが to compare.",
+    "'Once it was clean, I felt better' - きれいになったら、気分もよくなりました - Using 〜たら for 'when / after'.",
+    "'They came to help me' - 手伝いに来てくれました - Using 〜てくれる for a favor done for me."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "先月、私は新しい町に引っ越しました。",
+      "romanization": "Sengetsu, watashi wa atarashii machi ni hikkoshimashita.",
+      "translation": "Last month, I moved to a new town.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_01.mp3"
+    },
+    {
+      "japanese": "前の町より、ここのほうがにぎやかです。",
+      "romanization": "Mae no machi yori, koko no hou ga nigiyaka desu.",
+      "translation": "This place is livelier than my previous town.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_02.mp3"
+    },
+    {
+      "japanese": "駅の近くなので、買い物がとても便利です。",
+      "romanization": "Eki no chikaku na node, kaimono ga totemo benri desu.",
+      "translation": "Because it is near the station, shopping is very convenient.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_03.mp3"
+    },
+    {
+      "japanese": "でも、最初は知っている人が一人もいませんでした。",
+      "romanization": "Demo, saisho wa shitte iru hito ga hitori mo imasen deshita.",
+      "translation": "But at first, I didn't know a single person.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_04.mp3"
+    },
+    {
+      "japanese": "引っ越しの日は、荷物が多くて大変でした。",
+      "romanization": "Hikkoshi no hi wa, nimotsu ga ookute taihen deshita.",
+      "translation": "On moving day, there was a lot of luggage and it was tough.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_05.mp3"
+    },
+    {
+      "japanese": "友達が手伝いに来てくれました。",
+      "romanization": "Tomodachi ga tetsudai ni kite kuremashita.",
+      "translation": "My friend came to help me.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_06.mp3"
+    },
+    {
+      "japanese": "部屋がきれいになったら、気分もよくなりました。",
+      "romanization": "Heya ga kirei ni nattara, kibun mo yoku narimashita.",
+      "translation": "Once the room became clean, I felt better too.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_07.mp3"
+    },
+    {
+      "japanese": "夜は、みんなでピザを食べました。",
+      "romanization": "Yoru wa, minna de piza wo tabemashita.",
+      "translation": "At night, we all ate pizza together.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_08.mp3"
+    },
+    {
+      "japanese": "次の日、近所の人にあいさつに行きました。",
+      "romanization": "Tsugi no hi, kinjo no hito ni aisatsu ni ikimashita.",
+      "translation": "The next day, I went to greet the neighbors.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_09.mp3"
+    },
+    {
+      "japanese": "みんな親切で、すぐに仲よくなりました。",
+      "romanization": "Minna shinsetsu de, sugu ni nakayoku narimashita.",
+      "translation": "Everyone was kind, and I quickly became friends with them.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_10.mp3"
+    },
+    {
+      "japanese": "近くにおいしいパン屋があることも教えてもらいました。",
+      "romanization": "Chikaku ni oishii pan'ya ga aru koto mo oshiete moraimashita.",
+      "translation": "They also told me there is a delicious bakery nearby.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_11.mp3"
+    },
+    {
+      "japanese": "今、私はこの町がとても好きになりました。",
+      "romanization": "Ima, watashi wa kono machi ga totemo suki ni narimashita.",
+      "translation": "Now, I have come to really like this town.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_12.mp3"
+    },
+    {
+      "japanese": "新しい生活は、毎日が楽しいです。",
+      "romanization": "Atarashii seikatsu wa, mainichi ga tanoshii desu.",
+      "translation": "In my new life, every day is fun.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_13.mp3"
+    },
+    {
+      "japanese": "引っ越して、本当によかったと思います。",
+      "romanization": "Hikkoshite, hontou ni yokatta to omoimasu.",
+      "translation": "I think moving was really a good thing.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_07/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_07/r_en_14.mp3"
+    }
+  ]
+}

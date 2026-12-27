@@ -1,0 +1,135 @@
+{
+  "word": "質問",
+  "reading": "しつもん",
+  "english": "question",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_質問.mp3",
+  "jmdict": {
+    "original": "質問",
+    "hiragana": "しつもん",
+    "englishTranslations": [
+      "question"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "質",
+      "meanings": [
+        "substance",
+        "quality",
+        "matter",
+        "temperament"
+      ],
+      "onReadings": [
+        "シツ",
+        "シチ",
+        "チ"
+      ],
+      "kunReadings": [
+        "たち",
+        "ただ.す",
+        "もと",
+        "わりふ"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "3",
+      "grade": "5"
+    },
+    {
+      "character": "問",
+      "meanings": [
+        "question",
+        "ask",
+        "problem"
+      ],
+      "onReadings": [
+        "モン"
+      ],
+      "kunReadings": [
+        "と.う",
+        "と.い",
+        "とん"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "すみません、質問があります。",
+      "romaji": "Sumimasen, shitsumon ga arimasu.",
+      "english": "Excuse me, I have a question."
+    }
+  ],
+  "synonyms": {
+    "word": "質問",
+    "meaning": "question",
+    "readings": [
+      "しつもん"
+    ],
+    "children": [
+      {
+        "word": "問題",
+        "readings": [
+          "もんだい"
+        ],
+        "meaning": "question (on a test), problem",
+        "usage": "A test question or problem",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "質問",
+    "meaning": "question",
+    "readings": [
+      "しつもん"
+    ],
+    "children": [
+      {
+        "word": "答え",
+        "readings": [
+          "こたえ"
+        ],
+        "meaning": "answer",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "質問",
+    "meaning": "question",
+    "readings": [
+      "しつもん"
+    ],
+    "children": [
+      {
+        "word": "質問する",
+        "readings": [
+          "しつもんする"
+        ],
+        "meaning": "to ask a question",
+        "children": []
+      },
+      {
+        "word": "質問に答える",
+        "readings": [
+          "しつもんにこたえる"
+        ],
+        "meaning": "to answer a question",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:50:19.951Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

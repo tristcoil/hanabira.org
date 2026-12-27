@@ -1,0 +1,83 @@
+{
+  "word": "ポスト",
+  "reading": "ポスト",
+  "english": "postbox, mailbox",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ポスト.mp3",
+  "jmdict": {
+    "original": "ポスト",
+    "hiragana": "ポスト",
+    "englishTranslations": [
+      "postbox, mailbox"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "ポストに手紙を入れました。",
+      "romaji": "Posuto ni tegami o iremashita.",
+      "english": "I put the letter in the mailbox."
+    }
+  ],
+  "synonyms": {
+    "word": "ポスト",
+    "meaning": "postbox, mailbox",
+    "readings": [
+      "ポスト"
+    ],
+    "children": [
+      {
+        "word": "郵便局",
+        "readings": [
+          "ゆうびんきょく"
+        ],
+        "meaning": "post office",
+        "usage": "Where you mail parcels and buy stamps",
+        "children": []
+      },
+      {
+        "word": "郵便受け",
+        "readings": [
+          "ゆうびんうけ"
+        ],
+        "meaning": "letterbox (at home)",
+        "usage": "Where your own mail arrives",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ポスト",
+    "meaning": "postbox, mailbox",
+    "readings": [
+      "ポスト"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ポスト",
+    "meaning": "postbox, mailbox",
+    "readings": [
+      "ポスト"
+    ],
+    "children": [
+      {
+        "word": "ポストに入れる",
+        "readings": [
+          "ポストにいれる"
+        ],
+        "meaning": "to post (a letter)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:54:09.446Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

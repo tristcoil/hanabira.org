@@ -1,0 +1,118 @@
+{
+  "word": "砂糖",
+  "reading": "さとう",
+  "english": "sugar",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_砂糖.mp3",
+  "jmdict": {
+    "original": "砂糖",
+    "hiragana": "さとう",
+    "englishTranslations": [
+      "sugar"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "砂",
+      "meanings": [
+        "sand"
+      ],
+      "onReadings": [
+        "サ",
+        "シャ"
+      ],
+      "kunReadings": [
+        "すな"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "糖",
+      "meanings": [
+        "sugar"
+      ],
+      "onReadings": [
+        "トウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "16",
+      "jlptLevel": "1",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "コーヒーに砂糖を入れるのが好きです。",
+      "romaji": "Koohii ni satou wo ireru no ga suki desu.",
+      "english": "I like to add sugar to my coffee."
+    },
+    {
+      "japanese": "コーヒーに砂糖を少し入れてください。",
+      "romaji": "Kōhī ni satō o sukoshi irete kudasai.",
+      "english": "Please add a little sugar to the coffee."
+    }
+  ],
+  "synonyms": {
+    "word": "砂糖",
+    "meaning": "sugar",
+    "readings": [
+      "さとう"
+    ],
+    "children": [
+      {
+        "word": "塩",
+        "readings": [
+          "しお"
+        ],
+        "meaning": "salt",
+        "usage": "Salty, not sweet",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "砂糖",
+    "meaning": "sugar",
+    "readings": [
+      "さとう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "砂糖",
+    "meaning": "sugar",
+    "readings": [
+      "さとう"
+    ],
+    "children": [
+      {
+        "word": "砂糖を入れる",
+        "readings": [
+          "さとうをいれる"
+        ],
+        "meaning": "to add sugar",
+        "children": []
+      },
+      {
+        "word": "砂糖なし",
+        "readings": [
+          "さとうなし"
+        ],
+        "meaning": "without sugar",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:40:40.770Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

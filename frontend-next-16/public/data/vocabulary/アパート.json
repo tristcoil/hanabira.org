@@ -1,0 +1,96 @@
+{
+  "word": "アパート",
+  "reading": "アパート",
+  "english": "apartment, apartment building",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_アパート.mp3",
+  "jmdict": {
+    "original": "アパート",
+    "hiragana": "アパート",
+    "englishTranslations": [
+      "apartment, apartment building"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は新しいアパートに引っ越したばかりです。",
+      "romaji": "Kare wa atarashii apāto ni hikkoshita bakari desu.",
+      "english": "He just moved into a new apartment."
+    },
+    {
+      "japanese": "新しいアパートに引っ越す予定です。",
+      "romaji": "Atarashii apāto ni hikkosu yotei desu.",
+      "english": "I plan to move to a new apartment."
+    }
+  ],
+  "synonyms": {
+    "word": "アパート",
+    "meaning": "apartment, apartment building",
+    "readings": [
+      "アパート"
+    ],
+    "children": [
+      {
+        "word": "マンション",
+        "readings": [
+          "マンション"
+        ],
+        "meaning": "apartment (larger, concrete building)",
+        "usage": "Usually newer and sturdier than an アパート",
+        "children": []
+      },
+      {
+        "word": "家",
+        "readings": [
+          "いえ"
+        ],
+        "meaning": "house, home",
+        "usage": "A house rather than a unit",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "アパート",
+    "meaning": "apartment, apartment building",
+    "readings": [
+      "アパート"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "アパート",
+    "meaning": "apartment, apartment building",
+    "readings": [
+      "アパート"
+    ],
+    "children": [
+      {
+        "word": "アパートに住む",
+        "readings": [
+          "アパートにすむ"
+        ],
+        "meaning": "to live in an apartment",
+        "children": []
+      },
+      {
+        "word": "アパートを借りる",
+        "readings": [
+          "アパートをかりる"
+        ],
+        "meaning": "to rent an apartment",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:58:20.064Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

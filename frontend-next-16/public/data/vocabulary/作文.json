@@ -1,0 +1,138 @@
+{
+  "word": "作文",
+  "reading": "さくぶん",
+  "english": "composition, essay (school writing)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_作文.mp3",
+  "jmdict": {
+    "original": "作文",
+    "hiragana": "さくぶん",
+    "englishTranslations": [
+      "composition, essay (school writing)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "作",
+      "meanings": [
+        "make",
+        "production",
+        "prepare",
+        "build"
+      ],
+      "onReadings": [
+        "サク",
+        "サ"
+      ],
+      "kunReadings": [
+        "つく.る",
+        "つく.り",
+        "-づく.り"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "文",
+      "meanings": [
+        "sentence",
+        "literature",
+        "style",
+        "art",
+        "decoration",
+        "figures",
+        "plan",
+        "literary radical (no. 67)"
+      ],
+      "onReadings": [
+        "ブン",
+        "モン"
+      ],
+      "kunReadings": [
+        "ふみ",
+        "あや"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎週末に作文を書くことにしています。",
+      "romaji": "Watashi wa maishūmatsu ni sakubun o kaku koto ni shiteimasu.",
+      "english": "I make it a point to write essays every weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "作文",
+    "meaning": "composition, essay (school writing)",
+    "readings": [
+      "さくぶん"
+    ],
+    "children": [
+      {
+        "word": "文章",
+        "readings": [
+          "ぶんしょう"
+        ],
+        "meaning": "writing, text",
+        "usage": "Any piece of writing",
+        "children": []
+      },
+      {
+        "word": "日記",
+        "readings": [
+          "にっき"
+        ],
+        "meaning": "diary",
+        "usage": "Writing about your own day",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "作文",
+    "meaning": "composition, essay (school writing)",
+    "readings": [
+      "さくぶん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "作文",
+    "meaning": "composition, essay (school writing)",
+    "readings": [
+      "さくぶん"
+    ],
+    "children": [
+      {
+        "word": "作文を書く",
+        "readings": [
+          "さくぶんをかく"
+        ],
+        "meaning": "to write an essay",
+        "children": []
+      },
+      {
+        "word": "英語の作文",
+        "readings": [
+          "えいごのさくぶん"
+        ],
+        "meaning": "an English composition",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:38:19.820Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

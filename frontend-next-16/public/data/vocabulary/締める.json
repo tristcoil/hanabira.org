@@ -1,0 +1,234 @@
+{
+  "word": "締める",
+  "reading": "しめる",
+  "english": "to tie, to fasten",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_締める.mp3",
+  "jmdict": {
+    "original": "締める",
+    "hiragana": "しめる",
+    "englishTranslations": [
+      "to tie, to fasten",
+      "to tighten"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "締",
+      "meanings": [
+        "tighten",
+        "tie",
+        "shut",
+        "lock",
+        "fasten"
+      ],
+      "onReadings": [
+        "テイ"
+      ],
+      "kunReadings": [
+        "し.まる",
+        "し.まり",
+        "し.める",
+        "-し.め",
+        "-じ.め"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はネクタイを締めるのが苦手です。",
+      "romaji": "Kare wa nekutai o shimeru no ga nigate desu.",
+      "english": "He is not good at tying his tie."
+    }
+  ],
+  "synonyms": {
+    "word": "締める",
+    "meaning": "to tie, to fasten",
+    "readings": [
+      "しめる"
+    ],
+    "children": [
+      {
+        "word": "閉める",
+        "readings": [
+          "しめる"
+        ],
+        "meaning": "to close, to shut",
+        "usage": "Same sound, different kanji: for doors and windows",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "締める",
+    "meaning": "to tie, to fasten",
+    "readings": [
+      "しめる"
+    ],
+    "children": [
+      {
+        "word": "緩める",
+        "readings": [
+          "ゆるめる"
+        ],
+        "meaning": "to loosen",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "締める",
+    "readings": [
+      "しめる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "締めます",
+        "readings": [
+          "しめます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "締めました",
+            "readings": [
+              "しめました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "締めません",
+            "readings": [
+              "しめません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "締めませんでした",
+            "readings": [
+              "しめませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "締める",
+        "readings": [
+          "しめる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "締めた",
+            "readings": [
+              "しめた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "締めない",
+            "readings": [
+              "しめない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "締めなかった",
+            "readings": [
+              "しめなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "締めて",
+        "readings": [
+          "しめて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "締めている",
+            "readings": [
+              "しめている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "締められる",
+        "readings": [
+          "しめられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "締めよう",
+        "readings": [
+          "しめよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "締めれば",
+        "readings": [
+          "しめれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "締める",
+    "meaning": "to tie, to fasten",
+    "readings": [
+      "しめる"
+    ],
+    "children": [
+      {
+        "word": "ネクタイを締める",
+        "readings": [
+          "ネクタイをしめる"
+        ],
+        "meaning": "to put on a tie",
+        "children": []
+      },
+      {
+        "word": "シートベルトを締める",
+        "readings": [
+          "シートベルトをしめる"
+        ],
+        "meaning": "to fasten a seatbelt",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:56:55.315Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

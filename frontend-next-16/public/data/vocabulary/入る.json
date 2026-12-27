@@ -1,0 +1,242 @@
+{
+  "word": "入る",
+  "reading": "はいる",
+  "english": "to enter, to go in",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_入る.mp3",
+  "jmdict": {
+    "original": "入る",
+    "hiragana": "はいる",
+    "englishTranslations": [
+      "to enter, to go in",
+      "to join",
+      "to contain, to fit"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "入",
+      "meanings": [
+        "enter",
+        "insert"
+      ],
+      "onReadings": [
+        "ニュウ",
+        "ジュ"
+      ],
+      "kunReadings": [
+        "い.る",
+        "-い.る",
+        "-い.り",
+        "い.れる",
+        "-い.れ",
+        "はい.る"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は部屋に入る前にドアをノックした。",
+      "romaji": "Kare wa heya ni hairu mae ni doa o nokku shita.",
+      "english": "He knocked on the door before entering the room."
+    }
+  ],
+  "synonyms": {
+    "word": "入る",
+    "meaning": "to enter, to go in",
+    "readings": [
+      "はいる"
+    ],
+    "children": [
+      {
+        "word": "入れる",
+        "readings": [
+          "いれる"
+        ],
+        "meaning": "to put in",
+        "usage": "Transitive: you put something in",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "入る",
+    "meaning": "to enter, to go in",
+    "readings": [
+      "はいる"
+    ],
+    "children": [
+      {
+        "word": "出る",
+        "readings": [
+          "でる"
+        ],
+        "meaning": "to go out, to leave",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "入る",
+    "readings": [
+      "はいる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "入ります",
+        "readings": [
+          "はいります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "入りました",
+            "readings": [
+              "はいりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "入りません",
+            "readings": [
+              "はいりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "入りませんでした",
+            "readings": [
+              "はいりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "入る",
+        "readings": [
+          "はいる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "入った",
+            "readings": [
+              "はいった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "入らない",
+            "readings": [
+              "はいらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "入らなかった",
+            "readings": [
+              "はいらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "入って",
+        "readings": [
+          "はいって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "入っている",
+            "readings": [
+              "はいっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "入れる",
+        "readings": [
+          "はいれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "入ろう",
+        "readings": [
+          "はいろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "入れば",
+        "readings": [
+          "はいれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "入る",
+    "meaning": "to enter, to go in",
+    "readings": [
+      "はいる"
+    ],
+    "children": [
+      {
+        "word": "部屋に入る",
+        "readings": [
+          "へやにはいる"
+        ],
+        "meaning": "to enter a room",
+        "children": []
+      },
+      {
+        "word": "お風呂に入る",
+        "readings": [
+          "おふろにはいる"
+        ],
+        "meaning": "to take a bath",
+        "children": []
+      },
+      {
+        "word": "大学に入る",
+        "readings": [
+          "だいがくにはいる"
+        ],
+        "meaning": "to enter university",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:02:30.952Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,134 @@
+{
+  "word": "荷物",
+  "reading": "にもつ",
+  "english": "luggage, baggage",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_荷物.mp3",
+  "jmdict": {
+    "original": "荷物",
+    "hiragana": "にもつ",
+    "englishTranslations": [
+      "luggage, baggage",
+      "package, load"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "荷",
+      "meanings": [
+        "baggage",
+        "shoulder-pole load",
+        "bear (a burden)",
+        "shoulder (a gun)",
+        "load",
+        "cargo",
+        "freight"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "に"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "荷物がとても重いです。",
+      "romaji": "Nimotsu ga totemo omoi desu.",
+      "english": "My luggage is very heavy."
+    }
+  ],
+  "synonyms": {
+    "word": "荷物",
+    "meaning": "luggage, baggage",
+    "readings": [
+      "にもつ"
+    ],
+    "children": [
+      {
+        "word": "かばん",
+        "readings": [
+          "かばん"
+        ],
+        "meaning": "bag",
+        "usage": "One bag; 荷物 is all your things",
+        "children": []
+      },
+      {
+        "word": "小包",
+        "readings": [
+          "こづつみ"
+        ],
+        "meaning": "parcel",
+        "usage": "A package sent by mail",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "荷物",
+    "meaning": "luggage, baggage",
+    "readings": [
+      "にもつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "荷物",
+    "meaning": "luggage, baggage",
+    "readings": [
+      "にもつ"
+    ],
+    "children": [
+      {
+        "word": "荷物を持つ",
+        "readings": [
+          "にもつをもつ"
+        ],
+        "meaning": "to carry luggage",
+        "children": []
+      },
+      {
+        "word": "荷物が重い",
+        "readings": [
+          "にもつがおもい"
+        ],
+        "meaning": "the luggage is heavy",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:51:21.067Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

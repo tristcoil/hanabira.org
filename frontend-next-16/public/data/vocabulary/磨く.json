@@ -1,0 +1,223 @@
+{
+  "word": "磨く",
+  "reading": "みがく",
+  "english": "to brush (teeth)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_磨く.mp3",
+  "jmdict": {
+    "original": "磨く",
+    "hiragana": "みがく",
+    "englishTranslations": [
+      "to brush (teeth)",
+      "to polish",
+      "to improve (a skill)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "磨",
+      "meanings": [
+        "grind",
+        "polish",
+        "scour",
+        "improve",
+        "brush (teeth)"
+      ],
+      "onReadings": [
+        "マ"
+      ],
+      "kunReadings": [
+        "みが.く",
+        "す.る"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎晩寝る前に歯を磨きます。",
+      "romaji": "Maiban neru mae ni ha o migakimasu.",
+      "english": "I brush my teeth every night before bed."
+    }
+  ],
+  "synonyms": {
+    "word": "磨く",
+    "meaning": "to brush (teeth)",
+    "readings": [
+      "みがく"
+    ],
+    "children": [
+      {
+        "word": "洗う",
+        "readings": [
+          "あらう"
+        ],
+        "meaning": "to wash",
+        "usage": "Washing with water",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "磨く",
+    "meaning": "to brush (teeth)",
+    "readings": [
+      "みがく"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "磨く",
+    "readings": [
+      "みがく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "磨きます",
+        "readings": [
+          "みがきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "磨きました",
+            "readings": [
+              "みがきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "磨きません",
+            "readings": [
+              "みがきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "磨きませんでした",
+            "readings": [
+              "みがきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "磨く",
+        "readings": [
+          "みがく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "磨いた",
+            "readings": [
+              "みがいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "磨かない",
+            "readings": [
+              "みがかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "磨かなかった",
+            "readings": [
+              "みがかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "磨いて",
+        "readings": [
+          "みがいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "磨いている",
+            "readings": [
+              "みがいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "磨ける",
+        "readings": [
+          "みがける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "磨こう",
+        "readings": [
+          "みがこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "磨けば",
+        "readings": [
+          "みがけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "磨く",
+    "meaning": "to brush (teeth)",
+    "readings": [
+      "みがく"
+    ],
+    "children": [
+      {
+        "word": "歯を磨く",
+        "readings": [
+          "はをみがく"
+        ],
+        "meaning": "to brush your teeth",
+        "children": []
+      },
+      {
+        "word": "靴を磨く",
+        "readings": [
+          "くつをみがく"
+        ],
+        "meaning": "to polish shoes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:09:29.605Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

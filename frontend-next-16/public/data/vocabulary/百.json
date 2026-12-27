@@ -1,0 +1,100 @@
+{
+  "word": "百",
+  "reading": "ひゃく",
+  "english": "hundred",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_百.mp3",
+  "jmdict": {
+    "original": "百",
+    "hiragana": "ひゃく",
+    "englishTranslations": [
+      "hundred"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "百",
+      "meanings": [
+        "hundred"
+      ],
+      "onReadings": [
+        "ヒャク",
+        "ビャク"
+      ],
+      "kunReadings": [
+        "もも"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の財布には百ドルしかありません。",
+      "romaji": "Watashi no saifu ni wa hyaku doru shika arimasen.",
+      "english": "I only have a hundred dollars in my wallet."
+    }
+  ],
+  "synonyms": {
+    "word": "百",
+    "meaning": "hundred",
+    "readings": [
+      "ひゃく"
+    ],
+    "children": [
+      {
+        "word": "千",
+        "readings": [
+          "せん"
+        ],
+        "meaning": "thousand",
+        "usage": "Ten times 百",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "百",
+    "meaning": "hundred",
+    "readings": [
+      "ひゃく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "百",
+    "meaning": "hundred",
+    "readings": [
+      "ひゃく"
+    ],
+    "children": [
+      {
+        "word": "百円",
+        "readings": [
+          "ひゃくえん"
+        ],
+        "meaning": "100 yen",
+        "children": []
+      },
+      {
+        "word": "三百",
+        "readings": [
+          "さんびゃく"
+        ],
+        "meaning": "300",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:31:37.000Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

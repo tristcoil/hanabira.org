@@ -1,0 +1,215 @@
+{
+  "word": "消える",
+  "reading": "きえる",
+  "english": "to go out (light, fire)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_消える.mp3",
+  "jmdict": {
+    "original": "消える",
+    "hiragana": "きえる",
+    "englishTranslations": [
+      "to go out (light, fire)",
+      "to disappear"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "消",
+      "meanings": [
+        "extinguish",
+        "blow out",
+        "turn off",
+        "neutralize",
+        "cancel"
+      ],
+      "onReadings": [
+        "ショウ"
+      ],
+      "kunReadings": [
+        "き.える",
+        "け.す"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "急に電気が消えました。",
+      "romaji": "Kyuu ni denki ga kiemashita.",
+      "english": "Suddenly the lights went out."
+    }
+  ],
+  "synonyms": {
+    "word": "消える",
+    "meaning": "to go out (light, fire)",
+    "readings": [
+      "きえる"
+    ],
+    "children": [
+      {
+        "word": "なくなる",
+        "readings": [
+          "なくなる"
+        ],
+        "meaning": "to be gone, to run out",
+        "usage": "Something being gone or used up",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "消える",
+    "meaning": "to go out (light, fire)",
+    "readings": [
+      "きえる"
+    ],
+    "children": [
+      {
+        "word": "つく",
+        "readings": [
+          "つく"
+        ],
+        "meaning": "to come on (light)",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "消える",
+    "readings": [
+      "きえる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "消えます",
+        "readings": [
+          "きえます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "消えました",
+            "readings": [
+              "きえました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "消えません",
+            "readings": [
+              "きえません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "消えませんでした",
+            "readings": [
+              "きえませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "消える",
+        "readings": [
+          "きえる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "消えた",
+            "readings": [
+              "きえた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "消えない",
+            "readings": [
+              "きえない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "消えなかった",
+            "readings": [
+              "きえなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "消えて",
+        "readings": [
+          "きえて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "消えている",
+            "readings": [
+              "きえている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "消えれば",
+        "readings": [
+          "きえれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "消える",
+    "meaning": "to go out (light, fire)",
+    "readings": [
+      "きえる"
+    ],
+    "children": [
+      {
+        "word": "電気が消える",
+        "readings": [
+          "でんきがきえる"
+        ],
+        "meaning": "the light goes out",
+        "children": []
+      },
+      {
+        "word": "火が消える",
+        "readings": [
+          "ひがきえる"
+        ],
+        "meaning": "the fire goes out",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:39:22.469Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

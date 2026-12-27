@@ -1,0 +1,126 @@
+{
+  "word": "喫茶店",
+  "reading": "きっさてん",
+  "english": "coffee shop, café (traditional)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_喫茶店.mp3",
+  "jmdict": {
+    "original": "喫茶店",
+    "hiragana": "きっさてん",
+    "englishTranslations": [
+      "coffee shop, café (traditional)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "喫",
+      "meanings": [
+        "consume",
+        "eat",
+        "drink",
+        "smoke",
+        "receive (a blow)"
+      ],
+      "onReadings": [
+        "キツ"
+      ],
+      "kunReadings": [
+        "の.む"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "茶",
+      "meanings": [
+        "tea"
+      ],
+      "onReadings": [
+        "チャ",
+        "サ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "店",
+      "meanings": [
+        "store",
+        "shop"
+      ],
+      "onReadings": [
+        "テン"
+      ],
+      "kunReadings": [
+        "みせ",
+        "たな"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この喫茶店はコーヒーがとても美味しいです。",
+      "romaji": "Kono kissaten wa ko-hi- ga totemo oishii desu.",
+      "english": "This coffee shop has very delicious coffee."
+    }
+  ],
+  "synonyms": {
+    "word": "喫茶店",
+    "meaning": "coffee shop, café (traditional)",
+    "readings": [
+      "きっさてん"
+    ],
+    "children": [
+      {
+        "word": "カフェ",
+        "readings": [
+          "カフェ"
+        ],
+        "meaning": "café",
+        "usage": "Modern café; 喫茶店 has an old-style feel",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "喫茶店",
+    "meaning": "coffee shop, café (traditional)",
+    "readings": [
+      "きっさてん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "喫茶店",
+    "meaning": "coffee shop, café (traditional)",
+    "readings": [
+      "きっさてん"
+    ],
+    "children": [
+      {
+        "word": "喫茶店に入る",
+        "readings": [
+          "きっさてんにはいる"
+        ],
+        "meaning": "to go into a coffee shop",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:42:58.848Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

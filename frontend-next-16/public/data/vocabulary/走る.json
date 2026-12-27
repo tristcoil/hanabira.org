@@ -1,0 +1,225 @@
+{
+  "word": "走る",
+  "reading": "はしる",
+  "english": "to run",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_走る.mp3",
+  "jmdict": {
+    "original": "走る",
+    "hiragana": "はしる",
+    "englishTranslations": [
+      "to run"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "走",
+      "meanings": [
+        "run"
+      ],
+      "onReadings": [
+        "ソウ"
+      ],
+      "kunReadings": [
+        "はし.る"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎朝公園を走るのが好きです。",
+      "romaji": "Kare wa mai asa kouen o hashiru no ga suki desu.",
+      "english": "He likes to run in the park every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "走る",
+    "meaning": "to run",
+    "readings": [
+      "はしる"
+    ],
+    "children": [
+      {
+        "word": "急ぐ",
+        "readings": [
+          "いそぐ"
+        ],
+        "meaning": "to hurry",
+        "usage": "Hurrying, not necessarily running",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "走る",
+    "meaning": "to run",
+    "readings": [
+      "はしる"
+    ],
+    "children": [
+      {
+        "word": "歩く",
+        "readings": [
+          "あるく"
+        ],
+        "meaning": "to walk",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "走る",
+    "readings": [
+      "はしる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "走ります",
+        "readings": [
+          "はしります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "走りました",
+            "readings": [
+              "はしりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "走りません",
+            "readings": [
+              "はしりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "走りませんでした",
+            "readings": [
+              "はしりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "走る",
+        "readings": [
+          "はしる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "走った",
+            "readings": [
+              "はしった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "走らない",
+            "readings": [
+              "はしらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "走らなかった",
+            "readings": [
+              "はしらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "走って",
+        "readings": [
+          "はしって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "走っている",
+            "readings": [
+              "はしっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "走れる",
+        "readings": [
+          "はしれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "走ろう",
+        "readings": [
+          "はしろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "走れば",
+        "readings": [
+          "はしれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "走る",
+    "meaning": "to run",
+    "readings": [
+      "はしる"
+    ],
+    "children": [
+      {
+        "word": "駅まで走る",
+        "readings": [
+          "えきまではしる"
+        ],
+        "meaning": "to run to the station",
+        "children": []
+      },
+      {
+        "word": "速く走る",
+        "readings": [
+          "はやくはしる"
+        ],
+        "meaning": "to run fast",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:08:46.786Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

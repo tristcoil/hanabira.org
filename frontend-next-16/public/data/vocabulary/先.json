@@ -1,0 +1,123 @@
+{
+  "word": "先",
+  "reading": "さき",
+  "english": "ahead, first (before others)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_先.mp3",
+  "jmdict": {
+    "original": "先",
+    "hiragana": "さき",
+    "englishTranslations": [
+      "ahead, first (before others)",
+      "the tip, the end",
+      "the future"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "先",
+      "meanings": [
+        "before",
+        "ahead",
+        "previous",
+        "future",
+        "precedence"
+      ],
+      "onReadings": [
+        "セン"
+      ],
+      "kunReadings": [
+        "さき",
+        "ま.ず"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は先に出発して、後で合流します。",
+      "romaji": "Kare wa saki ni shuppatsu shite, ato de gōryū shimasu.",
+      "english": "He will leave first and join us later."
+    }
+  ],
+  "synonyms": {
+    "word": "先",
+    "meaning": "ahead, first (before others)",
+    "readings": [
+      "さき"
+    ],
+    "children": [
+      {
+        "word": "前",
+        "readings": [
+          "まえ"
+        ],
+        "meaning": "front, before",
+        "usage": "Place or time before; 先 stresses order",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "先",
+    "meaning": "ahead, first (before others)",
+    "readings": [
+      "さき"
+    ],
+    "children": [
+      {
+        "word": "後",
+        "readings": [
+          "あと"
+        ],
+        "meaning": "after, later",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "先",
+    "meaning": "ahead, first (before others)",
+    "readings": [
+      "さき"
+    ],
+    "children": [
+      {
+        "word": "先に行く",
+        "readings": [
+          "さきにいく"
+        ],
+        "meaning": "to go first, to go ahead",
+        "children": []
+      },
+      {
+        "word": "お先に",
+        "readings": [
+          "おさきに"
+        ],
+        "meaning": "after you, excuse me for going first",
+        "children": []
+      },
+      {
+        "word": "この先",
+        "readings": [
+          "このさき"
+        ],
+        "meaning": "beyond here, from now on",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:36:53.480Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

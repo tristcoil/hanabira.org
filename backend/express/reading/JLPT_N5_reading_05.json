@@ -1,0 +1,152 @@
+{
+  "key": "jlpt_n5_reading_05",
+  "title": "My Weekend",
+  "titleRomaji": "Watashi no Shuumatsu",
+  "titleJp": "私の週末",
+  "p_tag": "jlpt_n5",
+  "s_tag": "daily_life",
+  "shortDescription": "A beginner story describing a relaxing weekend. Introduces 〜ながら (while doing), 〜前に (before), and everyday leisure vocabulary.",
+  "shortDescriptionRomaji": "Yukkuri sugosu shuumatsu ni tsuite no kantan na hanashi desu.",
+  "shortDescriptionJp": "ゆっくり過ごす週末についての簡単な話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_05/jlpt_n5_reading_05_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_05/jlpt_n5_reading_05_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_05/jlpt_n5_reading_05_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_05/jlpt_n5_reading_05_en_full.mp3",
+  "japaneseText": [
+    "私は週末がとても好きです。土曜日の朝は、ゆっくり起きます。それから、部屋をそうじします。午後は、買い物に行きます。",
+    "日曜日に、友達と公園で会います。一緒にサッカーをします。天気がいい日は、とても気持ちがいいです。時々、川の近くを散歩します。",
+    "夜は、家族と晩ごはんを食べます。テレビを見ながら、話します。寝る前に、少し本を読みます。週末はいつも楽しいです。"
+  ],
+  "romanizedText": [
+    "Watashi wa shuumatsu ga totemo suki desu. Doyoubi no asa wa, yukkuri okimasu. Sorekara, heya wo souji shimasu. Gogo wa, kaimono ni ikimasu.",
+    "Nichiyoubi ni, tomodachi to kouen de aimasu. Issho ni sakkaa wo shimasu. Tenki ga ii hi wa, totemo kimochi ga ii desu. Tokidoki, kawa no chikaku wo sanpo shimasu.",
+    "Yoru wa, kazoku to bangohan wo tabemasu. Terebi wo minagara, hanashimasu. Neru mae ni, sukoshi hon wo yomimasu. Shuumatsu wa itsumo tanoshii desu."
+  ],
+  "englishTranslation": [
+    "I like weekends very much. On Saturday mornings, I wake up slowly. Then, I clean my room. In the afternoon, I go shopping.",
+    "On Sunday, I meet my friends at the park. We play soccer together. On days with good weather, it feels very nice. Sometimes, I take a walk near the river.",
+    "At night, I eat dinner with my family. We talk while watching TV. Before sleeping, I read a little. Weekends are always fun."
+  ],
+  "readingVocabulary": [
+    "週末 (しゅうまつ) - Shuumatsu - Weekend",
+    "部屋 (へや) - Heya - Room",
+    "買い物 (かいもの) - Kaimono - Shopping",
+    "公園 (こうえん) - Kouen - Park",
+    "天気 (てんき) - Tenki - Weather",
+    "散歩 (さんぽ) - Sanpo - A walk, stroll",
+    "晩ごはん (ばんごはん) - Bangohan - Dinner",
+    "時々 (ときどき) - Tokidoki - Sometimes",
+    "本 (ほん) - Hon - Book",
+    "いつも (いつも) - Itsumo - Always"
+  ],
+  "readingVocabularyEn": [
+    "weekend (週末) - I like weekends very much. Saturday and Sunday.",
+    "room (部屋) - I clean my room. A space inside a house.",
+    "shopping (買い物) - In the afternoon, I go shopping. Buying things at a store.",
+    "park (公園) - I meet my friends at the park. An open green space.",
+    "weather (天気) - On days with good weather, it feels nice. The state of the sky.",
+    "a walk (散歩) - I take a walk near the river. Walking slowly for pleasure.",
+    "dinner (晩ごはん) - I eat dinner with my family. The evening meal.",
+    "sometimes (時々) - Sometimes I walk near the river. Now and then.",
+    "book (本) - Before sleeping, I read a book. Pages of writing bound together.",
+    "always (いつも) - Weekends are always fun. Every time, without exception."
+  ],
+  "readingGrammar": [
+    "〜が好きです - ga suki desu - Expresses what you like. Example: 週末が好きです (I like weekends).",
+    "それから - sorekara - Means 'and then'. Example: それから、そうじします (And then I clean).",
+    "〜ながら - nagara - Means doing two things at once. Example: テレビを見ながら、話します (I talk while watching TV).",
+    "〜前に - mae ni - Means 'before ~'. Example: 寝る前に、本を読みます (I read before sleeping).",
+    "〜で (place) - de - Marks the place where an action happens. Example: 公園で会います (I meet at the park)."
+  ],
+  "readingGrammarEn": [
+    "'I talk while watching TV' - テレビを見ながら、話します - Using 〜ながら for two simultaneous actions.",
+    "'I read before sleeping' - 寝る前に、本を読みます - Using 〜前に to say 'before' an action.",
+    "'I meet at the park' - 公園で会います - Using 〜で to mark the place of an action."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "私は週末がとても好きです。",
+      "romanization": "Watashi wa shuumatsu ga totemo suki desu.",
+      "translation": "I like weekends very much.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_01.mp3"
+    },
+    {
+      "japanese": "土曜日の朝は、ゆっくり起きます。",
+      "romanization": "Doyoubi no asa wa, yukkuri okimasu.",
+      "translation": "On Saturday mornings, I wake up slowly.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_02.mp3"
+    },
+    {
+      "japanese": "それから、部屋をそうじします。",
+      "romanization": "Sorekara, heya wo souji shimasu.",
+      "translation": "Then, I clean my room.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_03.mp3"
+    },
+    {
+      "japanese": "午後は、買い物に行きます。",
+      "romanization": "Gogo wa, kaimono ni ikimasu.",
+      "translation": "In the afternoon, I go shopping.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_04.mp3"
+    },
+    {
+      "japanese": "日曜日に、友達と公園で会います。",
+      "romanization": "Nichiyoubi ni, tomodachi to kouen de aimasu.",
+      "translation": "On Sunday, I meet my friends at the park.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_05.mp3"
+    },
+    {
+      "japanese": "一緒にサッカーをします。",
+      "romanization": "Issho ni sakkaa wo shimasu.",
+      "translation": "We play soccer together.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_06.mp3"
+    },
+    {
+      "japanese": "天気がいい日は、とても気持ちがいいです。",
+      "romanization": "Tenki ga ii hi wa, totemo kimochi ga ii desu.",
+      "translation": "On days with good weather, it feels very nice.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_07.mp3"
+    },
+    {
+      "japanese": "時々、川の近くを散歩します。",
+      "romanization": "Tokidoki, kawa no chikaku wo sanpo shimasu.",
+      "translation": "Sometimes, I take a walk near the river.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_08.mp3"
+    },
+    {
+      "japanese": "夜は、家族と晩ごはんを食べます。",
+      "romanization": "Yoru wa, kazoku to bangohan wo tabemasu.",
+      "translation": "At night, I eat dinner with my family.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_09.mp3"
+    },
+    {
+      "japanese": "テレビを見ながら、話します。",
+      "romanization": "Terebi wo minagara, hanashimasu.",
+      "translation": "We talk while watching TV.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_10.mp3"
+    },
+    {
+      "japanese": "寝る前に、少し本を読みます。",
+      "romanization": "Neru mae ni, sukoshi hon wo yomimasu.",
+      "translation": "Before sleeping, I read a little.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_11.mp3"
+    },
+    {
+      "japanese": "週末はいつも楽しいです。",
+      "romanization": "Shuumatsu wa itsumo tanoshii desu.",
+      "translation": "Weekends are always fun.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_05/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_05/r_en_12.mp3"
+    }
+  ]
+}

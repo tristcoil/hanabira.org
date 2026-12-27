@@ -1,0 +1,136 @@
+{
+  "word": "医者",
+  "reading": "いしゃ",
+  "english": "doctor, physician",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_医者.mp3",
+  "jmdict": {
+    "original": "医者",
+    "hiragana": "いしゃ",
+    "englishTranslations": [
+      "doctor, physician"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "医",
+      "meanings": [
+        "doctor",
+        "medicine"
+      ],
+      "onReadings": [
+        "イ"
+      ],
+      "kunReadings": [
+        "い.やす",
+        "い.する",
+        "くすし"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "者",
+      "meanings": [
+        "someone",
+        "person"
+      ],
+      "onReadings": [
+        "シャ"
+      ],
+      "kunReadings": [
+        "もの"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は優秀な医者で多くの患者を助けています。",
+      "romaji": "Kare wa yuushuu na isha de ooku no kanja o tasuketeimasu.",
+      "english": "He is an excellent doctor and helps many patients."
+    }
+  ],
+  "synonyms": {
+    "word": "医者",
+    "meaning": "doctor, physician",
+    "readings": [
+      "いしゃ"
+    ],
+    "children": [
+      {
+        "word": "先生",
+        "readings": [
+          "せんせい"
+        ],
+        "meaning": "doctor (as a form of address)",
+        "usage": "How you address or refer to a doctor politely",
+        "children": []
+      },
+      {
+        "word": "看護師",
+        "readings": [
+          "かんごし"
+        ],
+        "meaning": "nurse",
+        "usage": "Works with doctors",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "医者",
+    "meaning": "doctor, physician",
+    "readings": [
+      "いしゃ"
+    ],
+    "children": [
+      {
+        "word": "患者",
+        "readings": [
+          "かんじゃ"
+        ],
+        "meaning": "patient",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "医者",
+    "meaning": "doctor, physician",
+    "readings": [
+      "いしゃ"
+    ],
+    "children": [
+      {
+        "word": "医者に行く",
+        "readings": [
+          "いしゃにいく"
+        ],
+        "meaning": "to go to the doctor",
+        "children": []
+      },
+      {
+        "word": "医者になる",
+        "readings": [
+          "いしゃになる"
+        ],
+        "meaning": "to become a doctor",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:12:48.799Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

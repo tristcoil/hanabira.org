@@ -1,0 +1,109 @@
+{
+  "word": "春",
+  "reading": "はる",
+  "english": "spring",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_春.mp3",
+  "jmdict": {
+    "original": "春",
+    "hiragana": "はる",
+    "englishTranslations": [
+      "spring"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "春",
+      "meanings": [
+        "springtime",
+        "spring (season)"
+      ],
+      "onReadings": [
+        "シュン"
+      ],
+      "kunReadings": [
+        "はる"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "春になると花が咲き始めます。",
+      "romaji": "Haru ni naru to hana ga saki hajimemasu.",
+      "english": "In spring, the flowers start to bloom."
+    }
+  ],
+  "synonyms": {
+    "word": "春",
+    "meaning": "spring",
+    "readings": [
+      "はる"
+    ],
+    "children": [
+      {
+        "word": "春休み",
+        "readings": [
+          "はるやすみ"
+        ],
+        "meaning": "spring vacation",
+        "usage": "The school holiday in spring",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "春",
+    "meaning": "spring",
+    "readings": [
+      "はる"
+    ],
+    "children": [
+      {
+        "word": "秋",
+        "readings": [
+          "あき"
+        ],
+        "meaning": "autumn",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "春",
+    "meaning": "spring",
+    "readings": [
+      "はる"
+    ],
+    "children": [
+      {
+        "word": "春になる",
+        "readings": [
+          "はるになる"
+        ],
+        "meaning": "spring comes",
+        "children": []
+      },
+      {
+        "word": "春の花",
+        "readings": [
+          "はるのはな"
+        ],
+        "meaning": "spring flowers",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:17:11.145Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "word": "ほか",
+  "reading": "ほか",
+  "english": "other, another",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ほか.mp3",
+  "jmdict": {
+    "original": "他",
+    "hiragana": "ほか",
+    "englishTranslations": [
+      "other, another",
+      "besides, apart from"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "ほかに食べたいものはありますか？",
+      "romaji": "Hoka ni tabetai mono wa arimasu ka?",
+      "english": "Is there anything else you want to eat?"
+    }
+  ],
+  "synonyms": {
+    "word": "ほか",
+    "meaning": "other, another",
+    "readings": [
+      "ほか"
+    ],
+    "children": [
+      {
+        "word": "別",
+        "readings": [
+          "べつ"
+        ],
+        "meaning": "different, separate",
+        "usage": "Stresses difference",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ほか",
+    "meaning": "other, another",
+    "readings": [
+      "ほか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ほか",
+    "meaning": "other, another",
+    "readings": [
+      "ほか"
+    ],
+    "children": [
+      {
+        "word": "ほかの人",
+        "readings": [
+          "ほかのひと"
+        ],
+        "meaning": "other people",
+        "children": []
+      },
+      {
+        "word": "ほかに",
+        "readings": [
+          "ほかに"
+        ],
+        "meaning": "besides, in addition",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:52:27.709Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

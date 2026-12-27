@@ -1,0 +1,116 @@
+{
+  "word": "晩",
+  "reading": "ばん",
+  "english": "evening, night",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_晩.mp3",
+  "jmdict": {
+    "original": "晩",
+    "hiragana": "ばん",
+    "englishTranslations": [
+      "evening, night"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "晩",
+      "meanings": [
+        "nightfall",
+        "night"
+      ],
+      "onReadings": [
+        "バン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "晩ごはんに何を食べたいですか？",
+      "romaji": "Bangohan ni nani o tabetai desu ka?",
+      "english": "What do you want to eat for dinner?"
+    }
+  ],
+  "synonyms": {
+    "word": "晩",
+    "meaning": "evening, night",
+    "readings": [
+      "ばん"
+    ],
+    "children": [
+      {
+        "word": "夜",
+        "readings": [
+          "よる"
+        ],
+        "meaning": "night",
+        "usage": "Later than 晩",
+        "children": []
+      },
+      {
+        "word": "夕方",
+        "readings": [
+          "ゆうがた"
+        ],
+        "meaning": "early evening",
+        "usage": "Before 晩",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "晩",
+    "meaning": "evening, night",
+    "readings": [
+      "ばん"
+    ],
+    "children": [
+      {
+        "word": "朝",
+        "readings": [
+          "あさ"
+        ],
+        "meaning": "morning",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "晩",
+    "meaning": "evening, night",
+    "readings": [
+      "ばん"
+    ],
+    "children": [
+      {
+        "word": "晩ご飯",
+        "readings": [
+          "ばんごはん"
+        ],
+        "meaning": "dinner",
+        "children": []
+      },
+      {
+        "word": "朝から晩まで",
+        "readings": [
+          "あさからばんまで"
+        ],
+        "meaning": "from morning till night",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:20:30.209Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,125 @@
+{
+  "word": "財布",
+  "reading": "さいふ",
+  "english": "wallet, purse",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_財布.mp3",
+  "jmdict": {
+    "original": "財布",
+    "hiragana": "さいふ",
+    "englishTranslations": [
+      "wallet, purse"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "財",
+      "meanings": [
+        "property",
+        "money",
+        "wealth",
+        "assets"
+      ],
+      "onReadings": [
+        "ザイ",
+        "サイ",
+        "ゾク"
+      ],
+      "kunReadings": [
+        "たから"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "5"
+    },
+    {
+      "character": "布",
+      "meanings": [
+        "linen",
+        "cloth",
+        "spread",
+        "distribute"
+      ],
+      "onReadings": [
+        "フ",
+        "ホ"
+      ],
+      "kunReadings": [
+        "ぬの",
+        "し.く",
+        "きれ"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "2",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園で財布を落としたかもしれません。",
+      "romaji": "Kouen de saifu o otoshita kamoshiremasen.",
+      "english": "I might have dropped my wallet in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "財布",
+    "meaning": "wallet, purse",
+    "readings": [
+      "さいふ"
+    ],
+    "children": [
+      {
+        "word": "お金",
+        "readings": [
+          "おかね"
+        ],
+        "meaning": "money",
+        "usage": "What goes in the wallet",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "財布",
+    "meaning": "wallet, purse",
+    "readings": [
+      "さいふ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "財布",
+    "meaning": "wallet, purse",
+    "readings": [
+      "さいふ"
+    ],
+    "children": [
+      {
+        "word": "財布を落とす",
+        "readings": [
+          "さいふをおとす"
+        ],
+        "meaning": "to drop one's wallet",
+        "children": []
+      },
+      {
+        "word": "財布を忘れる",
+        "readings": [
+          "さいふをわすれる"
+        ],
+        "meaning": "to forget one's wallet",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:35:27.508Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

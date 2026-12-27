@@ -1,0 +1,110 @@
+{
+  "word": "あそこ",
+  "reading": "あそこ",
+  "english": "over there",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あそこ.mp3",
+  "jmdict": {
+    "original": "あそこ",
+    "hiragana": "あそこ",
+    "englishTranslations": [
+      "over there",
+      "that place (away from both speaker and listener)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あそこにある建物はとても大きいです。",
+      "romaji": "Asoko ni aru tatemono wa totemo ookii desu.",
+      "english": "The building over there is very big."
+    }
+  ],
+  "synonyms": {
+    "word": "あそこ",
+    "meaning": "over there",
+    "readings": [
+      "あそこ"
+    ],
+    "children": [
+      {
+        "word": "あちら",
+        "readings": [
+          "あちら"
+        ],
+        "meaning": "over there, that way",
+        "usage": "Politer, and can point a direction",
+        "children": []
+      },
+      {
+        "word": "あっち",
+        "readings": [
+          "あっち"
+        ],
+        "meaning": "over there",
+        "usage": "Casual form of あちら",
+        "children": []
+      },
+      {
+        "word": "そこ",
+        "readings": [
+          "そこ"
+        ],
+        "meaning": "there (near the listener)",
+        "usage": "そこ is by the listener; あそこ is away from you both",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あそこ",
+    "meaning": "over there",
+    "readings": [
+      "あそこ"
+    ],
+    "children": [
+      {
+        "word": "ここ",
+        "readings": [
+          "ここ"
+        ],
+        "meaning": "here",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あそこ",
+    "meaning": "over there",
+    "readings": [
+      "あそこ"
+    ],
+    "children": [
+      {
+        "word": "あそこにある",
+        "readings": [
+          "あそこにある"
+        ],
+        "meaning": "it is over there",
+        "children": []
+      },
+      {
+        "word": "あそこで待つ",
+        "readings": [
+          "あそこでまつ"
+        ],
+        "meaning": "to wait over there",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:50:07.634Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

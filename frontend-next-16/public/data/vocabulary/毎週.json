@@ -1,0 +1,108 @@
+{
+  "word": "毎週",
+  "reading": "まいしゅう",
+  "english": "every week",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_毎週.mp3",
+  "jmdict": {
+    "original": "毎週",
+    "hiragana": "まいしゅう",
+    "englishTranslations": [
+      "every week"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "毎",
+      "meanings": [
+        "every"
+      ],
+      "onReadings": [
+        "マイ"
+      ],
+      "kunReadings": [
+        "ごと",
+        "-ごと.に"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "週",
+      "meanings": [
+        "week"
+      ],
+      "onReadings": [
+        "シュウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": [
+        "11",
+        "10"
+      ],
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎週土曜日に友達と遊びます。",
+      "romaji": "Watashi wa maishuu doyoubi ni tomodachi to asobimasu.",
+      "english": "I hang out with my friends every Saturday."
+    }
+  ],
+  "synonyms": {
+    "word": "毎週",
+    "meaning": "every week",
+    "readings": [
+      "まいしゅう"
+    ],
+    "children": [
+      {
+        "word": "週に一回",
+        "readings": [
+          "しゅうにいっかい"
+        ],
+        "meaning": "once a week",
+        "usage": "Stresses how often",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "毎週",
+    "meaning": "every week",
+    "readings": [
+      "まいしゅう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "毎週",
+    "meaning": "every week",
+    "readings": [
+      "まいしゅう"
+    ],
+    "children": [
+      {
+        "word": "毎週土曜日",
+        "readings": [
+          "まいしゅうどようび"
+        ],
+        "meaning": "every Saturday",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:59:25.752Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "word": "外",
+  "reading": "そと",
+  "english": "outside",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_外.mp3",
+  "jmdict": {
+    "original": "外",
+    "hiragana": "そと",
+    "englishTranslations": [
+      "outside",
+      "outdoors"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "外",
+      "meanings": [
+        "outside"
+      ],
+      "onReadings": [
+        "ガイ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "そと",
+        "ほか",
+        "はず.す",
+        "はず.れる",
+        "と-"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は外で友達と遊びます。",
+      "romaji": "Kyou wa soto de tomodachi to asobimasu.",
+      "english": "Today, I will play outside with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "外",
+    "meaning": "outside",
+    "readings": [
+      "そと"
+    ],
+    "children": [
+      {
+        "word": "外側",
+        "readings": [
+          "そとがわ"
+        ],
+        "meaning": "the outer side",
+        "usage": "The outside surface",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "外",
+    "meaning": "outside",
+    "readings": [
+      "そと"
+    ],
+    "children": [
+      {
+        "word": "中",
+        "readings": [
+          "なか"
+        ],
+        "meaning": "inside",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "外",
+    "meaning": "outside",
+    "readings": [
+      "そと"
+    ],
+    "children": [
+      {
+        "word": "外で遊ぶ",
+        "readings": [
+          "そとであそぶ"
+        ],
+        "meaning": "to play outside",
+        "children": []
+      },
+      {
+        "word": "外に出る",
+        "readings": [
+          "そとにでる"
+        ],
+        "meaning": "to go outside",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:31:46.932Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

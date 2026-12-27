@@ -1,0 +1,156 @@
+{
+  "word": "飛行機",
+  "reading": "ひこうき",
+  "english": "airplane",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_飛行機.mp3",
+  "jmdict": {
+    "original": "飛行機",
+    "hiragana": "ひこうき",
+    "englishTranslations": [
+      "airplane"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "飛",
+      "meanings": [
+        "fly",
+        "skip (pages)",
+        "scatter"
+      ],
+      "onReadings": [
+        "ヒ"
+      ],
+      "kunReadings": [
+        "と.ぶ",
+        "と.ばす",
+        "-と.ばす"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "行",
+      "meanings": [
+        "going",
+        "journey",
+        "carry out",
+        "conduct",
+        "act",
+        "line",
+        "row",
+        "bank"
+      ],
+      "onReadings": [
+        "コウ",
+        "ギョウ",
+        "アン"
+      ],
+      "kunReadings": [
+        "い.く",
+        "ゆ.く",
+        "-ゆ.き",
+        "-ゆき",
+        "-い.き",
+        "-いき",
+        "おこな.う",
+        "おこ.なう"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "機",
+      "meanings": [
+        "loom",
+        "mechanism",
+        "machine",
+        "airplane",
+        "opportunity",
+        "potency",
+        "efficacy",
+        "occasion"
+      ],
+      "onReadings": [
+        "キ"
+      ],
+      "kunReadings": [
+        "はた"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "飛行機で北海道に行きます。",
+      "romaji": "Hikouki de Hokkaidou ni ikimasu.",
+      "english": "I'm going to Hokkaido by plane."
+    }
+  ],
+  "synonyms": {
+    "word": "飛行機",
+    "meaning": "airplane",
+    "readings": [
+      "ひこうき"
+    ],
+    "children": [
+      {
+        "word": "空港",
+        "readings": [
+          "くうこう"
+        ],
+        "meaning": "airport",
+        "usage": "Where planes take off",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "飛行機",
+    "meaning": "airplane",
+    "readings": [
+      "ひこうき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "飛行機",
+    "meaning": "airplane",
+    "readings": [
+      "ひこうき"
+    ],
+    "children": [
+      {
+        "word": "飛行機に乗る",
+        "readings": [
+          "ひこうきにのる"
+        ],
+        "meaning": "to take a plane",
+        "children": []
+      },
+      {
+        "word": "飛行機で行く",
+        "readings": [
+          "ひこうきでいく"
+        ],
+        "meaning": "to go by plane",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:27:18.855Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

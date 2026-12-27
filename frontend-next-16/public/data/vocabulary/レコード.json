@@ -1,0 +1,84 @@
+{
+  "word": "レコード",
+  "reading": "レコード",
+  "english": "record (vinyl)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_レコード.mp3",
+  "jmdict": {
+    "original": "レコード",
+    "hiragana": "レコード",
+    "englishTranslations": [
+      "record (vinyl)",
+      "record (best result)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は古いレコードを集めるのが好きです。",
+      "romaji": "Kare wa furui rekōdo o atsumeru no ga suki desu.",
+      "english": "He likes to collect old records."
+    }
+  ],
+  "synonyms": {
+    "word": "レコード",
+    "meaning": "record (vinyl)",
+    "readings": [
+      "レコード"
+    ],
+    "children": [
+      {
+        "word": "CD",
+        "readings": [
+          "シーディー"
+        ],
+        "meaning": "CD",
+        "usage": "Music on a compact disc",
+        "children": []
+      },
+      {
+        "word": "記録",
+        "readings": [
+          "きろく"
+        ],
+        "meaning": "record (achievement)",
+        "usage": "The Japanese word for a sports record",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "レコード",
+    "meaning": "record (vinyl)",
+    "readings": [
+      "レコード"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "レコード",
+    "meaning": "record (vinyl)",
+    "readings": [
+      "レコード"
+    ],
+    "children": [
+      {
+        "word": "レコードを聞く",
+        "readings": [
+          "レコードをきく"
+        ],
+        "meaning": "to listen to a record",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:48:38.112Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "word": "曇り",
+  "reading": "くもり",
+  "english": "cloudy weather",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_曇り.mp3",
+  "jmdict": {
+    "original": "曇り",
+    "hiragana": "くもり",
+    "englishTranslations": [
+      "cloudy weather"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "曇",
+      "meanings": [
+        "cloudy weather",
+        "cloud up"
+      ],
+      "onReadings": [
+        "ドン"
+      ],
+      "kunReadings": [
+        "くも.る"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日は曇りでしょう。",
+      "romaji": "Ashita wa kumori deshou.",
+      "english": "It will probably be cloudy tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "曇り",
+    "meaning": "cloudy weather",
+    "readings": [
+      "くもり"
+    ],
+    "children": [
+      {
+        "word": "雨",
+        "readings": [
+          "あめ"
+        ],
+        "meaning": "rain",
+        "usage": "Rainy rather than cloudy",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "曇り",
+    "meaning": "cloudy weather",
+    "readings": [
+      "くもり"
+    ],
+    "children": [
+      {
+        "word": "晴れ",
+        "readings": [
+          "はれ"
+        ],
+        "meaning": "sunny weather",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "曇り",
+    "meaning": "cloudy weather",
+    "readings": [
+      "くもり"
+    ],
+    "children": [
+      {
+        "word": "曇りの日",
+        "readings": [
+          "くもりのひ"
+        ],
+        "meaning": "a cloudy day",
+        "children": []
+      },
+      {
+        "word": "曇り時々雨",
+        "readings": [
+          "くもりときどきあめ"
+        ],
+        "meaning": "cloudy with occasional rain",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:02:01.715Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

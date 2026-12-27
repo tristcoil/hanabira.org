@@ -1,0 +1,152 @@
+{
+  "key": "jlpt_n5_reading_04",
+  "title": "At the Restaurant",
+  "titleRomaji": "Resutoran de",
+  "titleJp": "レストランで",
+  "p_tag": "jlpt_n5",
+  "s_tag": "food",
+  "shortDescription": "A beginner story about a family dinner at a restaurant. Practices past-tense verbs, past i-adjectives (〜かったです), and ordering food vocabulary.",
+  "shortDescriptionRomaji": "Kazoku to resutoran de bangohan wo taberu hanashi desu.",
+  "shortDescriptionJp": "家族とレストランで晩ごはんを食べる話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_04/jlpt_n5_reading_04_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_04/jlpt_n5_reading_04_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_04/jlpt_n5_reading_04_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_04/jlpt_n5_reading_04_en_full.mp3",
+  "japaneseText": [
+    "土曜日に、家族とレストランへ行きました。そのレストランは新しくて、きれいです。店の中に、人がたくさんいました。私たちは窓の近くの席に座りました。",
+    "メニューを見て、料理を選びました。私はてんぷらとお茶を注文しました。父はおすしを食べました。料理はとてもおいしかったです。",
+    "食事の後で、デザートを食べました。アイスクリームはあまかったです。父がお金を払いました。みんな、おなかがいっぱいになりました。"
+  ],
+  "romanizedText": [
+    "Doyoubi ni, kazoku to resutoran e ikimashita. Sono resutoran wa atarashikute, kirei desu. Mise no naka ni, hito ga takusan imashita. Watashitachi wa mado no chikaku no seki ni suwarimashita.",
+    "Menyuu wo mite, ryouri wo erabimashita. Watashi wa tenpura to ocha wo chuumon shimashita. Chichi wa osushi wo tabemashita. Ryouri wa totemo oishikatta desu.",
+    "Shokuji no ato de, dezaato wo tabemashita. Aisukuriimu wa amakatta desu. Chichi ga okane wo haraimashita. Minna, onaka ga ippai ni narimashita."
+  ],
+  "englishTranslation": [
+    "On Saturday, I went to a restaurant with my family. That restaurant is new and clean. There were many people inside the shop. We sat at a seat near the window.",
+    "We looked at the menu and chose dishes. I ordered tempura and tea. My father ate sushi. The food was very delicious.",
+    "After the meal, we ate dessert. The ice cream was sweet. My father paid the money. Everyone became full."
+  ],
+  "readingVocabulary": [
+    "土曜日 (どようび) - Doyoubi - Saturday",
+    "家族 (かぞく) - Kazoku - Family",
+    "店 (みせ) - Mise - Shop, store",
+    "席 (せき) - Seki - Seat",
+    "料理 (りょうり) - Ryouri - Dish, cooking",
+    "注文 (ちゅうもん) - Chuumon - Order",
+    "おいしい (おいしい) - Oishii - Delicious",
+    "食事 (しょくじ) - Shokuji - Meal",
+    "お金 (おかね) - Okane - Money",
+    "払います (はらいます) - Haraimasu - To pay"
+  ],
+  "readingVocabularyEn": [
+    "Saturday (土曜日) - On Saturday, I went to a restaurant. The day before Sunday.",
+    "family (家族) - I went with my family. The people you live with.",
+    "shop (店) - There were many people in the shop. A place where things are sold.",
+    "seat (席) - We sat at a seat near the window. A place to sit.",
+    "dish (料理) - We chose dishes from the menu. Food that is cooked.",
+    "order (注文) - I ordered tempura and tea. Asking for food at a restaurant.",
+    "delicious (おいしい) - The food was delicious. Tasting very good.",
+    "meal (食事) - After the meal, we ate dessert. Food eaten at one time.",
+    "money (お金) - My father paid the money. What you use to buy things.",
+    "to pay (払います) - My father paid for the meal. To give money for something."
+  ],
+  "readingGrammar": [
+    "〜へ行きました - e ikimashita - Past tense of 'go to a place'. Example: レストランへ行きました (I went to a restaurant).",
+    "〜て (verb) - te - Connects two actions in order. Example: メニューを見て、選びました (I looked at the menu and chose).",
+    "〜かったです - katta desu - Past tense of i-adjectives. Example: おいしかったです (It was delicious).",
+    "〜の後で - no ato de - Means 'after ~'. Example: 食事の後で (after the meal).",
+    "〜になりました - ni narimashita - Means 'became ~'. Example: おなかがいっぱいになりました (I became full)."
+  ],
+  "readingGrammarEn": [
+    "'I went to a restaurant' - レストランへ行きました - Using 〜へ行きました for past movement to a place.",
+    "'It was delicious' - おいしかったです - Using 〜かったです for the past tense of an i-adjective.",
+    "'After the meal' - 食事の後で - Using 〜の後で to say 'after' an event."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "土曜日に、家族とレストランへ行きました。",
+      "romanization": "Doyoubi ni, kazoku to resutoran e ikimashita.",
+      "translation": "On Saturday, I went to a restaurant with my family.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_01.mp3"
+    },
+    {
+      "japanese": "そのレストランは新しくて、きれいです。",
+      "romanization": "Sono resutoran wa atarashikute, kirei desu.",
+      "translation": "That restaurant is new and clean.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_02.mp3"
+    },
+    {
+      "japanese": "店の中に、人がたくさんいました。",
+      "romanization": "Mise no naka ni, hito ga takusan imashita.",
+      "translation": "There were many people inside the shop.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_03.mp3"
+    },
+    {
+      "japanese": "私たちは窓の近くの席に座りました。",
+      "romanization": "Watashitachi wa mado no chikaku no seki ni suwarimashita.",
+      "translation": "We sat at a seat near the window.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_04.mp3"
+    },
+    {
+      "japanese": "メニューを見て、料理を選びました。",
+      "romanization": "Menyuu wo mite, ryouri wo erabimashita.",
+      "translation": "We looked at the menu and chose dishes.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_05.mp3"
+    },
+    {
+      "japanese": "私はてんぷらとお茶を注文しました。",
+      "romanization": "Watashi wa tenpura to ocha wo chuumon shimashita.",
+      "translation": "I ordered tempura and tea.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_06.mp3"
+    },
+    {
+      "japanese": "父はおすしを食べました。",
+      "romanization": "Chichi wa osushi wo tabemashita.",
+      "translation": "My father ate sushi.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_07.mp3"
+    },
+    {
+      "japanese": "料理はとてもおいしかったです。",
+      "romanization": "Ryouri wa totemo oishikatta desu.",
+      "translation": "The food was very delicious.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_08.mp3"
+    },
+    {
+      "japanese": "食事の後で、デザートを食べました。",
+      "romanization": "Shokuji no ato de, dezaato wo tabemashita.",
+      "translation": "After the meal, we ate dessert.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_09.mp3"
+    },
+    {
+      "japanese": "アイスクリームはあまかったです。",
+      "romanization": "Aisukuriimu wa amakatta desu.",
+      "translation": "The ice cream was sweet.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_10.mp3"
+    },
+    {
+      "japanese": "父がお金を払いました。",
+      "romanization": "Chichi ga okane wo haraimashita.",
+      "translation": "My father paid the money.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_11.mp3"
+    },
+    {
+      "japanese": "みんな、おなかがいっぱいになりました。",
+      "romanization": "Minna, onaka ga ippai ni narimashita.",
+      "translation": "Everyone became full.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_04/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_04/r_en_12.mp3"
+    }
+  ]
+}

@@ -1,0 +1,101 @@
+{
+  "word": "たて",
+  "reading": "たて",
+  "english": "length, height (the vertical dimension)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_たて.mp3",
+  "jmdict": {
+    "original": "縦",
+    "hiragana": "たて",
+    "englishTranslations": [
+      "length, height (the vertical dimension)",
+      "vertical"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この紙はたてが三十センチです。",
+      "romaji": "Kono kami wa tate ga sanjussenchi desu.",
+      "english": "This sheet of paper is 30 centimeters long."
+    }
+  ],
+  "synonyms": {
+    "word": "たて",
+    "meaning": "length, height (the vertical dimension)",
+    "readings": [
+      "たて"
+    ],
+    "children": [
+      {
+        "word": "長さ",
+        "readings": [
+          "ながさ"
+        ],
+        "meaning": "length",
+        "usage": "General length, in any direction",
+        "children": []
+      },
+      {
+        "word": "高さ",
+        "readings": [
+          "たかさ"
+        ],
+        "meaning": "height",
+        "usage": "How tall something is",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "たて",
+    "meaning": "length, height (the vertical dimension)",
+    "readings": [
+      "たて"
+    ],
+    "children": [
+      {
+        "word": "横",
+        "readings": [
+          "よこ"
+        ],
+        "meaning": "width, horizontal",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "たて",
+    "meaning": "length, height (the vertical dimension)",
+    "readings": [
+      "たて"
+    ],
+    "children": [
+      {
+        "word": "たて書き",
+        "readings": [
+          "たてがき"
+        ],
+        "meaning": "vertical writing",
+        "children": []
+      },
+      {
+        "word": "たての線",
+        "readings": [
+          "たてのせん"
+        ],
+        "meaning": "a vertical line",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:43:45.379Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

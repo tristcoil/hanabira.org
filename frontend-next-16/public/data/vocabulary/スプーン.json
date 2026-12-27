@@ -1,0 +1,91 @@
+{
+  "word": "スプーン",
+  "reading": "スプーン",
+  "english": "spoon",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_スプーン.mp3",
+  "jmdict": {
+    "original": "スプーン",
+    "hiragana": "スプーン",
+    "englishTranslations": [
+      "spoon"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私は朝ごはんにスプーンを使います。",
+      "romaji": "Watashi wa asagohan ni supuun o tsukaimasu.",
+      "english": "I use a spoon for breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "スプーン",
+    "meaning": "spoon",
+    "readings": [
+      "スプーン"
+    ],
+    "children": [
+      {
+        "word": "フォーク",
+        "readings": [
+          "フォーク"
+        ],
+        "meaning": "fork",
+        "usage": "Another utensil",
+        "children": []
+      },
+      {
+        "word": "はし",
+        "readings": [
+          "はし"
+        ],
+        "meaning": "chopsticks",
+        "usage": "The usual Japanese utensil",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "スプーン",
+    "meaning": "spoon",
+    "readings": [
+      "スプーン"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "スプーン",
+    "meaning": "spoon",
+    "readings": [
+      "スプーン"
+    ],
+    "children": [
+      {
+        "word": "スプーンで食べる",
+        "readings": [
+          "スプーンでたべる"
+        ],
+        "meaning": "to eat with a spoon",
+        "children": []
+      },
+      {
+        "word": "スプーン一杯",
+        "readings": [
+          "スプーンいっぱい"
+        ],
+        "meaning": "a spoonful",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:14:59.584Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

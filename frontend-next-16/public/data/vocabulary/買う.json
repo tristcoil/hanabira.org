@@ -1,0 +1,225 @@
+{
+  "word": "買う",
+  "reading": "かう",
+  "english": "to buy",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_買う.mp3",
+  "jmdict": {
+    "original": "買う",
+    "hiragana": "かう",
+    "englishTranslations": [
+      "to buy"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "買",
+      "meanings": [
+        "buy"
+      ],
+      "onReadings": [
+        "バイ"
+      ],
+      "kunReadings": [
+        "か.う"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "あの店で新しい靴を買います。",
+      "romaji": "Ano mise de atarashii kutsu o kaimasu.",
+      "english": "I will buy new shoes at that store."
+    }
+  ],
+  "synonyms": {
+    "word": "買う",
+    "meaning": "to buy",
+    "readings": [
+      "かう"
+    ],
+    "children": [
+      {
+        "word": "購入する",
+        "readings": [
+          "こうにゅうする"
+        ],
+        "meaning": "to purchase",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "買う",
+    "meaning": "to buy",
+    "readings": [
+      "かう"
+    ],
+    "children": [
+      {
+        "word": "売る",
+        "readings": [
+          "うる"
+        ],
+        "meaning": "to sell",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "買う",
+    "readings": [
+      "かう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "買います",
+        "readings": [
+          "かいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "買いました",
+            "readings": [
+              "かいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "買いません",
+            "readings": [
+              "かいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "買いませんでした",
+            "readings": [
+              "かいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "買う",
+        "readings": [
+          "かう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "買った",
+            "readings": [
+              "かった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "買わない",
+            "readings": [
+              "かわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "買わなかった",
+            "readings": [
+              "かわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "買って",
+        "readings": [
+          "かって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "買っている",
+            "readings": [
+              "かっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "買える",
+        "readings": [
+          "かえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "買おう",
+        "readings": [
+          "かおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "買えば",
+        "readings": [
+          "かえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "買う",
+    "meaning": "to buy",
+    "readings": [
+      "かう"
+    ],
+    "children": [
+      {
+        "word": "本を買う",
+        "readings": [
+          "ほんをかう"
+        ],
+        "meaning": "to buy a book",
+        "children": []
+      },
+      {
+        "word": "安く買う",
+        "readings": [
+          "やすくかう"
+        ],
+        "meaning": "to buy cheaply",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:14:39.517Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

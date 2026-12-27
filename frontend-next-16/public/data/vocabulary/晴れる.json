@@ -1,0 +1,213 @@
+{
+  "word": "晴れる",
+  "reading": "はれる",
+  "english": "to clear up, to be sunny",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_晴れる.mp3",
+  "jmdict": {
+    "original": "晴れる",
+    "hiragana": "はれる",
+    "englishTranslations": [
+      "to clear up, to be sunny"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "晴",
+      "meanings": [
+        "clear up"
+      ],
+      "onReadings": [
+        "セイ"
+      ],
+      "kunReadings": [
+        "は.れる",
+        "は.れ",
+        "は.れ-",
+        "-ば.れ",
+        "は.らす"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日は晴れるのでピクニックに行きましょう。",
+      "romaji": "Ashita wa hareru node pikunikku ni ikimashou.",
+      "english": "It will clear up tomorrow, so let's go for a picnic."
+    }
+  ],
+  "synonyms": {
+    "word": "晴れる",
+    "meaning": "to clear up, to be sunny",
+    "readings": [
+      "はれる"
+    ],
+    "children": [
+      {
+        "word": "やむ",
+        "readings": [
+          "やむ"
+        ],
+        "meaning": "to stop (rain)",
+        "usage": "The rain stopping",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "晴れる",
+    "meaning": "to clear up, to be sunny",
+    "readings": [
+      "はれる"
+    ],
+    "children": [
+      {
+        "word": "曇る",
+        "readings": [
+          "くもる"
+        ],
+        "meaning": "to cloud over",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "晴れる",
+    "readings": [
+      "はれる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "晴れます",
+        "readings": [
+          "はれます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "晴れました",
+            "readings": [
+              "はれました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "晴れません",
+            "readings": [
+              "はれません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "晴れませんでした",
+            "readings": [
+              "はれませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "晴れる",
+        "readings": [
+          "はれる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "晴れた",
+            "readings": [
+              "はれた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "晴れない",
+            "readings": [
+              "はれない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "晴れなかった",
+            "readings": [
+              "はれなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "晴れて",
+        "readings": [
+          "はれて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "晴れている",
+            "readings": [
+              "はれている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "晴れれば",
+        "readings": [
+          "はれれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "晴れる",
+    "meaning": "to clear up, to be sunny",
+    "readings": [
+      "はれる"
+    ],
+    "children": [
+      {
+        "word": "空が晴れる",
+        "readings": [
+          "そらがはれる"
+        ],
+        "meaning": "the sky clears",
+        "children": []
+      },
+      {
+        "word": "明日は晴れる",
+        "readings": [
+          "あしたははれる"
+        ],
+        "meaning": "it will be sunny tomorrow",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:19:16.737Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

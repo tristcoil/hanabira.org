@@ -1,0 +1,120 @@
+{
+  "word": "辞書",
+  "reading": "じしょ",
+  "english": "dictionary",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_辞書.mp3",
+  "jmdict": {
+    "original": "辞書",
+    "hiragana": "じしょ",
+    "englishTranslations": [
+      "dictionary"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "辞",
+      "meanings": [
+        "resign",
+        "word",
+        "term",
+        "expression"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "や.める",
+        "いな.む"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "書",
+      "meanings": [
+        "write"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "か.く",
+        "-が.き",
+        "-がき"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "辞書を使って新しい言葉を学びます。",
+      "romaji": "Jisho o tsukatte atarashii kotoba o manabimasu.",
+      "english": "I use a dictionary to learn new words."
+    }
+  ],
+  "synonyms": {
+    "word": "辞書",
+    "meaning": "dictionary",
+    "readings": [
+      "じしょ"
+    ],
+    "children": [
+      {
+        "word": "字引",
+        "readings": [
+          "じびき"
+        ],
+        "meaning": "dictionary",
+        "usage": "Old-fashioned word",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "辞書",
+    "meaning": "dictionary",
+    "readings": [
+      "じしょ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "辞書",
+    "meaning": "dictionary",
+    "readings": [
+      "じしょ"
+    ],
+    "children": [
+      {
+        "word": "辞書を引く",
+        "readings": [
+          "じしょをひく"
+        ],
+        "meaning": "to look up in a dictionary",
+        "children": []
+      },
+      {
+        "word": "辞書で調べる",
+        "readings": [
+          "じしょでしらべる"
+        ],
+        "meaning": "to check in a dictionary",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:47:31.209Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

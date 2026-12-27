@@ -1,0 +1,255 @@
+{
+  "word": "出る",
+  "reading": "でる",
+  "english": "to go out, to leave",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_出る.mp3",
+  "jmdict": {
+    "original": "出る",
+    "hiragana": "でる",
+    "englishTranslations": [
+      "to go out, to leave",
+      "to appear, to come out",
+      "to attend"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "出",
+      "meanings": [
+        "exit",
+        "leave",
+        "go out",
+        "come out",
+        "put out",
+        "protrude"
+      ],
+      "onReadings": [
+        "シュツ",
+        "スイ"
+      ],
+      "kunReadings": [
+        "で.る",
+        "-で",
+        "だ.す",
+        "-だ.す",
+        "い.でる",
+        "い.だす"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝八時に家を出ます。",
+      "romaji": "Maiasa hachiji ni ie o demasu.",
+      "english": "I leave home at eight every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "出る",
+    "meaning": "to go out, to leave",
+    "readings": [
+      "でる"
+    ],
+    "children": [
+      {
+        "word": "出かける",
+        "readings": [
+          "でかける"
+        ],
+        "meaning": "to go out",
+        "usage": "Going out on an outing",
+        "children": []
+      },
+      {
+        "word": "出発する",
+        "readings": [
+          "しゅっぱつする"
+        ],
+        "meaning": "to depart",
+        "usage": "Formal, for trips",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "出る",
+    "meaning": "to go out, to leave",
+    "readings": [
+      "でる"
+    ],
+    "children": [
+      {
+        "word": "入る",
+        "readings": [
+          "はいる"
+        ],
+        "meaning": "to enter",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "出る",
+    "readings": [
+      "でる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "出ます",
+        "readings": [
+          "でます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "出ました",
+            "readings": [
+              "でました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "出ません",
+            "readings": [
+              "でません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "出ませんでした",
+            "readings": [
+              "でませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出る",
+        "readings": [
+          "でる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "出た",
+            "readings": [
+              "でた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "出ない",
+            "readings": [
+              "でない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "出なかった",
+            "readings": [
+              "でなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出て",
+        "readings": [
+          "でて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "出ている",
+            "readings": [
+              "でている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "出られる",
+        "readings": [
+          "でられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "出よう",
+        "readings": [
+          "でよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "出れば",
+        "readings": [
+          "でれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "出る",
+    "meaning": "to go out, to leave",
+    "readings": [
+      "でる"
+    ],
+    "children": [
+      {
+        "word": "家を出る",
+        "readings": [
+          "いえをでる"
+        ],
+        "meaning": "to leave home",
+        "children": []
+      },
+      {
+        "word": "電話に出る",
+        "readings": [
+          "でんわにでる"
+        ],
+        "meaning": "to answer the phone",
+        "children": []
+      },
+      {
+        "word": "授業に出る",
+        "readings": [
+          "じゅぎょうにでる"
+        ],
+        "meaning": "to attend class",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:14:44.277Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

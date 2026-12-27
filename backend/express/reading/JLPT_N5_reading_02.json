@@ -1,0 +1,152 @@
+{
+  "key": "jlpt_n5_reading_02",
+  "title": "My Family",
+  "titleRomaji": "Watashi no Kazoku",
+  "titleJp": "私の家族",
+  "p_tag": "jlpt_n5",
+  "s_tag": "family",
+  "shortDescription": "A beginner-friendly story introducing family members and simple descriptions.",
+  "shortDescriptionRomaji": "Kazoku no shoukai to kantan na setsumei no hanashi desu.",
+  "shortDescriptionJp": "家族の紹介と簡単な説明の話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_02/jlpt_n5_reading_02_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_02/jlpt_n5_reading_02_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_02/jlpt_n5_reading_02_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_02/jlpt_n5_reading_02_en_full.mp3",
+  "japaneseText": [
+    "私の家族は四人です。お父さんとお母さんと妹と私です。お父さんは会社員です。お母さんは先生です。",
+    "妹は高校生です。妹は十六歳です。私は大学生です。私は二十歳です。私たちは東京に住んでいます。",
+    "お父さんは料理が上手です。お母さんは歌が好きです。妹は本を読むのが好きです。私は映画が好きです。"
+  ],
+  "romanizedText": [
+    "Watashi no kazoku wa yonin desu. Otousan to okaasan to imouto to watashi desu. Otousan wa kaishain desu. Okaasan wa sensei desu.",
+    "Imouto wa koukousei desu. Imouto wa juurokusai desu. Watashi wa daigakusei desu. Watashi wa hatachi desu. Watashitachi wa Tokyo ni sunde imasu.",
+    "Otousan wa ryouri ga jouzu desu. Okaasan wa uta ga suki desu. Imouto wa hon wo yomu no ga suki desu. Watashi wa eiga ga suki desu."
+  ],
+  "englishTranslation": [
+    "My family has four people. It's my father, my mother, my younger sister, and me. My father is an office worker. My mother is a teacher.",
+    "My younger sister is a high school student. She is sixteen years old. I am a university student. I am twenty years old. We live in Tokyo.",
+    "My father is good at cooking. My mother likes singing. My younger sister likes reading books. I like movies."
+  ],
+  "readingVocabulary": [
+    "家族 (かぞく) - Kazoku - Family",
+    "お父さん (おとうさん) - Otousan - Father",
+    "お母さん (おかあさん) - Okaasan - Mother",
+    "妹 (いもうと) - Imouto - Younger sister",
+    "会社員 (かいしゃいん) - Kaishain - Office worker",
+    "先生 (せんせい) - Sensei - Teacher",
+    "高校生 (こうこうせい) - Koukousei - High school student",
+    "大学生 (だいがくせい) - Daigakusei - University student",
+    "料理 (りょうり) - Ryouri - Cooking",
+    "映画 (えいが) - Eiga - Movie"
+  ],
+  "readingVocabularyEn": [
+    "family (家族) - My family has four people. A group of related people.",
+    "father (お父さん) - My father is an office worker. A male parent.",
+    "mother (お母さん) - My mother is a teacher. A female parent."
+  ],
+  "readingGrammar": [
+    "の - No - Possessive particle. Example: 私の家族 (my family).",
+    "と - To - Particle meaning 'and' for listing. Example: お父さんとお母さんと妹 (father and mother and younger sister).",
+    "が好きです - Ga suki desu - To like something. Example: 映画が好きです (I like movies).",
+    "が上手です - Ga jouzu desu - To be good at something. Example: 料理が上手です (Good at cooking).",
+    "に住んでいます - Ni sunde imasu - To live in a place. Example: 東京に住んでいます (I live in Tokyo)."
+  ],
+  "readingGrammarEn": [
+    "'My family' - 私の家族 - Using の to show possession.",
+    "'I like movies' - 映画が好きです - Using が好きです to express liking.",
+    "'We live in Tokyo' - 東京に住んでいます - Using に住んでいます for residence."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "私の家族は四人です。",
+      "romanization": "Watashi no kazoku wa yonin desu.",
+      "translation": "My family has four people.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_01.mp3"
+    },
+    {
+      "japanese": "お父さんとお母さんと妹と私です。",
+      "romanization": "Otousan to okaasan to imouto to watashi desu.",
+      "translation": "It's my father, my mother, my younger sister, and me.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_02.mp3"
+    },
+    {
+      "japanese": "お父さんは会社員です。",
+      "romanization": "Otousan wa kaishain desu.",
+      "translation": "My father is an office worker.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_03.mp3"
+    },
+    {
+      "japanese": "お母さんは先生です。",
+      "romanization": "Okaasan wa sensei desu.",
+      "translation": "My mother is a teacher.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_04.mp3"
+    },
+    {
+      "japanese": "妹は高校生です。",
+      "romanization": "Imouto wa koukousei desu.",
+      "translation": "My younger sister is a high school student.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_05.mp3"
+    },
+    {
+      "japanese": "妹は十六歳です。",
+      "romanization": "Imouto wa juurokusai desu.",
+      "translation": "She is sixteen years old.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_06.mp3"
+    },
+    {
+      "japanese": "私は大学生です。",
+      "romanization": "Watashi wa daigakusei desu.",
+      "translation": "I am a university student.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_07.mp3"
+    },
+    {
+      "japanese": "私は二十歳です。",
+      "romanization": "Watashi wa hatachi desu.",
+      "translation": "I am twenty years old.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_08.mp3"
+    },
+    {
+      "japanese": "私たちは東京に住んでいます。",
+      "romanization": "Watashitachi wa Tokyo ni sunde imasu.",
+      "translation": "We live in Tokyo.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_09.mp3"
+    },
+    {
+      "japanese": "お父さんは料理が上手です。",
+      "romanization": "Otousan wa ryouri ga jouzu desu.",
+      "translation": "My father is good at cooking.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_10.mp3"
+    },
+    {
+      "japanese": "お母さんは歌が好きです。",
+      "romanization": "Okaasan wa uta ga suki desu.",
+      "translation": "My mother likes singing.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_11.mp3"
+    },
+    {
+      "japanese": "妹は本を読むのが好きです。",
+      "romanization": "Imouto wa hon wo yomu no ga suki desu.",
+      "translation": "My younger sister likes reading books.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_12.mp3"
+    },
+    {
+      "japanese": "私は映画が好きです。",
+      "romanization": "Watashi wa eiga ga suki desu.",
+      "translation": "I like movies.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_02/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_02/r_en_13.mp3"
+    }
+  ]
+}

@@ -1,0 +1,112 @@
+{
+  "word": "木",
+  "reading": "き",
+  "english": "tree",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_木.mp3",
+  "jmdict": {
+    "original": "木",
+    "hiragana": "き",
+    "englishTranslations": [
+      "tree",
+      "wood"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "木",
+      "meanings": [
+        "tree",
+        "wood"
+      ],
+      "onReadings": [
+        "ボク",
+        "モク"
+      ],
+      "kunReadings": [
+        "き",
+        "こ-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園には大きな木がたくさんあります。",
+      "romaji": "Kouen ni wa ookina ki ga takusan arimasu.",
+      "english": "There are many large trees in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "木",
+    "meaning": "tree",
+    "readings": [
+      "き"
+    ],
+    "children": [
+      {
+        "word": "林",
+        "readings": [
+          "はやし"
+        ],
+        "meaning": "grove, woods",
+        "usage": "A group of trees",
+        "children": []
+      },
+      {
+        "word": "森",
+        "readings": [
+          "もり"
+        ],
+        "meaning": "forest",
+        "usage": "A large forest",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "木",
+    "meaning": "tree",
+    "readings": [
+      "き"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "木",
+    "meaning": "tree",
+    "readings": [
+      "き"
+    ],
+    "children": [
+      {
+        "word": "木を植える",
+        "readings": [
+          "きをうえる"
+        ],
+        "meaning": "to plant a tree",
+        "children": []
+      },
+      {
+        "word": "木の下",
+        "readings": [
+          "きのした"
+        ],
+        "meaning": "under a tree",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:37:15.777Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

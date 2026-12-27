@@ -1,0 +1,83 @@
+{
+  "word": "ペン",
+  "reading": "ペン",
+  "english": "pen",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ペン.mp3",
+  "jmdict": {
+    "original": "ペン",
+    "hiragana": "ペン",
+    "englishTranslations": [
+      "pen"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私は新しいペンを買いました。",
+      "romaji": "Watashi wa atarashii pen o kaimashita.",
+      "english": "I bought a new pen."
+    }
+  ],
+  "synonyms": {
+    "word": "ペン",
+    "meaning": "pen",
+    "readings": [
+      "ペン"
+    ],
+    "children": [
+      {
+        "word": "ボールペン",
+        "readings": [
+          "ボールペン"
+        ],
+        "meaning": "ballpoint pen",
+        "usage": "The most common kind of pen",
+        "children": []
+      },
+      {
+        "word": "鉛筆",
+        "readings": [
+          "えんぴつ"
+        ],
+        "meaning": "pencil",
+        "usage": "Can be erased",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ペン",
+    "meaning": "pen",
+    "readings": [
+      "ペン"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ペン",
+    "meaning": "pen",
+    "readings": [
+      "ペン"
+    ],
+    "children": [
+      {
+        "word": "ペンで書く",
+        "readings": [
+          "ペンでかく"
+        ],
+        "meaning": "to write with a pen",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:49:21.236Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "word": "いかが",
+  "reading": "いかが",
+  "english": "how (polite)",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いかが.mp3",
+  "jmdict": {
+    "original": "如何",
+    "hiragana": "いかが",
+    "englishTranslations": [
+      "how (polite)",
+      "how about ~?"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "コーヒーはいかがですか。",
+      "romaji": "Koohii wa ikaga desu ka.",
+      "english": "Would you like some coffee?"
+    }
+  ],
+  "synonyms": {
+    "word": "いかが",
+    "meaning": "how (polite)",
+    "readings": [
+      "いかが"
+    ],
+    "children": [
+      {
+        "word": "どう",
+        "readings": [
+          "どう"
+        ],
+        "meaning": "how",
+        "usage": "Plain form; いかが is its polite version",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いかが",
+    "meaning": "how (polite)",
+    "readings": [
+      "いかが"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "いかが",
+    "meaning": "how (polite)",
+    "readings": [
+      "いかが"
+    ],
+    "children": [
+      {
+        "word": "お茶はいかがですか",
+        "readings": [
+          "おちゃはいかがですか"
+        ],
+        "meaning": "would you like some tea?",
+        "children": []
+      },
+      {
+        "word": "いかがでしたか",
+        "readings": [
+          "いかがでしたか"
+        ],
+        "meaning": "how was it?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:09:20.655Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "word": "なぜ",
+  "reading": "なぜ",
+  "english": "why",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_なぜ.mp3",
+  "jmdict": {
+    "original": "何故",
+    "hiragana": "なぜ",
+    "englishTranslations": [
+      "why"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "なぜ日本語を勉強していますか。",
+      "romaji": "Naze nihongo o benkyou shite imasu ka.",
+      "english": "Why are you studying Japanese?"
+    }
+  ],
+  "synonyms": {
+    "word": "なぜ",
+    "meaning": "why",
+    "readings": [
+      "なぜ"
+    ],
+    "children": [
+      {
+        "word": "どうして",
+        "readings": [
+          "どうして"
+        ],
+        "meaning": "why",
+        "usage": "Everyday spoken",
+        "children": []
+      },
+      {
+        "word": "なんで",
+        "readings": [
+          "なんで"
+        ],
+        "meaning": "why",
+        "usage": "Casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "なぜ",
+    "meaning": "why",
+    "readings": [
+      "なぜ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "なぜ",
+    "meaning": "why",
+    "readings": [
+      "なぜ"
+    ],
+    "children": [
+      {
+        "word": "なぜなら",
+        "readings": [
+          "なぜなら"
+        ],
+        "meaning": "because (formal)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:40:55.644Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

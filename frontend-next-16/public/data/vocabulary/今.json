@@ -1,0 +1,118 @@
+{
+  "word": "今",
+  "reading": "いま",
+  "english": "now",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_今.mp3",
+  "jmdict": {
+    "original": "今",
+    "hiragana": "いま",
+    "englishTranslations": [
+      "now"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "今",
+      "meanings": [
+        "now"
+      ],
+      "onReadings": [
+        "コン",
+        "キン"
+      ],
+      "kunReadings": [
+        "いま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今、友達と公園で遊んでいます。",
+      "romaji": "ima, tomodachi to koen de asondeimasu.",
+      "english": "Right now, I am playing in the park with friends."
+    }
+  ],
+  "synonyms": {
+    "word": "今",
+    "meaning": "now",
+    "readings": [
+      "いま"
+    ],
+    "children": [
+      {
+        "word": "現在",
+        "readings": [
+          "げんざい"
+        ],
+        "meaning": "the present",
+        "usage": "Formal and written",
+        "children": []
+      },
+      {
+        "word": "今から",
+        "readings": [
+          "いまから"
+        ],
+        "meaning": "from now",
+        "usage": "Starting now",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "今",
+    "meaning": "now",
+    "readings": [
+      "いま"
+    ],
+    "children": [
+      {
+        "word": "昔",
+        "readings": [
+          "むかし"
+        ],
+        "meaning": "long ago",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "今",
+    "meaning": "now",
+    "readings": [
+      "いま"
+    ],
+    "children": [
+      {
+        "word": "今すぐ",
+        "readings": [
+          "いますぐ"
+        ],
+        "meaning": "right now",
+        "children": []
+      },
+      {
+        "word": "今何時",
+        "readings": [
+          "いまなんじ"
+        ],
+        "meaning": "what time is it now?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:21:11.476Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

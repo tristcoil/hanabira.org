@@ -1,0 +1,106 @@
+{
+  "word": "きれい",
+  "reading": "きれい",
+  "english": "pretty, beautiful",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_きれい.mp3",
+  "jmdict": {
+    "original": "綺麗",
+    "hiragana": "きれい",
+    "englishTranslations": [
+      "pretty, beautiful",
+      "clean"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この花はとてもきれいですね。",
+      "romaji": "Kono hana wa totemo kirei desu ne.",
+      "english": "This flower is very pretty, isn't it?"
+    },
+    {
+      "japanese": "彼女のドレスはとてもきれいです。",
+      "romaji": "Kanojo no doresu wa totemo kirei desu.",
+      "english": "Her dress is very beautiful."
+    }
+  ],
+  "synonyms": {
+    "word": "きれい",
+    "meaning": "pretty, beautiful",
+    "readings": [
+      "きれい"
+    ],
+    "children": [
+      {
+        "word": "美しい",
+        "readings": [
+          "うつくしい"
+        ],
+        "meaning": "beautiful",
+        "usage": "Written, more literary",
+        "children": []
+      },
+      {
+        "word": "清潔",
+        "readings": [
+          "せいけつ"
+        ],
+        "meaning": "clean, hygienic",
+        "usage": "Only the 'clean' sense",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "きれい",
+    "meaning": "pretty, beautiful",
+    "readings": [
+      "きれい"
+    ],
+    "children": [
+      {
+        "word": "きたない",
+        "readings": [
+          "きたない"
+        ],
+        "meaning": "dirty",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "きれい",
+    "meaning": "pretty, beautiful",
+    "readings": [
+      "きれい"
+    ],
+    "children": [
+      {
+        "word": "きれいな花",
+        "readings": [
+          "きれいなはな"
+        ],
+        "meaning": "a pretty flower",
+        "children": []
+      },
+      {
+        "word": "きれいにする",
+        "readings": [
+          "きれいにする"
+        ],
+        "meaning": "to clean up",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:52:47.189Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

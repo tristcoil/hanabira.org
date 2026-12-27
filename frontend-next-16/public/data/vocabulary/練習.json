@@ -1,0 +1,131 @@
+{
+  "word": "練習",
+  "reading": "れんしゅう",
+  "english": "practice, training",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_練習.mp3",
+  "jmdict": {
+    "original": "練習",
+    "hiragana": "れんしゅう",
+    "englishTranslations": [
+      "practice, training"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "練",
+      "meanings": [
+        "practice",
+        "gloss",
+        "train",
+        "drill",
+        "polish",
+        "refine"
+      ],
+      "onReadings": [
+        "レン"
+      ],
+      "kunReadings": [
+        "ね.る",
+        "ね.り"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "習",
+      "meanings": [
+        "learn"
+      ],
+      "onReadings": [
+        "シュウ",
+        "ジュ"
+      ],
+      "kunReadings": [
+        "なら.う",
+        "なら.い"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日、ピアノの練習をすることが大事です。",
+      "romaji": "Mainichi, piano no renshuu o suru koto ga daiji desu.",
+      "english": "It is important to practice the piano every day."
+    }
+  ],
+  "synonyms": {
+    "word": "練習",
+    "meaning": "practice, training",
+    "readings": [
+      "れんしゅう"
+    ],
+    "children": [
+      {
+        "word": "勉強",
+        "readings": [
+          "べんきょう"
+        ],
+        "meaning": "study",
+        "usage": "Study rather than practice",
+        "children": []
+      },
+      {
+        "word": "訓練",
+        "readings": [
+          "くんれん"
+        ],
+        "meaning": "training, drill",
+        "usage": "Formal, disciplined training",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "練習",
+    "meaning": "practice, training",
+    "readings": [
+      "れんしゅう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "練習",
+    "meaning": "practice, training",
+    "readings": [
+      "れんしゅう"
+    ],
+    "children": [
+      {
+        "word": "練習する",
+        "readings": [
+          "れんしゅうする"
+        ],
+        "meaning": "to practice",
+        "children": []
+      },
+      {
+        "word": "ピアノの練習",
+        "readings": [
+          "ピアノのれんしゅう"
+        ],
+        "meaning": "piano practice",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:49:40.848Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

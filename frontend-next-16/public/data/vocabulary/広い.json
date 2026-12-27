@@ -1,0 +1,114 @@
+{
+  "word": "広い",
+  "reading": "ひろい",
+  "english": "spacious, wide, broad",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_広い.mp3",
+  "jmdict": {
+    "original": "広い",
+    "hiragana": "ひろい",
+    "englishTranslations": [
+      "spacious, wide, broad"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "広",
+      "meanings": [
+        "wide",
+        "broad",
+        "spacious"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "ひろ.い",
+        "ひろ.まる",
+        "ひろ.める",
+        "ひろ.がる",
+        "ひろ.げる"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この公園はとても広いですね。",
+      "romaji": "Kono kōen wa totemo hiroi desu ne.",
+      "english": "This park is very spacious, isn't it?"
+    }
+  ],
+  "synonyms": {
+    "word": "広い",
+    "meaning": "spacious, wide, broad",
+    "readings": [
+      "ひろい"
+    ],
+    "children": [
+      {
+        "word": "大きい",
+        "readings": [
+          "おおきい"
+        ],
+        "meaning": "big",
+        "usage": "Overall size, not area",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "広い",
+    "meaning": "spacious, wide, broad",
+    "readings": [
+      "ひろい"
+    ],
+    "children": [
+      {
+        "word": "狭い",
+        "readings": [
+          "せまい"
+        ],
+        "meaning": "narrow, cramped",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "広い",
+    "meaning": "spacious, wide, broad",
+    "readings": [
+      "ひろい"
+    ],
+    "children": [
+      {
+        "word": "広い部屋",
+        "readings": [
+          "ひろいへや"
+        ],
+        "meaning": "a spacious room",
+        "children": []
+      },
+      {
+        "word": "広い道",
+        "readings": [
+          "ひろいみち"
+        ],
+        "meaning": "a wide road",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:34:31.767Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,219 @@
+{
+  "word": "答える",
+  "reading": "こたえる",
+  "english": "to answer, to reply",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_答える.mp3",
+  "jmdict": {
+    "original": "答える",
+    "hiragana": "こたえる",
+    "englishTranslations": [
+      "to answer, to reply"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "答",
+      "meanings": [
+        "solution",
+        "answer"
+      ],
+      "onReadings": [
+        "トウ"
+      ],
+      "kunReadings": [
+        "こた.える",
+        "こた.え"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は質問にすぐに答えることができました。",
+      "romaji": "Kare wa shitsumon ni sugu ni kotaeru koto ga dekimashita.",
+      "english": "He was able to answer the question right away."
+    }
+  ],
+  "synonyms": {
+    "word": "答える",
+    "meaning": "to answer, to reply",
+    "readings": [
+      "こたえる"
+    ],
+    "children": [
+      {
+        "word": "返事する",
+        "readings": [
+          "へんじする"
+        ],
+        "meaning": "to reply",
+        "usage": "Replying to a call or a message",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "答える",
+    "meaning": "to answer, to reply",
+    "readings": [
+      "こたえる"
+    ],
+    "children": [
+      {
+        "word": "聞く",
+        "readings": [
+          "きく"
+        ],
+        "meaning": "to ask",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "答える",
+    "readings": [
+      "こたえる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "答えます",
+        "readings": [
+          "こたえます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "答えました",
+            "readings": [
+              "こたえました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "答えません",
+            "readings": [
+              "こたえません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "答えませんでした",
+            "readings": [
+              "こたえませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "答える",
+        "readings": [
+          "こたえる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "答えた",
+            "readings": [
+              "こたえた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "答えない",
+            "readings": [
+              "こたえない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "答えなかった",
+            "readings": [
+              "こたえなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "答えて",
+        "readings": [
+          "こたえて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "答えている",
+            "readings": [
+              "こたえている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "答えられる",
+        "readings": [
+          "こたえられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "答えよう",
+        "readings": [
+          "こたえよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "答えれば",
+        "readings": [
+          "こたえれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "答える",
+    "meaning": "to answer, to reply",
+    "readings": [
+      "こたえる"
+    ],
+    "children": [
+      {
+        "word": "質問に答える",
+        "readings": [
+          "しつもんにこたえる"
+        ],
+        "meaning": "to answer a question",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:23:06.513Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

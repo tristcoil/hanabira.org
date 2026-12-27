@@ -1,0 +1,115 @@
+{
+  "word": "九日",
+  "reading": "ここのか",
+  "english": "the ninth day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_九日.mp3",
+  "jmdict": {
+    "original": "九日",
+    "hiragana": "ここのか",
+    "englishTranslations": [
+      "the ninth day of the month",
+      "nine days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "九",
+      "meanings": [
+        "nine"
+      ],
+      "onReadings": [
+        "キュウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "ここの",
+        "ここの.つ"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は九日間休暇を取って旅行へ行きます。",
+      "romaji": "Kare wa kokonoka kan kyūka o totte ryokō e ikimasu.",
+      "english": "He will go on a trip for nine days of vacation."
+    }
+  ],
+  "synonyms": {
+    "word": "九日",
+    "meaning": "the ninth day of the month",
+    "readings": [
+      "ここのか"
+    ],
+    "children": [
+      {
+        "word": "九日間",
+        "readings": [
+          "ここのかかん"
+        ],
+        "meaning": "for nine days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "九日",
+    "meaning": "the ninth day of the month",
+    "readings": [
+      "ここのか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "九日",
+    "meaning": "the ninth day of the month",
+    "readings": [
+      "ここのか"
+    ],
+    "children": [
+      {
+        "word": "九月九日",
+        "readings": [
+          "くがつここのか"
+        ],
+        "meaning": "September 9th",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:20:41.366Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

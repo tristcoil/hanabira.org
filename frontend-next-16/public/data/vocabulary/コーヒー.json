@@ -1,0 +1,91 @@
+{
+  "word": "コーヒー",
+  "reading": "コーヒー",
+  "english": "coffee",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_コーヒー.mp3",
+  "jmdict": {
+    "original": "コーヒー",
+    "hiragana": "コーヒー",
+    "englishTranslations": [
+      "coffee"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝、コーヒーを飲むのが私の日課です。",
+      "romaji": "Maiasa, kōhī o nomu no ga watashi no nikka desu.",
+      "english": "Drinking coffee every morning is my daily routine."
+    }
+  ],
+  "synonyms": {
+    "word": "コーヒー",
+    "meaning": "coffee",
+    "readings": [
+      "コーヒー"
+    ],
+    "children": [
+      {
+        "word": "紅茶",
+        "readings": [
+          "こうちゃ"
+        ],
+        "meaning": "black tea",
+        "usage": "Another hot drink",
+        "children": []
+      },
+      {
+        "word": "カフェ",
+        "readings": [
+          "カフェ"
+        ],
+        "meaning": "café",
+        "usage": "A place to drink coffee",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "コーヒー",
+    "meaning": "coffee",
+    "readings": [
+      "コーヒー"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "コーヒー",
+    "meaning": "coffee",
+    "readings": [
+      "コーヒー"
+    ],
+    "children": [
+      {
+        "word": "コーヒーを飲む",
+        "readings": [
+          "コーヒーをのむ"
+        ],
+        "meaning": "to drink coffee",
+        "children": []
+      },
+      {
+        "word": "コーヒーをいれる",
+        "readings": [
+          "コーヒーをいれる"
+        ],
+        "meaning": "to make coffee",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:03:07.366Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

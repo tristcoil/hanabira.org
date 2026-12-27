@@ -1,0 +1,110 @@
+{
+  "word": "隣",
+  "reading": "となり",
+  "english": "next to, next door",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_隣.mp3",
+  "jmdict": {
+    "original": "隣",
+    "hiragana": "となり",
+    "englishTranslations": [
+      "next to, next door",
+      "neighbor"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "隣",
+      "meanings": [
+        "neighboring"
+      ],
+      "onReadings": [
+        "リン"
+      ],
+      "kunReadings": [
+        "とな.る",
+        "となり"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "隣の家から美しい音楽が聞こえています。",
+      "romaji": "Tori no ie kara utsukushii ongaku ga kikoeteimasu.",
+      "english": "I can hear beautiful music from the house next door."
+    }
+  ],
+  "synonyms": {
+    "word": "隣",
+    "meaning": "next to, next door",
+    "readings": [
+      "となり"
+    ],
+    "children": [
+      {
+        "word": "横",
+        "readings": [
+          "よこ"
+        ],
+        "meaning": "beside",
+        "usage": "Just to the side",
+        "children": []
+      },
+      {
+        "word": "近所",
+        "readings": [
+          "きんじょ"
+        ],
+        "meaning": "neighborhood",
+        "usage": "The area around your home",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "隣",
+    "meaning": "next to, next door",
+    "readings": [
+      "となり"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "隣",
+    "meaning": "next to, next door",
+    "readings": [
+      "となり"
+    ],
+    "children": [
+      {
+        "word": "隣の家",
+        "readings": [
+          "となりのいえ"
+        ],
+        "meaning": "the house next door",
+        "children": []
+      },
+      {
+        "word": "隣の席",
+        "readings": [
+          "となりのせき"
+        ],
+        "meaning": "the next seat",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:30:28.582Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

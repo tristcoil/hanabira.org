@@ -1,0 +1,104 @@
+{
+  "word": "青い",
+  "reading": "あおい",
+  "english": "blue",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_青い.mp3",
+  "jmdict": {
+    "original": "青い",
+    "hiragana": "あおい",
+    "englishTranslations": [
+      "blue",
+      "green (unripe)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "青",
+      "meanings": [
+        "blue",
+        "green"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "あお",
+        "あお-",
+        "あお.い"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "空は今日、とても青いです。",
+      "romaji": "Sora wa kyou, totemo aoi desu.",
+      "english": "The sky is very blue today."
+    }
+  ],
+  "synonyms": {
+    "word": "青い",
+    "meaning": "blue",
+    "readings": [
+      "あおい"
+    ],
+    "children": [
+      {
+        "word": "青",
+        "readings": [
+          "あお"
+        ],
+        "meaning": "blue",
+        "usage": "The noun: the color itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "青い",
+    "meaning": "blue",
+    "readings": [
+      "あおい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "青い",
+    "meaning": "blue",
+    "readings": [
+      "あおい"
+    ],
+    "children": [
+      {
+        "word": "青い空",
+        "readings": [
+          "あおいそら"
+        ],
+        "meaning": "a blue sky",
+        "children": []
+      },
+      {
+        "word": "青い海",
+        "readings": [
+          "あおいうみ"
+        ],
+        "meaning": "a blue sea",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:47:17.056Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

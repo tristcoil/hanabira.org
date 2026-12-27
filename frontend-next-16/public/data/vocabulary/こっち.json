@@ -1,0 +1,91 @@
+{
+  "word": "こっち",
+  "reading": "こっち",
+  "english": "this way, here (casual)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_こっち.mp3",
+  "jmdict": {
+    "original": "こっち",
+    "hiragana": "こっち",
+    "englishTranslations": [
+      "this way, here (casual)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "こっちに来て、一緒に遊びましょう。",
+      "romaji": "Kocchi ni kite, issho ni asobimashou.",
+      "english": "Come here and let's play together."
+    }
+  ],
+  "synonyms": {
+    "word": "こっち",
+    "meaning": "this way, here (casual)",
+    "readings": [
+      "こっち"
+    ],
+    "children": [
+      {
+        "word": "こちら",
+        "readings": [
+          "こちら"
+        ],
+        "meaning": "this way",
+        "usage": "Polite form of こっち",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "こっち",
+    "meaning": "this way, here (casual)",
+    "readings": [
+      "こっち"
+    ],
+    "children": [
+      {
+        "word": "あっち",
+        "readings": [
+          "あっち"
+        ],
+        "meaning": "over there",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "こっち",
+    "meaning": "this way, here (casual)",
+    "readings": [
+      "こっち"
+    ],
+    "children": [
+      {
+        "word": "こっちに来て",
+        "readings": [
+          "こっちにきて"
+        ],
+        "meaning": "come here",
+        "children": []
+      },
+      {
+        "word": "こっちの方",
+        "readings": [
+          "こっちのほう"
+        ],
+        "meaning": "this one, this side",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:24:19.546Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

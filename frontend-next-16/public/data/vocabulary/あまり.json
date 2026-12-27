@@ -1,0 +1,101 @@
+{
+  "word": "あまり",
+  "reading": "あまり",
+  "english": "not very, not much (with a negative)",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あまり.mp3",
+  "jmdict": {
+    "original": "余り",
+    "hiragana": "あまり",
+    "englishTranslations": [
+      "not very, not much (with a negative)",
+      "the rest, leftovers (as a noun)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あまり甘くないケーキが好きです。",
+      "romaji": "Amari amakunai keeki ga suki desu.",
+      "english": "I like cakes that are not too sweet."
+    }
+  ],
+  "synonyms": {
+    "word": "あまり",
+    "meaning": "not very, not much (with a negative)",
+    "readings": [
+      "あまり"
+    ],
+    "children": [
+      {
+        "word": "あんまり",
+        "readings": [
+          "あんまり"
+        ],
+        "meaning": "not very",
+        "usage": "Casual spoken form of あまり",
+        "children": []
+      },
+      {
+        "word": "ぜんぜん",
+        "readings": [
+          "ぜんぜん"
+        ],
+        "meaning": "not at all",
+        "usage": "Stronger: none at all, where あまり means not much",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あまり",
+    "meaning": "not very, not much (with a negative)",
+    "readings": [
+      "あまり"
+    ],
+    "children": [
+      {
+        "word": "とても",
+        "readings": [
+          "とても"
+        ],
+        "meaning": "very",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あまり",
+    "meaning": "not very, not much (with a negative)",
+    "readings": [
+      "あまり"
+    ],
+    "children": [
+      {
+        "word": "あまり～ない",
+        "readings": [
+          "あまり～ない"
+        ],
+        "meaning": "not very ~",
+        "children": []
+      },
+      {
+        "word": "あまり好きじゃない",
+        "readings": [
+          "あまりすきじゃない"
+        ],
+        "meaning": "to not like it much",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:01:06.762Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

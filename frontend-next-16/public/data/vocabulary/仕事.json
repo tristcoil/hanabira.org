@@ -1,0 +1,152 @@
+{
+  "word": "仕事",
+  "reading": "しごと",
+  "english": "work, job",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_仕事.mp3",
+  "jmdict": {
+    "original": "仕事",
+    "hiragana": "しごと",
+    "englishTranslations": [
+      "work, job"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "仕",
+      "meanings": [
+        "attend",
+        "doing",
+        "official",
+        "serve"
+      ],
+      "onReadings": [
+        "シ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "つか.える"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "事",
+      "meanings": [
+        "matter",
+        "thing",
+        "fact",
+        "business",
+        "reason",
+        "possibly"
+      ],
+      "onReadings": [
+        "ジ",
+        "ズ"
+      ],
+      "kunReadings": [
+        "こと",
+        "つか.う",
+        "つか.える"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しい仕事を見つけるために頑張っています。",
+      "romaji": "Kare wa atarashii shigoto o mitsukeru tame ni ganbatteimasu.",
+      "english": "He is working hard to find a new job."
+    }
+  ],
+  "synonyms": {
+    "word": "仕事",
+    "meaning": "work, job",
+    "readings": [
+      "しごと"
+    ],
+    "children": [
+      {
+        "word": "職業",
+        "readings": [
+          "しょくぎょう"
+        ],
+        "meaning": "occupation",
+        "usage": "Formal: one's profession",
+        "children": []
+      },
+      {
+        "word": "バイト",
+        "readings": [
+          "バイト"
+        ],
+        "meaning": "part-time job",
+        "usage": "Casual, from アルバイト",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "仕事",
+    "meaning": "work, job",
+    "readings": [
+      "しごと"
+    ],
+    "children": [
+      {
+        "word": "休み",
+        "readings": [
+          "やすみ"
+        ],
+        "meaning": "rest, day off",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "仕事",
+    "meaning": "work, job",
+    "readings": [
+      "しごと"
+    ],
+    "children": [
+      {
+        "word": "仕事をする",
+        "readings": [
+          "しごとをする"
+        ],
+        "meaning": "to work",
+        "children": []
+      },
+      {
+        "word": "仕事に行く",
+        "readings": [
+          "しごとにいく"
+        ],
+        "meaning": "to go to work",
+        "children": []
+      },
+      {
+        "word": "仕事を探す",
+        "readings": [
+          "しごとをさがす"
+        ],
+        "meaning": "to look for a job",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:46:47.737Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

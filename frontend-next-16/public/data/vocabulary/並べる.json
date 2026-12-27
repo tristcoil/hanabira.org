@@ -1,0 +1,238 @@
+{
+  "word": "並べる",
+  "reading": "ならべる",
+  "english": "to line up, to arrange",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_並べる.mp3",
+  "jmdict": {
+    "original": "並べる",
+    "hiragana": "ならべる",
+    "englishTranslations": [
+      "to line up, to arrange",
+      "to set out"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "並",
+      "meanings": [
+        "row",
+        "and",
+        "besides",
+        "as well as",
+        "line up",
+        "rank with",
+        "rival",
+        "equal"
+      ],
+      "onReadings": [
+        "ヘイ",
+        "ホウ"
+      ],
+      "kunReadings": [
+        "な.み",
+        "なみ",
+        "なら.べる",
+        "なら.ぶ",
+        "なら.びに"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "本を机の上にきれいに並べてください。",
+      "romaji": "Hon o tsukue no ue ni kirei ni narabete kudasai.",
+      "english": "Please arrange the books neatly on the table."
+    }
+  ],
+  "synonyms": {
+    "word": "並べる",
+    "meaning": "to line up, to arrange",
+    "readings": [
+      "ならべる"
+    ],
+    "children": [
+      {
+        "word": "並ぶ",
+        "readings": [
+          "ならぶ"
+        ],
+        "meaning": "to line up",
+        "usage": "Intransitive: people or things line up themselves",
+        "children": []
+      },
+      {
+        "word": "置く",
+        "readings": [
+          "おく"
+        ],
+        "meaning": "to put, to place",
+        "usage": "Just placing, not in a row",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "並べる",
+    "meaning": "to line up, to arrange",
+    "readings": [
+      "ならべる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "並べる",
+    "readings": [
+      "ならべる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "並べます",
+        "readings": [
+          "ならべます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "並べました",
+            "readings": [
+              "ならべました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "並べません",
+            "readings": [
+              "ならべません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "並べませんでした",
+            "readings": [
+              "ならべませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "並べる",
+        "readings": [
+          "ならべる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "並べた",
+            "readings": [
+              "ならべた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "並べない",
+            "readings": [
+              "ならべない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "並べなかった",
+            "readings": [
+              "ならべなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "並べて",
+        "readings": [
+          "ならべて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "並べている",
+            "readings": [
+              "ならべている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "並べられる",
+        "readings": [
+          "ならべられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "並べよう",
+        "readings": [
+          "ならべよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "並べれば",
+        "readings": [
+          "ならべれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "並べる",
+    "meaning": "to line up, to arrange",
+    "readings": [
+      "ならべる"
+    ],
+    "children": [
+      {
+        "word": "本を並べる",
+        "readings": [
+          "ほんをならべる"
+        ],
+        "meaning": "to arrange books",
+        "children": []
+      },
+      {
+        "word": "お皿を並べる",
+        "readings": [
+          "おさらをならべる"
+        ],
+        "meaning": "to set out the plates",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:46:38.991Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

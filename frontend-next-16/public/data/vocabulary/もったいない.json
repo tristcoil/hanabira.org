@@ -1,0 +1,85 @@
+{
+  "word": "もったいない",
+  "reading": "もったいない",
+  "english": "wasteful, a waste",
+  "wordType": "Adjective",
+  "jlptLevel": "N3",
+  "subTag": "i-adjective",
+  "audioUrl": "/d-api/v1/audio/v_%E3%82%82%E3%81%A3%E3%81%9F%E3%81%84%E3%81%AA%E3%81%84.mp3",
+  "jmdict": {
+    "original": "勿体ない",
+    "hiragana": "もったいない",
+    "englishTranslations": [
+      "wasteful, a waste",
+      "too good (for)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "こんなにきれいな紙を使わないのはもったいない。",
+      "romaji": "Konna ni kirei na kami o tsukawanai no wa mottainai.",
+      "english": "It's a waste not to use such beautiful paper."
+    },
+    {
+      "japanese": "彼の才能を活かさないのはもったいない。",
+      "romaji": "Kare no sainou o ikasanai no wa mottainai.",
+      "english": "It's a waste not to make use of his talent."
+    },
+    {
+      "japanese": "食べ物を捨てるのはもったいない。",
+      "romaji": "Tabemono o suteru no wa mottainai.",
+      "english": "It's wasteful to throw away food."
+    }
+  ],
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:07:21.494Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "synonyms": {
+    "word": "もったいない",
+    "meaning": "wasteful, a waste",
+    "readings": [
+      "もったいない"
+    ],
+    "children": [
+      {
+        "word": "むだ",
+        "readings": [
+          "むだ"
+        ],
+        "meaning": "waste, useless",
+        "usage": "Plain 'no use'; もったいない adds regret about the waste",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "もったいない",
+    "meaning": "wasteful, a waste",
+    "readings": [
+      "もったいない"
+    ],
+    "children": [
+      {
+        "word": "時間がもったいない",
+        "readings": [
+          "じかんがもったいない"
+        ],
+        "meaning": "it's a waste of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "もったいない",
+    "meaning": "wasteful, a waste",
+    "readings": [
+      "もったいない"
+    ],
+    "children": []
+  }
+}

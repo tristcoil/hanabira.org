@@ -1,0 +1,110 @@
+{
+  "word": "同じ",
+  "reading": "おなじ",
+  "english": "the same",
+  "wordType": "Pre-noun adjectival",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_同じ.mp3",
+  "jmdict": {
+    "original": "同じ",
+    "hiragana": "おなじ",
+    "englishTranslations": [
+      "the same"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "同",
+      "meanings": [
+        "same",
+        "agree",
+        "equal"
+      ],
+      "onReadings": [
+        "ドウ"
+      ],
+      "kunReadings": [
+        "おな.じ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼らは同じ映画を何度も見ました。",
+      "romaji": "Karera wa onaji eiga o nando mo mimashita.",
+      "english": "They watched the same movie multiple times."
+    }
+  ],
+  "synonyms": {
+    "word": "同じ",
+    "meaning": "the same",
+    "readings": [
+      "おなじ"
+    ],
+    "children": [
+      {
+        "word": "一緒",
+        "readings": [
+          "いっしょ"
+        ],
+        "meaning": "together; the same",
+        "usage": "Casual: 一緒だ = it's the same",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "同じ",
+    "meaning": "the same",
+    "readings": [
+      "おなじ"
+    ],
+    "children": [
+      {
+        "word": "違う",
+        "readings": [
+          "ちがう"
+        ],
+        "meaning": "different",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "同じ",
+    "meaning": "the same",
+    "readings": [
+      "おなじ"
+    ],
+    "children": [
+      {
+        "word": "同じクラス",
+        "readings": [
+          "おなじクラス"
+        ],
+        "meaning": "the same class",
+        "children": []
+      },
+      {
+        "word": "同じぐらい",
+        "readings": [
+          "おなじぐらい"
+        ],
+        "meaning": "about the same",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:58:25.701Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

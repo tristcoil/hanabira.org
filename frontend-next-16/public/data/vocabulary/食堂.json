@@ -1,0 +1,111 @@
+{
+  "word": "食堂",
+  "reading": "しょくどう",
+  "english": "cafeteria, dining hall",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_食堂.mp3",
+  "jmdict": {
+    "original": "食堂",
+    "hiragana": "しょくどう",
+    "englishTranslations": [
+      "cafeteria, dining hall",
+      "simple restaurant"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "食",
+      "meanings": [
+        "eat",
+        "food"
+      ],
+      "onReadings": [
+        "ショク",
+        "ジキ"
+      ],
+      "kunReadings": [
+        "く.う",
+        "く.らう",
+        "た.べる",
+        "は.む"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "堂",
+      "meanings": [
+        "public chamber",
+        "hall"
+      ],
+      "onReadings": [
+        "ドウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "学校の食堂で友達とランチを食べました。",
+      "romaji": "Gakkou no shokudou de tomodachi to ranchi o tabemashita.",
+      "english": "I had lunch with my friends at the school cafeteria."
+    }
+  ],
+  "synonyms": {
+    "word": "食堂",
+    "meaning": "cafeteria, dining hall",
+    "readings": [
+      "しょくどう"
+    ],
+    "children": [
+      {
+        "word": "レストラン",
+        "readings": [
+          "レストラン"
+        ],
+        "meaning": "restaurant",
+        "usage": "Usually more upmarket",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "食堂",
+    "meaning": "cafeteria, dining hall",
+    "readings": [
+      "しょくどう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "食堂",
+    "meaning": "cafeteria, dining hall",
+    "readings": [
+      "しょくどう"
+    ],
+    "children": [
+      {
+        "word": "学校の食堂",
+        "readings": [
+          "がっこうのしょくどう"
+        ],
+        "meaning": "school cafeteria",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:05:26.749Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

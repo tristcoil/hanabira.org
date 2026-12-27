@@ -1,0 +1,104 @@
+{
+  "word": "赤",
+  "reading": "あか",
+  "english": "red (the color)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_赤.mp3",
+  "jmdict": {
+    "original": "赤",
+    "hiragana": "あか",
+    "englishTranslations": [
+      "red (the color)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "赤",
+      "meanings": [
+        "red"
+      ],
+      "onReadings": [
+        "セキ",
+        "シャク"
+      ],
+      "kunReadings": [
+        "あか",
+        "あか-",
+        "あか.い",
+        "あか.らむ",
+        "あか.らめる"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "信号が赤になりました。",
+      "romaji": "Shingou ga aka ni narimashita.",
+      "english": "The light turned red."
+    }
+  ],
+  "synonyms": {
+    "word": "赤",
+    "meaning": "red (the color)",
+    "readings": [
+      "あか"
+    ],
+    "children": [
+      {
+        "word": "赤い",
+        "readings": [
+          "あかい"
+        ],
+        "meaning": "red",
+        "usage": "The adjective form, before nouns",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "赤",
+    "meaning": "red (the color)",
+    "readings": [
+      "あか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "赤",
+    "meaning": "red (the color)",
+    "readings": [
+      "あか"
+    ],
+    "children": [
+      {
+        "word": "赤信号",
+        "readings": [
+          "あかしんごう"
+        ],
+        "meaning": "red light",
+        "children": []
+      },
+      {
+        "word": "赤ワイン",
+        "readings": [
+          "あかワイン"
+        ],
+        "meaning": "red wine",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:47:29.595Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

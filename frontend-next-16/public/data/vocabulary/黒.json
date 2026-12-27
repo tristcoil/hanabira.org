@@ -1,0 +1,110 @@
+{
+  "word": "黒",
+  "reading": "くろ",
+  "english": "black (the color)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_黒.mp3",
+  "jmdict": {
+    "original": "黒",
+    "hiragana": "くろ",
+    "englishTranslations": [
+      "black (the color)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "黒",
+      "meanings": [
+        "black"
+      ],
+      "onReadings": [
+        "コク"
+      ],
+      "kunReadings": [
+        "くろ",
+        "くろ.ずむ",
+        "くろ.い"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "黒のペンで書いてください。",
+      "romaji": "Kuro no pen de kaite kudasai.",
+      "english": "Please write in black pen."
+    }
+  ],
+  "synonyms": {
+    "word": "黒",
+    "meaning": "black (the color)",
+    "readings": [
+      "くろ"
+    ],
+    "children": [
+      {
+        "word": "黒い",
+        "readings": [
+          "くろい"
+        ],
+        "meaning": "black",
+        "usage": "The adjective form, before nouns",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "黒",
+    "meaning": "black (the color)",
+    "readings": [
+      "くろ"
+    ],
+    "children": [
+      {
+        "word": "白",
+        "readings": [
+          "しろ"
+        ],
+        "meaning": "white",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "黒",
+    "meaning": "black (the color)",
+    "readings": [
+      "くろ"
+    ],
+    "children": [
+      {
+        "word": "黒のペン",
+        "readings": [
+          "くろのペン"
+        ],
+        "meaning": "a black pen",
+        "children": []
+      },
+      {
+        "word": "白黒",
+        "readings": [
+          "しろくろ"
+        ],
+        "meaning": "black and white",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:07:06.038Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

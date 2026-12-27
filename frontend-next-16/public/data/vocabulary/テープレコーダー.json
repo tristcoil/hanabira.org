@@ -1,0 +1,74 @@
+{
+  "word": "テープレコーダー",
+  "reading": "テープレコーダー",
+  "english": "tape recorder",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_テープレコーダー.mp3",
+  "jmdict": {
+    "original": "テープレコーダー",
+    "hiragana": "テープレコーダー",
+    "englishTranslations": [
+      "tape recorder"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "会議の内容をテープレコーダーに録音しました。",
+      "romaji": "Kaigi no naiyou o teepurekoodaa ni rokuon shimashita.",
+      "english": "I recorded the meeting's content on a tape recorder."
+    }
+  ],
+  "synonyms": {
+    "word": "テープレコーダー",
+    "meaning": "tape recorder",
+    "readings": [
+      "テープレコーダー"
+    ],
+    "children": [
+      {
+        "word": "録音",
+        "readings": [
+          "ろくおん"
+        ],
+        "meaning": "recording",
+        "usage": "The act of recording",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "テープレコーダー",
+    "meaning": "tape recorder",
+    "readings": [
+      "テープレコーダー"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "テープレコーダー",
+    "meaning": "tape recorder",
+    "readings": [
+      "テープレコーダー"
+    ],
+    "children": [
+      {
+        "word": "テープレコーダーで録音する",
+        "readings": [
+          "テープレコーダーでろくおんする"
+        ],
+        "meaning": "to record on a tape recorder",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:08:53.762Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

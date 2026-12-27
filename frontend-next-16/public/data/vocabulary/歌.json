@@ -1,0 +1,101 @@
+{
+  "word": "歌",
+  "reading": "うた",
+  "english": "song",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_歌.mp3",
+  "jmdict": {
+    "original": "歌",
+    "hiragana": "うた",
+    "englishTranslations": [
+      "song"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "歌",
+      "meanings": [
+        "song",
+        "sing"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "うた",
+        "うた.う"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は美しい歌を毎日歌います。",
+      "romaji": "Kanojo wa utsukushii uta o mainichi utaimasu.",
+      "english": "She sings a beautiful song every day."
+    }
+  ],
+  "synonyms": {
+    "word": "歌",
+    "meaning": "song",
+    "readings": [
+      "うた"
+    ],
+    "children": [
+      {
+        "word": "音楽",
+        "readings": [
+          "おんがく"
+        ],
+        "meaning": "music",
+        "usage": "Music in general",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "歌",
+    "meaning": "song",
+    "readings": [
+      "うた"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "歌",
+    "meaning": "song",
+    "readings": [
+      "うた"
+    ],
+    "children": [
+      {
+        "word": "歌を歌う",
+        "readings": [
+          "うたをうたう"
+        ],
+        "meaning": "to sing a song",
+        "children": []
+      },
+      {
+        "word": "歌が上手",
+        "readings": [
+          "うたがじょうず"
+        ],
+        "meaning": "good at singing",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:29:57.916Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

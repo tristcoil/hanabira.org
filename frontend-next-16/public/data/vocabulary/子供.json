@@ -1,0 +1,148 @@
+{
+  "word": "子供",
+  "reading": "こども",
+  "english": "child, children",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_子供.mp3",
+  "jmdict": {
+    "original": "子供",
+    "hiragana": "こども",
+    "englishTranslations": [
+      "child, children"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "子",
+      "meanings": [
+        "child",
+        "sign of the rat",
+        "11PM-1AM",
+        "first sign of Chinese zodiac"
+      ],
+      "onReadings": [
+        "シ",
+        "ス",
+        "ツ"
+      ],
+      "kunReadings": [
+        "こ",
+        "-こ",
+        "ね"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "供",
+      "meanings": [
+        "submit",
+        "offer",
+        "present",
+        "serve (meal)",
+        "accompany"
+      ],
+      "onReadings": [
+        "キョウ",
+        "ク",
+        "クウ",
+        "グ"
+      ],
+      "kunReadings": [
+        "そな.える",
+        "とも",
+        "-ども"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "子供は公園で遊ぶのが大好きです。",
+      "romaji": "Kodomo wa kouen de asobu no ga daisuki desu.",
+      "english": "Children love to play in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "子供",
+    "meaning": "child, children",
+    "readings": [
+      "こども"
+    ],
+    "children": [
+      {
+        "word": "子",
+        "readings": [
+          "こ"
+        ],
+        "meaning": "child",
+        "usage": "Short form: 男の子, 女の子",
+        "children": []
+      },
+      {
+        "word": "息子",
+        "readings": [
+          "むすこ"
+        ],
+        "meaning": "son",
+        "usage": "One's son",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "子供",
+    "meaning": "child, children",
+    "readings": [
+      "こども"
+    ],
+    "children": [
+      {
+        "word": "大人",
+        "readings": [
+          "おとな"
+        ],
+        "meaning": "adult",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "子供",
+    "meaning": "child, children",
+    "readings": [
+      "こども"
+    ],
+    "children": [
+      {
+        "word": "子供のころ",
+        "readings": [
+          "こどものころ"
+        ],
+        "meaning": "as a child",
+        "children": []
+      },
+      {
+        "word": "子供が好き",
+        "readings": [
+          "こどもがすき"
+        ],
+        "meaning": "to like children",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:27:00.554Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

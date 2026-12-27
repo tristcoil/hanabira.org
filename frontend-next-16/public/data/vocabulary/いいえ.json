@@ -1,0 +1,100 @@
+{
+  "word": "いいえ",
+  "reading": "いいえ",
+  "english": "no",
+  "wordType": "Interjection",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いいえ.mp3",
+  "jmdict": {
+    "original": "いいえ",
+    "hiragana": "いいえ",
+    "englishTranslations": [
+      "no"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "いいえ、私はそれを試したくありません。",
+      "romaji": "Iie, watashi wa sore o tameshitakunai desu.",
+      "english": "No, I don't want to try that."
+    }
+  ],
+  "synonyms": {
+    "word": "いいえ",
+    "meaning": "no",
+    "readings": [
+      "いいえ"
+    ],
+    "children": [
+      {
+        "word": "いや",
+        "readings": [
+          "いや"
+        ],
+        "meaning": "no (casual)",
+        "usage": "Casual; いいえ is polite",
+        "children": []
+      },
+      {
+        "word": "ううん",
+        "readings": [
+          "ううん"
+        ],
+        "meaning": "no (very casual)",
+        "usage": "Spoken, with friends",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いいえ",
+    "meaning": "no",
+    "readings": [
+      "いいえ"
+    ],
+    "children": [
+      {
+        "word": "はい",
+        "readings": [
+          "はい"
+        ],
+        "meaning": "yes",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "いいえ",
+    "meaning": "no",
+    "readings": [
+      "いいえ"
+    ],
+    "children": [
+      {
+        "word": "いいえ、違います",
+        "readings": [
+          "いいえ、ちがいます"
+        ],
+        "meaning": "no, that's not right",
+        "children": []
+      },
+      {
+        "word": "いいえ、けっこうです",
+        "readings": [
+          "いいえ、けっこうです"
+        ],
+        "meaning": "no, thank you",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:07:09.158Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

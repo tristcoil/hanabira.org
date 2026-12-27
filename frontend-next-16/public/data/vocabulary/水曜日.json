@@ -1,0 +1,126 @@
+{
+  "word": "水曜日",
+  "reading": "すいようび",
+  "english": "Wednesday",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_水曜日.mp3",
+  "jmdict": {
+    "original": "水曜日",
+    "hiragana": "すいようび",
+    "englishTranslations": [
+      "Wednesday"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "水",
+      "meanings": [
+        "water"
+      ],
+      "onReadings": [
+        "スイ"
+      ],
+      "kunReadings": [
+        "みず",
+        "みず-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "曜",
+      "meanings": [
+        "weekday"
+      ],
+      "onReadings": [
+        "ヨウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "18",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "水曜日は友達と映画を見に行きます。",
+      "romaji": "Suiyoubi wa tomodachi to eiga o mi ni ikimasu.",
+      "english": "On Wednesday, I will go to see a movie with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "水曜日",
+    "meaning": "Wednesday",
+    "readings": [
+      "すいようび"
+    ],
+    "children": [
+      {
+        "word": "平日",
+        "readings": [
+          "へいじつ"
+        ],
+        "meaning": "weekday",
+        "usage": "Monday to Friday",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "水曜日",
+    "meaning": "Wednesday",
+    "readings": [
+      "すいようび"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "水曜日",
+    "meaning": "Wednesday",
+    "readings": [
+      "すいようび"
+    ],
+    "children": [
+      {
+        "word": "水曜日の夜",
+        "readings": [
+          "すいようびのよる"
+        ],
+        "meaning": "Wednesday night",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:08:59.990Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

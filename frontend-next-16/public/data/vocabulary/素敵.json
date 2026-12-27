@@ -1,0 +1,141 @@
+{
+  "word": "素敵",
+  "reading": "すてき",
+  "english": "lovely, wonderful, nice",
+  "wordType": "Adjective",
+  "jlptLevel": "N3",
+  "subTag": "na-adjective",
+  "audioUrl": "/d-api/v1/audio/v_%E7%B4%A0%E6%95%B5.mp3",
+  "jmdict": {
+    "original": "素敵",
+    "hiragana": "すてき",
+    "englishTranslations": [
+      "lovely, wonderful, nice"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "素",
+      "meanings": [
+        "elementary",
+        "principle",
+        "naked",
+        "uncovered"
+      ],
+      "onReadings": [
+        "ソ",
+        "ス"
+      ],
+      "kunReadings": [
+        "もと"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "1",
+      "grade": "5"
+    },
+    {
+      "character": "敵",
+      "meanings": [
+        "enemy",
+        "foe",
+        "opponent"
+      ],
+      "onReadings": [
+        "テキ"
+      ],
+      "kunReadings": [
+        "かたき",
+        "あだ",
+        "かな.う"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "1",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は素敵な笑顔を持っています。",
+      "romaji": "Kanojo wa suteki na egao o motte imasu.",
+      "english": "She has a wonderful smile."
+    },
+    {
+      "japanese": "素敵なドレスを着ていますね。",
+      "romaji": "Suteki na doresu o kite imasu ne.",
+      "english": "You're wearing a lovely dress."
+    },
+    {
+      "japanese": "素敵な一日をお過ごしください。",
+      "romaji": "Suteki na ichinichi o osugoshi kudasai.",
+      "english": "Have a wonderful day."
+    }
+  ],
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:07:54.093Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "synonyms": {
+    "word": "素敵",
+    "meaning": "lovely, wonderful, nice",
+    "readings": [
+      "すてき"
+    ],
+    "children": [
+      {
+        "word": "すばらしい",
+        "readings": [
+          "すばらしい"
+        ],
+        "meaning": "wonderful",
+        "usage": "Admiration; 素敵 is more about charm",
+        "children": []
+      },
+      {
+        "word": "きれい",
+        "readings": [
+          "きれい"
+        ],
+        "meaning": "pretty",
+        "usage": "About beauty only",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "素敵",
+    "meaning": "lovely, wonderful, nice",
+    "readings": [
+      "すてき"
+    ],
+    "children": [
+      {
+        "word": "素敵な人",
+        "readings": [
+          "すてきなひと"
+        ],
+        "meaning": "a lovely person",
+        "children": []
+      },
+      {
+        "word": "素敵な服",
+        "readings": [
+          "すてきなふく"
+        ],
+        "meaning": "nice clothes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "素敵",
+    "meaning": "lovely, wonderful, nice",
+    "readings": [
+      "すてき"
+    ],
+    "children": []
+  }
+}

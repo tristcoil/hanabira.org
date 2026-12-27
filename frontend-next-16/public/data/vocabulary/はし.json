@@ -1,0 +1,91 @@
+{
+  "word": "はし",
+  "reading": "はし",
+  "english": "chopsticks",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_はし.mp3",
+  "jmdict": {
+    "original": "箸",
+    "hiragana": "はし",
+    "englishTranslations": [
+      "chopsticks"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私は夕食にお箸を使いました。",
+      "romaji": "Watashi wa yūshoku ni ohashi o tsukaimashita.",
+      "english": "I used chopsticks for dinner."
+    }
+  ],
+  "synonyms": {
+    "word": "はし",
+    "meaning": "chopsticks",
+    "readings": [
+      "はし"
+    ],
+    "children": [
+      {
+        "word": "割り箸",
+        "readings": [
+          "わりばし"
+        ],
+        "meaning": "disposable chopsticks",
+        "usage": "Wooden chopsticks you split apart",
+        "children": []
+      },
+      {
+        "word": "スプーン",
+        "readings": [
+          "スプーン"
+        ],
+        "meaning": "spoon",
+        "usage": "Another utensil",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "はし",
+    "meaning": "chopsticks",
+    "readings": [
+      "はし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "はし",
+    "meaning": "chopsticks",
+    "readings": [
+      "はし"
+    ],
+    "children": [
+      {
+        "word": "はしを使う",
+        "readings": [
+          "はしをつかう"
+        ],
+        "meaning": "to use chopsticks",
+        "children": []
+      },
+      {
+        "word": "はしで食べる",
+        "readings": [
+          "はしでたべる"
+        ],
+        "meaning": "to eat with chopsticks",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:06:00.959Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

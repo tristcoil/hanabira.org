@@ -1,0 +1,114 @@
+{
+  "word": "大勢",
+  "reading": "おおぜい",
+  "english": "a large number of people, a crowd",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大勢.mp3",
+  "jmdict": {
+    "original": "大勢",
+    "hiragana": "おおぜい",
+    "englishTranslations": [
+      "a large number of people, a crowd"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "勢",
+      "meanings": [
+        "forces",
+        "energy",
+        "military strength"
+      ],
+      "onReadings": [
+        "セイ",
+        "ゼイ"
+      ],
+      "kunReadings": [
+        "いきお.い",
+        "はずみ"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園には大勢の人々が集まっていました。",
+      "romaji": "Kouen ni wa oozei no hitobito ga atsumatte imashita.",
+      "english": "A large crowd of people gathered in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "大勢",
+    "meaning": "a large number of people, a crowd",
+    "readings": [
+      "おおぜい"
+    ],
+    "children": [
+      {
+        "word": "たくさん",
+        "readings": [
+          "たくさん"
+        ],
+        "meaning": "a lot",
+        "usage": "For anything; 大勢 is only for people",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大勢",
+    "meaning": "a large number of people, a crowd",
+    "readings": [
+      "おおぜい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "大勢",
+    "meaning": "a large number of people, a crowd",
+    "readings": [
+      "おおぜい"
+    ],
+    "children": [
+      {
+        "word": "大勢の人",
+        "readings": [
+          "おおぜいのひと"
+        ],
+        "meaning": "a lot of people",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:43:20.996Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

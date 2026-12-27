@@ -1,0 +1,235 @@
+{
+  "word": "降りる",
+  "reading": "おりる",
+  "english": "to get off (a vehicle)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_降りる.mp3",
+  "jmdict": {
+    "original": "降りる",
+    "hiragana": "おりる",
+    "englishTranslations": [
+      "to get off (a vehicle)",
+      "to go down"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "降",
+      "meanings": [
+        "descend",
+        "precipitate",
+        "fall",
+        "surrender"
+      ],
+      "onReadings": [
+        "コウ",
+        "ゴ"
+      ],
+      "kunReadings": [
+        "お.りる",
+        "お.ろす",
+        "ふ.る",
+        "ふ.り",
+        "くだ.る",
+        "くだ.す"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "駅で電車を降りるのを忘れました。",
+      "romaji": "Eki de densha o oriru no o wasuremashita.",
+      "english": "I forgot to get off the train at the station."
+    }
+  ],
+  "synonyms": {
+    "word": "降りる",
+    "meaning": "to get off (a vehicle)",
+    "readings": [
+      "おりる"
+    ],
+    "children": [
+      {
+        "word": "下りる",
+        "readings": [
+          "おりる"
+        ],
+        "meaning": "to go down (stairs, a mountain)",
+        "usage": "Same reading; the kanji 下りる is for going downhill",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "降りる",
+    "meaning": "to get off (a vehicle)",
+    "readings": [
+      "おりる"
+    ],
+    "children": [
+      {
+        "word": "乗る",
+        "readings": [
+          "のる"
+        ],
+        "meaning": "to get on",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "降りる",
+    "readings": [
+      "おりる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "降ります",
+        "readings": [
+          "おります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "降りました",
+            "readings": [
+              "おりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "降りません",
+            "readings": [
+              "おりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "降りませんでした",
+            "readings": [
+              "おりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "降りる",
+        "readings": [
+          "おりる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "降りた",
+            "readings": [
+              "おりた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "降りない",
+            "readings": [
+              "おりない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "降りなかった",
+            "readings": [
+              "おりなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "降りて",
+        "readings": [
+          "おりて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "降りている",
+            "readings": [
+              "おりている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "降りられる",
+        "readings": [
+          "おりられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "降りよう",
+        "readings": [
+          "おりよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "降りれば",
+        "readings": [
+          "おりれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "降りる",
+    "meaning": "to get off (a vehicle)",
+    "readings": [
+      "おりる"
+    ],
+    "children": [
+      {
+        "word": "電車を降りる",
+        "readings": [
+          "でんしゃをおりる"
+        ],
+        "meaning": "to get off the train",
+        "children": []
+      },
+      {
+        "word": "バスを降りる",
+        "readings": [
+          "バスをおりる"
+        ],
+        "meaning": "to get off the bus",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:07:42.903Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

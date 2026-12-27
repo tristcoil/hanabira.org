@@ -1,0 +1,112 @@
+{
+  "word": "お茶",
+  "reading": "おちゃ",
+  "english": "tea, green tea",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お茶.mp3",
+  "jmdict": {
+    "original": "お茶",
+    "hiragana": "おちゃ",
+    "englishTranslations": [
+      "tea, green tea"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "茶",
+      "meanings": [
+        "tea"
+      ],
+      "onReadings": [
+        "チャ",
+        "サ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、お茶を飲むのが私の日課です。",
+      "romaji": "Maiasa, ocha o nomu no ga watashi no nikka desu.",
+      "english": "Every morning, drinking tea is my routine."
+    },
+    {
+      "japanese": "毎朝、私はお茶を飲むのが好きです。",
+      "romaji": "Maiasa, watashi wa ocha o nomu no ga suki desu.",
+      "english": "Every morning, I like to drink tea."
+    }
+  ],
+  "synonyms": {
+    "word": "お茶",
+    "meaning": "tea, green tea",
+    "readings": [
+      "おちゃ"
+    ],
+    "children": [
+      {
+        "word": "緑茶",
+        "readings": [
+          "りょくちゃ"
+        ],
+        "meaning": "green tea",
+        "usage": "Names green tea specifically",
+        "children": []
+      },
+      {
+        "word": "紅茶",
+        "readings": [
+          "こうちゃ"
+        ],
+        "meaning": "black tea",
+        "usage": "Western-style tea, not green",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お茶",
+    "meaning": "tea, green tea",
+    "readings": [
+      "おちゃ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "お茶",
+    "meaning": "tea, green tea",
+    "readings": [
+      "おちゃ"
+    ],
+    "children": [
+      {
+        "word": "お茶を飲む",
+        "readings": [
+          "おちゃをのむ"
+        ],
+        "meaning": "to drink tea",
+        "children": []
+      },
+      {
+        "word": "お茶をいれる",
+        "readings": [
+          "おちゃをいれる"
+        ],
+        "meaning": "to make tea",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:52:35.148Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

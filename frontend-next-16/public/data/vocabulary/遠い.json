@@ -1,0 +1,113 @@
+{
+  "word": "遠い",
+  "reading": "とおい",
+  "english": "far, distant",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_遠い.mp3",
+  "jmdict": {
+    "original": "遠い",
+    "hiragana": "とおい",
+    "englishTranslations": [
+      "far, distant"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "遠",
+      "meanings": [
+        "distant",
+        "far"
+      ],
+      "onReadings": [
+        "エン",
+        "オン"
+      ],
+      "kunReadings": [
+        "とお.い"
+      ],
+      "strokeCount": [
+        "13",
+        "12"
+      ],
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の家は遠いので、行くのが大変です。",
+      "romaji": "Kare no ie wa tooi node, iku no ga taihen desu.",
+      "english": "His house is far away, so it's difficult to go."
+    }
+  ],
+  "synonyms": {
+    "word": "遠い",
+    "meaning": "far, distant",
+    "readings": [
+      "とおい"
+    ],
+    "children": [
+      {
+        "word": "遠く",
+        "readings": [
+          "とおく"
+        ],
+        "meaning": "far away",
+        "usage": "The noun: a distant place",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "遠い",
+    "meaning": "far, distant",
+    "readings": [
+      "とおい"
+    ],
+    "children": [
+      {
+        "word": "近い",
+        "readings": [
+          "ちかい"
+        ],
+        "meaning": "near",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "遠い",
+    "meaning": "far, distant",
+    "readings": [
+      "とおい"
+    ],
+    "children": [
+      {
+        "word": "駅から遠い",
+        "readings": [
+          "えきからとおい"
+        ],
+        "meaning": "far from the station",
+        "children": []
+      },
+      {
+        "word": "遠い国",
+        "readings": [
+          "とおいくに"
+        ],
+        "meaning": "a faraway country",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:23:48.986Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

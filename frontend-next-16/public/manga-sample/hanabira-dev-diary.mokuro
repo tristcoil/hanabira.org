@@ -1,0 +1,501 @@
+{
+ "version": "0.2.1",
+ "title": "はなびら開発日記 - Hanabira Dev Diary",
+ "title_uuid": "hanabira-dev-diary-0001",
+ "volume": "Chapter 1",
+ "volume_uuid": "hanabira-dev-diary-ch1-0001",
+ "pages": [
+  {
+   "version": "0.2.1",
+   "img_width": 848,
+   "img_height": 1264,
+   "img_path": "hanabira_manga_01.jpg",
+   "blocks": [
+    {
+     "box": [
+      672,
+      51,
+      788,
+      81
+     ],
+     "vertical": false,
+     "font_size": 25,
+     "lines": [
+      "京都・祇園"
+     ]
+    },
+    {
+     "box": [
+      759,
+      483,
+      806,
+      680
+     ],
+     "vertical": true,
+     "font_size": 19,
+     "lines": [
+      "おばあちゃんの家…",
+      "うちが守らなあかん。"
+     ]
+    },
+    {
+     "box": [
+      281,
+      628,
+      330,
+      776
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "雨漏り、",
+      "また増えてる…"
+     ]
+    },
+    {
+     "box": [
+      760,
+      897,
+      810,
+      1027
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "修理代…",
+      "どうしよう…"
+     ]
+    },
+    {
+     "box": [
+      433,
+      891,
+      460,
+      975
+     ],
+     "vertical": true,
+     "font_size": 22,
+     "lines": [
+      "よし！"
+     ]
+    },
+    {
+     "box": [
+      41,
+      888,
+      119,
+      1067
+     ],
+     "vertical": true,
+     "font_size": 21,
+     "lines": [
+      "よし！",
+      "うち、ウェブ開発で",
+      "稼ぐえ！"
+     ]
+    }
+   ]
+  },
+  {
+   "version": "0.2.1",
+   "img_width": 848,
+   "img_height": 1264,
+   "img_path": "hanabira_manga_02.jpg",
+   "blocks": [
+    {
+     "box": [
+      729,
+      102,
+      765,
+      182
+     ],
+     "vertical": true,
+     "font_size": 30,
+     "lines": [
+      "夜——"
+     ]
+    },
+    {
+     "box": [
+      730,
+      428,
+      769,
+      572
+     ],
+     "vertical": true,
+     "font_size": 16,
+     "lines": [
+      "おおきに、",
+      "どうぞごゆっくり。"
+     ]
+    },
+    {
+     "box": [
+      311,
+      432,
+      354,
+      554
+     ],
+     "vertical": true,
+     "font_size": 18,
+     "lines": [
+      "今日も、",
+      "くたくたどす…"
+     ]
+    },
+    {
+     "box": [
+      729,
+      786,
+      791,
+      933
+     ],
+     "vertical": true,
+     "font_size": 17,
+     "lines": [
+      "さて——",
+      "ここからが、",
+      "もうひとつの仕事。"
+     ]
+    },
+    {
+     "box": [
+      385,
+      786,
+      425,
+      939
+     ],
+     "vertical": true,
+     "font_size": 16,
+     "lines": [
+      "ＨＴＭＬって、",
+      "呪文みたいやなぁ…"
+     ]
+    }
+   ]
+  },
+  {
+   "version": "0.2.1",
+   "img_width": 848,
+   "img_height": 1264,
+   "img_path": "hanabira_manga_03.jpg",
+   "blocks": [
+    {
+     "box": [
+      696,
+      104,
+      771,
+      234
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "ニホンゴ…",
+      "ムズカシイ…",
+      "デス…"
+     ]
+    },
+    {
+     "box": [
+      721,
+      529,
+      792,
+      676
+     ],
+     "vertical": true,
+     "font_size": 19,
+     "lines": [
+      "『おおきに』は",
+      "『ありがとう』の",
+      "ことどすえ。"
+     ]
+    },
+    {
+     "box": [
+      366,
+      529,
+      414,
+      615
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "じょうず",
+      "どすえ〜"
+     ]
+    },
+    {
+     "box": [
+      74,
+      528,
+      95,
+      634
+     ],
+     "vertical": true,
+     "font_size": 17,
+     "lines": [
+      "オオキニ！"
+     ]
+    },
+    {
+     "box": [
+      718,
+      845,
+      791,
+      992
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "そうや……",
+      "うちが教えたら",
+      "ええんや！"
+     ]
+    },
+    {
+     "box": [
+      420,
+      841,
+      495,
+      1033
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "舞妓が教える",
+      "日本語ポータル……",
+      "絶対おもしろいえ！"
+     ]
+    },
+    {
+     "box": [
+      238,
+      986,
+      278,
+      1042
+     ],
+     "vertical": true,
+     "font_size": 33,
+     "lines": [
+      "ガシ"
+     ]
+    },
+    {
+     "box": [
+      176,
+      1033,
+      215,
+      1105
+     ],
+     "vertical": true,
+     "font_size": 32,
+     "lines": [
+      "ガラッ"
+     ]
+    }
+   ]
+  },
+  {
+   "version": "0.2.1",
+   "img_width": 848,
+   "img_height": 1264,
+   "img_path": "hanabira_manga_04.jpg",
+   "blocks": [
+    {
+     "box": [
+      654,
+      90,
+      746,
+      227
+     ],
+     "vertical": true,
+     "font_size": 25,
+     "lines": [
+      "今夜こそ",
+      "デプロイ",
+      "するえ…！"
+     ]
+    },
+    {
+     "box": [
+      746,
+      608,
+      802,
+      749
+     ],
+     "vertical": true,
+     "font_size": 23,
+     "lines": [
+      "えっ、",
+      "またエラー！？"
+     ]
+    },
+    {
+     "box": [
+      470,
+      596,
+      575,
+      815
+     ],
+     "vertical": true,
+     "font_size": 60,
+     "lines": [
+      "ガーン"
+     ]
+    },
+    {
+     "box": [
+      344,
+      614,
+      441,
+      744
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "日本語学習",
+      "ポータルを",
+      "作るのって、",
+      "大変すぎる…"
+     ]
+    },
+    {
+     "box": [
+      743,
+      962,
+      772,
+      1009
+     ],
+     "vertical": true,
+     "font_size": 24,
+     "lines": [
+      "ワン"
+     ]
+    },
+    {
+     "box": [
+      395,
+      946,
+      466,
+      1096
+     ],
+     "vertical": true,
+     "font_size": 19,
+     "lines": [
+      "あんたは",
+      "ええなぁ…",
+      "悩みがなくて…"
+     ]
+    },
+    {
+     "box": [
+      62,
+      949,
+      110,
+      1097
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "でも……",
+      "あきらめへん！"
+     ]
+    }
+   ]
+  },
+  {
+   "version": "0.2.1",
+   "img_width": 848,
+   "img_height": 1264,
+   "img_path": "hanabira_manga_05.jpg",
+   "blocks": [
+    {
+     "box": [
+      673,
+      108,
+      694,
+      246
+     ],
+     "vertical": true,
+     "font_size": 17,
+     "lines": [
+      "デプロイ……！"
+     ]
+    },
+    {
+     "box": [
+      418,
+      205,
+      465,
+      285
+     ],
+     "vertical": true,
+     "font_size": 39,
+     "lines": [
+      "ポチッ"
+     ]
+    },
+    {
+     "box": [
+      710,
+      459,
+      781,
+      594
+     ],
+     "vertical": true,
+     "font_size": 19,
+     "lines": [
+      "できた……",
+      "うちのポータル",
+      "や……"
+     ]
+    },
+    {
+     "box": [
+      64,
+      456,
+      161,
+      577
+     ],
+     "vertical": true,
+     "font_size": 20,
+     "lines": [
+      "見て！",
+      "もう三人も",
+      "登録して",
+      "くれはった！"
+     ]
+    },
+    {
+     "box": [
+      712,
+      856,
+      783,
+      999
+     ],
+     "vertical": true,
+     "font_size": 19,
+     "lines": [
+      "これで少しずつ、",
+      "この家も直せる",
+      "え。"
+     ]
+    },
+    {
+     "box": [
+      103,
+      878,
+      148,
+      1037
+     ],
+     "vertical": true,
+     "font_size": 18,
+     "lines": [
+      "おばあちゃん——",
+      "うち、がんばるえ。"
+     ]
+    }
+   ]
+  }
+ ]
+}

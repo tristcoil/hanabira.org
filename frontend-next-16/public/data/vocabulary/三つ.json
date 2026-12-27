@@ -1,0 +1,100 @@
+{
+  "word": "三つ",
+  "reading": "みっつ",
+  "english": "three (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_三つ.mp3",
+  "jmdict": {
+    "original": "三つ",
+    "hiragana": "みっつ",
+    "englishTranslations": [
+      "three (things)",
+      "three years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "三",
+      "meanings": [
+        "three"
+      ],
+      "onReadings": [
+        "サン",
+        "ゾウ"
+      ],
+      "kunReadings": [
+        "み",
+        "み.つ",
+        "みっ.つ"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "ケーキを三つ買いましたが、すぐに食べました。",
+      "romaji": "Kēki o mittsu kaimashita ga, sugu ni tabemashita.",
+      "english": "I bought three cakes, but I ate them right away."
+    },
+    {
+      "japanese": "テーブルの上にはリンゴが三つあります。",
+      "romaji": "Tēburu no ue ni wa ringo ga mittsu arimasu.",
+      "english": "There are three apples on the table."
+    }
+  ],
+  "synonyms": {
+    "word": "三つ",
+    "meaning": "three (things)",
+    "readings": [
+      "みっつ"
+    ],
+    "children": [
+      {
+        "word": "三個",
+        "readings": [
+          "さんこ"
+        ],
+        "meaning": "three (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "三つ",
+    "meaning": "three (things)",
+    "readings": [
+      "みっつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "三つ",
+    "meaning": "three (things)",
+    "readings": [
+      "みっつ"
+    ],
+    "children": [
+      {
+        "word": "三つください",
+        "readings": [
+          "みっつください"
+        ],
+        "meaning": "three, please",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:14:09.349Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

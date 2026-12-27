@@ -1,0 +1,101 @@
+{
+  "word": "あちら",
+  "reading": "あちら",
+  "english": "that way, over there",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あちら.mp3",
+  "jmdict": {
+    "original": "あちら",
+    "hiragana": "あちら",
+    "englishTranslations": [
+      "that way, over there",
+      "that person (polite)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あちらにある店がとても人気です。",
+      "romaji": "Achira ni aru mise ga totemo ninki desu.",
+      "english": "The store over there is very popular."
+    }
+  ],
+  "synonyms": {
+    "word": "あちら",
+    "meaning": "that way, over there",
+    "readings": [
+      "あちら"
+    ],
+    "children": [
+      {
+        "word": "あっち",
+        "readings": [
+          "あっち"
+        ],
+        "meaning": "over there",
+        "usage": "Casual form of あちら",
+        "children": []
+      },
+      {
+        "word": "あそこ",
+        "readings": [
+          "あそこ"
+        ],
+        "meaning": "over there",
+        "usage": "Names a place; あちら is politer and can point a direction",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あちら",
+    "meaning": "that way, over there",
+    "readings": [
+      "あちら"
+    ],
+    "children": [
+      {
+        "word": "こちら",
+        "readings": [
+          "こちら"
+        ],
+        "meaning": "this way",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あちら",
+    "meaning": "that way, over there",
+    "readings": [
+      "あちら"
+    ],
+    "children": [
+      {
+        "word": "あちらの方",
+        "readings": [
+          "あちらのかた"
+        ],
+        "meaning": "that person over there (polite)",
+        "children": []
+      },
+      {
+        "word": "あちらへどうぞ",
+        "readings": [
+          "あちらへどうぞ"
+        ],
+        "meaning": "please go that way",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:52:07.948Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "word": "右",
+  "reading": "みぎ",
+  "english": "right (side, direction)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_右.mp3",
+  "jmdict": {
+    "original": "右",
+    "hiragana": "みぎ",
+    "englishTranslations": [
+      "right (side, direction)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "右",
+      "meanings": [
+        "right"
+      ],
+      "onReadings": [
+        "ウ",
+        "ユウ"
+      ],
+      "kunReadings": [
+        "みぎ"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "右の道を行くと公園があります。",
+      "romaji": "Migi no michi o iku to kōen ga arimasu.",
+      "english": "If you go down the right path, there is a park."
+    }
+  ],
+  "synonyms": {
+    "word": "右",
+    "meaning": "right (side, direction)",
+    "readings": [
+      "みぎ"
+    ],
+    "children": [
+      {
+        "word": "右側",
+        "readings": [
+          "みぎがわ"
+        ],
+        "meaning": "the right side",
+        "usage": "The side, not the direction",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "右",
+    "meaning": "right (side, direction)",
+    "readings": [
+      "みぎ"
+    ],
+    "children": [
+      {
+        "word": "左",
+        "readings": [
+          "ひだり"
+        ],
+        "meaning": "left",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "右",
+    "meaning": "right (side, direction)",
+    "readings": [
+      "みぎ"
+    ],
+    "children": [
+      {
+        "word": "右に曲がる",
+        "readings": [
+          "みぎにまがる"
+        ],
+        "meaning": "to turn right",
+        "children": []
+      },
+      {
+        "word": "右手",
+        "readings": [
+          "みぎて"
+        ],
+        "meaning": "right hand",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:10:06.696Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

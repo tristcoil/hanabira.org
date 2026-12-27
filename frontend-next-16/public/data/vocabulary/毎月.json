@@ -1,0 +1,109 @@
+{
+  "word": "毎月",
+  "reading": "まいげつ/まいつき",
+  "english": "every month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_毎月.mp3",
+  "jmdict": {
+    "original": "毎月",
+    "hiragana": "まいげつ/まいつき",
+    "englishTranslations": [
+      "every month"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "毎",
+      "meanings": [
+        "every"
+      ],
+      "onReadings": [
+        "マイ"
+      ],
+      "kunReadings": [
+        "ごと",
+        "-ごと.に"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "月",
+      "meanings": [
+        "month",
+        "moon"
+      ],
+      "onReadings": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunReadings": [
+        "つき"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちは毎月一度パーティーを開きます。",
+      "romaji": "Watashitachi wa maitsuki ichido pātī o hirakimasu.",
+      "english": "We hold a party once every month."
+    }
+  ],
+  "synonyms": {
+    "word": "毎月",
+    "meaning": "every month",
+    "readings": [
+      "まいげつ/まいつき"
+    ],
+    "children": [
+      {
+        "word": "月々",
+        "readings": [
+          "つきづき"
+        ],
+        "meaning": "monthly (payments)",
+        "usage": "Used for monthly amounts",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "毎月",
+    "meaning": "every month",
+    "readings": [
+      "まいげつ/まいつき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "毎月",
+    "meaning": "every month",
+    "readings": [
+      "まいげつ/まいつき"
+    ],
+    "children": [
+      {
+        "word": "毎月の家賃",
+        "readings": [
+          "まいつきのやちん"
+        ],
+        "meaning": "monthly rent",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:58:52.367Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

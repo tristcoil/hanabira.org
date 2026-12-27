@@ -1,0 +1,106 @@
+{
+  "word": "頭",
+  "reading": "あたま",
+  "english": "head",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_頭.mp3",
+  "jmdict": {
+    "original": "頭",
+    "hiragana": "あたま",
+    "englishTranslations": [
+      "head",
+      "mind, brains"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "頭",
+      "meanings": [
+        "head",
+        "counter for large animals"
+      ],
+      "onReadings": [
+        "トウ",
+        "ズ",
+        "ト"
+      ],
+      "kunReadings": [
+        "あたま",
+        "かしら",
+        "-がしら",
+        "かぶり"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は頭が痛いです。",
+      "romaji": "Kyou wa atama ga itai desu.",
+      "english": "I have a headache today."
+    }
+  ],
+  "synonyms": {
+    "word": "頭",
+    "meaning": "head",
+    "readings": [
+      "あたま"
+    ],
+    "children": [
+      {
+        "word": "顔",
+        "readings": [
+          "かお"
+        ],
+        "meaning": "face",
+        "usage": "The front of the head",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "頭",
+    "meaning": "head",
+    "readings": [
+      "あたま"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "頭",
+    "meaning": "head",
+    "readings": [
+      "あたま"
+    ],
+    "children": [
+      {
+        "word": "頭が痛い",
+        "readings": [
+          "あたまがいたい"
+        ],
+        "meaning": "to have a headache",
+        "children": []
+      },
+      {
+        "word": "頭がいい",
+        "readings": [
+          "あたまがいい"
+        ],
+        "meaning": "smart",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:51:05.078Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

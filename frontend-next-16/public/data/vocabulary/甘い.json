@@ -1,0 +1,124 @@
+{
+  "word": "甘い",
+  "reading": "あまい",
+  "english": "sweet",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_甘い.mp3",
+  "jmdict": {
+    "original": "甘い",
+    "hiragana": "あまい",
+    "englishTranslations": [
+      "sweet",
+      "lenient, soft (on someone)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "甘",
+      "meanings": [
+        "sweet",
+        "coax",
+        "pamper",
+        "be content",
+        "sugary"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [
+        "あま.い",
+        "あま.える",
+        "あま.やかす",
+        "うま.い"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "このケーキはとても甘いので好きです。",
+      "romaji": "Kono kēki wa totemo amai node suki desu.",
+      "english": "I like this cake because it is very sweet."
+    }
+  ],
+  "synonyms": {
+    "word": "甘い",
+    "meaning": "sweet",
+    "readings": [
+      "あまい"
+    ],
+    "children": [
+      {
+        "word": "甘口",
+        "readings": [
+          "あまくち"
+        ],
+        "meaning": "mild, sweet (flavor)",
+        "usage": "Used for sauces and curry",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "甘い",
+    "meaning": "sweet",
+    "readings": [
+      "あまい"
+    ],
+    "children": [
+      {
+        "word": "辛い",
+        "readings": [
+          "からい"
+        ],
+        "meaning": "spicy, hot",
+        "children": []
+      },
+      {
+        "word": "苦い",
+        "readings": [
+          "にがい"
+        ],
+        "meaning": "bitter",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "甘い",
+    "meaning": "sweet",
+    "readings": [
+      "あまい"
+    ],
+    "children": [
+      {
+        "word": "甘い物",
+        "readings": [
+          "あまいもの"
+        ],
+        "meaning": "sweets",
+        "children": []
+      },
+      {
+        "word": "子供に甘い",
+        "readings": [
+          "こどもにあまい"
+        ],
+        "meaning": "to be soft on children",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:00:32.252Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

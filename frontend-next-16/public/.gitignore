@@ -1,0 +1,6 @@
+downloads/
+tanos/
+sw.js
+# next-pwa build output - regenerated every build, content-hashed
+worker-*.js
+workbox-*.js

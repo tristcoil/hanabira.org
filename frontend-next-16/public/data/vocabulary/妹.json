@@ -1,0 +1,100 @@
+{
+  "word": "妹",
+  "reading": "いもうと",
+  "english": "(my) younger sister",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_妹.mp3",
+  "jmdict": {
+    "original": "妹",
+    "hiragana": "いもうと",
+    "englishTranslations": [
+      "(my) younger sister"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "妹",
+      "meanings": [
+        "younger sister"
+      ],
+      "onReadings": [
+        "マイ"
+      ],
+      "kunReadings": [
+        "いもうと"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の妹は毎朝七時に起きます。",
+      "romaji": "Watashi no imōto wa maiasa shichiji ni okimasu.",
+      "english": "My younger sister wakes up every morning at seven."
+    }
+  ],
+  "synonyms": {
+    "word": "妹",
+    "meaning": "(my) younger sister",
+    "readings": [
+      "いもうと"
+    ],
+    "children": [
+      {
+        "word": "妹さん",
+        "readings": [
+          "いもうとさん"
+        ],
+        "meaning": "(someone else's) younger sister",
+        "usage": "Polite, for others' families",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "妹",
+    "meaning": "(my) younger sister",
+    "readings": [
+      "いもうと"
+    ],
+    "children": [
+      {
+        "word": "姉",
+        "readings": [
+          "あね"
+        ],
+        "meaning": "older sister",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "妹",
+    "meaning": "(my) younger sister",
+    "readings": [
+      "いもうと"
+    ],
+    "children": [
+      {
+        "word": "私の妹",
+        "readings": [
+          "わたしのいもうと"
+        ],
+        "meaning": "my younger sister",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:22:20.749Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

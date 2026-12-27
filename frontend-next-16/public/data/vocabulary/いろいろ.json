@@ -1,0 +1,82 @@
+{
+  "word": "いろいろ",
+  "reading": "いろいろ",
+  "english": "various, all sorts of",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いろいろ.mp3",
+  "jmdict": {
+    "original": "色々",
+    "hiragana": "いろいろ",
+    "englishTranslations": [
+      "various, all sorts of"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私はいろいろな料理を作るのが好きです。",
+      "romaji": "Watashi wa iroirona ryouri o tsukuru no ga suki desu.",
+      "english": "I enjoy making various kinds of dishes."
+    }
+  ],
+  "synonyms": {
+    "word": "いろいろ",
+    "meaning": "various, all sorts of",
+    "readings": [
+      "いろいろ"
+    ],
+    "children": [
+      {
+        "word": "さまざま",
+        "readings": [
+          "さまざま"
+        ],
+        "meaning": "various, diverse",
+        "usage": "More formal and written",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いろいろ",
+    "meaning": "various, all sorts of",
+    "readings": [
+      "いろいろ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "いろいろ",
+    "meaning": "various, all sorts of",
+    "readings": [
+      "いろいろ"
+    ],
+    "children": [
+      {
+        "word": "いろいろな",
+        "readings": [
+          "いろいろな"
+        ],
+        "meaning": "various ~",
+        "children": []
+      },
+      {
+        "word": "いろいろありがとう",
+        "readings": [
+          "いろいろありがとう"
+        ],
+        "meaning": "thanks for everything",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:27:23.033Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,231 @@
+{
+  "word": "登る",
+  "reading": "のぼる",
+  "english": "to climb, to go up",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_登る.mp3",
+  "jmdict": {
+    "original": "登る",
+    "hiragana": "のぼる",
+    "englishTranslations": [
+      "to climb, to go up"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "登",
+      "meanings": [
+        "ascend",
+        "climb up"
+      ],
+      "onReadings": [
+        "トウ",
+        "ト",
+        "ドウ",
+        "ショウ",
+        "チョウ"
+      ],
+      "kunReadings": [
+        "のぼ.る",
+        "あ.がる"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "週末に山に登りました。",
+      "romaji": "Shuumatsu ni yama ni noborimashita.",
+      "english": "I climbed a mountain on the weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "登る",
+    "meaning": "to climb, to go up",
+    "readings": [
+      "のぼる"
+    ],
+    "children": [
+      {
+        "word": "上がる",
+        "readings": [
+          "あがる"
+        ],
+        "meaning": "to go up",
+        "usage": "Going up stairs or to a higher place",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "登る",
+    "meaning": "to climb, to go up",
+    "readings": [
+      "のぼる"
+    ],
+    "children": [
+      {
+        "word": "降りる",
+        "readings": [
+          "おりる"
+        ],
+        "meaning": "to go down, to get off",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "登る",
+    "readings": [
+      "のぼる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "登ります",
+        "readings": [
+          "のぼります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "登りました",
+            "readings": [
+              "のぼりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "登りません",
+            "readings": [
+              "のぼりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "登りませんでした",
+            "readings": [
+              "のぼりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "登る",
+        "readings": [
+          "のぼる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "登った",
+            "readings": [
+              "のぼった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "登らない",
+            "readings": [
+              "のぼらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "登らなかった",
+            "readings": [
+              "のぼらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "登って",
+        "readings": [
+          "のぼって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "登っている",
+            "readings": [
+              "のぼっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "登れる",
+        "readings": [
+          "のぼれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "登ろう",
+        "readings": [
+          "のぼろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "登れば",
+        "readings": [
+          "のぼれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "登る",
+    "meaning": "to climb, to go up",
+    "readings": [
+      "のぼる"
+    ],
+    "children": [
+      {
+        "word": "山に登る",
+        "readings": [
+          "やまにのぼる"
+        ],
+        "meaning": "to climb a mountain",
+        "children": []
+      },
+      {
+        "word": "木に登る",
+        "readings": [
+          "きにのぼる"
+        ],
+        "meaning": "to climb a tree",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:57:03.215Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

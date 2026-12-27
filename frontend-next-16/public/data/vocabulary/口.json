@@ -1,0 +1,101 @@
+{
+  "word": "口",
+  "reading": "くち",
+  "english": "mouth",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_口.mp3",
+  "jmdict": {
+    "original": "口",
+    "hiragana": "くち",
+    "englishTranslations": [
+      "mouth",
+      "opening, entrance"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "口",
+      "meanings": [
+        "mouth"
+      ],
+      "onReadings": [
+        "コウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "くち"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "口を大きく開けてください。",
+      "romaji": "Kuchi o ookiku akete kudasai.",
+      "english": "Please open your mouth wide."
+    }
+  ],
+  "synonyms": {
+    "word": "口",
+    "meaning": "mouth",
+    "readings": [
+      "くち"
+    ],
+    "children": [
+      {
+        "word": "唇",
+        "readings": [
+          "くちびる"
+        ],
+        "meaning": "lips",
+        "usage": "The lips only",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "口",
+    "meaning": "mouth",
+    "readings": [
+      "くち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "口",
+    "meaning": "mouth",
+    "readings": [
+      "くち"
+    ],
+    "children": [
+      {
+        "word": "口を開ける",
+        "readings": [
+          "くちをあける"
+        ],
+        "meaning": "to open your mouth",
+        "children": []
+      },
+      {
+        "word": "口に合う",
+        "readings": [
+          "くちにあう"
+        ],
+        "meaning": "to suit one's taste",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:59:04.024Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

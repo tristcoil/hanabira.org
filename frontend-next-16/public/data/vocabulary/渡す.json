@@ -1,0 +1,234 @@
+{
+  "word": "渡す",
+  "reading": "わたす",
+  "english": "to hand over, to give",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_渡す.mp3",
+  "jmdict": {
+    "original": "渡す",
+    "hiragana": "わたす",
+    "englishTranslations": [
+      "to hand over, to give"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "渡",
+      "meanings": [
+        "transit",
+        "ford",
+        "ferry",
+        "cross",
+        "import",
+        "deliver",
+        "diameter",
+        "migrate"
+      ],
+      "onReadings": [
+        "ト"
+      ],
+      "kunReadings": [
+        "わた.る",
+        "-わた.る",
+        "わた.す"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は友達に本を渡しました。",
+      "romaji": "Kare wa tomodachi ni hon o watashimashita.",
+      "english": "He handed the book to his friend."
+    }
+  ],
+  "synonyms": {
+    "word": "渡す",
+    "meaning": "to hand over, to give",
+    "readings": [
+      "わたす"
+    ],
+    "children": [
+      {
+        "word": "あげる",
+        "readings": [
+          "あげる"
+        ],
+        "meaning": "to give",
+        "usage": "Giving as a present",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "渡す",
+    "meaning": "to hand over, to give",
+    "readings": [
+      "わたす"
+    ],
+    "children": [
+      {
+        "word": "受け取る",
+        "readings": [
+          "うけとる"
+        ],
+        "meaning": "to receive",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "渡す",
+    "readings": [
+      "わたす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "渡します",
+        "readings": [
+          "わたします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "渡しました",
+            "readings": [
+              "わたしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "渡しません",
+            "readings": [
+              "わたしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "渡しませんでした",
+            "readings": [
+              "わたしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "渡す",
+        "readings": [
+          "わたす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "渡した",
+            "readings": [
+              "わたした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "渡さない",
+            "readings": [
+              "わたさない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "渡さなかった",
+            "readings": [
+              "わたさなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "渡して",
+        "readings": [
+          "わたして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "渡している",
+            "readings": [
+              "わたしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "渡せる",
+        "readings": [
+          "わたせる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "渡そう",
+        "readings": [
+          "わたそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "渡せば",
+        "readings": [
+          "わたせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "渡す",
+    "meaning": "to hand over, to give",
+    "readings": [
+      "わたす"
+    ],
+    "children": [
+      {
+        "word": "手紙を渡す",
+        "readings": [
+          "てがみをわたす"
+        ],
+        "meaning": "to hand over a letter",
+        "children": []
+      },
+      {
+        "word": "お金を渡す",
+        "readings": [
+          "おかねをわたす"
+        ],
+        "meaning": "to hand over money",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:54:52.819Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

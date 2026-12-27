@@ -1,0 +1,91 @@
+{
+  "word": "カレンダー",
+  "reading": "カレンダー",
+  "english": "calendar",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_カレンダー.mp3",
+  "jmdict": {
+    "original": "カレンダー",
+    "hiragana": "カレンダー",
+    "englishTranslations": [
+      "calendar"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎年、壁に新しいカレンダーを掛けます。",
+      "romaji": "Mai nen, kabe ni atarashii karendā o kakemasu.",
+      "english": "Every year, I hang a new calendar on the wall."
+    }
+  ],
+  "synonyms": {
+    "word": "カレンダー",
+    "meaning": "calendar",
+    "readings": [
+      "カレンダー"
+    ],
+    "children": [
+      {
+        "word": "手帳",
+        "readings": [
+          "てちょう"
+        ],
+        "meaning": "planner, pocket diary",
+        "usage": "A small book for your own schedule",
+        "children": []
+      },
+      {
+        "word": "予定",
+        "readings": [
+          "よてい"
+        ],
+        "meaning": "plan, schedule",
+        "usage": "What you have planned, not the calendar itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "カレンダー",
+    "meaning": "calendar",
+    "readings": [
+      "カレンダー"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "カレンダー",
+    "meaning": "calendar",
+    "readings": [
+      "カレンダー"
+    ],
+    "children": [
+      {
+        "word": "カレンダーを見る",
+        "readings": [
+          "カレンダーをみる"
+        ],
+        "meaning": "to look at the calendar",
+        "children": []
+      },
+      {
+        "word": "カレンダーに書く",
+        "readings": [
+          "カレンダーにかく"
+        ],
+        "meaning": "to write on the calendar",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:34:36.021Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

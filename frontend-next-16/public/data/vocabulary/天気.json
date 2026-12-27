@@ -1,0 +1,133 @@
+{
+  "word": "天気",
+  "reading": "てんき",
+  "english": "weather",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_天気.mp3",
+  "jmdict": {
+    "original": "天気",
+    "hiragana": "てんき",
+    "englishTranslations": [
+      "weather",
+      "fine weather"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "天",
+      "meanings": [
+        "heavens",
+        "sky",
+        "imperial"
+      ],
+      "onReadings": [
+        "テン"
+      ],
+      "kunReadings": [
+        "あまつ",
+        "あめ",
+        "あま-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "気",
+      "meanings": [
+        "spirit",
+        "mind",
+        "air",
+        "atmosphere",
+        "mood"
+      ],
+      "onReadings": [
+        "キ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "き"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日の天気はとても良いですね。",
+      "romaji": "Kyou no tenki wa totemo yoi desu ne.",
+      "english": "Today's weather is very nice, isn't it?"
+    }
+  ],
+  "synonyms": {
+    "word": "天気",
+    "meaning": "weather",
+    "readings": [
+      "てんき"
+    ],
+    "children": [
+      {
+        "word": "天気予報",
+        "readings": [
+          "てんきよほう"
+        ],
+        "meaning": "weather forecast",
+        "usage": "The forecast",
+        "children": []
+      },
+      {
+        "word": "気候",
+        "readings": [
+          "きこう"
+        ],
+        "meaning": "climate",
+        "usage": "Long-term weather of a place",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "天気",
+    "meaning": "weather",
+    "readings": [
+      "てんき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "天気",
+    "meaning": "weather",
+    "readings": [
+      "てんき"
+    ],
+    "children": [
+      {
+        "word": "いい天気",
+        "readings": [
+          "いいてんき"
+        ],
+        "meaning": "nice weather",
+        "children": []
+      },
+      {
+        "word": "天気がいい",
+        "readings": [
+          "てんきがいい"
+        ],
+        "meaning": "the weather is nice",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:16:00.470Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

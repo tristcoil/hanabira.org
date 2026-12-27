@@ -1,0 +1,97 @@
+{
+  "word": "すぐに",
+  "reading": "すぐに",
+  "english": "right away, immediately",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_すぐに.mp3",
+  "jmdict": {
+    "original": "直ぐに",
+    "hiragana": "すぐに",
+    "englishTranslations": [
+      "right away, immediately",
+      "soon"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はすぐに仕事を始めるつもりです。",
+      "romaji": "Kare wa sugu ni shigoto o hajimeru tsumori desu.",
+      "english": "He intends to start working soon."
+    },
+    {
+      "japanese": "彼はすぐに仕事を終わらせることができました。",
+      "romaji": "Kare wa sugu ni shigoto o owaraseru koto ga dekimashita.",
+      "english": "He was able to finish the work immediately."
+    }
+  ],
+  "synonyms": {
+    "word": "すぐに",
+    "meaning": "right away, immediately",
+    "readings": [
+      "すぐに"
+    ],
+    "children": [
+      {
+        "word": "すぐ",
+        "readings": [
+          "すぐ"
+        ],
+        "meaning": "right away",
+        "usage": "Same meaning without に",
+        "children": []
+      },
+      {
+        "word": "もうすぐ",
+        "readings": [
+          "もうすぐ"
+        ],
+        "meaning": "soon, before long",
+        "usage": "About something just about to happen",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "すぐに",
+    "meaning": "right away, immediately",
+    "readings": [
+      "すぐに"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "すぐに",
+    "meaning": "right away, immediately",
+    "readings": [
+      "すぐに"
+    ],
+    "children": [
+      {
+        "word": "すぐに行きます",
+        "readings": [
+          "すぐにいきます"
+        ],
+        "meaning": "I'll go right away",
+        "children": []
+      },
+      {
+        "word": "すぐに分かる",
+        "readings": [
+          "すぐにわかる"
+        ],
+        "meaning": "to understand at once",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:12:30.901Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,115 @@
+{
+  "word": "毎晩",
+  "reading": "まいばん",
+  "english": "every evening, every night",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_毎晩.mp3",
+  "jmdict": {
+    "original": "毎晩",
+    "hiragana": "まいばん",
+    "englishTranslations": [
+      "every evening, every night"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "毎",
+      "meanings": [
+        "every"
+      ],
+      "onReadings": [
+        "マイ"
+      ],
+      "kunReadings": [
+        "ごと",
+        "-ごと.に"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "晩",
+      "meanings": [
+        "nightfall",
+        "night"
+      ],
+      "onReadings": [
+        "バン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎晩遅くまで勉強しています。",
+      "romaji": "Kare wa maiban osoku made benkyou shiteimasu.",
+      "english": "He studies late every evening."
+    }
+  ],
+  "synonyms": {
+    "word": "毎晩",
+    "meaning": "every evening, every night",
+    "readings": [
+      "まいばん"
+    ],
+    "children": [
+      {
+        "word": "毎夜",
+        "readings": [
+          "まいよ"
+        ],
+        "meaning": "every night",
+        "usage": "Literary",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "毎晩",
+    "meaning": "every evening, every night",
+    "readings": [
+      "まいばん"
+    ],
+    "children": [
+      {
+        "word": "毎朝",
+        "readings": [
+          "まいあさ"
+        ],
+        "meaning": "every morning",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "毎晩",
+    "meaning": "every evening, every night",
+    "readings": [
+      "まいばん"
+    ],
+    "children": [
+      {
+        "word": "毎晩遅く",
+        "readings": [
+          "まいばんおそく"
+        ],
+        "meaning": "late every night",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:00:57.889Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

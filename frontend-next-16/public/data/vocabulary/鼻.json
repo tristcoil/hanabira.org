@@ -1,0 +1,100 @@
+{
+  "word": "鼻",
+  "reading": "はな",
+  "english": "nose",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_鼻.mp3",
+  "jmdict": {
+    "original": "鼻",
+    "hiragana": "はな",
+    "englishTranslations": [
+      "nose"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "鼻",
+      "meanings": [
+        "nose",
+        "snout"
+      ],
+      "onReadings": [
+        "ビ"
+      ],
+      "kunReadings": [
+        "はな"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は鼻が詰まっていて、息ができない。",
+      "romaji": "Kare wa hana ga tsumatte ite, iki ga dekinai.",
+      "english": "He has a stuffy nose and can't breathe."
+    }
+  ],
+  "synonyms": {
+    "word": "鼻",
+    "meaning": "nose",
+    "readings": [
+      "はな"
+    ],
+    "children": [
+      {
+        "word": "鼻水",
+        "readings": [
+          "はなみず"
+        ],
+        "meaning": "runny nose",
+        "usage": "Mucus from the nose",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "鼻",
+    "meaning": "nose",
+    "readings": [
+      "はな"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "鼻",
+    "meaning": "nose",
+    "readings": [
+      "はな"
+    ],
+    "children": [
+      {
+        "word": "鼻が高い",
+        "readings": [
+          "はながたかい"
+        ],
+        "meaning": "to be proud (lit. high nose)",
+        "children": []
+      },
+      {
+        "word": "鼻が詰まる",
+        "readings": [
+          "はながつまる"
+        ],
+        "meaning": "to have a stuffy nose",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:13:55.856Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

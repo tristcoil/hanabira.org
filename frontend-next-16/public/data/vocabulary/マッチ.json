@@ -1,0 +1,82 @@
+{
+  "word": "マッチ",
+  "reading": "マッチ",
+  "english": "match (for lighting a fire)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_マッチ.mp3",
+  "jmdict": {
+    "original": "マッチ",
+    "hiragana": "マッチ",
+    "englishTranslations": [
+      "match (for lighting a fire)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "キャンプで焚き火をするためにマッチを持ってきた。",
+      "romaji": "Kyanpu de takibi o suru tame ni matchi o motte kita.",
+      "english": "I brought matches to make a campfire."
+    }
+  ],
+  "synonyms": {
+    "word": "マッチ",
+    "meaning": "match (for lighting a fire)",
+    "readings": [
+      "マッチ"
+    ],
+    "children": [
+      {
+        "word": "ライター",
+        "readings": [
+          "ライター"
+        ],
+        "meaning": "lighter",
+        "usage": "A refillable lighter",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "マッチ",
+    "meaning": "match (for lighting a fire)",
+    "readings": [
+      "マッチ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "マッチ",
+    "meaning": "match (for lighting a fire)",
+    "readings": [
+      "マッチ"
+    ],
+    "children": [
+      {
+        "word": "マッチをする",
+        "readings": [
+          "マッチをする"
+        ],
+        "meaning": "to strike a match",
+        "children": []
+      },
+      {
+        "word": "マッチで火をつける",
+        "readings": [
+          "マッチでひをつける"
+        ],
+        "meaning": "to light with a match",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:06:30.328Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

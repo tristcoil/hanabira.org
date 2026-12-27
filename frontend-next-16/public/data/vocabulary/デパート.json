@@ -1,0 +1,91 @@
+{
+  "word": "デパート",
+  "reading": "デパート",
+  "english": "department store",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_デパート.mp3",
+  "jmdict": {
+    "original": "デパート",
+    "hiragana": "デパート",
+    "englishTranslations": [
+      "department store"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "週末にデパートで買い物をする予定です。",
+      "romaji": "Shuumatsu ni depāto de kaimono o suru yotei desu.",
+      "english": "I plan to go shopping at the department store this weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "デパート",
+    "meaning": "department store",
+    "readings": [
+      "デパート"
+    ],
+    "children": [
+      {
+        "word": "スーパー",
+        "readings": [
+          "スーパー"
+        ],
+        "meaning": "supermarket",
+        "usage": "Mainly food and daily goods",
+        "children": []
+      },
+      {
+        "word": "店",
+        "readings": [
+          "みせ"
+        ],
+        "meaning": "shop, store",
+        "usage": "Any shop",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "デパート",
+    "meaning": "department store",
+    "readings": [
+      "デパート"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "デパート",
+    "meaning": "department store",
+    "readings": [
+      "デパート"
+    ],
+    "children": [
+      {
+        "word": "デパートで買う",
+        "readings": [
+          "デパートでかう"
+        ],
+        "meaning": "to buy at a department store",
+        "children": []
+      },
+      {
+        "word": "デパートの地下",
+        "readings": [
+          "デパートのちか"
+        ],
+        "meaning": "department store basement food hall",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:06:04.016Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

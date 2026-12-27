@@ -1,0 +1,145 @@
+{
+  "key": "jlpt_n5_reading_01",
+  "title": "My Day",
+  "titleRomaji": "Watashi no Ichinichi",
+  "titleJp": "私の一日",
+  "p_tag": "jlpt_n5",
+  "s_tag": "daily_life",
+  "shortDescription": "A simple story about a student's daily routine, perfect for beginners learning basic Japanese.",
+  "shortDescriptionRomaji": "Gakusei no mainichi no seikatsu ni tsuite no kantan na hanashi desu.",
+  "shortDescriptionJp": "学生の毎日の生活についての簡単な話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_01/jlpt_n5_reading_01_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_01/jlpt_n5_reading_01_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_01/jlpt_n5_reading_01_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_01/jlpt_n5_reading_01_en_full.mp3",
+  "japaneseText": [
+    "私は田中ゆきです。私は学生です。毎朝、六時に起きます。朝ごはんを食べます。それから、学校に行きます。",
+    "学校は八時から始まります。私は日本語と数学を勉強します。お昼に、お弁当を食べます。友達と話します。",
+    "三時に学校が終わります。家に帰ります。宿題をします。夜、テレビを見ます。十時に寝ます。"
+  ],
+  "romanizedText": [
+    "Watashi wa Tanaka Yuki desu. Watashi wa gakusei desu. Maiasa, rokuji ni okimasu. Asagohan wo tabemasu. Sorekara, gakkou ni ikimasu.",
+    "Gakkou wa hachiji kara hajimarimasu. Watashi wa nihongo to suugaku wo benkyou shimasu. Ohiru ni, obentou wo tabemasu. Tomodachi to hanashimasu.",
+    "Sanji ni gakkou ga owarimasu. Ie ni kaerimasu. Shukudai wo shimasu. Yoru, terebi wo mimasu. Juuji ni nemasu."
+  ],
+  "englishTranslation": [
+    "I am Yuki Tanaka. I am a student. Every morning, I wake up at six o'clock. I eat breakfast. Then, I go to school.",
+    "School starts at eight o'clock. I study Japanese and math. At noon, I eat my lunch box. I talk with friends.",
+    "School ends at three o'clock. I go home. I do homework. At night, I watch TV. I go to bed at ten o'clock."
+  ],
+  "readingVocabulary": [
+    "学生 (がくせい) - Gakusei - Student",
+    "毎朝 (まいあさ) - Maiasa - Every morning",
+    "起きます (おきます) - Okimasu - Wake up",
+    "朝ごはん (あさごはん) - Asagohan - Breakfast",
+    "学校 (がっこう) - Gakkou - School",
+    "日本語 (にほんご) - Nihongo - Japanese language",
+    "数学 (すうがく) - Suugaku - Mathematics",
+    "お弁当 (おべんとう) - Obentou - Lunch box",
+    "友達 (ともだち) - Tomodachi - Friend",
+    "宿題 (しゅくだい) - Shukudai - Homework"
+  ],
+  "readingVocabularyEn": [
+    "student (学生) - I am a student. A person who studies at a school.",
+    "every morning (毎朝) - Every morning I wake up. Each day in the morning.",
+    "breakfast (朝ごはん) - I eat breakfast. The first meal of the day."
+  ],
+  "readingGrammar": [
+    "です - Desu - The copula 'to be'. Used to state what something is. Example: 私は学生です (I am a student).",
+    "に + time - Ni - Particle indicating time. Example: 六時に起きます (I wake up at 6 o'clock).",
+    "を + verb - Wo - Object marker particle. Example: 朝ごはんを食べます (I eat breakfast).",
+    "に行きます - Ni ikimasu - To go to a place. Example: 学校に行きます (I go to school).",
+    "と - To - Particle meaning 'and' or 'with'. Example: 友達と話します (I talk with friends)."
+  ],
+  "readingGrammarEn": [
+    "'I am a student' - 私は学生です - Using です to express identity.",
+    "'I wake up at six' - 六時に起きます - Using に to mark specific time.",
+    "'I eat breakfast' - 朝ごはんを食べます - Using を to mark the object."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "私は田中ゆきです。",
+      "romanization": "Watashi wa Tanaka Yuki desu.",
+      "translation": "I am Yuki Tanaka.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_01.mp3"
+    },
+    {
+      "japanese": "私は学生です。",
+      "romanization": "Watashi wa gakusei desu.",
+      "translation": "I am a student.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_02.mp3"
+    },
+    {
+      "japanese": "毎朝、六時に起きます。",
+      "romanization": "Maiasa, rokuji ni okimasu.",
+      "translation": "Every morning, I wake up at six o'clock.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_03.mp3"
+    },
+    {
+      "japanese": "朝ごはんを食べます。",
+      "romanization": "Asagohan wo tabemasu.",
+      "translation": "I eat breakfast.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_04.mp3"
+    },
+    {
+      "japanese": "それから、学校に行きます。",
+      "romanization": "Sorekara, gakkou ni ikimasu.",
+      "translation": "Then, I go to school.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_05.mp3"
+    },
+    {
+      "japanese": "学校は八時から始まります。",
+      "romanization": "Gakkou wa hachiji kara hajimarimasu.",
+      "translation": "School starts at eight o'clock.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_06.mp3"
+    },
+    {
+      "japanese": "私は日本語と数学を勉強します。",
+      "romanization": "Watashi wa nihongo to suugaku wo benkyou shimasu.",
+      "translation": "I study Japanese and math.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_07.mp3"
+    },
+    {
+      "japanese": "お昼に、お弁当を食べます。",
+      "romanization": "Ohiru ni, obentou wo tabemasu.",
+      "translation": "At noon, I eat my lunch box.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_08.mp3"
+    },
+    {
+      "japanese": "友達と話します。",
+      "romanization": "Tomodachi to hanashimasu.",
+      "translation": "I talk with friends.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_09.mp3"
+    },
+    {
+      "japanese": "三時に学校が終わります。",
+      "romanization": "Sanji ni gakkou ga owarimasu.",
+      "translation": "School ends at three o'clock.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_10.mp3"
+    },
+    {
+      "japanese": "家に帰ります。",
+      "romanization": "Ie ni kaerimasu.",
+      "translation": "I go home.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_11.mp3"
+    },
+    {
+      "japanese": "宿題をします。",
+      "romanization": "Shukudai wo shimasu.",
+      "translation": "I do homework.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_01/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_01/r_en_12.mp3"
+    }
+  ]
+}

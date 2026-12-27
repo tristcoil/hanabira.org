@@ -1,0 +1,104 @@
+{
+  "word": "風",
+  "reading": "かぜ",
+  "english": "wind, breeze",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_風.mp3",
+  "jmdict": {
+    "original": "風",
+    "hiragana": "かぜ",
+    "englishTranslations": [
+      "wind, breeze"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "風",
+      "meanings": [
+        "wind",
+        "air",
+        "style",
+        "manner"
+      ],
+      "onReadings": [
+        "フウ",
+        "フ"
+      ],
+      "kunReadings": [
+        "かぜ",
+        "かざ-"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は風が強いので外に出たくない。",
+      "romaji": "Kyou wa kaze ga tsuyoi node soto ni detakunai.",
+      "english": "I don't want to go outside today because the wind is strong."
+    }
+  ],
+  "synonyms": {
+    "word": "風",
+    "meaning": "wind, breeze",
+    "readings": [
+      "かぜ"
+    ],
+    "children": [
+      {
+        "word": "台風",
+        "readings": [
+          "たいふう"
+        ],
+        "meaning": "typhoon",
+        "usage": "A violent storm",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "風",
+    "meaning": "wind, breeze",
+    "readings": [
+      "かぜ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "風",
+    "meaning": "wind, breeze",
+    "readings": [
+      "かぜ"
+    ],
+    "children": [
+      {
+        "word": "風が吹く",
+        "readings": [
+          "かぜがふく"
+        ],
+        "meaning": "the wind blows",
+        "children": []
+      },
+      {
+        "word": "風が強い",
+        "readings": [
+          "かぜがつよい"
+        ],
+        "meaning": "the wind is strong",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:22:48.742Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

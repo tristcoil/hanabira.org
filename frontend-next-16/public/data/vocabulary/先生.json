@@ -1,0 +1,158 @@
+{
+  "word": "先生",
+  "reading": "せんせい",
+  "english": "teacher",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_先生.mp3",
+  "jmdict": {
+    "original": "先生",
+    "hiragana": "せんせい",
+    "englishTranslations": [
+      "teacher",
+      "doctor (and other professionals)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "先",
+      "meanings": [
+        "before",
+        "ahead",
+        "previous",
+        "future",
+        "precedence"
+      ],
+      "onReadings": [
+        "セン"
+      ],
+      "kunReadings": [
+        "さき",
+        "ま.ず"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "生",
+      "meanings": [
+        "life",
+        "genuine",
+        "birth"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "い.きる",
+        "い.かす",
+        "い.ける",
+        "う.まれる",
+        "うま.れる",
+        "う.まれ",
+        "うまれ",
+        "う.む",
+        "お.う",
+        "は.える",
+        "は.やす",
+        "き",
+        "なま",
+        "なま-",
+        "な.る",
+        "な.す",
+        "む.す",
+        "-う"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の先生はとても優しくて面白いです。",
+      "romaji": "Watashi no sensei wa totemo yasashikute omoshiroi desu.",
+      "english": "My teacher is very kind and funny."
+    }
+  ],
+  "synonyms": {
+    "word": "先生",
+    "meaning": "teacher",
+    "readings": [
+      "せんせい"
+    ],
+    "children": [
+      {
+        "word": "教師",
+        "readings": [
+          "きょうし"
+        ],
+        "meaning": "teacher",
+        "usage": "Job title; never used to address someone",
+        "children": []
+      },
+      {
+        "word": "医者",
+        "readings": [
+          "いしゃ"
+        ],
+        "meaning": "doctor",
+        "usage": "Job title for a doctor",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "先生",
+    "meaning": "teacher",
+    "readings": [
+      "せんせい"
+    ],
+    "children": [
+      {
+        "word": "学生",
+        "readings": [
+          "がくせい"
+        ],
+        "meaning": "student",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "先生",
+    "meaning": "teacher",
+    "readings": [
+      "せんせい"
+    ],
+    "children": [
+      {
+        "word": "日本語の先生",
+        "readings": [
+          "にほんごのせんせい"
+        ],
+        "meaning": "Japanese teacher",
+        "children": []
+      },
+      {
+        "word": "先生に聞く",
+        "readings": [
+          "せんせいにきく"
+        ],
+        "meaning": "to ask the teacher",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:26:25.361Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

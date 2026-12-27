@@ -1,0 +1,119 @@
+{
+  "word": "夜",
+  "reading": "よる",
+  "english": "night, evening",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_夜.mp3",
+  "jmdict": {
+    "original": "夜",
+    "hiragana": "よる",
+    "englishTranslations": [
+      "night, evening"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "夜",
+      "meanings": [
+        "night",
+        "evening"
+      ],
+      "onReadings": [
+        "ヤ"
+      ],
+      "kunReadings": [
+        "よ",
+        "よる"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夜は早く寝ます。",
+      "romaji": "Yoru wa hayaku nemasu.",
+      "english": "I go to bed early at night."
+    }
+  ],
+  "synonyms": {
+    "word": "夜",
+    "meaning": "night, evening",
+    "readings": [
+      "よる"
+    ],
+    "children": [
+      {
+        "word": "晩",
+        "readings": [
+          "ばん"
+        ],
+        "meaning": "evening",
+        "usage": "Earlier than 夜",
+        "children": []
+      },
+      {
+        "word": "夜中",
+        "readings": [
+          "よなか"
+        ],
+        "meaning": "the middle of the night",
+        "usage": "Late at night",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "夜",
+    "meaning": "night, evening",
+    "readings": [
+      "よる"
+    ],
+    "children": [
+      {
+        "word": "昼",
+        "readings": [
+          "ひる"
+        ],
+        "meaning": "daytime",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "夜",
+    "meaning": "night, evening",
+    "readings": [
+      "よる"
+    ],
+    "children": [
+      {
+        "word": "夜遅く",
+        "readings": [
+          "よるおそく"
+        ],
+        "meaning": "late at night",
+        "children": []
+      },
+      {
+        "word": "夜ご飯",
+        "readings": [
+          "よるごはん"
+        ],
+        "meaning": "dinner",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:40:54.923Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

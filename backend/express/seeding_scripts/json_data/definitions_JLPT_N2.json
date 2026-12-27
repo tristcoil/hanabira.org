@@ -1,0 +1,2162 @@
+[
+  {
+    "vocabulary_original": "あいかわらず",
+    "vocabulary_simplified": "あいかわらず",
+    "definition_jp": "以前と同じで、少しも変わらない様子。",
+    "definition_en": "In the same state as before, without any change.",
+    "definition_romaji": "Izen to onaji de, sukoshi mo kawaranai yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "アイデア/アイディア",
+    "vocabulary_simplified": "アイデア/アイディア",
+    "definition_jp": "頭の中に浮かんだ、新しい工夫や思いつき。",
+    "definition_en": "A new device or notion that comes to mind.",
+    "definition_romaji": "Atama no naka ni ukanda, atarashii kufū ya omoitsuki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あいまい",
+    "vocabulary_simplified": "あいまい",
+    "definition_jp": "内容がはっきりせず、どちらとも決められない様子。",
+    "definition_en": "Unclear in content and impossible to decide either way.",
+    "definition_romaji": "Naiyō ga hakkiri sezu, dochira to mo kimerarenai yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "遭う",
+    "vocabulary_simplified": "あう",
+    "definition_jp": "事故や災難など、好ましくない出来事に出くわすこと。",
+    "definition_en": "Encountering an undesirable event such as an accident or disaster.",
+    "definition_romaji": "Jiko ya sainan nado, konomashikunai dekigoto ni dekuwasu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "扇ぐ",
+    "vocabulary_simplified": "あおぐ",
+    "definition_jp": "うちわなどを動かして風を起こすこと。",
+    "definition_en": "Making a breeze by moving a fan or the like.",
+    "definition_romaji": "Uchiwa nado o ugokashite kaze o okosu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "青白い",
+    "vocabulary_simplified": "あおじろい",
+    "definition_jp": "顔などに血の気がなく、白っぽく見える様子。",
+    "definition_en": "Looking whitish, with no color in one's face.",
+    "definition_romaji": "Kao nado ni chi no ke ga naku, shiroppoku mieru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あかんぼう",
+    "vocabulary_simplified": "あかんぼう",
+    "definition_jp": "生まれて間もない小さな子供。",
+    "definition_en": "A small child who was born not long ago.",
+    "definition_romaji": "Umarete mamonai chiisana kodomo.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "明き",
+    "vocabulary_simplified": "あき",
+    "definition_jp": "使われていない場所や席、また時間の余裕。",
+    "definition_en": "An unused place or seat, or spare time.",
+    "definition_romaji": "Tsukawarete inai basho ya seki, mata jikan no yoyū.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あきれる",
+    "vocabulary_simplified": "あきれる",
+    "definition_jp": "予想外のひどさに驚いて、ものも言えなくなること。",
+    "definition_en": "Being so astonished at unexpected awfulness that one is left speechless.",
+    "definition_romaji": "Yosōgai no hidosa ni odoroite, mono mo ienaku naru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "アクセント",
+    "vocabulary_simplified": "アクセント",
+    "definition_jp": "言葉の中で特に強く、または高く発音する部分。",
+    "definition_en": "The part of a word pronounced with particular stress or higher pitch.",
+    "definition_romaji": "Kotoba no naka de toku ni tsuyoku, mata wa takaku hatsuon suru bubun.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あくび",
+    "vocabulary_simplified": "あくび",
+    "definition_jp": "眠いときなどに、口が大きく開いて出る深い息。",
+    "definition_en": "A deep breath that comes out with a wide-open mouth when sleepy.",
+    "definition_romaji": "Nemui toki nado ni, kuchi ga ōkiku aite deru fukai iki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "飽くまで",
+    "vocabulary_simplified": "あくまで",
+    "definition_jp": "最後まで態度を変えずに押し通す様子。",
+    "definition_en": "Persisting to the end without changing one's attitude.",
+    "definition_romaji": "Saigo made taido o kaezu ni oshitōsu yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "明け方",
+    "vocabulary_simplified": "あけがた",
+    "definition_jp": "夜が終わり、空が明るくなり始めるころ。",
+    "definition_en": "The time when night ends and the sky begins to lighten.",
+    "definition_romaji": "Yoru ga owari, sora ga akaruku narihajimeru koro.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "揚げる",
+    "vocabulary_simplified": "あげる",
+    "definition_jp": "熱した油の中で食品を調理すること。",
+    "definition_en": "Cooking food in heated oil.",
+    "definition_romaji": "Nesshita abura no naka de shokuhin o chōri suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "挙げる",
+    "vocabulary_simplified": "あげる",
+    "definition_jp": "手や例などを、はっきりと示すこと。",
+    "definition_en": "Clearly presenting something such as one's hand or an example.",
+    "definition_romaji": "Te ya rei nado o, hakkiri to shimesu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あげる (=やる)",
+    "vocabulary_simplified": "あげる (=やる)",
+    "definition_jp": "自分の物や行為を目下の相手に与えること。",
+    "definition_en": "Giving one's things or actions to someone of lower status.",
+    "definition_romaji": "Jibun no mono ya kōi o meshita no aite ni ataeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "憧れる",
+    "vocabulary_simplified": "あこがれる",
+    "definition_jp": "理想の人や生活に強く心を引かれること。",
+    "definition_en": "Being strongly attracted to an ideal person or life.",
+    "definition_romaji": "Risō no hito ya seikatsu ni tsuyoku kokoro o hikareru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "足跡",
+    "vocabulary_simplified": "あしあと",
+    "definition_jp": "人や動物が歩いた後に地面に残る形。",
+    "definition_en": "The marks left on the ground after a person or animal has walked.",
+    "definition_romaji": "Hito ya dōbutsu ga aruita ato ni jimen ni nokoru katachi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "味わう",
+    "vocabulary_simplified": "あじわう",
+    "definition_jp": "飲食物のうまさや物事の面白さをじっくり感じること。",
+    "definition_en": "Carefully savoring the deliciousness of food or the interest of things.",
+    "definition_romaji": "Inshokubutsu no umasa ya monogoto no omoshirosa o jikkuri kanjiru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "預かる",
+    "vocabulary_simplified": "あずかる",
+    "definition_jp": "人の物や子供を頼まれて、責任を持って世話すること。",
+    "definition_en": "Being entrusted with someone's belongings or child and caring for them responsibly.",
+    "definition_romaji": "Hito no mono ya kodomo o tanomarete, sekinin o motte sewa suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "暖まる",
+    "vocabulary_simplified": "あたたまる",
+    "definition_jp": "冷えていた体や空気が、ほどよい温度になること。",
+    "definition_en": "A cold body or air reaching a comfortable temperature.",
+    "definition_romaji": "Hiete ita karada ya kūki ga, hodoyoi ondo ni naru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "暖める",
+    "vocabulary_simplified": "あたためる",
+    "definition_jp": "冷たい物に熱を加えて、温度を上げること。",
+    "definition_en": "Adding heat to something cold to raise its temperature.",
+    "definition_romaji": "Tsumetai mono ni netsu o kuwaete, ondo o ageru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あたりまえ",
+    "vocabulary_simplified": "あたりまえ",
+    "definition_jp": "誰が考えてもそうであるはずの、ごく普通のこと。",
+    "definition_en": "Something completely ordinary that anyone would expect to be so.",
+    "definition_romaji": "Dare ga kangaete mo sō de aru hazu no, goku futsū no koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あひら",
+    "vocabulary_simplified": "あひら",
+    "definition_jp": "池などで飼われる、くちばしの平たい水鳥。",
+    "definition_en": "A waterfowl with a flat bill kept on ponds and the like.",
+    "definition_romaji": "Ike nado de kawareru, kuchibashi no hiratai mizudori.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あちらこちら",
+    "vocabulary_simplified": "あちらこちら",
+    "definition_jp": "特定の場所ではなく、いろいろな方面や場所。",
+    "definition_en": "Various directions and places, not one particular spot.",
+    "definition_romaji": "Tokutei no basho de wa naku, iroiro na hōmen ya basho.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "厚かましい",
+    "vocabulary_simplified": "あつかましい",
+    "definition_jp": "遠慮がなく、恥を知らない態度である様子。",
+    "definition_en": "Having an unreserved, shameless attitude.",
+    "definition_romaji": "Enryo ga naku, haji o shiranai taido de aru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "圧縮",
+    "vocabulary_simplified": "あっしゅく",
+    "definition_jp": "強い力を加えて、物の体積を小さく縮めること。",
+    "definition_en": "Applying strong force to reduce the volume of something.",
+    "definition_romaji": "Tsuyoi chikara o kuwaete, mono no taiseki o chiisaku chijimeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "宛名",
+    "vocabulary_simplified": "あてな",
+    "definition_jp": "手紙や荷物に書く、受け取る人の名前や住所。",
+    "definition_en": "The recipient's name and address written on a letter or parcel.",
+    "definition_romaji": "Tegami ya nimotsu ni kaku, uketoru hito no namae ya jūsho.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あてはまる",
+    "vocabulary_simplified": "あてはまる",
+    "definition_jp": "条件や規則にちょうど合うこと。",
+    "definition_en": "Fitting a condition or rule exactly.",
+    "definition_romaji": "Jōken ya kisoku ni chōdo au koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あてはめる",
+    "vocabulary_simplified": "あてはめる",
+    "definition_jp": "規則や公式を実際の場合に合わせて使うこと。",
+    "definition_en": "Using a rule or formula by fitting it to an actual case.",
+    "definition_romaji": "Kisoku ya kōshiki o jissai no baai ni awasete tsukau koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "暴れる",
+    "vocabulary_simplified": "あばれる",
+    "definition_jp": "乱暴な動きをして、周りの物や人に被害を与えること。",
+    "definition_en": "Moving violently and causing damage to surrounding people and things.",
+    "definition_romaji": "Ranbō na ugoki o shite, mawari no mono ya hito ni higai o ataeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "脂",
+    "vocabulary_simplified": "あぶら",
+    "definition_jp": "動物の肉に含まれる、白くてとけやすい成分。",
+    "definition_en": "A white, easily melting component contained in animal meat.",
+    "definition_romaji": "Dōbutsu no niku ni fukumareru, shirokute tokeyasui seibun.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あぶる",
+    "vocabulary_simplified": "あぶる",
+    "definition_jp": "食べ物などを火に軽く当てて焼くこと。",
+    "definition_en": "Lightly holding food over a fire to roast it.",
+    "definition_romaji": "Tabemono nado o hi ni karuku atete yaku koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あふれる",
+    "vocabulary_simplified": "あふれる",
+    "definition_jp": "水などが多すぎて、入れ物から外にこぼれ出ること。",
+    "definition_en": "Water or the like spilling out of a container because there is too much.",
+    "definition_romaji": "Mizu nado ga ōsugite, iremono kara soto ni koborederu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "雨戸",
+    "vocabulary_simplified": "あまど",
+    "definition_jp": "窓の外側に立てて、風や雨を防ぐ板の戸。",
+    "definition_en": "A board door set outside a window to keep out wind and rain.",
+    "definition_romaji": "Mado no sotogawa ni tatete, kaze ya ame o fusegu ita no to.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "甘やかす",
+    "vocabulary_simplified": "あまやかす",
+    "definition_jp": "子供の望みを何でも聞いて、厳しくしつけないこと。",
+    "definition_en": "Granting a child's every wish and not disciplining them strictly.",
+    "definition_romaji": "Kodomo no nozomi o nan demo kiite, kibishiku shitsukenai koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "余る",
+    "vocabulary_simplified": "あまる",
+    "definition_jp": "必要な分を使っても、まだ残りが出ること。",
+    "definition_en": "Having some left over even after using what is needed.",
+    "definition_romaji": "Hitsuyō na bun o tsukatte mo, mada nokori ga deru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "編物",
+    "vocabulary_simplified": "あみもの",
+    "definition_jp": "毛糸などを組んで衣類や小物を作ること。",
+    "definition_en": "Making clothes and small articles by knitting yarn together.",
+    "definition_romaji": "Keito nado o kunde irui ya komono o tsukuru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "編む",
+    "vocabulary_simplified": "あむ",
+    "definition_jp": "糸や毛糸を組み合わせて、布や衣類を作ること。",
+    "definition_en": "Making cloth or clothing by intertwining thread or yarn.",
+    "definition_romaji": "Ito ya keito o kumiawasete, nuno ya irui o tsukuru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "危うい",
+    "vocabulary_simplified": "あやうい",
+    "definition_jp": "今にも悪い結果になりそうで、心配な状態。",
+    "definition_en": "A worrying state that seems about to turn out badly.",
+    "definition_romaji": "Ima ni mo warui kekka ni narisō de, shinpai na jōtai.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "怪しい",
+    "vocabulary_simplified": "あやしい",
+    "definition_jp": "普通と違っていて、疑いたくなる様子。",
+    "definition_en": "Different from normal, making one suspicious.",
+    "definition_romaji": "Futsū to chigatte ite, utagaitaku naru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "荒い",
+    "vocabulary_simplified": "あらい",
+    "definition_jp": "動きや言葉に落ち着きがなく、乱暴な様子。",
+    "definition_en": "Rough and violent in movement or speech, lacking calm.",
+    "definition_romaji": "Ugoki ya kotoba ni ochitsuki ga naku, ranbō na yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "粗い",
+    "vocabulary_simplified": "あらい",
+    "definition_jp": "粒や網の目が大きく、細かくない様子。",
+    "definition_en": "Having large grains or mesh, not fine.",
+    "definition_romaji": "Tsubu ya ami no me ga ōkiku, komakakunai yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あらすじ",
+    "vocabulary_simplified": "あらすじ",
+    "definition_jp": "物語や映画の内容を短くまとめたもの。",
+    "definition_en": "A short summary of the content of a story or film.",
+    "definition_romaji": "Monogatari ya eiga no naiyō o mijikaku matometa mono.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "争う",
+    "vocabulary_simplified": "あらそう",
+    "definition_jp": "勝ち負けや正しさをめぐって、相手と張り合うこと。",
+    "definition_en": "Competing with an opponent over victory or rightness.",
+    "definition_romaji": "Kachimake ya tadashisa o megutte, aite to hariau koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "改めて",
+    "vocabulary_simplified": "あらためて",
+    "definition_jp": "もう一度、別の機会にきちんと行う様子。",
+    "definition_en": "Doing something properly once more on another occasion.",
+    "definition_romaji": "Mō ichido, betsu no kikai ni kichinto okonau yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "改める",
+    "vocabulary_simplified": "あらためる",
+    "definition_jp": "悪い点を直して、新しく良い状態にすること。",
+    "definition_en": "Correcting bad points and making something newly good.",
+    "definition_romaji": "Warui ten o naoshite, atarashiku yoi jōtai ni suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "著す",
+    "vocabulary_simplified": "あらわす",
+    "definition_jp": "本を書いて世の中に出すこと。",
+    "definition_en": "Writing a book and publishing it to the world.",
+    "definition_romaji": "Hon o kaite yononaka ni dasu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "有難い",
+    "vocabulary_simplified": "ありがたい",
+    "definition_jp": "人の親切などが身にしみて、感謝したい気持ちである様子。",
+    "definition_en": "Feeling deeply moved by someone's kindness and wanting to give thanks.",
+    "definition_romaji": "Hito no shinsetsu nado ga mi ni shimite, kansha shitai kimochi de aru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "在る",
+    "vocabulary_simplified": "ある",
+    "definition_jp": "人や物がその場所に存在すること。",
+    "definition_en": "A person or thing existing in a place.",
+    "definition_romaji": "Hito ya mono ga sono basho ni sonzai suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あれこれ",
+    "vocabulary_simplified": "あれこれ",
+    "definition_jp": "一つに限らず、いろいろな物事。",
+    "definition_en": "Various things, not limited to one.",
+    "definition_romaji": "Hitotsu ni kagirazu, iroiro na monogoto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あわただしい",
+    "vocabulary_simplified": "あわただしい",
+    "definition_jp": "急ぐことが多くて、落ち着かない様子。",
+    "definition_en": "Restless, with many things to hurry about.",
+    "definition_romaji": "Isogu koto ga ōkute, ochitsukanai yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "あわてる",
+    "vocabulary_simplified": "あわてる",
+    "definition_jp": "急な出来事に驚いて、落ち着きを失うこと。",
+    "definition_en": "Losing one's composure in surprise at a sudden event.",
+    "definition_romaji": "Kyū na dekigoto ni odoroite, ochitsuki o ushinau koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "安易",
+    "vocabulary_simplified": "あんい",
+    "definition_jp": "深く考えず、簡単にすませようとする様子。",
+    "definition_en": "Trying to get by easily without thinking deeply.",
+    "definition_romaji": "Fukaku kangaezu, kantan ni sumasō to suru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "案外",
+    "vocabulary_simplified": "あんがい",
+    "definition_jp": "予想していたことと違って、意外である様子。",
+    "definition_en": "Contrary to what one expected; surprising.",
+    "definition_romaji": "Yosō shite ita koto to chigatte, igai de aru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "アンテナ",
+    "vocabulary_simplified": "アンテナ",
+    "definition_jp": "電波を受けたり送ったりするための金属の装置。",
+    "definition_en": "A metal device for receiving and sending radio waves.",
+    "definition_romaji": "Denpa o uketari okuttari suru tame no kinzoku no sōchi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "言い出す",
+    "vocabulary_simplified": "いいだす",
+    "definition_jp": "それまで黙っていたことを口にし始めること。",
+    "definition_en": "Beginning to voice something one had kept silent about.",
+    "definition_romaji": "Sore made damatte ita koto o kuchi ni shihajimeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "言い付ける",
+    "vocabulary_simplified": "いいつける",
+    "definition_jp": "目下の者に用事を命じたり、人の悪事を告げたりすること。",
+    "definition_en": "Ordering a task to a subordinate, or telling on someone's misdeed.",
+    "definition_romaji": "Meshita no mono ni yōji o meijitari, hito no akuji o tsugetari suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "意義",
+    "vocabulary_simplified": "いぎ",
+    "definition_jp": "その物事が持つ価値や重要な意味。",
+    "definition_en": "The value or important meaning that a thing has.",
+    "definition_romaji": "Sono monogoto ga motsu kachi ya jūyō na imi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "生き生き",
+    "vocabulary_simplified": "いきいき",
+    "definition_jp": "元気があって、新鮮で活発な様子。",
+    "definition_en": "Fresh, lively, and full of energy.",
+    "definition_romaji": "Genki ga atte, shinsen de kappatsu na yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "いきなり",
+    "vocabulary_simplified": "いきなり",
+    "definition_jp": "前触れもなく、急に物事が起こる様子。",
+    "definition_en": "Happening suddenly without any warning.",
+    "definition_romaji": "Maebure mo naku, kyū ni monogoto ga okoru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "育児",
+    "vocabulary_simplified": "いくじ",
+    "definition_jp": "小さな子供を育てること。",
+    "definition_en": "Raising a small child.",
+    "definition_romaji": "Chiisana kodomo o sodateru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "幾分",
+    "vocabulary_simplified": "いくぶん",
+    "definition_jp": "程度が少しだけである様子。",
+    "definition_en": "To a slight degree.",
+    "definition_romaji": "Teido ga sukoshi dake de aru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "生け花",
+    "vocabulary_simplified": "いけばな",
+    "definition_jp": "花や枝を器に美しく飾る日本の伝統芸術。",
+    "definition_en": "The traditional Japanese art of arranging flowers and branches beautifully in a vessel.",
+    "definition_romaji": "Hana ya eda o utsuwa ni utsukushiku kazaru Nihon no dentō geijutsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "以後",
+    "vocabulary_simplified": "いご",
+    "definition_jp": "その時を基準にして、それより後の期間。",
+    "definition_en": "The period after a certain point in time.",
+    "definition_romaji": "Sono toki o kijun ni shite, sore yori ato no kikan.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "以降",
+    "vocabulary_simplified": "いこう",
+    "definition_jp": "ある時点から後ずっと続く期間。",
+    "definition_en": "The period continuing on from a certain point in time.",
+    "definition_romaji": "Aru jiten kara ato zutto tsuzuku kikan.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "イコール",
+    "vocabulary_simplified": "イコール",
+    "definition_jp": "二つの物事が等しいこと、また等号の記号。",
+    "definition_en": "Two things being equal, or the equals sign.",
+    "definition_romaji": "Futatsu no monogoto ga hitoshii koto, mata tōgō no kigō.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "勇ましい",
+    "vocabulary_simplified": "いさましい",
+    "definition_jp": "危険を恐れず、元気で堂々としている様子。",
+    "definition_en": "Bold and dauntless, not fearing danger.",
+    "definition_romaji": "Kiken o osorezu, genki de dōdō to shite iru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "衣食住",
+    "vocabulary_simplified": "いしょくじゅう",
+    "definition_jp": "着る物、食べる物、住む所という生活の基本。",
+    "definition_en": "The basics of life: clothing, food, and housing.",
+    "definition_romaji": "Kiru mono, taberu mono, sumu tokoro to iu seikatsu no kihon.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "意地悪",
+    "vocabulary_simplified": "いじわる",
+    "definition_jp": "わざと人が困るようなことをする様子、またそういう人。",
+    "definition_en": "Deliberately doing things that trouble people, or such a person.",
+    "definition_romaji": "Wazato hito ga komaru yō na koto o suru yōsu, mata sō iu hito.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "いちいち",
+    "vocabulary_simplified": "いちいち",
+    "definition_jp": "残らず全部、一つ一つ取り上げる様子。",
+    "definition_en": "Taking up every single thing, one by one.",
+    "definition_romaji": "Nokorazu zenbu, hitotsu hitotsu toriageru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一応",
+    "vocabulary_simplified": "いちおう",
+    "definition_jp": "十分ではないが、とりあえずひととおり行う様子。",
+    "definition_en": "Doing something once through for the time being, though not fully.",
+    "definition_romaji": "Jūbun de wa nai ga, toriaezu hitotōri okonau yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一段と",
+    "vocabulary_simplified": "いちだんと",
+    "definition_jp": "前よりも程度がさらに増している様子。",
+    "definition_en": "To an even greater degree than before.",
+    "definition_romaji": "Mae yori mo teido ga sara ni mashite iru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一流",
+    "vocabulary_simplified": "いちりゅう",
+    "definition_jp": "その分野で最も高い水準にあること。",
+    "definition_en": "Being at the highest level in a field.",
+    "definition_romaji": "Sono bun'ya de mottomo takai suijun ni aru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "佚",
+    "vocabulary_simplified": "いつ",
+    "definition_jp": "世に知られないまま失われること。",
+    "definition_en": "Being lost without ever becoming known to the world.",
+    "definition_romaji": "Yo ni shirarenai mama ushinawareru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一昨日",
+    "vocabulary_simplified": "いっさくじつ",
+    "definition_jp": "今日から数えて二日前の日。",
+    "definition_en": "The day two days before today.",
+    "definition_romaji": "Kyō kara kazoete futsuka mae no hi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一昨年",
+    "vocabulary_simplified": "いっさくねん",
+    "definition_jp": "今年から数えて二年前の年。",
+    "definition_en": "The year two years before this year.",
+    "definition_romaji": "Kotoshi kara kazoete ninen mae no toshi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一斉",
+    "vocabulary_simplified": "いっせい",
+    "definition_jp": "多くの人や物が同時にそろって動くこと。",
+    "definition_en": "Many people or things moving all together at the same time.",
+    "definition_romaji": "Ōku no hito ya mono ga dōji ni sorotte ugoku koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一旦",
+    "vocabulary_simplified": "いったん",
+    "definition_jp": "ひとまず一度、仮にそうする様子。",
+    "definition_en": "Doing something once for the time being.",
+    "definition_romaji": "Hitomazu ichido, kari ni sō suru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "一定",
+    "vocabulary_simplified": "いってい",
+    "definition_jp": "決まっていて変わらないこと。",
+    "definition_en": "Being fixed and unchanging.",
+    "definition_romaji": "Kimatte ite kawaranai koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "いっていらっしゃい",
+    "vocabulary_simplified": "いっていらっしゃい",
+    "definition_jp": "外出する人を送り出すときのあいさつ。",
+    "definition_en": "A greeting used to send off someone going out.",
+    "definition_romaji": "Gaishutsu suru hito o okuridasu toki no aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "いってらっしゃい",
+    "vocabulary_simplified": "いってらっしゃい",
+    "definition_jp": "出かける人を見送るときに言うあいさつ。",
+    "definition_en": "A greeting said when seeing off someone leaving.",
+    "definition_romaji": "Dekakeru hito o miokuru toki ni iu aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "いってまいります",
+    "vocabulary_simplified": "いってまいります",
+    "definition_jp": "家を出るときに残る人へ告げる丁寧なあいさつ。",
+    "definition_en": "A polite greeting said to those staying behind when leaving home.",
+    "definition_romaji": "Ie o deru toki ni nokoru hito e tsugeru teinei na aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "いつのまにか",
+    "vocabulary_simplified": "いつのまにか",
+    "definition_jp": "気づかないうちに、物事が進んでいる様子。",
+    "definition_en": "Things having progressed before one notices.",
+    "definition_romaji": "Kizukanai uchi ni, monogoto ga susunde iru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "移転",
+    "vocabulary_simplified": "いてん",
+    "definition_jp": "会社や住まいを別の場所に移すこと。",
+    "definition_en": "Moving a company or residence to another location.",
+    "definition_romaji": "Kaisha ya sumai o betsu no basho ni utsusu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "井戸",
+    "vocabulary_simplified": "いど",
+    "definition_jp": "地面を深く掘って、地下水をくみ上げる設備。",
+    "definition_en": "A facility dug deep into the ground to draw up groundwater.",
+    "definition_romaji": "Jimen o fukaku hotte, chikasui o kumiageru setsubi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "緯度",
+    "vocabulary_simplified": "いど",
+    "definition_jp": "赤道を基準にして、南北の位置を表す角度。",
+    "definition_en": "An angle indicating north–south position relative to the equator.",
+    "definition_romaji": "Sekidō o kijun ni shite, nanboku no ichi o arawasu kakudo.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "従姉妹",
+    "vocabulary_simplified": "いとこ",
+    "definition_jp": "親の兄弟姉妹の娘にあたる親戚。",
+    "definition_en": "A female relative who is the daughter of one's parent's sibling.",
+    "definition_romaji": "Oya no kyōdai shimai no musume ni ataru shinseki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "威張る",
+    "vocabulary_simplified": "いばる",
+    "definition_jp": "自分を偉く見せて、大きな態度を取ること。",
+    "definition_en": "Acting self-important and behaving arrogantly.",
+    "definition_romaji": "Jibun o eraku misete, ōkina taido o toru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "嫌がる",
+    "vocabulary_simplified": "いやがる",
+    "definition_jp": "そのことを好まず、避けたい気持ちを見せること。",
+    "definition_en": "Showing that one dislikes something and wants to avoid it.",
+    "definition_romaji": "Sono koto o konomazu, saketai kimochi o miseru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "いよいよ",
+    "vocabulary_simplified": "いよいよ",
+    "definition_jp": "待っていた物事がついに始まる様子。",
+    "definition_en": "Something long awaited finally beginning.",
+    "definition_romaji": "Matte ita monogoto ga tsui ni hajimaru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "煎る",
+    "vocabulary_simplified": "いる",
+    "definition_jp": "豆や茶の葉を、火で水気を飛ばすように熱すること。",
+    "definition_en": "Heating beans or tea leaves over a fire to drive off moisture.",
+    "definition_romaji": "Mame ya cha no ha o, hi de mizuke o tobasu yō ni nessuru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "炒る",
+    "vocabulary_simplified": "いる",
+    "definition_jp": "鍋で水を使わずに、食材をかき混ぜながら熱すること。",
+    "definition_en": "Heating ingredients in a pan while stirring, without using water.",
+    "definition_romaji": "Nabe de mizu o tsukawazu ni, shokuzai o kakimazenagara nessuru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "入れ物",
+    "vocabulary_simplified": "いれもの",
+    "definition_jp": "中に物を収めておく箱や袋など。",
+    "definition_en": "A box, bag, or the like for holding things inside.",
+    "definition_romaji": "Naka ni mono o osamete oku hako ya fukuro nado.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "インキ",
+    "vocabulary_simplified": "インキ",
+    "definition_jp": "ペンや印刷に使う、色のついた液体。",
+    "definition_en": "A colored liquid used for pens and printing.",
+    "definition_romaji": "Pen ya insatsu ni tsukau, iro no tsuita ekitai.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "インタビュー",
+    "vocabulary_simplified": "インタビュー",
+    "definition_jp": "記者などが人に会って話を聞くこと。",
+    "definition_en": "A reporter or the like meeting someone to hear their story.",
+    "definition_romaji": "Kisha nado ga hito ni atte hanashi o kiku koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "引力",
+    "vocabulary_simplified": "いんりょく",
+    "definition_jp": "物と物が互いに引き合う力。",
+    "definition_en": "The force with which objects pull on each other.",
+    "definition_romaji": "Mono to mono ga tagai ni hikiau chikara.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "ウーマン",
+    "vocabulary_simplified": "ウーマン",
+    "definition_jp": "男の人に対して、成人した女の人。",
+    "definition_en": "An adult woman, as opposed to a man.",
+    "definition_romaji": "Otoko no hito ni taishite, seijin shita onna no hito.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "ウール",
+    "vocabulary_simplified": "ウール",
+    "definition_jp": "羊の毛から作られる、暖かい織物の材料。",
+    "definition_en": "A warm textile material made from sheep's wool.",
+    "definition_romaji": "Hitsuji no ke kara tsukurareru, atatakai orimono no zairyō.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "ウエートレス",
+    "vocabulary_simplified": "ウエートレス",
+    "definition_jp": "レストランなどで客に料理を運ぶ女性の店員。",
+    "definition_en": "A female server who brings food to customers in a restaurant.",
+    "definition_romaji": "Resutoran nado de kyaku ni ryōri o hakobu josei no ten'in.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "1"
+  },
+  {
+    "vocabulary_original": "植木",
+    "vocabulary_simplified": "うえき",
+    "definition_jp": "庭や鉢に植えて楽しむ木。",
+    "definition_en": "A tree planted and enjoyed in a garden or pot.",
+    "definition_romaji": "Niwa ya hachi ni uete tanoshimu ki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "飢える",
+    "vocabulary_simplified": "うえる",
+    "definition_jp": "食べ物がなく、ひどく腹が減って苦しむこと。",
+    "definition_en": "Suffering from terrible hunger with no food.",
+    "definition_romaji": "Tabemono ga naku, hidoku hara ga hette kurushimu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "浮ぶ",
+    "vocabulary_simplified": "うかぶ",
+    "definition_jp": "水面や空中にとどまって沈まないこと、また心に現れること。",
+    "definition_en": "Staying on the water or in the air without sinking, or coming to mind.",
+    "definition_romaji": "Suimen ya kūchū ni todomatte shizumanai koto, mata kokoro ni arawareru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "浮かべる",
+    "vocabulary_simplified": "うかべる",
+    "definition_jp": "水の上に物をのせたり、表情や考えを表に出したりすること。",
+    "definition_en": "Setting something on the water, or showing an expression or thought.",
+    "definition_romaji": "Mizu no ue ni mono o nosetari, hyōjō ya kangae o omote ni dashitari suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "浮く",
+    "vocabulary_simplified": "うく",
+    "definition_jp": "物が沈まずに水面や空中にとどまること。",
+    "definition_en": "An object staying on the water or in the air without sinking.",
+    "definition_romaji": "Mono ga shizumazu ni suimen ya kūchū ni todomaru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "承る",
+    "vocabulary_simplified": "うけたまわる",
+    "definition_jp": "目上の人の言葉や注文を謹んで聞くこと。",
+    "definition_en": "Humbly hearing the words or requests of a superior.",
+    "definition_romaji": "Meue no hito no kotoba ya chūmon o tsutsushinde kiku koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "受取",
+    "vocabulary_simplified": "うけとり",
+    "definition_jp": "代金などを受けたことを証明する紙。",
+    "definition_en": "A paper proving that money or goods have been received.",
+    "definition_romaji": "Daikin nado o uketa koto o shōmei suru kami.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "受け持つ",
+    "vocabulary_simplified": "うけもつ",
+    "definition_jp": "仕事やクラスを自分の担当として引き受けること。",
+    "definition_en": "Taking on a job or class as one's own charge.",
+    "definition_romaji": "Shigoto ya kurasu o jibun no tantō to shite hikiukeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "薄暗い",
+    "vocabulary_simplified": "うすぐらい",
+    "definition_jp": "光が少なくて、ぼんやりと暗く感じられる様子。",
+    "definition_en": "Dim and faintly dark with little light.",
+    "definition_romaji": "Hikari ga sukunakute, bon'yari to kuraku kanjirareru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "薄める",
+    "vocabulary_simplified": "うすめる",
+    "definition_jp": "水などを加えて、味や濃さを弱くすること。",
+    "definition_en": "Adding water or the like to weaken taste or concentration.",
+    "definition_romaji": "Mizu nado o kuwaete, aji ya kosa o yowaku suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "打合せ",
+    "vocabulary_simplified": "うちあわせ",
+    "definition_jp": "仕事などを進めるために、前もって相談すること。",
+    "definition_en": "Consulting in advance to move work forward.",
+    "definition_romaji": "Shigoto nado o susumeru tame ni, maemotte sōdan suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "打ち消す",
+    "vocabulary_simplified": "うちけす",
+    "definition_jp": "そうではないと言って、うわさや意見を否定すること。",
+    "definition_en": "Denying a rumor or opinion, saying it is not so.",
+    "definition_romaji": "Sō de wa nai to itte, uwasa ya iken o hitei suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "討つ",
+    "vocabulary_simplified": "うつ",
+    "definition_jp": "敵や主君のかたきを攻めて滅ぼすこと。",
+    "definition_en": "Attacking and destroying an enemy or one's lord's foe.",
+    "definition_romaji": "Teki ya shukun no kataki o semete horobosu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "うっかり",
+    "vocabulary_simplified": "うっかり",
+    "definition_jp": "注意が足りず、気づかないで何かをしてしまう様子。",
+    "definition_en": "Carelessly doing something without noticing.",
+    "definition_romaji": "Chūi ga tarizu, kizukanaide nani ka o shite shimau yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "映す",
+    "vocabulary_simplified": "うつす",
+    "definition_jp": "スクリーンや鏡などに姿や画像を現すこと。",
+    "definition_en": "Making a figure or image appear on a screen or mirror.",
+    "definition_romaji": "Sukurīn ya kagami nado ni sugata ya gazō o arawasu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "写る",
+    "vocabulary_simplified": "うつる",
+    "definition_jp": "写真に人や物の姿が残ること。",
+    "definition_en": "A person or thing's image being captured in a photograph.",
+    "definition_romaji": "Shashin ni hito ya mono no sugata ga nokoru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "映る",
+    "vocabulary_simplified": "うつる",
+    "definition_jp": "鏡や水面、画面に姿や影が現れること。",
+    "definition_en": "A figure or shadow appearing in a mirror, on water, or on a screen.",
+    "definition_romaji": "Kagami ya suimen, gamen ni sugata ya kage ga arawareru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "うどん",
+    "vocabulary_simplified": "うどん",
+    "definition_jp": "小麦粉から作る、白くて太い日本のめん。",
+    "definition_en": "Thick white Japanese noodles made from wheat flour.",
+    "definition_romaji": "Komugiko kara tsukuru, shirokute futoi Nihon no men.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "有無",
+    "vocabulary_simplified": "うむ",
+    "definition_jp": "物事が存在するかしないかの区別。",
+    "definition_en": "The distinction of whether something exists or not.",
+    "definition_romaji": "Monogoto ga sonzai suru ka shinai ka no kubetsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "埋める",
+    "vocabulary_simplified": "うめる",
+    "definition_jp": "穴や地面の中に物を入れて隠すこと。",
+    "definition_en": "Putting something into a hole or the ground and covering it.",
+    "definition_romaji": "Ana ya jimen no naka ni mono o irete kakusu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "敬う",
+    "vocabulary_simplified": "うやまう",
+    "definition_jp": "相手を立派だと思って、礼儀正しく大切に扱うこと。",
+    "definition_en": "Regarding someone as admirable and treating them politely and with care.",
+    "definition_romaji": "Aite o rippa da to omotte, reigi tadashiku taisetsu ni atsukau koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "裏返す",
+    "vocabulary_simplified": "うらがえす",
+    "definition_jp": "表と裏を反対にすること。",
+    "definition_en": "Turning something so the front and back are reversed.",
+    "definition_romaji": "Omote to ura o hantai ni suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "裏口",
+    "vocabulary_simplified": "うらぐち",
+    "definition_jp": "建物の後ろ側にある出入り口。",
+    "definition_en": "An entrance at the back of a building.",
+    "definition_romaji": "Tatemono no ushirogawa ni aru deiriguchi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "占う",
+    "vocabulary_simplified": "うらなう",
+    "definition_jp": "星やカードなどを使って、人の運勢や将来を判断すること。",
+    "definition_en": "Judging a person's fortune or future using stars, cards, and the like.",
+    "definition_romaji": "Hoshi ya kādo nado o tsukatte, hito no unsei ya shōrai o handan suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "恨み",
+    "vocabulary_simplified": "うらみ",
+    "definition_jp": "ひどい扱いを受けて、相手を憎く思う気持ち。",
+    "definition_en": "A feeling of hatred toward someone who treated one badly.",
+    "definition_romaji": "Hidoi atsukai o ukete, aite o nikuku omou kimochi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "恨む",
+    "vocabulary_simplified": "うらむ",
+    "definition_jp": "ひどいことをした相手を、いつまでも憎み続けること。",
+    "definition_en": "Continuing to hate someone who did something terrible.",
+    "definition_romaji": "Hidoi koto o shita aite o, itsu made mo nikumitsuzukeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "羨ましい",
+    "vocabulary_simplified": "うらやましい",
+    "definition_jp": "人の恵まれた様子を見て、自分もそうなりたいと思う気持ち。",
+    "definition_en": "The feeling of seeing someone's good fortune and wanting to be like that too.",
+    "definition_romaji": "Hito no megumareta yōsu o mite, jibun mo sō naritai to omou kimochi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "羨む",
+    "vocabulary_simplified": "うらやむ",
+    "definition_jp": "他人の幸運や持ち物を見て、自分も欲しいと思うこと。",
+    "definition_en": "Seeing another's luck or possessions and wanting them for oneself.",
+    "definition_romaji": "Tanin no kōun ya mochimono o mite, jibun mo hoshii to omou koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "売上",
+    "vocabulary_simplified": "うりあげ",
+    "definition_jp": "商品を売って得た金額の合計。",
+    "definition_en": "The total amount of money obtained from selling goods.",
+    "definition_romaji": "Shōhin o utte eta kingaku no gōkei.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "売り切れ",
+    "vocabulary_simplified": "うりきれ",
+    "definition_jp": "商品が全部売れてしまって、残りがない状態。",
+    "definition_en": "A state where all the goods have been sold and none remain.",
+    "definition_romaji": "Shōhin ga zenbu urete shimatte, nokori ga nai jōtai.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "売り切れる",
+    "vocabulary_simplified": "うりきれる",
+    "definition_jp": "用意した商品が残らず売れてしまうこと。",
+    "definition_en": "All the prepared goods being sold out completely.",
+    "definition_romaji": "Yōi shita shōhin ga nokorazu urete shimau koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "売行き",
+    "vocabulary_simplified": "うれゆき",
+    "definition_jp": "商品がどれくらい売れるかという状態。",
+    "definition_en": "The state of how well goods are selling.",
+    "definition_romaji": "Shōhin ga dore kurai ureru ka to iu jōtai.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "うろうろ",
+    "vocabulary_simplified": "うろうろ",
+    "definition_jp": "目的もなく、同じ辺りを行ったり来たりする様子。",
+    "definition_en": "Wandering back and forth around the same area without purpose.",
+    "definition_romaji": "Mokuteki mo naku, onaji atari o ittari kitari suru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "運河",
+    "vocabulary_simplified": "うんが",
+    "definition_jp": "船を通すために人工的に作った水路。",
+    "definition_en": "A waterway built artificially for ships to pass through.",
+    "definition_romaji": "Fune o tōsu tame ni jinkōteki ni tsukutta suiro.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "うんと",
+    "vocabulary_simplified": "うんと",
+    "definition_jp": "数や量、程度が非常に大きい様子。",
+    "definition_en": "To a very large number, amount, or degree.",
+    "definition_romaji": "Kazu ya ryō, teido ga hijō ni ōkii yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "英文",
+    "vocabulary_simplified": "えいぶん",
+    "definition_jp": "英語を使って書かれた文章や文。",
+    "definition_en": "Text or sentences written in English.",
+    "definition_romaji": "Eigo o tsukatte kakareta bunshō ya bun.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "英和",
+    "vocabulary_simplified": "えいわ",
+    "definition_jp": "英語の言葉を日本語で説明した辞書の形式。",
+    "definition_en": "A dictionary format explaining English words in Japanese.",
+    "definition_romaji": "Eigo no kotoba o Nihongo de setsumei shita jisho no keishiki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "ええと",
+    "vocabulary_simplified": "ええと",
+    "definition_jp": "言葉に詰まって考えるときに出る掛け声。",
+    "definition_en": "A filler uttered when pausing to think.",
+    "definition_romaji": "Kotoba ni tsumatte kangaeru toki ni deru kakegoe.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "液体",
+    "vocabulary_simplified": "えきたい",
+    "definition_jp": "水や油のように、形が決まらず流れる物質。",
+    "definition_en": "A substance like water or oil that flows without fixed shape.",
+    "definition_romaji": "Mizu ya abura no yō ni, katachi ga kimarazu nagareru busshitsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "エチケット",
+    "vocabulary_simplified": "エチケット",
+    "definition_jp": "人と接するときに守るべき礼儀や作法。",
+    "definition_en": "Manners and courtesy to observe when dealing with people.",
+    "definition_romaji": "Hito to sessuru toki ni mamoru beki reigi ya sahō.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "絵の具",
+    "vocabulary_simplified": "えのぐ",
+    "definition_jp": "絵をかくときに使う、色のついた材料。",
+    "definition_en": "Colored material used for painting pictures.",
+    "definition_romaji": "E o kaku toki ni tsukau, iro no tsuita zairyō.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "エプロン",
+    "vocabulary_simplified": "エプロン",
+    "definition_jp": "服が汚れないように体の前に着ける布。",
+    "definition_en": "A cloth worn over the front of the body to keep clothes clean.",
+    "definition_romaji": "Fuku ga yogorenai yō ni karada no mae ni tsukeru nuno.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "偉い",
+    "vocabulary_simplified": "えらい",
+    "definition_jp": "地位や能力が高く、尊敬に値する様子。",
+    "definition_en": "High in status or ability and worthy of respect.",
+    "definition_romaji": "Chii ya nōryoku ga takaku, sonkei ni ataisuru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "宴会",
+    "vocabulary_simplified": "えんかい",
+    "definition_jp": "大勢で酒や料理を楽しむ集まり。",
+    "definition_en": "A gathering where many people enjoy drinks and food.",
+    "definition_romaji": "Ōzei de sake ya ryōri o tanoshimu atsumari.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "園芸",
+    "vocabulary_simplified": "えんげい",
+    "definition_jp": "庭や鉢で草花や野菜を育てる技術や趣味。",
+    "definition_en": "The skill or hobby of growing flowers and vegetables in gardens or pots.",
+    "definition_romaji": "Niwa ya hachi de kusabana ya yasai o sodateru gijutsu ya shumi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "演劇",
+    "vocabulary_simplified": "えんげき",
+    "definition_jp": "俳優が舞台の上で物語を演じて見せる芸術。",
+    "definition_en": "An art in which actors perform a story on stage.",
+    "definition_romaji": "Haiyū ga butai no ue de monogatari o enjite miseru geijutsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "円周",
+    "vocabulary_simplified": "えんしゅう",
+    "definition_jp": "円のまわりを一回りした線の長さ。",
+    "definition_en": "The length of the line going once around a circle.",
+    "definition_romaji": "En no mawari o hitomawari shita sen no nagasa.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "遠足",
+    "vocabulary_simplified": "えんそく",
+    "definition_jp": "学校などで、日帰りで少し遠くへ出かける行事。",
+    "definition_en": "A school event of going somewhat far on a day trip.",
+    "definition_romaji": "Gakkō nado de, higaeri de sukoshi tōku e dekakeru gyōji.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "延長",
+    "vocabulary_simplified": "えんちょう",
+    "definition_jp": "決められた時間や期間をさらに延ばすこと。",
+    "definition_en": "Extending a set time or period further.",
+    "definition_romaji": "Kimerareta jikan ya kikan o sara ni nobasu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "煙突",
+    "vocabulary_simplified": "えんとつ",
+    "definition_jp": "煙を外へ逃がすために立てた筒。",
+    "definition_en": "A pipe erected to let smoke escape outside.",
+    "definition_romaji": "Kemuri o soto e nigasu tame ni tateta tsutsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "追い掛ける",
+    "vocabulary_simplified": "おいかける",
+    "definition_jp": "先へ行く人や動物の後を急いで追うこと。",
+    "definition_en": "Hurrying after a person or animal that has gone ahead.",
+    "definition_romaji": "Saki e iku hito ya dōbutsu no ato o isoide ou koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "追い越す",
+    "vocabulary_simplified": "おいこす",
+    "definition_jp": "前を進む人や車に後ろから並んで前へ出ること。",
+    "definition_en": "Coming up from behind and getting ahead of a person or car in front.",
+    "definition_romaji": "Mae o susumu hito ya kuruma ni ushiro kara narande mae e deru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "オイル",
+    "vocabulary_simplified": "オイル",
+    "definition_jp": "機械や調理などに使う、さらさらした油。",
+    "definition_en": "Oil used for machines, cooking, and so on.",
+    "definition_romaji": "Kikai ya chōri nado ni tsukau, sarasara shita abura.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "応援",
+    "vocabulary_simplified": "おうえん",
+    "definition_jp": "声を掛けたり力を貸したりして、人を励まし助けること。",
+    "definition_en": "Encouraging and helping someone by cheering or lending support.",
+    "definition_romaji": "Koe o kaketari chikara o kashitari shite, hito o hagemashi tasukeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "王女",
+    "vocabulary_simplified": "おうじょ",
+    "definition_jp": "国の王の娘にあたる身分の高い女性。",
+    "definition_en": "A high-born woman who is the daughter of a king.",
+    "definition_romaji": "Kuni no ō no musume ni ataru mibun no takai josei.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "応ずる",
+    "vocabulary_simplified": "おうずる",
+    "definition_jp": "呼びかけや求めに答えて、それを受け入れること。",
+    "definition_en": "Answering a call or request and accepting it.",
+    "definition_romaji": "Yobikake ya motome ni kotaete, sore o ukeireru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "応接",
+    "vocabulary_simplified": "おうせつ",
+    "definition_jp": "訪ねて来た客に会って、もてなすこと。",
+    "definition_en": "Meeting and entertaining visitors.",
+    "definition_romaji": "Tazunete kita kyaku ni atte, motenasu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "応対",
+    "vocabulary_simplified": "おうたい",
+    "definition_jp": "相手の話や用件を聞いて、受け答えをすること。",
+    "definition_en": "Listening to someone's business and responding to them.",
+    "definition_romaji": "Aite no hanashi ya yōken o kiite, ukekotae o suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "往復",
+    "vocabulary_simplified": "おうふく",
+    "definition_jp": "行きと帰りの両方の道のりを移動すること。",
+    "definition_en": "Traveling both the way there and the way back.",
+    "definition_romaji": "Iki to kaeri no ryōhō no michinori o idō suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "欧米",
+    "vocabulary_simplified": "おうべい",
+    "definition_jp": "ヨーロッパとアメリカの国々。",
+    "definition_en": "The countries of Europe and America.",
+    "definition_romaji": "Yōroppa to Amerika no kuniguni.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "応用",
+    "vocabulary_simplified": "おうよう",
+    "definition_jp": "学んだ知識や理論を実際の場面で役立てること。",
+    "definition_en": "Putting learned knowledge or theory to use in real situations.",
+    "definition_romaji": "Mananda chishiki ya riron o jissai no bamen de yakudateru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "オーケストラ",
+    "vocabulary_simplified": "オーケストラ",
+    "definition_jp": "弦楽器や管楽器など多くの楽器で演奏する大きな楽団。",
+    "definition_en": "A large ensemble performing with many instruments such as strings and winds.",
+    "definition_romaji": "Gengakki ya kangakki nado ōku no gakki de ensō suru ōkina gakudan.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おおざっぱ",
+    "vocabulary_simplified": "おおざっぱ",
+    "definition_jp": "細かい点まで気を配らず、大まかな様子。",
+    "definition_en": "Rough and not attentive to fine details.",
+    "definition_romaji": "Komakai ten made ki o kubarazu, ōmaka na yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "大通り",
+    "vocabulary_simplified": "おおどおり",
+    "definition_jp": "町の中心を走る、幅の広い道路。",
+    "definition_en": "A wide road running through the center of town.",
+    "definition_romaji": "Machi no chūshin o hashiru, haba no hiroi dōro.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "オートメーション",
+    "vocabulary_simplified": "オートメーション",
+    "definition_jp": "機械が人の手を借りずに、自動で作業を行う仕組み。",
+    "definition_en": "A system in which machines work automatically without human hands.",
+    "definition_romaji": "Kikai ga hito no te o karizu ni, jidō de sagyō o okonau shikumi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "オーバーコート",
+    "vocabulary_simplified": "オーバーコート",
+    "definition_jp": "寒い季節に服の一番上に着る長い上着。",
+    "definition_en": "A long outer garment worn over one's clothes in the cold season.",
+    "definition_romaji": "Samui kisetsu ni fuku no ichiban ue ni kiru nagai uwagi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "大凡",
+    "vocabulary_simplified": "おおよそ",
+    "definition_jp": "細かい数字は別にして、だいたいの程度。",
+    "definition_en": "A rough degree, leaving aside exact figures.",
+    "definition_romaji": "Komakai sūji wa betsu ni shite, daitai no teido.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "お帰り",
+    "vocabulary_simplified": "おかえり",
+    "definition_jp": "外出から戻った人を迎えるときのあいさつ。",
+    "definition_en": "A greeting welcoming someone back from going out.",
+    "definition_romaji": "Gaishutsu kara modotta hito o mukaeru toki no aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おかけください",
+    "vocabulary_simplified": "おかけください",
+    "definition_jp": "客などに席へ座るように勧める丁寧な言い方。",
+    "definition_en": "A polite way of inviting a guest to take a seat.",
+    "definition_romaji": "Kyaku nado ni seki e suwaru yō ni susumeru teinei na iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おかげさまで",
+    "vocabulary_simplified": "おかげさまで",
+    "definition_jp": "相手の助けに感謝しながら、無事を伝えるあいさつ。",
+    "definition_en": "A greeting conveying that one is well, with thanks for the other's help.",
+    "definition_romaji": "Aite no tasuke ni kansha shinagara, buji o tsutaeru aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おかず",
+    "vocabulary_simplified": "おかず",
+    "definition_jp": "ご飯と一緒に食べる料理。",
+    "definition_en": "Dishes eaten together with rice.",
+    "definition_romaji": "Gohan to issho ni taberu ryōri.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "拝む",
+    "vocabulary_simplified": "おがむ",
+    "definition_jp": "手を合わせて、神や仏に祈ること。",
+    "definition_en": "Putting one's hands together and praying to gods or Buddha.",
+    "definition_romaji": "Te o awasete, kami ya hotoke ni inoru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "お代わり",
+    "vocabulary_simplified": "おかわり",
+    "definition_jp": "同じ飲食物をもう一杯もらうこと。",
+    "definition_en": "Getting another serving of the same food or drink.",
+    "definition_romaji": "Onaji inshokubutsu o mō ippai morau koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "補う",
+    "vocabulary_simplified": "おぎなう",
+    "definition_jp": "足りない部分を付け加えて満たすこと。",
+    "definition_en": "Adding to and filling in what is lacking.",
+    "definition_romaji": "Tarinai bubun o tsukekuwaete mitasu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おきのどくに",
+    "vocabulary_simplified": "おきのどくに",
+    "definition_jp": "不幸にあった相手に同情を伝える言葉。",
+    "definition_en": "Words expressing sympathy to someone who has met misfortune.",
+    "definition_romaji": "Fukō ni atta aite ni dōjō o tsutaeru kotoba.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "屋外",
+    "vocabulary_simplified": "おくがい",
+    "definition_jp": "建物の中ではなく、外の開けた場所。",
+    "definition_en": "An open place outside, not inside a building.",
+    "definition_romaji": "Tatemono no naka de wa naku, soto no hiraketa basho.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おくさん",
+    "vocabulary_simplified": "おくさん",
+    "definition_jp": "他人の妻を敬って呼ぶ言い方。",
+    "definition_en": "A respectful way of referring to another person's wife.",
+    "definition_romaji": "Tanin no tsuma o uyamatte yobu iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "送り仮名",
+    "vocabulary_simplified": "おくりがな",
+    "definition_jp": "漢字の後に付けて読み方を確かにする仮名。",
+    "definition_en": "Kana attached after a kanji to fix its reading.",
+    "definition_romaji": "Kanji no ato ni tsukete yomikata o tashika ni suru kana.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おげんきで",
+    "vocabulary_simplified": "おげんきで",
+    "definition_jp": "別れる相手の健康を祈って言うあいさつ。",
+    "definition_en": "A farewell greeting wishing for the other's health.",
+    "definition_romaji": "Wakareru aite no kenkō o inotte iu aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "怠る",
+    "vocabulary_simplified": "おこたる",
+    "definition_jp": "しなければならないことをなまけて、しないでおくこと。",
+    "definition_en": "Neglecting to do what must be done out of laziness.",
+    "definition_romaji": "Shinakereba naranai koto o namakete, shinaide oku koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "押える",
+    "vocabulary_simplified": "おさえる",
+    "definition_jp": "動かないように上から力を加えて止めること。",
+    "definition_en": "Applying force from above to hold something still.",
+    "definition_romaji": "Ugokanai yō ni ue kara chikara o kuwaete tomeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おさきに",
+    "vocabulary_simplified": "おさきに",
+    "definition_jp": "人より先に帰るときなどに言う軽いあいさつ。",
+    "definition_en": "A light greeting said when leaving before others.",
+    "definition_romaji": "Hito yori saki ni kaeru toki nado ni iu karui aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "納める",
+    "vocabulary_simplified": "おさめる",
+    "definition_jp": "金や品物を決められた相手にきちんと渡すこと。",
+    "definition_en": "Duly handing over money or goods to the designated party.",
+    "definition_romaji": "Kane ya shinamono o kimerareta aite ni kichinto watasu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "治める",
+    "vocabulary_simplified": "おさめる",
+    "definition_jp": "国や地域を支配して、平和な状態に保つこと。",
+    "definition_en": "Ruling a country or region and keeping it peaceful.",
+    "definition_romaji": "Kuni ya chiiki o shihai shite, heiwa na jōtai ni tamotsu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "惜しい",
+    "vocabulary_simplified": "おしい",
+    "definition_jp": "失うのが残念で、もったいなく感じる様子。",
+    "definition_en": "Feeling that a loss is regrettable and a waste.",
+    "definition_romaji": "Ushinau no ga zannen de, mottainaku kanjiru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "御辞儀",
+    "vocabulary_simplified": "おじぎ",
+    "definition_jp": "あいさつとして、頭を下げる動作。",
+    "definition_en": "The act of bowing one's head as a greeting.",
+    "definition_romaji": "Aisatsu to shite, atama o sageru dōsa.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "伯父さん",
+    "vocabulary_simplified": "おじさん",
+    "definition_jp": "父や母の兄にあたる男の親戚を呼ぶ言い方。",
+    "definition_en": "A term for the male relative who is one's parent's older brother.",
+    "definition_romaji": "Chichi ya haha no ani ni ataru otoko no shinseki o yobu iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "小父さん",
+    "vocabulary_simplified": "おじさん",
+    "definition_jp": "よその中年の男の人を親しんで呼ぶ言い方。",
+    "definition_en": "A familiar term for an unrelated middle-aged man.",
+    "definition_romaji": "Yoso no chūnen no otoko no hito o shitashinde yobu iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "叔父さん",
+    "vocabulary_simplified": "おじさん",
+    "definition_jp": "父や母の弟にあたる男の親戚を呼ぶ言い方。",
+    "definition_en": "A term for the male relative who is one's parent's younger brother.",
+    "definition_romaji": "Chichi ya haha no otōto ni ataru otoko no shinseki o yobu iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おしゃれ",
+    "vocabulary_simplified": "おしゃれ",
+    "definition_jp": "服装や髪型を美しく飾ること、またそれが好きな人。",
+    "definition_en": "Dressing up one's clothes and hair beautifully, or a person who likes doing so.",
+    "definition_romaji": "Fukusō ya kamigata o utsukushiku kazaru koto, mata sore ga suki na hito.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おじゃまします",
+    "vocabulary_simplified": "おじゃまします",
+    "definition_jp": "人の家に入るときに言う丁寧なあいさつ。",
+    "definition_en": "A polite greeting said when entering someone's home.",
+    "definition_romaji": "Hito no ie ni hairu toki ni iu teinei na aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "教わる",
+    "vocabulary_simplified": "おそわる",
+    "definition_jp": "先生などから知識ややり方を学ぶこと。",
+    "definition_en": "Learning knowledge or methods from a teacher or the like.",
+    "definition_romaji": "Sensei nado kara chishiki ya yarikata o manabu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おだいじに",
+    "vocabulary_simplified": "おだいじに",
+    "definition_jp": "病気やけがをした人の回復を祈るあいさつ。",
+    "definition_en": "A greeting wishing recovery to someone sick or injured.",
+    "definition_romaji": "Byōki ya kega o shita hito no kaifuku o inoru aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "落着く",
+    "vocabulary_simplified": "おちつく",
+    "definition_jp": "気持ちの乱れが静まって、穏やかになること。",
+    "definition_en": "One's agitation subsiding and becoming calm.",
+    "definition_romaji": "Kimochi no midare ga shizumatte, odayaka ni naru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "御手洗",
+    "vocabulary_simplified": "おてあらい",
+    "definition_jp": "神社の入り口で、参拝の前に手や口を清める水の場所。",
+    "definition_en": "A place with water at a shrine entrance for purifying hands and mouth before worship.",
+    "definition_romaji": "Jinja no iriguchi de, sanpai no mae ni te ya kuchi o kiyomeru mizu no basho.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "お出掛け",
+    "vocabulary_simplified": "おでかけ",
+    "definition_jp": "家を離れて外へ出ること。",
+    "definition_en": "Leaving home and going out.",
+    "definition_romaji": "Ie o hanarete soto e deru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "お手伝いさん",
+    "vocabulary_simplified": "おてつだいさん",
+    "definition_jp": "家に雇われて、家事を仕事として行う人。",
+    "definition_en": "A person employed in a home who does housework as a job.",
+    "definition_romaji": "Ie ni yatowarete, kaji o shigoto to shite okonau hito.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おどかす",
+    "vocabulary_simplified": "おどかす",
+    "definition_jp": "相手を怖がらせたり、急に驚かせたりすること。",
+    "definition_en": "Scaring someone or startling them suddenly.",
+    "definition_romaji": "Aite o kowagarasetari, kyū ni odorokasetari suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "落し物",
+    "vocabulary_simplified": "おとしもの",
+    "definition_jp": "気づかないうちにどこかへ落として失った持ち物。",
+    "definition_en": "A belonging lost by dropping it somewhere without noticing.",
+    "definition_romaji": "Kizukanai uchi ni doko ka e otoshite ushinatta mochimono.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おととい",
+    "vocabulary_simplified": "おととい",
+    "definition_jp": "今日から二日前にあたる日。",
+    "definition_en": "The day two days before today.",
+    "definition_romaji": "Kyō kara futsuka mae ni ataru hi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "2"
+  },
+  {
+    "vocabulary_original": "おととし",
+    "vocabulary_simplified": "おととし",
+    "definition_jp": "今年の二年前にあたる年。",
+    "definition_en": "The year two years before this year.",
+    "definition_romaji": "Kotoshi no ninen mae ni ataru toshi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おとなしい",
+    "vocabulary_simplified": "おとなしい",
+    "definition_jp": "性格が穏やかで、静かに従う様子。",
+    "definition_en": "Gentle in character and quietly obedient.",
+    "definition_romaji": "Seikaku ga odayaka de, shizuka ni shitagau yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "驚かす",
+    "vocabulary_simplified": "おどろかす",
+    "definition_jp": "思いがけないことをして、人をびっくりさせること。",
+    "definition_en": "Doing something unexpected and startling people.",
+    "definition_romaji": "Omoigakenai koto o shite, hito o bikkuri saseru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おねがいします",
+    "vocabulary_simplified": "おねがいします",
+    "definition_jp": "人に何かを頼むときに添える丁寧な言葉。",
+    "definition_en": "A polite phrase added when asking someone for something.",
+    "definition_romaji": "Hito ni nani ka o tanomu toki ni soeru teinei na kotoba.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "各々",
+    "vocabulary_simplified": "おのおの",
+    "definition_jp": "二人以上の人や物の、それぞれ一つ一つ。",
+    "definition_en": "Each one of two or more people or things.",
+    "definition_romaji": "Futari ijō no hito ya mono no, sorezore hitotsu hitotsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "伯母さん",
+    "vocabulary_simplified": "おばさん",
+    "definition_jp": "父や母の姉にあたる女の親戚を呼ぶ言い方。",
+    "definition_en": "A term for the female relative who is one's parent's older sister.",
+    "definition_romaji": "Chichi ya haha no ane ni ataru onna no shinseki o yobu iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "叔母さん",
+    "vocabulary_simplified": "おばさん",
+    "definition_jp": "父や母の妹にあたる女の親戚を呼ぶ言い方。",
+    "definition_en": "A term for the female relative who is one's parent's younger sister.",
+    "definition_romaji": "Chichi ya haha no imōto ni ataru onna no shinseki o yobu iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おはよう",
+    "vocabulary_simplified": "おはよう",
+    "definition_jp": "朝、人に会ったときに交わすあいさつ。",
+    "definition_en": "A greeting exchanged when meeting someone in the morning.",
+    "definition_romaji": "Asa, hito ni atta toki ni kawasu aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "お参り",
+    "vocabulary_simplified": "おまいり",
+    "definition_jp": "神社や寺、墓に行って祈ること。",
+    "definition_en": "Going to a shrine, temple, or grave to pray.",
+    "definition_romaji": "Jinja ya tera, haka ni itte inoru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おまたせしました",
+    "vocabulary_simplified": "おまたせしました",
+    "definition_jp": "待ってくれた相手に謝る気持ちで言うあいさつ。",
+    "definition_en": "A greeting said apologetically to someone kept waiting.",
+    "definition_romaji": "Matte kureta aite ni ayamaru kimochi de iu aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おまちください",
+    "vocabulary_simplified": "おまちください",
+    "definition_jp": "相手にしばらく待つように頼む丁寧な言い方。",
+    "definition_en": "A polite way of asking someone to wait a moment.",
+    "definition_romaji": "Aite ni shibaraku matsu yō ni tanomu teinei na iikata.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おまちどおさま",
+    "vocabulary_simplified": "おまちどおさま",
+    "definition_jp": "待たせた相手にわびる気持ちを込めて言う言葉。",
+    "definition_en": "Words said with apology to someone one has kept waiting.",
+    "definition_romaji": "Mataseta aite ni wabiru kimochi o komete iu kotoba.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おめでたい",
+    "vocabulary_simplified": "おめでたい",
+    "definition_jp": "結婚や出産など、祝うのにふさわしい様子。",
+    "definition_en": "Suitable for celebration, such as a marriage or birth.",
+    "definition_romaji": "Kekkon ya shussan nado, iwau no ni fusawashii yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "思い掛けない",
+    "vocabulary_simplified": "おもいがけない",
+    "definition_jp": "予想もしていなかった様子。",
+    "definition_en": "Completely unexpected.",
+    "definition_romaji": "Yosō mo shite inakatta yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "思い込む",
+    "vocabulary_simplified": "おもいこむ",
+    "definition_jp": "本当かどうか確かめずに、そうだと固く信じること。",
+    "definition_en": "Firmly believing something is so without verifying it.",
+    "definition_romaji": "Hontō ka dō ka tashikamezu ni, sō da to kataku shinjiru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "思いっ切り",
+    "vocabulary_simplified": "おもいっきり",
+    "definition_jp": "力や気持ちを抑えず、十分に出し切る様子。",
+    "definition_en": "Letting out one's strength or feelings fully, without holding back.",
+    "definition_romaji": "Chikara ya kimochi o osaezu, jūbun ni dashikiru yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "思い付く",
+    "vocabulary_simplified": "おもいつく",
+    "definition_jp": "新しい考えや方法が、ふと頭に浮かぶこと。",
+    "definition_en": "A new idea or method suddenly coming to mind.",
+    "definition_romaji": "Atarashii kangae ya hōhō ga, futo atama ni ukabu koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "重たい",
+    "vocabulary_simplified": "おもたい",
+    "definition_jp": "目方が大きくて、持つのに力が必要な様子。",
+    "definition_en": "Heavy in weight, requiring strength to hold.",
+    "definition_romaji": "Mekata ga ōkikute, motsu no ni chikara ga hitsuyō na yōsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おやすみ",
+    "vocabulary_simplified": "おやすみ",
+    "definition_jp": "寝る前に交わす別れのあいさつ。",
+    "definition_en": "A parting greeting exchanged before going to sleep.",
+    "definition_romaji": "Neru mae ni kawasu wakare no aisatsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "おやつ",
+    "vocabulary_simplified": "おやつ",
+    "definition_jp": "昼過ぎなどに食べる軽い食べ物や菓子。",
+    "definition_en": "A light snack or sweets eaten in the afternoon.",
+    "definition_romaji": "Hirusugi nado ni taberu karui tabemono ya kashi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "親指",
+    "vocabulary_simplified": "おやゆび",
+    "definition_jp": "手足の指の中で、一番太い指。",
+    "definition_en": "The thickest of the fingers and toes.",
+    "definition_romaji": "Teashi no yubi no naka de, ichiban futoi yubi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "オルガン",
+    "vocabulary_simplified": "オルガン",
+    "definition_jp": "鍵盤を押して、管に空気を送って鳴らす楽器。",
+    "definition_en": "A keyboard instrument sounded by sending air through pipes.",
+    "definition_romaji": "Kenban o oshite, kuda ni kūki o okutte narasu gakki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "卸す",
+    "vocabulary_simplified": "おろす",
+    "definition_jp": "問屋が商品を小売店にまとめて売ること。",
+    "definition_en": "A wholesaler selling goods in bulk to retailers.",
+    "definition_romaji": "Ton'ya ga shōhin o kouriten ni matomete uru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "恩恵",
+    "vocabulary_simplified": "おんけい",
+    "definition_jp": "自然や人から受ける、ありがたい恵みや利益。",
+    "definition_en": "Welcome blessings or benefits received from nature or people.",
+    "definition_romaji": "Shizen ya hito kara ukeru, arigatai megumi ya rieki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "温室",
+    "vocabulary_simplified": "おんしつ",
+    "definition_jp": "植物を寒さから守って育てるための、ガラス張りの建物。",
+    "definition_en": "A glass building for growing plants protected from the cold.",
+    "definition_romaji": "Shokubutsu o samusa kara mamotte sodateru tame no, garasubari no tatemono.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "温泉",
+    "vocabulary_simplified": "おんせん",
+    "definition_jp": "地中から湧き出る熱い湯、またそれを使った入浴施設。",
+    "definition_en": "Hot water welling up from the ground, or bathing facilities using it.",
+    "definition_romaji": "Chichū kara wakideru atsui yu, mata sore o tsukatta nyūyoku shisetsu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "温帯",
+    "vocabulary_simplified": "おんたい",
+    "definition_jp": "暑すぎも寒すぎもしない、穏やかな気候の地域。",
+    "definition_en": "A region with a mild climate, neither too hot nor too cold.",
+    "definition_romaji": "Atsusugi mo samusugi mo shinai, odayaka na kikō no chiiki.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "御中",
+    "vocabulary_simplified": "おんちゅう",
+    "definition_jp": "会社や団体へ手紙を出すとき、宛名に添える敬称。",
+    "definition_en": "An honorific added to the address when writing to a company or organization.",
+    "definition_romaji": "Kaisha ya dantai e tegami o dasu toki, atena ni soeru keishō.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "女の人",
+    "vocabulary_simplified": "おんなのひと",
+    "definition_jp": "男性ではなく、大人の女性。",
+    "definition_en": "An adult female, as opposed to a man.",
+    "definition_romaji": "Dansei de wa naku, otona no josei.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "蚊",
+    "vocabulary_simplified": "か",
+    "definition_jp": "人や動物の血を吸う、羽のある小さな虫。",
+    "definition_en": "A small winged insect that sucks the blood of people and animals.",
+    "definition_romaji": "Hito ya dōbutsu no chi o suu, hane no aru chiisana mushi.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "カーブ",
+    "vocabulary_simplified": "カーブ",
+    "definition_jp": "道などが曲がっている部分、また曲がること。",
+    "definition_en": "A bent section of a road or the act of curving.",
+    "definition_romaji": "Michi nado ga magatte iru bubun, mata magaru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "貝",
+    "vocabulary_simplified": "かい",
+    "definition_jp": "固い殻を持ち、水の中にすむ小さな生き物。",
+    "definition_en": "A small creature with a hard shell that lives in the water.",
+    "definition_romaji": "Katai kara o mochi, mizu no naka ni sumu chiisana ikimono.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "開会",
+    "vocabulary_simplified": "かいかい",
+    "definition_jp": "会議や大会などの集まりを始めること。",
+    "definition_en": "Beginning a gathering such as a meeting or convention.",
+    "definition_romaji": "Kaigi ya taikai nado no atsumari o hajimeru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "会館",
+    "vocabulary_simplified": "かいかん",
+    "definition_jp": "集会や行事のために建てられた建物。",
+    "definition_en": "A building constructed for assemblies and events.",
+    "definition_romaji": "Shūkai ya gyōji no tame ni taterareta tatemono.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "改札",
+    "vocabulary_simplified": "かいさつ",
+    "definition_jp": "駅の出入り口で乗車券を確かめること、またその場所。",
+    "definition_en": "Checking tickets at a station entrance, or the place where this is done.",
+    "definition_romaji": "Eki no deiriguchi de jōshaken o tashikameru koto, mata sono basho.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "解散",
+    "vocabulary_simplified": "かいさん",
+    "definition_jp": "集まっていた人々が別れて、ばらばらになること。",
+    "definition_en": "People who had gathered parting and scattering.",
+    "definition_romaji": "Atsumatte ita hitobito ga wakarete, barabara ni naru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "海水浴",
+    "vocabulary_simplified": "かいすいよく",
+    "definition_jp": "夏に海へ行って、泳いだり遊んだりすること。",
+    "definition_en": "Going to the sea in summer to swim and play.",
+    "definition_romaji": "Natsu ni umi e itte, oyoidari asondari suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "回数",
+    "vocabulary_simplified": "かいすう",
+    "definition_jp": "同じ物事が何度行われたかという数。",
+    "definition_en": "The number of times something has been done.",
+    "definition_romaji": "Onaji monogoto ga nando okonawareta ka to iu kazu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "回数券",
+    "vocabulary_simplified": "かいすうけん",
+    "definition_jp": "乗り物などで何度も使えるように、まとめてつづった切符。",
+    "definition_en": "A book of tickets bound together for repeated use on transport and the like.",
+    "definition_romaji": "Norimono nado de nando mo tsukaeru yō ni, matomete tsuzutta kippu.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  },
+  {
+    "vocabulary_original": "改正",
+    "vocabulary_simplified": "かいせい",
+    "definition_jp": "法律や規則を部分的に直して、より良くすること。",
+    "definition_en": "Partially revising laws or rules to improve them.",
+    "definition_romaji": "Hōritsu ya kisoku o bubunteki ni naoshite, yori yoku suru koto.",
+    "p_tag": "JLPT_N2",
+    "s_tag": "3"
+  }
+]

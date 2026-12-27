@@ -1,0 +1,151 @@
+{
+  "word": "留学生",
+  "reading": "りゅうがくせい",
+  "english": "international student, exchange student",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_留学生.mp3",
+  "jmdict": {
+    "original": "留学生",
+    "hiragana": "りゅうがくせい",
+    "englishTranslations": [
+      "international student, exchange student"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "留",
+      "meanings": [
+        "detain",
+        "fasten",
+        "halt",
+        "stop"
+      ],
+      "onReadings": [
+        "リュウ",
+        "ル"
+      ],
+      "kunReadings": [
+        "と.める",
+        "と.まる",
+        "とど.める",
+        "とど.まる",
+        "るうぶる"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "5"
+    },
+    {
+      "character": "学",
+      "meanings": [
+        "study",
+        "learning",
+        "science"
+      ],
+      "onReadings": [
+        "ガク"
+      ],
+      "kunReadings": [
+        "まな.ぶ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "生",
+      "meanings": [
+        "life",
+        "genuine",
+        "birth"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "い.きる",
+        "い.かす",
+        "い.ける",
+        "う.まれる",
+        "うま.れる",
+        "う.まれ",
+        "うまれ",
+        "う.む",
+        "お.う",
+        "は.える",
+        "は.やす",
+        "き",
+        "なま",
+        "なま-",
+        "な.る",
+        "な.す",
+        "む.す",
+        "-う"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は日本の大学で留学生として勉強しています。",
+      "romaji": "Kare wa Nihon no daigaku de ryūgakusei to shite benkyō shiteimasu.",
+      "english": "He is studying as an international student at a Japanese university."
+    }
+  ],
+  "synonyms": {
+    "word": "留学生",
+    "meaning": "international student, exchange student",
+    "readings": [
+      "りゅうがくせい"
+    ],
+    "children": [
+      {
+        "word": "留学",
+        "readings": [
+          "りゅうがく"
+        ],
+        "meaning": "studying abroad",
+        "usage": "The act of studying abroad",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "留学生",
+    "meaning": "international student, exchange student",
+    "readings": [
+      "りゅうがくせい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "留学生",
+    "meaning": "international student, exchange student",
+    "readings": [
+      "りゅうがくせい"
+    ],
+    "children": [
+      {
+        "word": "日本の留学生",
+        "readings": [
+          "にほんのりゅうがくせい"
+        ],
+        "meaning": "an international student in Japan",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:45:24.882Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

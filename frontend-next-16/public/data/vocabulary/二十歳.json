@@ -1,0 +1,148 @@
+{
+  "word": "二十歳",
+  "reading": "はたち",
+  "english": "20 years old",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_二十歳.mp3",
+  "jmdict": {
+    "original": "二十歳",
+    "hiragana": "はたち",
+    "englishTranslations": [
+      "20 years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "二",
+      "meanings": [
+        "two",
+        "two radical (no. 7)"
+      ],
+      "onReadings": [
+        "ニ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "ふた",
+        "ふた.つ",
+        "ふたたび"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "十",
+      "meanings": [
+        "ten"
+      ],
+      "onReadings": [
+        "ジュウ",
+        "ジッ",
+        "ジュッ"
+      ],
+      "kunReadings": [
+        "とお",
+        "と",
+        "そ"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "歳",
+      "meanings": [
+        "year-end",
+        "age",
+        "occasion",
+        "opportunity"
+      ],
+      "onReadings": [
+        "サイ",
+        "セイ"
+      ],
+      "kunReadings": [
+        "とし",
+        "とせ",
+        "よわい"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は二十歳になって、大学に入学しました。",
+      "romaji": "Kare wa hatachi ni natte, daigaku ni nyūgaku shimashita.",
+      "english": "He turned twenty and enrolled in university."
+    },
+    {
+      "japanese": "彼女は二十歳の誕生日を迎えます。",
+      "romaji": "Kanojo wa hatachi no tanjoubi o mukaemasu.",
+      "english": "She will celebrate her twentieth birthday."
+    }
+  ],
+  "synonyms": {
+    "word": "二十歳",
+    "meaning": "20 years old",
+    "readings": [
+      "はたち"
+    ],
+    "children": [
+      {
+        "word": "成人",
+        "readings": [
+          "せいじん"
+        ],
+        "meaning": "adult",
+        "usage": "Legal adulthood",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "二十歳",
+    "meaning": "20 years old",
+    "readings": [
+      "はたち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "二十歳",
+    "meaning": "20 years old",
+    "readings": [
+      "はたち"
+    ],
+    "children": [
+      {
+        "word": "二十歳になる",
+        "readings": [
+          "はたちになる"
+        ],
+        "meaning": "to turn twenty",
+        "children": []
+      },
+      {
+        "word": "二十歳の誕生日",
+        "readings": [
+          "はたちのたんじょうび"
+        ],
+        "meaning": "twentieth birthday",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:10:29.734Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

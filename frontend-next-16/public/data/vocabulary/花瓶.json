@@ -1,0 +1,113 @@
+{
+  "word": "花瓶",
+  "reading": "かびん",
+  "english": "vase",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_花瓶.mp3",
+  "jmdict": {
+    "original": "花瓶",
+    "hiragana": "かびん",
+    "englishTranslations": [
+      "vase"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "花",
+      "meanings": [
+        "flower"
+      ],
+      "onReadings": [
+        "カ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "はな"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "瓶",
+      "meanings": [
+        "bottle",
+        "vial",
+        "jar",
+        "jug",
+        "vat",
+        "urn"
+      ],
+      "onReadings": [
+        "ビン"
+      ],
+      "kunReadings": [
+        "かめ",
+        "へい"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "花瓶にきれいな花を飾りました。",
+      "romaji": "Kabin ni kirei na hana o kazarimashita.",
+      "english": "I decorated the vase with beautiful flowers."
+    }
+  ],
+  "synonyms": {
+    "word": "花瓶",
+    "meaning": "vase",
+    "readings": [
+      "かびん"
+    ],
+    "children": [
+      {
+        "word": "びん",
+        "readings": [
+          "びん"
+        ],
+        "meaning": "bottle",
+        "usage": "A bottle for drinks",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "花瓶",
+    "meaning": "vase",
+    "readings": [
+      "かびん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "花瓶",
+    "meaning": "vase",
+    "readings": [
+      "かびん"
+    ],
+    "children": [
+      {
+        "word": "花瓶に花をいける",
+        "readings": [
+          "かびんにはなをいける"
+        ],
+        "meaning": "to arrange flowers in a vase",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:28:35.446Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

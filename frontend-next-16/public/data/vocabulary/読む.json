@@ -1,0 +1,228 @@
+{
+  "word": "読む",
+  "reading": "よむ",
+  "english": "to read",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_読む.mp3",
+  "jmdict": {
+    "original": "読む",
+    "hiragana": "よむ",
+    "englishTranslations": [
+      "to read"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "読",
+      "meanings": [
+        "read"
+      ],
+      "onReadings": [
+        "ドク",
+        "トク",
+        "トウ"
+      ],
+      "kunReadings": [
+        "よ.む",
+        "-よ.み"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日、私は本を読む時間を作ります。",
+      "romaji": "Mainichi, watashi wa hon o yomu jikan o tsukurimasu.",
+      "english": "Every day, I set aside time to read books."
+    }
+  ],
+  "synonyms": {
+    "word": "読む",
+    "meaning": "to read",
+    "readings": [
+      "よむ"
+    ],
+    "children": [
+      {
+        "word": "見る",
+        "readings": [
+          "みる"
+        ],
+        "meaning": "to look at",
+        "usage": "Just looking, not reading",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "読む",
+    "meaning": "to read",
+    "readings": [
+      "よむ"
+    ],
+    "children": [
+      {
+        "word": "書く",
+        "readings": [
+          "かく"
+        ],
+        "meaning": "to write",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "読む",
+    "readings": [
+      "よむ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "読みます",
+        "readings": [
+          "よみます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "読みました",
+            "readings": [
+              "よみました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "読みません",
+            "readings": [
+              "よみません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "読みませんでした",
+            "readings": [
+              "よみませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "読む",
+        "readings": [
+          "よむ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "読んだ",
+            "readings": [
+              "よんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "読まない",
+            "readings": [
+              "よまない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "読まなかった",
+            "readings": [
+              "よまなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "読んで",
+        "readings": [
+          "よんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "読んでいる",
+            "readings": [
+              "よんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "読める",
+        "readings": [
+          "よめる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "読もう",
+        "readings": [
+          "よもう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "読めば",
+        "readings": [
+          "よめば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "読む",
+    "meaning": "to read",
+    "readings": [
+      "よむ"
+    ],
+    "children": [
+      {
+        "word": "本を読む",
+        "readings": [
+          "ほんをよむ"
+        ],
+        "meaning": "to read a book",
+        "children": []
+      },
+      {
+        "word": "新聞を読む",
+        "readings": [
+          "しんぶんをよむ"
+        ],
+        "meaning": "to read the newspaper",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:40:16.525Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

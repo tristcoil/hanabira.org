@@ -1,0 +1,116 @@
+{
+  "word": "早い",
+  "reading": "はやい",
+  "english": "early",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_早い.mp3",
+  "jmdict": {
+    "original": "早い",
+    "hiragana": "はやい",
+    "englishTranslations": [
+      "early",
+      "soon, quick"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "早",
+      "meanings": [
+        "early",
+        "fast"
+      ],
+      "onReadings": [
+        "ソウ",
+        "サッ"
+      ],
+      "kunReadings": [
+        "はや.い",
+        "はや",
+        "はや-",
+        "はや.まる",
+        "はや.める",
+        "さ-"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はいつも早い時間に起きます。",
+      "romaji": "Kare wa itsumo hayai jikan ni okimasu.",
+      "english": "He always wakes up at an early time."
+    }
+  ],
+  "synonyms": {
+    "word": "早い",
+    "meaning": "early",
+    "readings": [
+      "はやい"
+    ],
+    "children": [
+      {
+        "word": "速い",
+        "readings": [
+          "はやい"
+        ],
+        "meaning": "fast (speed)",
+        "usage": "Same sound, different kanji: 速い is speed, 早い is time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "早い",
+    "meaning": "early",
+    "readings": [
+      "はやい"
+    ],
+    "children": [
+      {
+        "word": "遅い",
+        "readings": [
+          "おそい"
+        ],
+        "meaning": "late",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "早い",
+    "meaning": "early",
+    "readings": [
+      "はやい"
+    ],
+    "children": [
+      {
+        "word": "朝が早い",
+        "readings": [
+          "あさがはやい"
+        ],
+        "meaning": "to get up early",
+        "children": []
+      },
+      {
+        "word": "早く帰る",
+        "readings": [
+          "はやくかえる"
+        ],
+        "meaning": "to go home early",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:16:01.210Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

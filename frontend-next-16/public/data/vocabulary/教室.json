@@ -1,0 +1,122 @@
+{
+  "word": "教室",
+  "reading": "きょうしつ",
+  "english": "classroom",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_教室.mp3",
+  "jmdict": {
+    "original": "教室",
+    "hiragana": "きょうしつ",
+    "englishTranslations": [
+      "classroom",
+      "class, school (e.g. a cooking class)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "教",
+      "meanings": [
+        "teach",
+        "faith",
+        "doctrine"
+      ],
+      "onReadings": [
+        "キョウ"
+      ],
+      "kunReadings": [
+        "おし.える",
+        "おそ.わる"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "室",
+      "meanings": [
+        "room",
+        "apartment",
+        "chamber",
+        "greenhouse",
+        "cellar"
+      ],
+      "onReadings": [
+        "シツ"
+      ],
+      "kunReadings": [
+        "むろ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "教室で友達と一緒に宿題をしました。",
+      "romaji": "Kyoushitsu de tomodachi to issho ni shukudai o shimashita.",
+      "english": "I did homework with my friends in the classroom."
+    }
+  ],
+  "synonyms": {
+    "word": "教室",
+    "meaning": "classroom",
+    "readings": [
+      "きょうしつ"
+    ],
+    "children": [
+      {
+        "word": "学校",
+        "readings": [
+          "がっこう"
+        ],
+        "meaning": "school",
+        "usage": "The whole school",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "教室",
+    "meaning": "classroom",
+    "readings": [
+      "きょうしつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "教室",
+    "meaning": "classroom",
+    "readings": [
+      "きょうしつ"
+    ],
+    "children": [
+      {
+        "word": "教室に入る",
+        "readings": [
+          "きょうしつにはいる"
+        ],
+        "meaning": "to enter the classroom",
+        "children": []
+      },
+      {
+        "word": "料理教室",
+        "readings": [
+          "りょうりきょうしつ"
+        ],
+        "meaning": "cooking class",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:48:16.299Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

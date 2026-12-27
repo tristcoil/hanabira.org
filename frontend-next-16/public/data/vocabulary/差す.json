@@ -1,0 +1,223 @@
+{
+  "word": "差す",
+  "reading": "さす",
+  "english": "to put up (an umbrella)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_差す.mp3",
+  "jmdict": {
+    "original": "差す",
+    "hiragana": "さす",
+    "englishTranslations": [
+      "to put up (an umbrella)",
+      "to shine (light)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "差",
+      "meanings": [
+        "distinction",
+        "difference",
+        "variation",
+        "discrepancy",
+        "margin",
+        "balance"
+      ],
+      "onReadings": [
+        "サ"
+      ],
+      "kunReadings": [
+        "さ.す",
+        "さ.し"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は私に傘を差してくれました。",
+      "romaji": "Kare wa watashi ni kasa o sashite kuremashita.",
+      "english": "He held the umbrella out for me."
+    }
+  ],
+  "synonyms": {
+    "word": "差す",
+    "meaning": "to put up (an umbrella)",
+    "readings": [
+      "さす"
+    ],
+    "children": [
+      {
+        "word": "開く",
+        "readings": [
+          "ひらく"
+        ],
+        "meaning": "to open",
+        "usage": "Just opening, not holding it up",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "差す",
+    "meaning": "to put up (an umbrella)",
+    "readings": [
+      "さす"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "差す",
+    "readings": [
+      "さす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "差します",
+        "readings": [
+          "さします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "差しました",
+            "readings": [
+              "さしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "差しません",
+            "readings": [
+              "さしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "差しませんでした",
+            "readings": [
+              "さしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "差す",
+        "readings": [
+          "さす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "差した",
+            "readings": [
+              "さした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "差さない",
+            "readings": [
+              "ささない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "差さなかった",
+            "readings": [
+              "ささなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "差して",
+        "readings": [
+          "さして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "差している",
+            "readings": [
+              "さしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "差せる",
+        "readings": [
+          "させる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "差そう",
+        "readings": [
+          "さそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "差せば",
+        "readings": [
+          "させば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "差す",
+    "meaning": "to put up (an umbrella)",
+    "readings": [
+      "さす"
+    ],
+    "children": [
+      {
+        "word": "傘をさす",
+        "readings": [
+          "かさをさす"
+        ],
+        "meaning": "to put up an umbrella",
+        "children": []
+      },
+      {
+        "word": "日が差す",
+        "readings": [
+          "ひがさす"
+        ],
+        "meaning": "the sun shines in",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:39:08.889Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

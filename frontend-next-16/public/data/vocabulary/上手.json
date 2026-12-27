@@ -1,0 +1,153 @@
+{
+  "word": "上手",
+  "reading": "じょうず",
+  "english": "skillful, good at",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_上手.mp3",
+  "jmdict": {
+    "original": "上手",
+    "hiragana": "じょうず",
+    "englishTranslations": [
+      "skillful, good at"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "上",
+      "meanings": [
+        "above",
+        "up"
+      ],
+      "onReadings": [
+        "ジョウ",
+        "ショウ",
+        "シャン"
+      ],
+      "kunReadings": [
+        "うえ",
+        "-うえ",
+        "うわ-",
+        "かみ",
+        "あ.げる",
+        "-あ.げる",
+        "あ.がる",
+        "-あ.がる",
+        "あ.がり",
+        "-あ.がり",
+        "のぼ.る",
+        "のぼ.り",
+        "のぼ.せる",
+        "のぼ.す",
+        "たてまつ.る"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "手",
+      "meanings": [
+        "hand"
+      ],
+      "onReadings": [
+        "シュ",
+        "ズ"
+      ],
+      "kunReadings": [
+        "て",
+        "て-",
+        "-て",
+        "た-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は日本語を上手に話すことができます。",
+      "romaji": "Kare wa nihongo o jōzu ni hanasu koto ga dekimasu.",
+      "english": "He can speak Japanese well."
+    }
+  ],
+  "synonyms": {
+    "word": "上手",
+    "meaning": "skillful, good at",
+    "readings": [
+      "じょうず"
+    ],
+    "children": [
+      {
+        "word": "得意",
+        "readings": [
+          "とくい"
+        ],
+        "meaning": "good at, strong point",
+        "usage": "What you are good at and like; 上手 is used about others",
+        "children": []
+      },
+      {
+        "word": "うまい",
+        "readings": [
+          "うまい"
+        ],
+        "meaning": "skillful",
+        "usage": "Casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "上手",
+    "meaning": "skillful, good at",
+    "readings": [
+      "じょうず"
+    ],
+    "children": [
+      {
+        "word": "下手",
+        "readings": [
+          "へた"
+        ],
+        "meaning": "bad at, unskillful",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "上手",
+    "meaning": "skillful, good at",
+    "readings": [
+      "じょうず"
+    ],
+    "children": [
+      {
+        "word": "日本語が上手",
+        "readings": [
+          "にほんごがじょうず"
+        ],
+        "meaning": "good at Japanese",
+        "children": []
+      },
+      {
+        "word": "上手に話す",
+        "readings": [
+          "じょうずにはなす"
+        ],
+        "meaning": "to speak well",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:03:13.489Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "word": "あれ",
+  "reading": "あれ",
+  "english": "that (thing over there)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あれ.mp3",
+  "jmdict": {
+    "original": "あれ",
+    "hiragana": "あれ",
+    "englishTranslations": [
+      "that (thing over there)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あれは何ですか。",
+      "romaji": "Are wa nan desu ka.",
+      "english": "What is that?"
+    }
+  ],
+  "synonyms": {
+    "word": "あれ",
+    "meaning": "that (thing over there)",
+    "readings": [
+      "あれ"
+    ],
+    "children": [
+      {
+        "word": "それ",
+        "readings": [
+          "それ"
+        ],
+        "meaning": "that (near the listener)",
+        "usage": "それ is by the listener; あれ is away from both",
+        "children": []
+      },
+      {
+        "word": "あの",
+        "readings": [
+          "あの"
+        ],
+        "meaning": "that ~ (before a noun)",
+        "usage": "Goes before a noun: あの本",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あれ",
+    "meaning": "that (thing over there)",
+    "readings": [
+      "あれ"
+    ],
+    "children": [
+      {
+        "word": "これ",
+        "readings": [
+          "これ"
+        ],
+        "meaning": "this",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あれ",
+    "meaning": "that (thing over there)",
+    "readings": [
+      "あれ"
+    ],
+    "children": [
+      {
+        "word": "あれは何ですか",
+        "readings": [
+          "あれはなんですか"
+        ],
+        "meaning": "what is that?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:05:54.722Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

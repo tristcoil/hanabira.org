@@ -1,0 +1,123 @@
+{
+  "word": "易しい",
+  "reading": "やさしい",
+  "english": "easy, simple",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_易しい.mp3",
+  "jmdict": {
+    "original": "易しい",
+    "hiragana": "やさしい",
+    "englishTranslations": [
+      "easy, simple"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "易",
+      "meanings": [
+        "easy",
+        "ready to",
+        "simple",
+        "fortune-telling",
+        "divination"
+      ],
+      "onReadings": [
+        "エキ",
+        "イ"
+      ],
+      "kunReadings": [
+        "やさ.しい",
+        "やす.い"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この問題はとても易しいので、すぐ解けます。",
+      "romaji": "Kono mondai wa totemo yasashii node, sugu tokemasu.",
+      "english": "This problem is very easy, so I can solve it immediately."
+    }
+  ],
+  "synonyms": {
+    "word": "易しい",
+    "meaning": "easy, simple",
+    "readings": [
+      "やさしい"
+    ],
+    "children": [
+      {
+        "word": "簡単",
+        "readings": [
+          "かんたん"
+        ],
+        "meaning": "easy, simple",
+        "usage": "Very common; 易しい is often for questions and texts",
+        "children": []
+      },
+      {
+        "word": "優しい",
+        "readings": [
+          "やさしい"
+        ],
+        "meaning": "kind, gentle",
+        "usage": "Same sound, different kanji: 優しい is kind",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "易しい",
+    "meaning": "easy, simple",
+    "readings": [
+      "やさしい"
+    ],
+    "children": [
+      {
+        "word": "難しい",
+        "readings": [
+          "むずかしい"
+        ],
+        "meaning": "difficult",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "易しい",
+    "meaning": "easy, simple",
+    "readings": [
+      "やさしい"
+    ],
+    "children": [
+      {
+        "word": "易しい問題",
+        "readings": [
+          "やさしいもんだい"
+        ],
+        "meaning": "an easy question",
+        "children": []
+      },
+      {
+        "word": "易しい日本語",
+        "readings": [
+          "やさしいにほんご"
+        ],
+        "meaning": "easy Japanese",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:28:13.973Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

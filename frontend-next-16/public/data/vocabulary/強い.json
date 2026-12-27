@@ -1,0 +1,113 @@
+{
+  "word": "強い",
+  "reading": "つよい",
+  "english": "strong, powerful",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_強い.mp3",
+  "jmdict": {
+    "original": "強い",
+    "hiragana": "つよい",
+    "englishTranslations": [
+      "strong, powerful"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "強",
+      "meanings": [
+        "strong"
+      ],
+      "onReadings": [
+        "キョウ",
+        "ゴウ"
+      ],
+      "kunReadings": [
+        "つよ.い",
+        "つよ.まる",
+        "つよ.める",
+        "し.いる",
+        "こわ.い"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はとても強いボクサーです。",
+      "romaji": "Kare wa totemo tsuyoi bokusutā desu.",
+      "english": "He is a very strong boxer."
+    }
+  ],
+  "synonyms": {
+    "word": "強い",
+    "meaning": "strong, powerful",
+    "readings": [
+      "つよい"
+    ],
+    "children": [
+      {
+        "word": "丈夫",
+        "readings": [
+          "じょうぶ"
+        ],
+        "meaning": "sturdy, healthy",
+        "usage": "Physically sturdy",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "強い",
+    "meaning": "strong, powerful",
+    "readings": [
+      "つよい"
+    ],
+    "children": [
+      {
+        "word": "弱い",
+        "readings": [
+          "よわい"
+        ],
+        "meaning": "weak",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "強い",
+    "meaning": "strong, powerful",
+    "readings": [
+      "つよい"
+    ],
+    "children": [
+      {
+        "word": "強い風",
+        "readings": [
+          "つよいかぜ"
+        ],
+        "meaning": "a strong wind",
+        "children": []
+      },
+      {
+        "word": "力が強い",
+        "readings": [
+          "ちからがつよい"
+        ],
+        "meaning": "physically strong",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:06:14.602Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

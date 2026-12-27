@@ -1,0 +1,91 @@
+{
+  "word": "エレベーター",
+  "reading": "エレベーター",
+  "english": "elevator, lift",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_エレベーター.mp3",
+  "jmdict": {
+    "original": "エレベーター",
+    "hiragana": "エレベーター",
+    "englishTranslations": [
+      "elevator, lift"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "エレベーターは三階まで直通です。",
+      "romaji": "erebeetaa wa san-kai made chokutsuu desu.",
+      "english": "The elevator goes directly to the third floor."
+    }
+  ],
+  "synonyms": {
+    "word": "エレベーター",
+    "meaning": "elevator, lift",
+    "readings": [
+      "エレベーター"
+    ],
+    "children": [
+      {
+        "word": "エスカレーター",
+        "readings": [
+          "エスカレーター"
+        ],
+        "meaning": "escalator",
+        "usage": "Moving stairs rather than a car",
+        "children": []
+      },
+      {
+        "word": "階段",
+        "readings": [
+          "かいだん"
+        ],
+        "meaning": "stairs",
+        "usage": "Climbing on foot",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "エレベーター",
+    "meaning": "elevator, lift",
+    "readings": [
+      "エレベーター"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "エレベーター",
+    "meaning": "elevator, lift",
+    "readings": [
+      "エレベーター"
+    ],
+    "children": [
+      {
+        "word": "エレベーターに乗る",
+        "readings": [
+          "エレベーターにのる"
+        ],
+        "meaning": "to take the elevator",
+        "children": []
+      },
+      {
+        "word": "エレベーターで上がる",
+        "readings": [
+          "エレベーターであがる"
+        ],
+        "meaning": "to go up by elevator",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:39:43.993Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

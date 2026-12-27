@@ -1,0 +1,152 @@
+{
+  "key": "jlpt_n5_reading_03",
+  "title": "My School",
+  "titleRomaji": "Watashi no Gakkou",
+  "titleJp": "私の学校",
+  "p_tag": "jlpt_n5",
+  "s_tag": "school",
+  "shortDescription": "A beginner story about a student's school, classes, and club activities. Introduces school vocabulary and the particles に, と, and adjective connections.",
+  "shortDescriptionRomaji": "Gakkou to jugyou to kurabu katsudou ni tsuite no kantan na hanashi desu.",
+  "shortDescriptionJp": "学校と授業とクラブ活動についての簡単な話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_03/jlpt_n5_reading_03_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_03/jlpt_n5_reading_03_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_03/jlpt_n5_reading_03_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_03/jlpt_n5_reading_03_en_full.mp3",
+  "japaneseText": [
+    "私の学校は駅の近くにあります。大きくて、きれいな学校です。学生がたくさんいます。先生もとても親切です。",
+    "毎日、八時半に学校へ行きます。午前中に三つの授業があります。私は英語と数学が好きです。でも、理科は少し難しいです。",
+    "お昼に、友達と食堂で昼ごはんを食べます。午後は、クラブ活動をします。私はテニス部のメンバーです。学校はとても楽しいです。"
+  ],
+  "romanizedText": [
+    "Watashi no gakkou wa eki no chikaku ni arimasu. Ookikute, kirei na gakkou desu. Gakusei ga takusan imasu. Sensei mo totemo shinsetsu desu.",
+    "Mainichi, hachiji han ni gakkou e ikimasu. Gozenchuu ni mittsu no jugyou ga arimasu. Watashi wa eigo to suugaku ga suki desu. Demo, rika wa sukoshi muzukashii desu.",
+    "Ohiru ni, tomodachi to shokudou de hirugohan wo tabemasu. Gogo wa, kurabu katsudou wo shimasu. Watashi wa tenisu-bu no menbaa desu. Gakkou wa totemo tanoshii desu."
+  ],
+  "englishTranslation": [
+    "My school is near the station. It is a big and clean school. There are many students. The teachers are also very kind.",
+    "Every day, I go to school at eight thirty. In the morning there are three classes. I like English and math. But science is a little difficult.",
+    "At noon, I eat lunch with friends in the cafeteria. In the afternoon, I do club activities. I am a member of the tennis club. School is very fun."
+  ],
+  "readingVocabulary": [
+    "学校 (がっこう) - Gakkou - School",
+    "駅 (えき) - Eki - Station",
+    "近く (ちかく) - Chikaku - Nearby",
+    "先生 (せんせい) - Sensei - Teacher",
+    "授業 (じゅぎょう) - Jugyou - Class, lesson",
+    "数学 (すうがく) - Suugaku - Mathematics",
+    "難しい (むずかしい) - Muzukashii - Difficult",
+    "食堂 (しょくどう) - Shokudou - Cafeteria",
+    "午後 (ごご) - Gogo - Afternoon",
+    "楽しい (たのしい) - Tanoshii - Fun, enjoyable"
+  ],
+  "readingVocabularyEn": [
+    "school (学校) - My school is near the station. A place where students study.",
+    "station (駅) - My school is near the station. A place where trains stop.",
+    "nearby (近く) - The school is nearby. A short distance away.",
+    "teacher (先生) - The teachers are kind. A person who teaches students.",
+    "class (授業) - There are three classes in the morning. A period of teaching.",
+    "math (数学) - I like English and math. The study of numbers.",
+    "difficult (難しい) - Science is a little difficult. Not easy to do or understand.",
+    "cafeteria (食堂) - I eat lunch in the cafeteria. A place at school where you eat.",
+    "afternoon (午後) - In the afternoon, I do club activities. The time after noon.",
+    "fun (楽しい) - School is very fun. Enjoyable and pleasant."
+  ],
+  "readingGrammar": [
+    "〜にあります - ni arimasu - States the location of inanimate things. Example: 学校は駅の近くにあります (The school is near the station).",
+    "〜くて - kute - Connects i-adjectives within a sentence. Example: 大きくて、きれいです (It is big and clean).",
+    "〜が好きです - ga suki desu - Expresses what you like. Example: 数学が好きです (I like math).",
+    "でも - demo - Means 'but' at the start of a sentence. Example: でも、理科は難しいです (But science is difficult).",
+    "〜と - to - Marks the person you do something with. Example: 友達と食べます (I eat with friends)."
+  ],
+  "readingGrammarEn": [
+    "'The school is near the station' - 学校は駅の近くにあります - Using にあります to state the location of a thing.",
+    "'It is big and clean' - 大きくて、きれいです - Using 〜くて to connect two adjectives.",
+    "'I like math' - 数学が好きです - Using 〜が好きです to express a preference."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "私の学校は駅の近くにあります。",
+      "romanization": "Watashi no gakkou wa eki no chikaku ni arimasu.",
+      "translation": "My school is near the station.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_01.mp3"
+    },
+    {
+      "japanese": "大きくて、きれいな学校です。",
+      "romanization": "Ookikute, kirei na gakkou desu.",
+      "translation": "It is a big and clean school.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_02.mp3"
+    },
+    {
+      "japanese": "学生がたくさんいます。",
+      "romanization": "Gakusei ga takusan imasu.",
+      "translation": "There are many students.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_03.mp3"
+    },
+    {
+      "japanese": "先生もとても親切です。",
+      "romanization": "Sensei mo totemo shinsetsu desu.",
+      "translation": "The teachers are also very kind.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_04.mp3"
+    },
+    {
+      "japanese": "毎日、八時半に学校へ行きます。",
+      "romanization": "Mainichi, hachiji han ni gakkou e ikimasu.",
+      "translation": "Every day, I go to school at eight thirty.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_05.mp3"
+    },
+    {
+      "japanese": "午前中に三つの授業があります。",
+      "romanization": "Gozenchuu ni mittsu no jugyou ga arimasu.",
+      "translation": "In the morning there are three classes.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_06.mp3"
+    },
+    {
+      "japanese": "私は英語と数学が好きです。",
+      "romanization": "Watashi wa eigo to suugaku ga suki desu.",
+      "translation": "I like English and math.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_07.mp3"
+    },
+    {
+      "japanese": "でも、理科は少し難しいです。",
+      "romanization": "Demo, rika wa sukoshi muzukashii desu.",
+      "translation": "But science is a little difficult.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_08.mp3"
+    },
+    {
+      "japanese": "お昼に、友達と食堂で昼ごはんを食べます。",
+      "romanization": "Ohiru ni, tomodachi to shokudou de hirugohan wo tabemasu.",
+      "translation": "At noon, I eat lunch with friends in the cafeteria.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_09.mp3"
+    },
+    {
+      "japanese": "午後は、クラブ活動をします。",
+      "romanization": "Gogo wa, kurabu katsudou wo shimasu.",
+      "translation": "In the afternoon, I do club activities.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_10.mp3"
+    },
+    {
+      "japanese": "私はテニス部のメンバーです。",
+      "romanization": "Watashi wa tenisu-bu no menbaa desu.",
+      "translation": "I am a member of the tennis club.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_11.mp3"
+    },
+    {
+      "japanese": "学校はとても楽しいです。",
+      "romanization": "Gakkou wa totemo tanoshii desu.",
+      "translation": "School is very fun.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_03/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_03/r_en_12.mp3"
+    }
+  ]
+}

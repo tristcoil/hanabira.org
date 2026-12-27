@@ -1,0 +1,230 @@
+{
+  "word": "預かる",
+  "reading": "あずかる",
+  "english": "to look after, to keep (for someone)",
+  "wordType": "Verb",
+  "jlptLevel": "N3",
+  "subTag": "verbs-1",
+  "audioUrl": "/d-api/v1/audio/v_%E9%A0%90%E3%81%8B%E3%82%8B.mp3",
+  "jmdict": {
+    "original": "預かる",
+    "hiragana": "あずかる",
+    "englishTranslations": [
+      "to look after, to keep (for someone)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "預",
+      "meanings": [
+        "deposit",
+        "custody",
+        "leave with",
+        "entrust to"
+      ],
+      "onReadings": [
+        "ヨ"
+      ],
+      "kunReadings": [
+        "あず.ける",
+        "あず.かる"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は私の荷物を預かってくれました。",
+      "romaji": "Kare wa watashi no nimotsu o azukatte kuremashita",
+      "english": "He took care of my luggage for me."
+    },
+    {
+      "japanese": "私は友達の猫を1週間預かることになりました。",
+      "romaji": "Watashi wa tomodachi no neko o isshuukan azukaru koto ni narimashita",
+      "english": "I agreed to take care of my friend's cat for a week."
+    },
+    {
+      "japanese": "近所の銀行は私たちの貴重品を預かることができます。",
+      "romaji": "Kinjo no ginkou wa watashitachi no kichouhin o azukaru koto ga dekimasu",
+      "english": "The local bank can take care of our valuables."
+    }
+  ],
+  "synonyms": {
+    "word": "預かる",
+    "meaning": "to look after, to keep (for someone)",
+    "readings": [
+      "あずかる"
+    ],
+    "children": [
+      {
+        "word": "預ける",
+        "readings": [
+          "あずける"
+        ],
+        "meaning": "to leave (with someone), to deposit",
+        "usage": "You give it to be kept; 預かる is keeping it",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "預かる",
+    "readings": [
+      "あずかる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "預かります",
+        "readings": [
+          "あずかります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "預かりました",
+            "readings": [
+              "あずかりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "預かりません",
+            "readings": [
+              "あずかりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "預かりませんでした",
+            "readings": [
+              "あずかりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "預かる",
+        "readings": [
+          "あずかる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "預かった",
+            "readings": [
+              "あずかった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "預からない",
+            "readings": [
+              "あずからない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "預からなかった",
+            "readings": [
+              "あずからなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "預かって",
+        "readings": [
+          "あずかって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "預かっている",
+            "readings": [
+              "あずかっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "預かれる",
+        "readings": [
+          "あずかれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "預かろう",
+        "readings": [
+          "あずかろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "預かれば",
+        "readings": [
+          "あずかれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "預かる",
+    "meaning": "to look after, to keep (for someone)",
+    "readings": [
+      "あずかる"
+    ],
+    "children": [
+      {
+        "word": "荷物を預かる",
+        "readings": [
+          "にもつをあずかる"
+        ],
+        "meaning": "to look after someone's luggage",
+        "children": []
+      },
+      {
+        "word": "子供を預かる",
+        "readings": [
+          "こどもをあずかる"
+        ],
+        "meaning": "to look after a child",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:06:42.354Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  },
+  "antonyms": {
+    "word": "預かる",
+    "meaning": "to look after, to keep (for someone)",
+    "readings": [
+      "あずかる"
+    ],
+    "children": []
+  }
+}

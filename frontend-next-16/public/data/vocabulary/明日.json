@@ -1,0 +1,141 @@
+{
+  "word": "明日",
+  "reading": "あした",
+  "english": "tomorrow",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_明日.mp3",
+  "jmdict": {
+    "original": "明日",
+    "hiragana": "あした",
+    "englishTranslations": [
+      "tomorrow"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "明",
+      "meanings": [
+        "bright",
+        "light"
+      ],
+      "onReadings": [
+        "メイ",
+        "ミョウ",
+        "ミン"
+      ],
+      "kunReadings": [
+        "あ.かり",
+        "あか.るい",
+        "あか.るむ",
+        "あか.らむ",
+        "あき.らか",
+        "あ.ける",
+        "-あ.け",
+        "あ.く",
+        "あ.くる",
+        "あ.かす"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日、友達と映画を見に行く予定です。",
+      "romaji": "Ashita, tomodachi to eiga o mi ni iku yotei desu.",
+      "english": "Tomorrow, I plan to go watch a movie with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "明日",
+    "meaning": "tomorrow",
+    "readings": [
+      "あした"
+    ],
+    "children": [
+      {
+        "word": "あす",
+        "readings": [
+          "あす"
+        ],
+        "meaning": "tomorrow",
+        "usage": "More formal reading of 明日",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "明日",
+    "meaning": "tomorrow",
+    "readings": [
+      "あした"
+    ],
+    "children": [
+      {
+        "word": "昨日",
+        "readings": [
+          "きのう"
+        ],
+        "meaning": "yesterday",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "明日",
+    "meaning": "tomorrow",
+    "readings": [
+      "あした"
+    ],
+    "children": [
+      {
+        "word": "明日の朝",
+        "readings": [
+          "あしたのあさ"
+        ],
+        "meaning": "tomorrow morning",
+        "children": []
+      },
+      {
+        "word": "また明日",
+        "readings": [
+          "またあした"
+        ],
+        "meaning": "see you tomorrow",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:49:55.089Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

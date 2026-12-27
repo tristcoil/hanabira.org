@@ -1,0 +1,101 @@
+{
+  "word": "お姉さん",
+  "reading": "おねえさん",
+  "english": "older sister",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お姉さん.mp3",
+  "jmdict": {
+    "original": "お姉さん",
+    "hiragana": "おねえさん",
+    "englishTranslations": [
+      "older sister"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "姉",
+      "meanings": [
+        "elder sister"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "あね",
+        "はは"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "お姉さんは毎朝ジョギングをしています。",
+      "romaji": "Oneesan wa mai asa jogingu o shiteimasu.",
+      "english": "My older sister goes jogging every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "お姉さん",
+    "meaning": "older sister",
+    "readings": [
+      "おねえさん"
+    ],
+    "children": [
+      {
+        "word": "姉",
+        "readings": [
+          "あね"
+        ],
+        "meaning": "(my) older sister",
+        "usage": "For your own sister, when talking to others",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お姉さん",
+    "meaning": "older sister",
+    "readings": [
+      "おねえさん"
+    ],
+    "children": [
+      {
+        "word": "妹",
+        "readings": [
+          "いもうと"
+        ],
+        "meaning": "younger sister",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "お姉さん",
+    "meaning": "older sister",
+    "readings": [
+      "おねえさん"
+    ],
+    "children": [
+      {
+        "word": "お姉さんがいる",
+        "readings": [
+          "おねえさんがいる"
+        ],
+        "meaning": "to have an older sister",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:59:42.449Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

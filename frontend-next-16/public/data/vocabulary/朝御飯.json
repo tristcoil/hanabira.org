@@ -1,0 +1,132 @@
+{
+  "word": "朝御飯",
+  "reading": "あさごはん",
+  "english": "breakfast",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_朝御飯.mp3",
+  "jmdict": {
+    "original": "朝ご飯",
+    "hiragana": "あさごはん",
+    "englishTranslations": [
+      "breakfast"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "朝",
+      "meanings": [
+        "morning",
+        "dynasty",
+        "regime",
+        "epoch",
+        "period",
+        "(North) Korea"
+      ],
+      "onReadings": [
+        "チョウ"
+      ],
+      "kunReadings": [
+        "あさ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "御",
+      "meanings": [
+        "honorable",
+        "manipulate",
+        "govern"
+      ],
+      "onReadings": [
+        "ギョ",
+        "ゴ"
+      ],
+      "kunReadings": [
+        "おん-",
+        "お-",
+        "み-"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "飯",
+      "meanings": [
+        "meal",
+        "boiled rice"
+      ],
+      "onReadings": [
+        "ハン"
+      ],
+      "kunReadings": [
+        "めし"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、家族と朝御飯を食べます。",
+      "romaji": "Mai asa, kazoku to asagohan o tabemasu.",
+      "english": "Every morning, I eat breakfast with my family."
+    }
+  ],
+  "synonyms": {
+    "word": "朝御飯",
+    "meaning": "breakfast",
+    "readings": [
+      "あさごはん"
+    ],
+    "children": [
+      {
+        "word": "朝食",
+        "readings": [
+          "ちょうしょく"
+        ],
+        "meaning": "breakfast",
+        "usage": "Formal; in hotels",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "朝御飯",
+    "meaning": "breakfast",
+    "readings": [
+      "あさごはん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "朝御飯",
+    "meaning": "breakfast",
+    "readings": [
+      "あさごはん"
+    ],
+    "children": [
+      {
+        "word": "朝ご飯を食べる",
+        "readings": [
+          "あさごはんをたべる"
+        ],
+        "meaning": "to eat breakfast",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:49:17.468Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

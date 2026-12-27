@@ -1,0 +1,112 @@
+{
+  "word": "熱い",
+  "reading": "あつい",
+  "english": "hot (to the touch)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_熱い.mp3",
+  "jmdict": {
+    "original": "熱い",
+    "hiragana": "あつい",
+    "englishTranslations": [
+      "hot (to the touch)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "熱",
+      "meanings": [
+        "heat",
+        "temperature",
+        "fever",
+        "mania",
+        "passion"
+      ],
+      "onReadings": [
+        "ネツ"
+      ],
+      "kunReadings": [
+        "あつ.い"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "このお茶はとても熱いです。",
+      "romaji": "Kono ocha wa totemo atsui desu.",
+      "english": "This tea is very hot."
+    }
+  ],
+  "synonyms": {
+    "word": "熱い",
+    "meaning": "hot (to the touch)",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "暑い",
+        "readings": [
+          "あつい"
+        ],
+        "meaning": "hot (weather)",
+        "usage": "Same sound: 暑い is for weather and air",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "熱い",
+    "meaning": "hot (to the touch)",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "冷たい",
+        "readings": [
+          "つめたい"
+        ],
+        "meaning": "cold (to the touch)",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "熱い",
+    "meaning": "hot (to the touch)",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "熱いお茶",
+        "readings": [
+          "あついおちゃ"
+        ],
+        "meaning": "hot tea",
+        "children": []
+      },
+      {
+        "word": "熱いお風呂",
+        "readings": [
+          "あついおふろ"
+        ],
+        "meaning": "a hot bath",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:53:19.679Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

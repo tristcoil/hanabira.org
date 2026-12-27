@@ -1,0 +1,204 @@
+{
+  "word": "疲れる",
+  "reading": "つかれる",
+  "english": "to get tired",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_疲れる.mp3",
+  "jmdict": {
+    "original": "疲れる",
+    "hiragana": "つかれる",
+    "englishTranslations": [
+      "to get tired"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "疲",
+      "meanings": [
+        "exhausted",
+        "tire",
+        "weary"
+      ],
+      "onReadings": [
+        "ヒ"
+      ],
+      "kunReadings": [
+        "つか.れる",
+        "-づか.れ",
+        "つか.らす"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "仕事が終わった後は、いつも疲れる。",
+      "romaji": "Shigoto ga owatta ato wa, itsumo tsukareru.",
+      "english": "I always get tired after work."
+    }
+  ],
+  "synonyms": {
+    "word": "疲れる",
+    "meaning": "to get tired",
+    "readings": [
+      "つかれる"
+    ],
+    "children": [
+      {
+        "word": "くたびれる",
+        "readings": [
+          "くたびれる"
+        ],
+        "meaning": "to be worn out",
+        "usage": "Casual, very tired",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "疲れる",
+    "meaning": "to get tired",
+    "readings": [
+      "つかれる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "疲れる",
+    "readings": [
+      "つかれる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "疲れます",
+        "readings": [
+          "つかれます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "疲れました",
+            "readings": [
+              "つかれました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "疲れません",
+            "readings": [
+              "つかれません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "疲れませんでした",
+            "readings": [
+              "つかれませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "疲れる",
+        "readings": [
+          "つかれる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "疲れた",
+            "readings": [
+              "つかれた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "疲れない",
+            "readings": [
+              "つかれない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "疲れなかった",
+            "readings": [
+              "つかれなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "疲れて",
+        "readings": [
+          "つかれて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "疲れている",
+            "readings": [
+              "つかれている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "疲れれば",
+        "readings": [
+          "つかれれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "疲れる",
+    "meaning": "to get tired",
+    "readings": [
+      "つかれる"
+    ],
+    "children": [
+      {
+        "word": "疲れた",
+        "readings": [
+          "つかれた"
+        ],
+        "meaning": "I'm tired",
+        "children": []
+      },
+      {
+        "word": "目が疲れる",
+        "readings": [
+          "めがつかれる"
+        ],
+        "meaning": "one's eyes get tired",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:59:32.957Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

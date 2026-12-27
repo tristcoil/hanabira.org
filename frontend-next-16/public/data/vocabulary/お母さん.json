@@ -1,0 +1,110 @@
+{
+  "word": "お母さん",
+  "reading": "おかあさん",
+  "english": "mother, mom",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お母さん.mp3",
+  "jmdict": {
+    "original": "お母さん",
+    "hiragana": "おかあさん",
+    "englishTranslations": [
+      "mother, mom"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "母",
+      "meanings": [
+        "mother"
+      ],
+      "onReadings": [
+        "ボ"
+      ],
+      "kunReadings": [
+        "はは",
+        "も"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "お母さんは毎日おいしい料理を作ります。",
+      "romaji": "Okaasan wa mainichi oishii ryouri o tsukurimasu.",
+      "english": "My mother makes delicious meals every day."
+    }
+  ],
+  "synonyms": {
+    "word": "お母さん",
+    "meaning": "mother, mom",
+    "readings": [
+      "おかあさん"
+    ],
+    "children": [
+      {
+        "word": "母",
+        "readings": [
+          "はは"
+        ],
+        "meaning": "(my) mother",
+        "usage": "For your own mother, when talking to others",
+        "children": []
+      },
+      {
+        "word": "ママ",
+        "readings": [
+          "ママ"
+        ],
+        "meaning": "mom",
+        "usage": "Childlike, casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お母さん",
+    "meaning": "mother, mom",
+    "readings": [
+      "おかあさん"
+    ],
+    "children": [
+      {
+        "word": "お父さん",
+        "readings": [
+          "おとうさん"
+        ],
+        "meaning": "father",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "お母さん",
+    "meaning": "mother, mom",
+    "readings": [
+      "おかあさん"
+    ],
+    "children": [
+      {
+        "word": "お母さんの料理",
+        "readings": [
+          "おかあさんのりょうり"
+        ],
+        "meaning": "mom's cooking",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:43:55.242Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

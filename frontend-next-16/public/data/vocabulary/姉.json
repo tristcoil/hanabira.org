@@ -1,0 +1,101 @@
+{
+  "word": "姉",
+  "reading": "あね",
+  "english": "(my) older sister",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_姉.mp3",
+  "jmdict": {
+    "original": "姉",
+    "hiragana": "あね",
+    "englishTranslations": [
+      "(my) older sister"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "姉",
+      "meanings": [
+        "elder sister"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "あね",
+        "はは"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の姉は毎朝ジョギングをしています。",
+      "romaji": "Watashi no ane wa mai asa jogingu o shiteimasu.",
+      "english": "My older sister goes jogging every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "姉",
+    "meaning": "(my) older sister",
+    "readings": [
+      "あね"
+    ],
+    "children": [
+      {
+        "word": "お姉さん",
+        "readings": [
+          "おねえさん"
+        ],
+        "meaning": "older sister",
+        "usage": "Polite; used for someone else's sister or to address your own",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "姉",
+    "meaning": "(my) older sister",
+    "readings": [
+      "あね"
+    ],
+    "children": [
+      {
+        "word": "妹",
+        "readings": [
+          "いもうと"
+        ],
+        "meaning": "younger sister",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "姉",
+    "meaning": "(my) older sister",
+    "readings": [
+      "あね"
+    ],
+    "children": [
+      {
+        "word": "私の姉",
+        "readings": [
+          "わたしのあね"
+        ],
+        "meaning": "my older sister",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:56:51.344Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

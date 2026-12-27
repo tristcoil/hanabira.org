@@ -1,0 +1,27 @@
+# upstream's own docker setup is not used by this build - except
+# src/docker/settings.lisp and src/docker/ichiran-scripts/, which the
+# Dockerfile copies and puts on PATH
+src/docker/sbcl-dockerfile
+src/docker/postgres-dockerfile
+src/docker/postgres-initdb/
+src/docker-compose.yml
+
+
+# --- never send secrets or local runtime state into an image ---
+**/.env
+**/.env.*
+!.env.example
+!.env.production
+**/config.json
+**/config.json.*
+!config.json.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*secret*
+**/*password*
+**/*credential*
+**/callCount.json
+**/deeplCallCount.json
+# vendored third-party Lisp libraries are build inputs - keep them whole
+!vendor/**

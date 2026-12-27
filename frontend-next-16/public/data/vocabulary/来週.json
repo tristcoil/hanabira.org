@@ -1,0 +1,127 @@
+{
+  "word": "来週",
+  "reading": "らいしゅう",
+  "english": "next week",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_来週.mp3",
+  "jmdict": {
+    "original": "来週",
+    "hiragana": "らいしゅう",
+    "englishTranslations": [
+      "next week"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "来",
+      "meanings": [
+        "come",
+        "due",
+        "next",
+        "cause",
+        "become"
+      ],
+      "onReadings": [
+        "ライ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "く.る",
+        "きた.る",
+        "きた.す",
+        "き.たす",
+        "き.たる",
+        "き",
+        "こ"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "週",
+      "meanings": [
+        "week"
+      ],
+      "onReadings": [
+        "シュウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": [
+        "11",
+        "10"
+      ],
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "来週、友達と映画を見に行きます。",
+      "romaji": "Raishuu, tomodachi to eiga o mi ni ikimasu.",
+      "english": "Next week, I will go to see a movie with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "来週",
+    "meaning": "next week",
+    "readings": [
+      "らいしゅう"
+    ],
+    "children": [
+      {
+        "word": "再来週",
+        "readings": [
+          "さらいしゅう"
+        ],
+        "meaning": "the week after next",
+        "usage": "Two weeks ahead",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "来週",
+    "meaning": "next week",
+    "readings": [
+      "らいしゅう"
+    ],
+    "children": [
+      {
+        "word": "先週",
+        "readings": [
+          "せんしゅう"
+        ],
+        "meaning": "last week",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "来週",
+    "meaning": "next week",
+    "readings": [
+      "らいしゅう"
+    ],
+    "children": [
+      {
+        "word": "来週の月曜日",
+        "readings": [
+          "らいしゅうのげつようび"
+        ],
+        "meaning": "next Monday",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:42:30.028Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

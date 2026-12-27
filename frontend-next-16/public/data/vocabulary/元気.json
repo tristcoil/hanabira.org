@@ -1,0 +1,141 @@
+{
+  "word": "元気",
+  "reading": "げんき",
+  "english": "healthy, well",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_元気.mp3",
+  "jmdict": {
+    "original": "元気",
+    "hiragana": "げんき",
+    "englishTranslations": [
+      "healthy, well",
+      "energetic, lively"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "元",
+      "meanings": [
+        "beginning",
+        "former time",
+        "origin"
+      ],
+      "onReadings": [
+        "ゲン",
+        "ガン"
+      ],
+      "kunReadings": [
+        "もと"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "気",
+      "meanings": [
+        "spirit",
+        "mind",
+        "air",
+        "atmosphere",
+        "mood"
+      ],
+      "onReadings": [
+        "キ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "き"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎日元気に走っています。",
+      "romaji": "Kare wa mainichi genki ni hashitteimasu.",
+      "english": "He runs energetically every day."
+    }
+  ],
+  "synonyms": {
+    "word": "元気",
+    "meaning": "healthy, well",
+    "readings": [
+      "げんき"
+    ],
+    "children": [
+      {
+        "word": "丈夫",
+        "readings": [
+          "じょうぶ"
+        ],
+        "meaning": "healthy, sturdy",
+        "usage": "A strong body; 元気 is energy and mood too",
+        "children": []
+      },
+      {
+        "word": "健康",
+        "readings": [
+          "けんこう"
+        ],
+        "meaning": "health",
+        "usage": "Formal, about health only",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "元気",
+    "meaning": "healthy, well",
+    "readings": [
+      "げんき"
+    ],
+    "children": [
+      {
+        "word": "病気",
+        "readings": [
+          "びょうき"
+        ],
+        "meaning": "illness, sick",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "元気",
+    "meaning": "healthy, well",
+    "readings": [
+      "げんき"
+    ],
+    "children": [
+      {
+        "word": "お元気ですか",
+        "readings": [
+          "おげんきですか"
+        ],
+        "meaning": "how are you?",
+        "children": []
+      },
+      {
+        "word": "元気がない",
+        "readings": [
+          "げんきがない"
+        ],
+        "meaning": "to be down, listless",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:13:25.697Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "word": "問題",
+  "reading": "もんだい",
+  "english": "problem, issue",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_問題.mp3",
+  "jmdict": {
+    "original": "問題",
+    "hiragana": "もんだい",
+    "englishTranslations": [
+      "problem, issue",
+      "question (on a test)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "問",
+      "meanings": [
+        "question",
+        "ask",
+        "problem"
+      ],
+      "onReadings": [
+        "モン"
+      ],
+      "kunReadings": [
+        "と.う",
+        "と.い",
+        "とん"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "題",
+      "meanings": [
+        "topic",
+        "subject"
+      ],
+      "onReadings": [
+        "ダイ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "18",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この問題を解決するのは簡単ではありません。",
+      "romaji": "Kono mondai o kaiketsu suru no wa kantan de wa arimasen.",
+      "english": "It is not easy to solve this problem."
+    }
+  ],
+  "synonyms": {
+    "word": "問題",
+    "meaning": "problem, issue",
+    "readings": [
+      "もんだい"
+    ],
+    "children": [
+      {
+        "word": "質問",
+        "readings": [
+          "しつもん"
+        ],
+        "meaning": "question",
+        "usage": "A question you ask someone",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "問題",
+    "meaning": "problem, issue",
+    "readings": [
+      "もんだい"
+    ],
+    "children": [
+      {
+        "word": "答え",
+        "readings": [
+          "こたえ"
+        ],
+        "meaning": "answer",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "問題",
+    "meaning": "problem, issue",
+    "readings": [
+      "もんだい"
+    ],
+    "children": [
+      {
+        "word": "問題を解く",
+        "readings": [
+          "もんだいをとく"
+        ],
+        "meaning": "to solve a problem",
+        "children": []
+      },
+      {
+        "word": "問題ない",
+        "readings": [
+          "もんだいない"
+        ],
+        "meaning": "no problem",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:26:42.127Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

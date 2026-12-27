@@ -1,0 +1,112 @@
+{
+  "word": "短い",
+  "reading": "みじかい",
+  "english": "short",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_短い.mp3",
+  "jmdict": {
+    "original": "短い",
+    "hiragana": "みじかい",
+    "englishTranslations": [
+      "short"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "短",
+      "meanings": [
+        "short",
+        "brevity",
+        "fault",
+        "defect",
+        "weak point"
+      ],
+      "onReadings": [
+        "タン"
+      ],
+      "kunReadings": [
+        "みじか.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この文章は短いですが、意味が深いです。",
+      "romaji": "Kono bunshou wa mijikai desu ga, imi ga fukai desu.",
+      "english": "This sentence is short, but its meaning is profound."
+    }
+  ],
+  "synonyms": {
+    "word": "短い",
+    "meaning": "short",
+    "readings": [
+      "みじかい"
+    ],
+    "children": [
+      {
+        "word": "低い",
+        "readings": [
+          "ひくい"
+        ],
+        "meaning": "low, short (height)",
+        "usage": "Height, not length",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "短い",
+    "meaning": "short",
+    "readings": [
+      "みじかい"
+    ],
+    "children": [
+      {
+        "word": "長い",
+        "readings": [
+          "ながい"
+        ],
+        "meaning": "long",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "短い",
+    "meaning": "short",
+    "readings": [
+      "みじかい"
+    ],
+    "children": [
+      {
+        "word": "短い髪",
+        "readings": [
+          "みじかいかみ"
+        ],
+        "meaning": "short hair",
+        "children": []
+      },
+      {
+        "word": "短い時間",
+        "readings": [
+          "みじかいじかん"
+        ],
+        "meaning": "a short time",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:10:37.522Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

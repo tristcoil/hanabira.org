@@ -1,0 +1,138 @@
+{
+  "word": "外国人",
+  "reading": "がいこくじん",
+  "english": "foreigner",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_外国人.mp3",
+  "jmdict": {
+    "original": "外国人",
+    "hiragana": "がいこくじん",
+    "englishTranslations": [
+      "foreigner"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "外",
+      "meanings": [
+        "outside"
+      ],
+      "onReadings": [
+        "ガイ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "そと",
+        "ほか",
+        "はず.す",
+        "はず.れる",
+        "と-"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "国",
+      "meanings": [
+        "country"
+      ],
+      "onReadings": [
+        "コク"
+      ],
+      "kunReadings": [
+        "くに"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "人",
+      "meanings": [
+        "person"
+      ],
+      "onReadings": [
+        "ジン",
+        "ニン"
+      ],
+      "kunReadings": [
+        "ひと",
+        "-り",
+        "-と"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "外国人の友達が日本に遊びに来ました。",
+      "romaji": "Gaikokujin no tomodachi ga Nihon ni asobi ni kimashita.",
+      "english": "A foreign friend came to visit Japan."
+    }
+  ],
+  "synonyms": {
+    "word": "外国人",
+    "meaning": "foreigner",
+    "readings": [
+      "がいこくじん"
+    ],
+    "children": [
+      {
+        "word": "外人",
+        "readings": [
+          "がいじん"
+        ],
+        "meaning": "foreigner",
+        "usage": "Short form; can sound rude",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "外国人",
+    "meaning": "foreigner",
+    "readings": [
+      "がいこくじん"
+    ],
+    "children": [
+      {
+        "word": "日本人",
+        "readings": [
+          "にほんじん"
+        ],
+        "meaning": "Japanese person",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "外国人",
+    "meaning": "foreigner",
+    "readings": [
+      "がいこくじん"
+    ],
+    "children": [
+      {
+        "word": "外国人の友達",
+        "readings": [
+          "がいこくじんのともだち"
+        ],
+        "meaning": "a foreign friend",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:12:00.441Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

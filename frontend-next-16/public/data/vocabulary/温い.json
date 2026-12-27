@@ -1,0 +1,112 @@
+{
+  "word": "温い",
+  "reading": "ぬるい",
+  "english": "lukewarm, tepid",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_温い.mp3",
+  "jmdict": {
+    "original": "温い",
+    "hiragana": "ぬるい",
+    "englishTranslations": [
+      "lukewarm, tepid"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "温",
+      "meanings": [
+        "warm"
+      ],
+      "onReadings": [
+        "オン"
+      ],
+      "kunReadings": [
+        "あたた.か",
+        "あたた.かい",
+        "あたた.まる",
+        "あたた.める",
+        "ぬく"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "このお茶は温いので、もっと熱くしてください。",
+      "romaji": "Kono ocha wa nurui node, motto atsuku shite kudasai.",
+      "english": "This tea is lukewarm, so please heat it up more."
+    }
+  ],
+  "synonyms": {
+    "word": "温い",
+    "meaning": "lukewarm, tepid",
+    "readings": [
+      "ぬるい"
+    ],
+    "children": [
+      {
+        "word": "温かい",
+        "readings": [
+          "あたたかい"
+        ],
+        "meaning": "warm",
+        "usage": "Pleasantly warm; ぬるい means not warm enough",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "温い",
+    "meaning": "lukewarm, tepid",
+    "readings": [
+      "ぬるい"
+    ],
+    "children": [
+      {
+        "word": "熱い",
+        "readings": [
+          "あつい"
+        ],
+        "meaning": "hot",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "温い",
+    "meaning": "lukewarm, tepid",
+    "readings": [
+      "ぬるい"
+    ],
+    "children": [
+      {
+        "word": "ぬるいお茶",
+        "readings": [
+          "ぬるいおちゃ"
+        ],
+        "meaning": "lukewarm tea",
+        "children": []
+      },
+      {
+        "word": "お風呂がぬるい",
+        "readings": [
+          "おふろがぬるい"
+        ],
+        "meaning": "the bath is lukewarm",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:53:56.315Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

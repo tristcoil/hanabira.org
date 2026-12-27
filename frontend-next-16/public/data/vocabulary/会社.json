@@ -1,0 +1,143 @@
+{
+  "word": "会社",
+  "reading": "かいしゃ",
+  "english": "company, firm",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_会社.mp3",
+  "jmdict": {
+    "original": "会社",
+    "hiragana": "かいしゃ",
+    "englishTranslations": [
+      "company, firm"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "会",
+      "meanings": [
+        "meeting",
+        "meet",
+        "party",
+        "association",
+        "interview",
+        "join"
+      ],
+      "onReadings": [
+        "カイ",
+        "エ"
+      ],
+      "kunReadings": [
+        "あ.う",
+        "あ.わせる",
+        "あつ.まる"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "社",
+      "meanings": [
+        "company",
+        "firm",
+        "office",
+        "association",
+        "shrine"
+      ],
+      "onReadings": [
+        "シャ"
+      ],
+      "kunReadings": [
+        "やしろ"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しい会社で働き始めました。",
+      "romaji": "Kare wa atarashii kaisha de hataki hajimemashita.",
+      "english": "He has started working at a new company."
+    }
+  ],
+  "synonyms": {
+    "word": "会社",
+    "meaning": "company, firm",
+    "readings": [
+      "かいしゃ"
+    ],
+    "children": [
+      {
+        "word": "事務所",
+        "readings": [
+          "じむしょ"
+        ],
+        "meaning": "office",
+        "usage": "The office space",
+        "children": []
+      },
+      {
+        "word": "職場",
+        "readings": [
+          "しょくば"
+        ],
+        "meaning": "workplace",
+        "usage": "Wherever you work",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "会社",
+    "meaning": "company, firm",
+    "readings": [
+      "かいしゃ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "会社",
+    "meaning": "company, firm",
+    "readings": [
+      "かいしゃ"
+    ],
+    "children": [
+      {
+        "word": "会社に行く",
+        "readings": [
+          "かいしゃにいく"
+        ],
+        "meaning": "to go to the office",
+        "children": []
+      },
+      {
+        "word": "会社員",
+        "readings": [
+          "かいしゃいん"
+        ],
+        "meaning": "company employee",
+        "children": []
+      },
+      {
+        "word": "会社で働く",
+        "readings": [
+          "かいしゃではたらく"
+        ],
+        "meaning": "to work at a company",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:12:39.876Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

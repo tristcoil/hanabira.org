@@ -1,0 +1,137 @@
+{
+  "word": "散歩",
+  "reading": "さんぽ",
+  "english": "walk, stroll",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_散歩.mp3",
+  "jmdict": {
+    "original": "散歩",
+    "hiragana": "さんぽ",
+    "englishTranslations": [
+      "walk, stroll"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "散",
+      "meanings": [
+        "scatter",
+        "disperse",
+        "spend",
+        "squander"
+      ],
+      "onReadings": [
+        "サン"
+      ],
+      "kunReadings": [
+        "ち.る",
+        "ち.らす",
+        "-ち.らす",
+        "ち.らかす",
+        "ち.らかる",
+        "ち.らばる",
+        "ばら",
+        "ばら.ける"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "歩",
+      "meanings": [
+        "walk",
+        "counter for steps"
+      ],
+      "onReadings": [
+        "ホ",
+        "ブ",
+        "フ"
+      ],
+      "kunReadings": [
+        "ある.く",
+        "あゆ.む"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、公園で犬と散歩をします。",
+      "romaji": "Maiasa, kouen de inu to sanpo o shimasu.",
+      "english": "Every morning, I take a walk with my dog in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "散歩",
+    "meaning": "walk, stroll",
+    "readings": [
+      "さんぽ"
+    ],
+    "children": [
+      {
+        "word": "歩く",
+        "readings": [
+          "あるく"
+        ],
+        "meaning": "to walk",
+        "usage": "Walking in general; 散歩 is walking for pleasure",
+        "children": []
+      },
+      {
+        "word": "ハイキング",
+        "readings": [
+          "ハイキング"
+        ],
+        "meaning": "hiking",
+        "usage": "A longer walk in nature",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "散歩",
+    "meaning": "walk, stroll",
+    "readings": [
+      "さんぽ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "散歩",
+    "meaning": "walk, stroll",
+    "readings": [
+      "さんぽ"
+    ],
+    "children": [
+      {
+        "word": "散歩する",
+        "readings": [
+          "さんぽする"
+        ],
+        "meaning": "to take a walk",
+        "children": []
+      },
+      {
+        "word": "犬の散歩",
+        "readings": [
+          "いぬのさんぽ"
+        ],
+        "meaning": "walking the dog",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:43:34.869Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

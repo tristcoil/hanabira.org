@@ -1,0 +1,118 @@
+{
+  "word": "海",
+  "reading": "うみ",
+  "english": "sea, ocean",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_海.mp3",
+  "jmdict": {
+    "original": "海",
+    "hiragana": "うみ",
+    "englishTranslations": [
+      "sea, ocean"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "海",
+      "meanings": [
+        "sea",
+        "ocean"
+      ],
+      "onReadings": [
+        "カイ"
+      ],
+      "kunReadings": [
+        "うみ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夏に海で泳ぐのが大好きです。",
+      "romaji": "Natsu ni umi de oyogu no ga daisuki desu.",
+      "english": "I love swimming in the sea during the summer."
+    }
+  ],
+  "synonyms": {
+    "word": "海",
+    "meaning": "sea, ocean",
+    "readings": [
+      "うみ"
+    ],
+    "children": [
+      {
+        "word": "海岸",
+        "readings": [
+          "かいがん"
+        ],
+        "meaning": "seashore, coast",
+        "usage": "Where land meets sea",
+        "children": []
+      },
+      {
+        "word": "浜",
+        "readings": [
+          "はま"
+        ],
+        "meaning": "beach",
+        "usage": "A sandy shore",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "海",
+    "meaning": "sea, ocean",
+    "readings": [
+      "うみ"
+    ],
+    "children": [
+      {
+        "word": "山",
+        "readings": [
+          "やま"
+        ],
+        "meaning": "mountain",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "海",
+    "meaning": "sea, ocean",
+    "readings": [
+      "うみ"
+    ],
+    "children": [
+      {
+        "word": "海で泳ぐ",
+        "readings": [
+          "うみでおよぐ"
+        ],
+        "meaning": "to swim in the sea",
+        "children": []
+      },
+      {
+        "word": "海に行く",
+        "readings": [
+          "うみにいく"
+        ],
+        "meaning": "to go to the beach",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:32:27.433Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

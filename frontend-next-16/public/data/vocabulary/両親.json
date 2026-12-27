@@ -1,0 +1,134 @@
+{
+  "word": "両親",
+  "reading": "りょうしん",
+  "english": "parents, both parents",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_両親.mp3",
+  "jmdict": {
+    "original": "両親",
+    "hiragana": "りょうしん",
+    "englishTranslations": [
+      "parents, both parents"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "両",
+      "meanings": [
+        "both",
+        "old Japanese coin",
+        "counter for carriages (e.g., in a train)",
+        "two"
+      ],
+      "onReadings": [
+        "リョウ"
+      ],
+      "kunReadings": [
+        "てる",
+        "ふたつ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "親",
+      "meanings": [
+        "parent",
+        "intimacy",
+        "relative",
+        "familiarity",
+        "dealer (cards)"
+      ],
+      "onReadings": [
+        "シン"
+      ],
+      "kunReadings": [
+        "おや",
+        "おや-",
+        "した.しい",
+        "した.しむ"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の両親は毎週末に旅行に行きます。",
+      "romaji": "Watashi no ryoushin wa maishuumatsu ni ryokou ni ikimasu.",
+      "english": "My parents go on a trip every weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "両親",
+    "meaning": "parents, both parents",
+    "readings": [
+      "りょうしん"
+    ],
+    "children": [
+      {
+        "word": "親",
+        "readings": [
+          "おや"
+        ],
+        "meaning": "parent",
+        "usage": "One parent or parents in general",
+        "children": []
+      },
+      {
+        "word": "父母",
+        "readings": [
+          "ふぼ"
+        ],
+        "meaning": "father and mother",
+        "usage": "Formal and written",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "両親",
+    "meaning": "parents, both parents",
+    "readings": [
+      "りょうしん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "両親",
+    "meaning": "parents, both parents",
+    "readings": [
+      "りょうしん"
+    ],
+    "children": [
+      {
+        "word": "両親に会う",
+        "readings": [
+          "りょうしんにあう"
+        ],
+        "meaning": "to meet one's parents",
+        "children": []
+      },
+      {
+        "word": "両親と住む",
+        "readings": [
+          "りょうしんとすむ"
+        ],
+        "meaning": "to live with one's parents",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:45:56.181Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

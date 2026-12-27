@@ -1,0 +1,82 @@
+{
+  "word": "ラジオ",
+  "reading": "ラジオ",
+  "english": "radio",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ラジオ.mp3",
+  "jmdict": {
+    "original": "ラジオ",
+    "hiragana": "ラジオ",
+    "englishTranslations": [
+      "radio"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝ラジオを聞きながら朝ごはんを食べます。",
+      "romaji": "Maiasa rajio o kikinagara asagohan o tabemasu.",
+      "english": "I eat breakfast while listening to the radio every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "ラジオ",
+    "meaning": "radio",
+    "readings": [
+      "ラジオ"
+    ],
+    "children": [
+      {
+        "word": "テレビ",
+        "readings": [
+          "テレビ"
+        ],
+        "meaning": "television",
+        "usage": "Pictures as well as sound",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ラジオ",
+    "meaning": "radio",
+    "readings": [
+      "ラジオ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ラジオ",
+    "meaning": "radio",
+    "readings": [
+      "ラジオ"
+    ],
+    "children": [
+      {
+        "word": "ラジオを聞く",
+        "readings": [
+          "ラジオをきく"
+        ],
+        "meaning": "to listen to the radio",
+        "children": []
+      },
+      {
+        "word": "ラジオをつける",
+        "readings": [
+          "ラジオをつける"
+        ],
+        "meaning": "to turn on the radio",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:43:32.111Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

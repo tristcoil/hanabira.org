@@ -1,0 +1,92 @@
+{
+  "word": "いくつ",
+  "reading": "いくつ",
+  "english": "how many",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いくつ.mp3",
+  "jmdict": {
+    "original": "幾つ",
+    "hiragana": "いくつ",
+    "englishTranslations": [
+      "how many",
+      "how old"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "りんごはいくつありますか。",
+      "romaji": "Ringo wa ikutsu arimasu ka.",
+      "english": "How many apples are there?"
+    }
+  ],
+  "synonyms": {
+    "word": "いくつ",
+    "meaning": "how many",
+    "readings": [
+      "いくつ"
+    ],
+    "children": [
+      {
+        "word": "何歳",
+        "readings": [
+          "なんさい"
+        ],
+        "meaning": "how old",
+        "usage": "Asks age only; おいくつ is politer",
+        "children": []
+      },
+      {
+        "word": "何個",
+        "readings": [
+          "なんこ"
+        ],
+        "meaning": "how many (small objects)",
+        "usage": "Uses a counter; いくつ needs none",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いくつ",
+    "meaning": "how many",
+    "readings": [
+      "いくつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "いくつ",
+    "meaning": "how many",
+    "readings": [
+      "いくつ"
+    ],
+    "children": [
+      {
+        "word": "おいくつですか",
+        "readings": [
+          "おいくつですか"
+        ],
+        "meaning": "how old are you? (polite)",
+        "children": []
+      },
+      {
+        "word": "いくつありますか",
+        "readings": [
+          "いくつありますか"
+        ],
+        "meaning": "how many are there?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:10:57.510Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

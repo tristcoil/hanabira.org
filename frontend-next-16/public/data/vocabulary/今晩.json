@@ -1,0 +1,123 @@
+{
+  "word": "今晩",
+  "reading": "こんばん",
+  "english": "this evening, tonight",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_今晩.mp3",
+  "jmdict": {
+    "original": "今晩",
+    "hiragana": "こんばん",
+    "englishTranslations": [
+      "this evening, tonight"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "今",
+      "meanings": [
+        "now"
+      ],
+      "onReadings": [
+        "コン",
+        "キン"
+      ],
+      "kunReadings": [
+        "いま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "晩",
+      "meanings": [
+        "nightfall",
+        "night"
+      ],
+      "onReadings": [
+        "バン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今晩、友達と一緒に映画を見ます。",
+      "romaji": "Konban, tomodachi to issho ni eiga o mimasu.",
+      "english": "Tonight, I will watch a movie with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "今晩",
+    "meaning": "this evening, tonight",
+    "readings": [
+      "こんばん"
+    ],
+    "children": [
+      {
+        "word": "今夜",
+        "readings": [
+          "こんや"
+        ],
+        "meaning": "tonight",
+        "usage": "Later in the night; 今晩 is the evening",
+        "children": []
+      },
+      {
+        "word": "今日",
+        "readings": [
+          "きょう"
+        ],
+        "meaning": "today",
+        "usage": "The whole day",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "今晩",
+    "meaning": "this evening, tonight",
+    "readings": [
+      "こんばん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "今晩",
+    "meaning": "this evening, tonight",
+    "readings": [
+      "こんばん"
+    ],
+    "children": [
+      {
+        "word": "今晩は",
+        "readings": [
+          "こんばんは"
+        ],
+        "meaning": "good evening",
+        "children": []
+      },
+      {
+        "word": "今晩の予定",
+        "readings": [
+          "こんばんのよてい"
+        ],
+        "meaning": "plans for tonight",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:33:49.913Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

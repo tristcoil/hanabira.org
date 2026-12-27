@@ -1,0 +1,219 @@
+{
+  "word": "違う",
+  "reading": "ちがう",
+  "english": "to be different",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_違う.mp3",
+  "jmdict": {
+    "original": "違う",
+    "hiragana": "ちがう",
+    "englishTranslations": [
+      "to be different",
+      "to be wrong"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "違",
+      "meanings": [
+        "difference",
+        "differ"
+      ],
+      "onReadings": [
+        "イ"
+      ],
+      "kunReadings": [
+        "ちが.う",
+        "ちが.い",
+        "ちが.える",
+        "-ちが.える",
+        "たが.う",
+        "たが.える"
+      ],
+      "strokeCount": [
+        "13",
+        "12"
+      ],
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちの意見は違うので、話し合いが必要です。",
+      "romaji": "Watashitachi no iken wa chigau node, hanashiai ga hitsuyō desu.",
+      "english": "Our opinions are different, so we need to discuss."
+    }
+  ],
+  "synonyms": {
+    "word": "違う",
+    "meaning": "to be different",
+    "readings": [
+      "ちがう"
+    ],
+    "children": [
+      {
+        "word": "間違う",
+        "readings": [
+          "まちがう"
+        ],
+        "meaning": "to make a mistake",
+        "usage": "Doing something wrong",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "違う",
+    "meaning": "to be different",
+    "readings": [
+      "ちがう"
+    ],
+    "children": [
+      {
+        "word": "同じ",
+        "readings": [
+          "おなじ"
+        ],
+        "meaning": "the same",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "違う",
+    "readings": [
+      "ちがう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "違います",
+        "readings": [
+          "ちがいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "違いました",
+            "readings": [
+              "ちがいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "違いません",
+            "readings": [
+              "ちがいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "違いませんでした",
+            "readings": [
+              "ちがいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "違う",
+        "readings": [
+          "ちがう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "違った",
+            "readings": [
+              "ちがった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "違わない",
+            "readings": [
+              "ちがわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "違わなかった",
+            "readings": [
+              "ちがわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "違って",
+        "readings": [
+          "ちがって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "違っている",
+            "readings": [
+              "ちがっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "違えば",
+        "readings": [
+          "ちがえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "違う",
+    "meaning": "to be different",
+    "readings": [
+      "ちがう"
+    ],
+    "children": [
+      {
+        "word": "違います",
+        "readings": [
+          "ちがいます"
+        ],
+        "meaning": "that's not right",
+        "children": []
+      },
+      {
+        "word": "全然違う",
+        "readings": [
+          "ぜんぜんちがう"
+        ],
+        "meaning": "completely different",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:53:26.612Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

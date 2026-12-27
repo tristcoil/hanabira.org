@@ -1,0 +1,130 @@
+{
+  "word": "風邪",
+  "reading": "かぜ",
+  "english": "a cold",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_風邪.mp3",
+  "jmdict": {
+    "original": "風邪",
+    "hiragana": "かぜ",
+    "englishTranslations": [
+      "a cold"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "風",
+      "meanings": [
+        "wind",
+        "air",
+        "style",
+        "manner"
+      ],
+      "onReadings": [
+        "フウ",
+        "フ"
+      ],
+      "kunReadings": [
+        "かぜ",
+        "かざ-"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "邪",
+      "meanings": [
+        "wicked",
+        "injustice",
+        "wrong"
+      ],
+      "onReadings": [
+        "ジャ"
+      ],
+      "kunReadings": [
+        "よこし.ま"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は風邪をひいて学校を休みました。",
+      "romaji": "Kare wa kaze o hiite gakkou o yasumimashita.",
+      "english": "He caught a cold and missed school."
+    }
+  ],
+  "synonyms": {
+    "word": "風邪",
+    "meaning": "a cold",
+    "readings": [
+      "かぜ"
+    ],
+    "children": [
+      {
+        "word": "病気",
+        "readings": [
+          "びょうき"
+        ],
+        "meaning": "illness",
+        "usage": "Illness in general",
+        "children": []
+      },
+      {
+        "word": "熱",
+        "readings": [
+          "ねつ"
+        ],
+        "meaning": "fever",
+        "usage": "A high temperature",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "風邪",
+    "meaning": "a cold",
+    "readings": [
+      "かぜ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "風邪",
+    "meaning": "a cold",
+    "readings": [
+      "かぜ"
+    ],
+    "children": [
+      {
+        "word": "風邪をひく",
+        "readings": [
+          "かぜをひく"
+        ],
+        "meaning": "to catch a cold",
+        "children": []
+      },
+      {
+        "word": "風邪薬",
+        "readings": [
+          "かぜぐすり"
+        ],
+        "meaning": "cold medicine",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:23:19.303Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

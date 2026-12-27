@@ -1,0 +1,91 @@
+{
+  "word": "ドア",
+  "reading": "ドア",
+  "english": "door (Western-style, car, etc.)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ドア.mp3",
+  "jmdict": {
+    "original": "ドア",
+    "hiragana": "ドア",
+    "englishTranslations": [
+      "door (Western-style, car, etc.)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "ドアを開けて、外に出ました。",
+      "romaji": "Doa o akete, soto ni demashita.",
+      "english": "I opened the door and went outside."
+    }
+  ],
+  "synonyms": {
+    "word": "ドア",
+    "meaning": "door (Western-style, car, etc.)",
+    "readings": [
+      "ドア"
+    ],
+    "children": [
+      {
+        "word": "戸",
+        "readings": [
+          "と"
+        ],
+        "meaning": "door",
+        "usage": "Japanese sliding or hinged door",
+        "children": []
+      },
+      {
+        "word": "入り口",
+        "readings": [
+          "いりぐち"
+        ],
+        "meaning": "entrance",
+        "usage": "The way in, not the door itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ドア",
+    "meaning": "door (Western-style, car, etc.)",
+    "readings": [
+      "ドア"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ドア",
+    "meaning": "door (Western-style, car, etc.)",
+    "readings": [
+      "ドア"
+    ],
+    "children": [
+      {
+        "word": "ドアを開ける",
+        "readings": [
+          "ドアをあける"
+        ],
+        "meaning": "to open the door",
+        "children": []
+      },
+      {
+        "word": "ドアを閉める",
+        "readings": [
+          "ドアをしめる"
+        ],
+        "meaning": "to close the door",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:19:16.051Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

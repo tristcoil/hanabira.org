@@ -1,0 +1,84 @@
+{
+  "word": "など",
+  "reading": "など",
+  "english": "and so on, etc.",
+  "wordType": "Particle",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_など.mp3",
+  "jmdict": {
+    "original": "等",
+    "hiragana": "など",
+    "englishTranslations": [
+      "and so on, etc.",
+      "such as"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "手紙やメールなど、連絡方法は色々あります。",
+      "romaji": "Tegami ya mēru nado, renraku hōhō wa iroiro arimasu.",
+      "english": "There are various ways to communicate, such as letters and emails."
+    }
+  ],
+  "synonyms": {
+    "word": "など",
+    "meaning": "and so on, etc.",
+    "readings": [
+      "など"
+    ],
+    "children": [
+      {
+        "word": "とか",
+        "readings": [
+          "とか"
+        ],
+        "meaning": "and things like that",
+        "usage": "Casual spoken",
+        "children": []
+      },
+      {
+        "word": "や",
+        "readings": [
+          "や"
+        ],
+        "meaning": "and (among others)",
+        "usage": "Lists examples: AやB",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "など",
+    "meaning": "and so on, etc.",
+    "readings": [
+      "など"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "など",
+    "meaning": "and so on, etc.",
+    "readings": [
+      "など"
+    ],
+    "children": [
+      {
+        "word": "本やノートなど",
+        "readings": [
+          "ほんやノートなど"
+        ],
+        "meaning": "books, notebooks and so on",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:42:35.441Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

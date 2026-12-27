@@ -1260,7 +1260,7 @@
   {
     "title": "～あげく (~ageku)",
     "short_explanation": "Expresses the outcome of a series of actions or events; 'in the end', 'finally', 'after'.",
-    "long_explanation": "The ～あげく grammar point is used to express the outcome or result after a series of actions or events. It can usually be translated into English as 'in the end', 'finally', or 'after'. The typical formation is adding あげく to the past form of a verb (Verb-た), or adding のあげく to a noun. This indicates that, after a long process or a number of attempts, a certain final outcome is reached—often with a sense that it took considerable effort or time.",
+    "long_explanation": "The ～あげく grammar point is used to express the outcome or result after a series of actions or events. It can usually be translated into English as 'in the end', 'finally', or 'after'. The typical formation is adding あげく to the past form of a verb (Verb-た), or adding のあげく to a noun. This indicates that, after a long process or a number of attempts, a certain final outcome is reached - often with a sense that it took considerable effort or time.",
     "formation": "Verb-た + あげく / Noun + の + あげく",
     "examples": [
       {
@@ -1402,7 +1402,7 @@
       {
         "jp": "毎日勉強したかいがあって、テストに合格しました。",
         "romaji": "Mainichi benkyō shita kai ga atte, tesuto ni gōkaku shimashita.",
-        "en": "Studying every day paid off—I passed the test.",
+        "en": "Studying every day paid off - I passed the test.",
         "grammar_audio": "/audio/japanese/grammar/s_～かいがあって_kaiga_atte_20250209_毎日勉強したかいがあってテストに合格しました.mp3"
       },
       {
@@ -1454,7 +1454,7 @@
       {
         "jp": "色々な方法でダイエットを試みたかいもなく、全然痩せなかった。",
         "romaji": "Iroirona hōhō de daietto o kokoromita kai mo naku, zenzen yasenakatta.",
-        "en": "I tried various diet methods, but it was all for nothing—I didn't lose any weight.",
+        "en": "I tried various diet methods, but it was all for nothing - I didn't lose any weight.",
         "grammar_audio": "/audio/japanese/grammar/s_～かいもなく_kai_mo_naku_20250209_色々な方法でダイエットを試みたかいもなく全然痩せなかった.mp3"
       }
     ],
@@ -1838,7 +1838,7 @@
   {
     "title": "～から～にかけて (〜kara 〜ni kakete)",
     "short_explanation": "Expresses a range of time, space, or quantities; 'from...to', 'between...and', 'over'.",
-    "long_explanation": "The ～から～にかけて grammar pattern is used to indicate a range or scope—often in time or space. It can be translated as 'from...to', 'between...and', or 'over' in English.",
+    "long_explanation": "The ～から～にかけて grammar pattern is used to indicate a range or scope - often in time or space. It can be translated as 'from...to', 'between...and', or 'over' in English.",
     "formation": "Noun 1 + から + Noun 2 + にかけて",
     "examples": [
       {
@@ -2354,7 +2354,7 @@
       {
         "jp": "失敗するだけましだ。もっと大変なことにならなくてよかった。",
         "romaji": "Shippai suru dake mashi da. Motto taihen na koto ni naranakute yokatta.",
-        "en": "At least we only failed—it could’ve been much worse.",
+        "en": "At least we only failed - it could’ve been much worse.",
         "grammar_audio": "/audio/japanese/grammar/s_～だけましだ_dake_mashi_da_20250209_失敗するだけましだもっと大変なことにならなくてよかった.mp3"
       },
       {
@@ -2372,7 +2372,7 @@
       {
         "jp": "彼が結婚しないだけましだ。大変なことになるところだったよ。",
         "romaji": "Kare ga kekkon shinai dake mashi da. Taihen na koto ni naru tokoro datta yo.",
-        "en": "At least he’s not getting married—things could have gotten complicated.",
+        "en": "At least he’s not getting married - things could have gotten complicated.",
         "grammar_audio": "/audio/japanese/grammar/s_～だけましだ_dake_mashi_da_20250209_彼が結婚しないだけましだ大変なことになるところだったよ.mp3"
       }
     ],
@@ -2808,7 +2808,7 @@
       {
         "jp": "頭が痛くてしょうがないから、早退したい。",
         "romaji": "Atama ga itakute shō ga nai kara, sōtai shitai.",
-        "en": "My head hurts so much I can’t stand it—I want to leave early.",
+        "en": "My head hurts so much I can’t stand it - I want to leave early.",
         "grammar_audio": "/audio/japanese/grammar/s_～でしょうがない_deshou_ga_nai_20250209_頭が痛くてしょうがないから早退したい.mp3"
       },
       {
@@ -2824,7 +2824,7 @@
   {
     "title": "～でたまらない (〜de tamaranai)",
     "short_explanation": "Express extremely strong feelings or sensations; 'can't stand', 'unbearably'.",
-    "long_explanation": "The ～でたまらない grammar point is used to convey very strong emotion or sensation—so strong it’s almost unbearable. It’s common with expressions like 暑くてたまらない, うれしくてたまらない, etc.",
+    "long_explanation": "The ～でたまらない grammar point is used to convey very strong emotion or sensation - so strong it’s almost unbearable. It’s common with expressions like 暑くてたまらない, うれしくてたまらない, etc.",
     "formation": "い-Adjective (く) + てたまらない / な-Adjective + でたまらない / Verb-て form + たまらない",
     "examples": [
       {
@@ -2858,7 +2858,7 @@
   {
     "title": "～でならない (〜de naranai)",
     "short_explanation": "Indicates an uncontrollable emotion or feeling; 'can’t help but', 'overwhelmingly'.",
-    "long_explanation": "The ～でならない grammar pattern expresses a very strong, often involuntary feeling—e.g., '不思議でならない' (it’s so mysterious I can’t help thinking about it), '残念でならない' (I’m so disappointed), '心配でならない' (I’m extremely worried).",
+    "long_explanation": "The ～でならない grammar pattern expresses a very strong, often involuntary feeling - e.g., '不思議でならない' (it’s so mysterious I can’t help thinking about it), '残念でならない' (I’m so disappointed), '心配でならない' (I’m extremely worried).",
     "formation": "な-Adjective + でならない / い-Adjective (く) + てならない / Verb-て + ならない",
     "examples": [
       {
@@ -3074,13 +3074,13 @@
       {
         "jp": "勉強は一日でもサボれば遅れるというものだ。",
         "romaji": "Benkyō wa ichinichi demo saboreba okureru to iu mono da.",
-        "en": "If you skip even a day of studying, you'll fall behind—that's just how it is.",
+        "en": "If you skip even a day of studying, you'll fall behind - that's just how it is.",
         "grammar_audio": "/audio/japanese/grammar/s_～というものだ_to_iu_mono_da_20250209_勉強は一日でもサボれば遅れるというものだ.mp3"
       },
       {
         "jp": "成功するためには困難に立ち向かうというものだ。",
         "romaji": "Seikō suru tame ni wa konnan ni tachimukau to iu mono da.",
-        "en": "To succeed, one must face difficulties—that's just the way it is.",
+        "en": "To succeed, one must face difficulties - that's just the way it is.",
         "grammar_audio": "/audio/japanese/grammar/s_～というものだ_to_iu_mono_da_20250209_成功するためには困難に立ち向かうというものだ.mp3"
       },
       {
@@ -3266,13 +3266,13 @@
   {
     "title": "～どころではない (〜dokoro de wa nai)",
     "short_explanation": "Not the time/place for; far from; can't possibly.",
-    "long_explanation": "The ～どころではない grammar point is used to express that circumstances make it impossible or inappropriate to do something—there’s a much bigger issue at hand. It can also mean ‘far from’ in a figurative sense.",
+    "long_explanation": "The ～どころではない grammar point is used to express that circumstances make it impossible or inappropriate to do something - there’s a much bigger issue at hand. It can also mean ‘far from’ in a figurative sense.",
     "formation": "Verb-casual + どころではない, い-Adjective + どころではない, な-Adjective + どころではない, Noun + どころではない",
     "examples": [
       {
         "jp": "彼の失敗を笑うどころではない。私たちも同じミスをしている。",
         "romaji": "Kare no shippai o warau dokoro de wa nai. Watashitachi mo onaji misu o shite iru.",
-        "en": "This is not the time to laugh at his mistakes—we’re making the same ones.",
+        "en": "This is not the time to laugh at his mistakes - we’re making the same ones.",
         "grammar_audio": "/audio/japanese/grammar/s_～どころではない_dokoro_de_wa_nai_20250209_彼の失敗を笑うどころではない私たちも同じミスをしている.mp3"
       },
       {
@@ -5392,7 +5392,7 @@
       {
         "jp": "彼女は歌がうまいやら踊れるやら、本当に多才だ。",
         "romaji": "Kanojo wa uta ga umai yara odoreru yara, hontou ni tasai da.",
-        "en": "She’s really talented—she can sing well, dance, and so on.",
+        "en": "She’s really talented - she can sing well, dance, and so on.",
         "grammar_audio": "/audio/japanese/grammar/s_～やら～やら_yarayara_20250209_彼女は歌がうまいやら踊れるやら本当に多才だ.mp3"
       },
       {

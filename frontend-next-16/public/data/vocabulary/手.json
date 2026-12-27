@@ -1,0 +1,123 @@
+{
+  "word": "手",
+  "reading": "て",
+  "english": "hand",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_手.mp3",
+  "jmdict": {
+    "original": "手",
+    "hiragana": "て",
+    "englishTranslations": [
+      "hand",
+      "arm",
+      "means, way"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "手",
+      "meanings": [
+        "hand"
+      ],
+      "onReadings": [
+        "シュ",
+        "ズ"
+      ],
+      "kunReadings": [
+        "て",
+        "て-",
+        "-て",
+        "た-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は手を洗ってから食事をします。",
+      "romaji": "Watashi wa te o aratte kara shokuji o shimasu.",
+      "english": "I wash my hands before having a meal."
+    }
+  ],
+  "synonyms": {
+    "word": "手",
+    "meaning": "hand",
+    "readings": [
+      "て"
+    ],
+    "children": [
+      {
+        "word": "腕",
+        "readings": [
+          "うで"
+        ],
+        "meaning": "arm",
+        "usage": "The arm, not the hand",
+        "children": []
+      },
+      {
+        "word": "指",
+        "readings": [
+          "ゆび"
+        ],
+        "meaning": "finger",
+        "usage": "The fingers",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "手",
+    "meaning": "hand",
+    "readings": [
+      "て"
+    ],
+    "children": [
+      {
+        "word": "足",
+        "readings": [
+          "あし"
+        ],
+        "meaning": "foot, leg",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "手",
+    "meaning": "hand",
+    "readings": [
+      "て"
+    ],
+    "children": [
+      {
+        "word": "手を洗う",
+        "readings": [
+          "てをあらう"
+        ],
+        "meaning": "to wash your hands",
+        "children": []
+      },
+      {
+        "word": "手を上げる",
+        "readings": [
+          "てをあげる"
+        ],
+        "meaning": "to raise your hand",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:06:54.678Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

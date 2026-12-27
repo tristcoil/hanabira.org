@@ -1,0 +1,109 @@
+{
+  "word": "服",
+  "reading": "ふく",
+  "english": "clothes",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_服.mp3",
+  "jmdict": {
+    "original": "服",
+    "hiragana": "ふく",
+    "englishTranslations": [
+      "clothes"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "服",
+      "meanings": [
+        "clothing",
+        "admit",
+        "obey",
+        "discharge"
+      ],
+      "onReadings": [
+        "フク"
+      ],
+      "kunReadings": [],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "新しい服を買うためにショッピングに行きました。",
+      "romaji": "Atarashii fuku o kau tame ni shoppingu ni ikimashita.",
+      "english": "I went shopping to buy new clothes."
+    }
+  ],
+  "synonyms": {
+    "word": "服",
+    "meaning": "clothes",
+    "readings": [
+      "ふく"
+    ],
+    "children": [
+      {
+        "word": "洋服",
+        "readings": [
+          "ようふく"
+        ],
+        "meaning": "(Western) clothes",
+        "usage": "Western-style clothing",
+        "children": []
+      },
+      {
+        "word": "着物",
+        "readings": [
+          "きもの"
+        ],
+        "meaning": "kimono",
+        "usage": "Traditional Japanese clothing",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "服",
+    "meaning": "clothes",
+    "readings": [
+      "ふく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "服",
+    "meaning": "clothes",
+    "readings": [
+      "ふく"
+    ],
+    "children": [
+      {
+        "word": "服を着る",
+        "readings": [
+          "ふくをきる"
+        ],
+        "meaning": "to put on clothes",
+        "children": []
+      },
+      {
+        "word": "服を買う",
+        "readings": [
+          "ふくをかう"
+        ],
+        "meaning": "to buy clothes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:38:35.576Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

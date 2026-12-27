@@ -1,0 +1,118 @@
+{
+  "word": "字引",
+  "reading": "じびき",
+  "english": "dictionary (old-fashioned)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_字引.mp3",
+  "jmdict": {
+    "original": "字引",
+    "hiragana": "じびき",
+    "englishTranslations": [
+      "dictionary (old-fashioned)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "字",
+      "meanings": [
+        "character",
+        "letter",
+        "word",
+        "section of village"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "あざ",
+        "あざな",
+        "-な"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "1"
+    },
+    {
+      "character": "引",
+      "meanings": [
+        "pull",
+        "tug",
+        "jerk",
+        "admit",
+        "install",
+        "quote",
+        "refer to"
+      ],
+      "onReadings": [
+        "イン"
+      ],
+      "kunReadings": [
+        "ひ.く",
+        "ひ.ける"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "新しい字引を買ったので、勉強が楽しいです。",
+      "romaji": "Atarashii jibiki o katta node, benkyou ga tanoshii desu.",
+      "english": "I bought a new dictionary, so studying is enjoyable."
+    }
+  ],
+  "synonyms": {
+    "word": "字引",
+    "meaning": "dictionary (old-fashioned)",
+    "readings": [
+      "じびき"
+    ],
+    "children": [
+      {
+        "word": "辞書",
+        "readings": [
+          "じしょ"
+        ],
+        "meaning": "dictionary",
+        "usage": "The everyday word today",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "字引",
+    "meaning": "dictionary (old-fashioned)",
+    "readings": [
+      "じびき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "字引",
+    "meaning": "dictionary (old-fashioned)",
+    "readings": [
+      "じびき"
+    ],
+    "children": [
+      {
+        "word": "字引を引く",
+        "readings": [
+          "じびきをひく"
+        ],
+        "meaning": "to look up in a dictionary",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:53:36.934Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

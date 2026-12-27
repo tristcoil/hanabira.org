@@ -1,0 +1,110 @@
+{
+  "word": "古い",
+  "reading": "ふるい",
+  "english": "old (things, not people)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_古い.mp3",
+  "jmdict": {
+    "original": "古い",
+    "hiragana": "ふるい",
+    "englishTranslations": [
+      "old (things, not people)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "古",
+      "meanings": [
+        "old"
+      ],
+      "onReadings": [
+        "コ"
+      ],
+      "kunReadings": [
+        "ふる.い",
+        "ふる-",
+        "-ふる.す"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この古い本はとても面白いです。",
+      "romaji": "Kono furui hon wa totemo omoshiroi desu.",
+      "english": "This old book is very interesting."
+    }
+  ],
+  "synonyms": {
+    "word": "古い",
+    "meaning": "old (things, not people)",
+    "readings": [
+      "ふるい"
+    ],
+    "children": [
+      {
+        "word": "年を取った",
+        "readings": [
+          "としをとった"
+        ],
+        "meaning": "old (people)",
+        "usage": "For people's age, instead of 古い",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "古い",
+    "meaning": "old (things, not people)",
+    "readings": [
+      "ふるい"
+    ],
+    "children": [
+      {
+        "word": "新しい",
+        "readings": [
+          "あたらしい"
+        ],
+        "meaning": "new",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "古い",
+    "meaning": "old (things, not people)",
+    "readings": [
+      "ふるい"
+    ],
+    "children": [
+      {
+        "word": "古い家",
+        "readings": [
+          "ふるいいえ"
+        ],
+        "meaning": "an old house",
+        "children": []
+      },
+      {
+        "word": "古い友達",
+        "readings": [
+          "ふるいともだち"
+        ],
+        "meaning": "an old friend (known for a long time)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:43:40.326Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

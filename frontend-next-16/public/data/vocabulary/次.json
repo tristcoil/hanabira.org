@@ -1,0 +1,112 @@
+{
+  "word": "次",
+  "reading": "つぎ",
+  "english": "next",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_次.mp3",
+  "jmdict": {
+    "original": "次",
+    "hiragana": "つぎ",
+    "englishTranslations": [
+      "next"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "次",
+      "meanings": [
+        "next",
+        "order",
+        "sequence"
+      ],
+      "onReadings": [
+        "ジ",
+        "シ"
+      ],
+      "kunReadings": [
+        "つ.ぐ",
+        "つぎ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "次の駅で降りるつもりです。",
+      "romaji": "Tsugi no eki de oriru tsumori desu.",
+      "english": "I plan to get off at the next station."
+    }
+  ],
+  "synonyms": {
+    "word": "次",
+    "meaning": "next",
+    "readings": [
+      "つぎ"
+    ],
+    "children": [
+      {
+        "word": "今度",
+        "readings": [
+          "こんど"
+        ],
+        "meaning": "next time; this time",
+        "usage": "The next occasion",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "次",
+    "meaning": "next",
+    "readings": [
+      "つぎ"
+    ],
+    "children": [
+      {
+        "word": "前",
+        "readings": [
+          "まえ"
+        ],
+        "meaning": "previous",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "次",
+    "meaning": "next",
+    "readings": [
+      "つぎ"
+    ],
+    "children": [
+      {
+        "word": "次の駅",
+        "readings": [
+          "つぎのえき"
+        ],
+        "meaning": "the next station",
+        "children": []
+      },
+      {
+        "word": "次の日",
+        "readings": [
+          "つぎのひ"
+        ],
+        "meaning": "the next day",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:00:11.847Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

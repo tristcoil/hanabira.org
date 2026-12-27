@@ -1,0 +1,91 @@
+{
+  "word": "トイレ",
+  "reading": "トイレ",
+  "english": "toilet, restroom, bathroom",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_トイレ.mp3",
+  "jmdict": {
+    "original": "トイレ",
+    "hiragana": "トイレ",
+    "englishTranslations": [
+      "toilet, restroom, bathroom"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "トイレは二階にありますか？",
+      "romaji": "Toire wa nikai ni arimasu ka?",
+      "english": "Is the restroom on the second floor?"
+    }
+  ],
+  "synonyms": {
+    "word": "トイレ",
+    "meaning": "toilet, restroom, bathroom",
+    "readings": [
+      "トイレ"
+    ],
+    "children": [
+      {
+        "word": "お手洗い",
+        "readings": [
+          "おてあらい"
+        ],
+        "meaning": "restroom",
+        "usage": "Politer word",
+        "children": []
+      },
+      {
+        "word": "化粧室",
+        "readings": [
+          "けしょうしつ"
+        ],
+        "meaning": "restroom",
+        "usage": "Formal; in hotels and department stores",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "トイレ",
+    "meaning": "toilet, restroom, bathroom",
+    "readings": [
+      "トイレ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "トイレ",
+    "meaning": "toilet, restroom, bathroom",
+    "readings": [
+      "トイレ"
+    ],
+    "children": [
+      {
+        "word": "トイレに行く",
+        "readings": [
+          "トイレにいく"
+        ],
+        "meaning": "to go to the toilet",
+        "children": []
+      },
+      {
+        "word": "トイレはどこですか",
+        "readings": [
+          "トイレはどこですか"
+        ],
+        "meaning": "where is the toilet?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:19:54.842Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

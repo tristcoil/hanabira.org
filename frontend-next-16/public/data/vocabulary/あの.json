@@ -1,0 +1,109 @@
+{
+  "word": "あの",
+  "reading": "あの",
+  "english": "that, those (over there)",
+  "wordType": "Pre-noun adjectival",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あの.mp3",
+  "jmdict": {
+    "original": "あの",
+    "hiragana": "あの",
+    "englishTranslations": [
+      "that, those (over there)",
+      "um, er (hesitation)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あの映画はとても感動的でした。",
+      "romaji": "Ano eiga wa totemo kandou-teki deshita.",
+      "english": "That movie was very moving."
+    }
+  ],
+  "synonyms": {
+    "word": "あの",
+    "meaning": "that, those (over there)",
+    "readings": [
+      "あの"
+    ],
+    "children": [
+      {
+        "word": "その",
+        "readings": [
+          "その"
+        ],
+        "meaning": "that (near the listener)",
+        "usage": "その is by the listener; あの is away from both",
+        "children": []
+      },
+      {
+        "word": "あんな",
+        "readings": [
+          "あんな"
+        ],
+        "meaning": "that kind of",
+        "usage": "Describes a type, not one specific thing",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あの",
+    "meaning": "that, those (over there)",
+    "readings": [
+      "あの"
+    ],
+    "children": [
+      {
+        "word": "この",
+        "readings": [
+          "この"
+        ],
+        "meaning": "this",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あの",
+    "meaning": "that, those (over there)",
+    "readings": [
+      "あの"
+    ],
+    "children": [
+      {
+        "word": "あの人",
+        "readings": [
+          "あのひと"
+        ],
+        "meaning": "that person",
+        "children": []
+      },
+      {
+        "word": "あの時",
+        "readings": [
+          "あのとき"
+        ],
+        "meaning": "at that time, back then",
+        "children": []
+      },
+      {
+        "word": "あのう、すみません",
+        "readings": [
+          "あのう、すみません"
+        ],
+        "meaning": "um, excuse me",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:57:40.071Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

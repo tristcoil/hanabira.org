@@ -1,0 +1,117 @@
+{
+  "word": "寒い",
+  "reading": "さむい",
+  "english": "cold (weather, air)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_寒い.mp3",
+  "jmdict": {
+    "original": "寒い",
+    "hiragana": "さむい",
+    "englishTranslations": [
+      "cold (weather, air)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "寒",
+      "meanings": [
+        "cold"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [
+        "さむ.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日はとても寒いので、コートを着て行きます。",
+      "romaji": "Kyou wa totemo samui node, kooto o kite ikimasu.",
+      "english": "It's very cold today, so I'm going to wear a coat."
+    }
+  ],
+  "synonyms": {
+    "word": "寒い",
+    "meaning": "cold (weather, air)",
+    "readings": [
+      "さむい"
+    ],
+    "children": [
+      {
+        "word": "冷たい",
+        "readings": [
+          "つめたい"
+        ],
+        "meaning": "cold (to the touch)",
+        "usage": "For things you touch; 寒い is air and weather",
+        "children": []
+      },
+      {
+        "word": "涼しい",
+        "readings": [
+          "すずしい"
+        ],
+        "meaning": "cool",
+        "usage": "Pleasantly cool",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "寒い",
+    "meaning": "cold (weather, air)",
+    "readings": [
+      "さむい"
+    ],
+    "children": [
+      {
+        "word": "暑い",
+        "readings": [
+          "あつい"
+        ],
+        "meaning": "hot (weather)",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "寒い",
+    "meaning": "cold (weather, air)",
+    "readings": [
+      "さむい"
+    ],
+    "children": [
+      {
+        "word": "今日は寒い",
+        "readings": [
+          "きょうはさむい"
+        ],
+        "meaning": "it's cold today",
+        "children": []
+      },
+      {
+        "word": "寒い冬",
+        "readings": [
+          "さむいふゆ"
+        ],
+        "meaning": "a cold winter",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:41:32.008Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

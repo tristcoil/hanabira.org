@@ -1,0 +1,92 @@
+{
+  "word": "カップ",
+  "reading": "カップ",
+  "english": "cup",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_カップ.mp3",
+  "jmdict": {
+    "original": "カップ",
+    "hiragana": "カップ",
+    "englishTranslations": [
+      "cup",
+      "cup (trophy)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私は毎朝コーヒーをカップに入れます。",
+      "romaji": "Watashi wa maiasa koohii wo kappu ni iremasu.",
+      "english": "I pour coffee into a cup every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "カップ",
+    "meaning": "cup",
+    "readings": [
+      "カップ"
+    ],
+    "children": [
+      {
+        "word": "コップ",
+        "readings": [
+          "コップ"
+        ],
+        "meaning": "glass, tumbler",
+        "usage": "Usually a glass without a handle, for cold drinks",
+        "children": []
+      },
+      {
+        "word": "湯のみ",
+        "readings": [
+          "ゆのみ"
+        ],
+        "meaning": "teacup",
+        "usage": "Japanese teacup without a handle",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "カップ",
+    "meaning": "cup",
+    "readings": [
+      "カップ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "カップ",
+    "meaning": "cup",
+    "readings": [
+      "カップ"
+    ],
+    "children": [
+      {
+        "word": "コーヒーカップ",
+        "readings": [
+          "コーヒーカップ"
+        ],
+        "meaning": "coffee cup",
+        "children": []
+      },
+      {
+        "word": "カップに入れる",
+        "readings": [
+          "カップにいれる"
+        ],
+        "meaning": "to pour into a cup",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:00:20.294Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

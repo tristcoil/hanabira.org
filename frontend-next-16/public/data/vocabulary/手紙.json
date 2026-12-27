@@ -1,0 +1,127 @@
+{
+  "word": "手紙",
+  "reading": "てがみ",
+  "english": "letter",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_手紙.mp3",
+  "jmdict": {
+    "original": "手紙",
+    "hiragana": "てがみ",
+    "englishTranslations": [
+      "letter"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "手",
+      "meanings": [
+        "hand"
+      ],
+      "onReadings": [
+        "シュ",
+        "ズ"
+      ],
+      "kunReadings": [
+        "て",
+        "て-",
+        "-て",
+        "た-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "紙",
+      "meanings": [
+        "paper"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "かみ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達に手紙を書いて送るつもりです。",
+      "romaji": "Tomodachi ni tegami o kaite okuru tsumori desu.",
+      "english": "I plan to write a letter and send it to my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "手紙",
+    "meaning": "letter",
+    "readings": [
+      "てがみ"
+    ],
+    "children": [
+      {
+        "word": "はがき",
+        "readings": [
+          "はがき"
+        ],
+        "meaning": "postcard",
+        "usage": "A card, not a letter in an envelope",
+        "children": []
+      },
+      {
+        "word": "メール",
+        "readings": [
+          "メール"
+        ],
+        "meaning": "email",
+        "usage": "Electronic mail",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "手紙",
+    "meaning": "letter",
+    "readings": [
+      "てがみ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "手紙",
+    "meaning": "letter",
+    "readings": [
+      "てがみ"
+    ],
+    "children": [
+      {
+        "word": "手紙を書く",
+        "readings": [
+          "てがみをかく"
+        ],
+        "meaning": "to write a letter",
+        "children": []
+      },
+      {
+        "word": "手紙を出す",
+        "readings": [
+          "てがみをだす"
+        ],
+        "meaning": "to send a letter",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:10:19.219Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

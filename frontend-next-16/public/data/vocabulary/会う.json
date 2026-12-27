@@ -1,0 +1,250 @@
+{
+  "word": "会う",
+  "reading": "あう",
+  "english": "to meet, to see (someone)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_会う.mp3",
+  "jmdict": {
+    "original": "会う",
+    "hiragana": "あう",
+    "englishTranslations": [
+      "to meet, to see (someone)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "会",
+      "meanings": [
+        "meeting",
+        "meet",
+        "party",
+        "association",
+        "interview",
+        "join"
+      ],
+      "onReadings": [
+        "カイ",
+        "エ"
+      ],
+      "kunReadings": [
+        "あ.う",
+        "あ.わせる",
+        "あつ.まる"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日、友達に会う予定です。",
+      "romaji": "Ashita, tomodachi ni au yotei desu.",
+      "english": "I plan to meet my friend tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "会う",
+    "meaning": "to meet, to see (someone)",
+    "readings": [
+      "あう"
+    ],
+    "children": [
+      {
+        "word": "見る",
+        "readings": [
+          "みる"
+        ],
+        "meaning": "to see, to look",
+        "usage": "Seeing with your eyes; 会う is meeting a person",
+        "children": []
+      },
+      {
+        "word": "待ち合わせる",
+        "readings": [
+          "まちあわせる"
+        ],
+        "meaning": "to meet up (at an arranged place)",
+        "usage": "Arranging where and when to meet",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "会う",
+    "meaning": "to meet, to see (someone)",
+    "readings": [
+      "あう"
+    ],
+    "children": [
+      {
+        "word": "別れる",
+        "readings": [
+          "わかれる"
+        ],
+        "meaning": "to part, to say goodbye",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "会う",
+    "readings": [
+      "あう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "会います",
+        "readings": [
+          "あいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "会いました",
+            "readings": [
+              "あいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "会いません",
+            "readings": [
+              "あいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "会いませんでした",
+            "readings": [
+              "あいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "会う",
+        "readings": [
+          "あう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "会った",
+            "readings": [
+              "あった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "会わない",
+            "readings": [
+              "あわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "会わなかった",
+            "readings": [
+              "あわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "会って",
+        "readings": [
+          "あって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "会っている",
+            "readings": [
+              "あっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "会える",
+        "readings": [
+          "あえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "会おう",
+        "readings": [
+          "あおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "会えば",
+        "readings": [
+          "あえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "会う",
+    "meaning": "to meet, to see (someone)",
+    "readings": [
+      "あう"
+    ],
+    "children": [
+      {
+        "word": "友達に会う",
+        "readings": [
+          "ともだちにあう"
+        ],
+        "meaning": "to meet a friend",
+        "children": []
+      },
+      {
+        "word": "駅で会う",
+        "readings": [
+          "えきであう"
+        ],
+        "meaning": "to meet at the station",
+        "children": []
+      },
+      {
+        "word": "また会いましょう",
+        "readings": [
+          "またあいましょう"
+        ],
+        "meaning": "let's meet again",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:13:55.092Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

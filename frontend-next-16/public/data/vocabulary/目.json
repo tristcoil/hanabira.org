@@ -1,0 +1,109 @@
+{
+  "word": "目",
+  "reading": "め",
+  "english": "eye",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_目.mp3",
+  "jmdict": {
+    "original": "目",
+    "hiragana": "め",
+    "englishTranslations": [
+      "eye",
+      "(ordinal suffix) -th: 一つ目"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "目",
+      "meanings": [
+        "eye",
+        "class",
+        "look",
+        "insight",
+        "experience",
+        "care",
+        "favor"
+      ],
+      "onReadings": [
+        "モク",
+        "ボク"
+      ],
+      "kunReadings": [
+        "め",
+        "-め",
+        "ま-"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女の目は星のように輝いています。",
+      "romaji": "Kanojo no me wa hoshi no you ni kagayaiteimasu.",
+      "english": "Her eyes shine like stars."
+    }
+  ],
+  "synonyms": {
+    "word": "目",
+    "meaning": "eye",
+    "readings": [
+      "め"
+    ],
+    "children": [
+      {
+        "word": "視力",
+        "readings": [
+          "しりょく"
+        ],
+        "meaning": "eyesight",
+        "usage": "How well you see",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "目",
+    "meaning": "eye",
+    "readings": [
+      "め"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "目",
+    "meaning": "eye",
+    "readings": [
+      "め"
+    ],
+    "children": [
+      {
+        "word": "目が悪い",
+        "readings": [
+          "めがわるい"
+        ],
+        "meaning": "to have poor eyesight",
+        "children": []
+      },
+      {
+        "word": "目を閉じる",
+        "readings": [
+          "めをとじる"
+        ],
+        "meaning": "to close your eyes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:21:18.558Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

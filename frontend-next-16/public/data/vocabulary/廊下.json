@@ -1,0 +1,126 @@
+{
+  "word": "廊下",
+  "reading": "ろうか",
+  "english": "corridor, hallway",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_廊下.mp3",
+  "jmdict": {
+    "original": "廊下",
+    "hiragana": "ろうか",
+    "englishTranslations": [
+      "corridor, hallway"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "廊",
+      "meanings": [
+        "corridor",
+        "hall",
+        "tower"
+      ],
+      "onReadings": [
+        "ロウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": [
+        "12",
+        "11"
+      ],
+      "jlptLevel": "1",
+      "grade": "8"
+    },
+    {
+      "character": "下",
+      "meanings": [
+        "below",
+        "down",
+        "descend",
+        "give",
+        "low",
+        "inferior"
+      ],
+      "onReadings": [
+        "カ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "した",
+        "しも",
+        "もと",
+        "さ.げる",
+        "さ.がる",
+        "くだ.る",
+        "くだ.り",
+        "くだ.す",
+        "-くだ.す",
+        "くだ.さる",
+        "お.ろす",
+        "お.りる"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "廊下で子供たちが遊んでいるのを見ました。",
+      "romaji": "Rōka de kodomotachi ga asonde iru no o mimashita.",
+      "english": "I saw the children playing in the hallway."
+    }
+  ],
+  "synonyms": {
+    "word": "廊下",
+    "meaning": "corridor, hallway",
+    "readings": [
+      "ろうか"
+    ],
+    "children": [
+      {
+        "word": "通路",
+        "readings": [
+          "つうろ"
+        ],
+        "meaning": "passage, aisle",
+        "usage": "Any passage, e.g. in a train",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "廊下",
+    "meaning": "corridor, hallway",
+    "readings": [
+      "ろうか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "廊下",
+    "meaning": "corridor, hallway",
+    "readings": [
+      "ろうか"
+    ],
+    "children": [
+      {
+        "word": "廊下を走る",
+        "readings": [
+          "ろうかをはしる"
+        ],
+        "meaning": "to run in the hallway",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:50:20.787Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

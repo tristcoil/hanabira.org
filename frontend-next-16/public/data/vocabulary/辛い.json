@@ -1,0 +1,115 @@
+{
+  "word": "辛い",
+  "reading": "からい",
+  "english": "spicy, hot",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_辛い.mp3",
+  "jmdict": {
+    "original": "辛い",
+    "hiragana": "からい",
+    "englishTranslations": [
+      "spicy, hot",
+      "salty (in some regions)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "辛",
+      "meanings": [
+        "spicy",
+        "bitter",
+        "hot",
+        "acrid"
+      ],
+      "onReadings": [
+        "シン"
+      ],
+      "kunReadings": [
+        "から.い",
+        "つら.い",
+        "-づら.い",
+        "かのと"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この料理は辛いけれど、とても美味しいです。",
+      "romaji": "Kono ryouri wa tsurai keredo, totemo oishii desu.",
+      "english": "This dish is spicy, but very delicious."
+    }
+  ],
+  "synonyms": {
+    "word": "辛い",
+    "meaning": "spicy, hot",
+    "readings": [
+      "からい"
+    ],
+    "children": [
+      {
+        "word": "しょっぱい",
+        "readings": [
+          "しょっぱい"
+        ],
+        "meaning": "salty",
+        "usage": "Salty, not spicy",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "辛い",
+    "meaning": "spicy, hot",
+    "readings": [
+      "からい"
+    ],
+    "children": [
+      {
+        "word": "甘い",
+        "readings": [
+          "あまい"
+        ],
+        "meaning": "sweet",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "辛い",
+    "meaning": "spicy, hot",
+    "readings": [
+      "からい"
+    ],
+    "children": [
+      {
+        "word": "辛いカレー",
+        "readings": [
+          "からいカレー"
+        ],
+        "meaning": "spicy curry",
+        "children": []
+      },
+      {
+        "word": "辛い料理",
+        "readings": [
+          "からいりょうり"
+        ],
+        "meaning": "spicy food",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:31:03.885Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,74 @@
+{
+  "word": "ゼロ",
+  "reading": "ゼロ",
+  "english": "zero",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ゼロ.mp3",
+  "jmdict": {
+    "original": "ゼロ",
+    "hiragana": "ゼロ",
+    "englishTranslations": [
+      "zero"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼の点数はゼロで、私は驚きました。",
+      "romaji": "Kare no tensuu wa zero de, watashi wa odoroimashita.",
+      "english": "His score was zero, and I was surprised."
+    }
+  ],
+  "synonyms": {
+    "word": "ゼロ",
+    "meaning": "zero",
+    "readings": [
+      "ゼロ"
+    ],
+    "children": [
+      {
+        "word": "零",
+        "readings": [
+          "れい"
+        ],
+        "meaning": "zero",
+        "usage": "Formal; used in numbers and forecasts",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ゼロ",
+    "meaning": "zero",
+    "readings": [
+      "ゼロ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ゼロ",
+    "meaning": "zero",
+    "readings": [
+      "ゼロ"
+    ],
+    "children": [
+      {
+        "word": "ゼロから始める",
+        "readings": [
+          "ゼロからはじめる"
+        ],
+        "meaning": "to start from zero",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:23:54.298Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

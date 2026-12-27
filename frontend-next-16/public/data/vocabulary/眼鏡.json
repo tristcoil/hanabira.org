@@ -1,0 +1,129 @@
+{
+  "word": "眼鏡",
+  "reading": "めがね",
+  "english": "glasses, spectacles",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_眼鏡.mp3",
+  "jmdict": {
+    "original": "眼鏡",
+    "hiragana": "めがね",
+    "englishTranslations": [
+      "glasses, spectacles"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "眼",
+      "meanings": [
+        "eyeball"
+      ],
+      "onReadings": [
+        "ガン",
+        "ゲン"
+      ],
+      "kunReadings": [
+        "まなこ",
+        "め"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "1",
+      "grade": "5"
+    },
+    {
+      "character": "鏡",
+      "meanings": [
+        "mirror",
+        "speculum",
+        "barrel-head",
+        "round rice-cake offering"
+      ],
+      "onReadings": [
+        "キョウ",
+        "ケイ"
+      ],
+      "kunReadings": [
+        "かがみ"
+      ],
+      "strokeCount": "19",
+      "jlptLevel": "1",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しい眼鏡をかけて学校に行きました。",
+      "romaji": "Kare wa atarashii megane o kakete gakkou ni ikimashita.",
+      "english": "He went to school wearing his new glasses."
+    }
+  ],
+  "synonyms": {
+    "word": "眼鏡",
+    "meaning": "glasses, spectacles",
+    "readings": [
+      "めがね"
+    ],
+    "children": [
+      {
+        "word": "サングラス",
+        "readings": [
+          "サングラス"
+        ],
+        "meaning": "sunglasses",
+        "usage": "Tinted glasses",
+        "children": []
+      },
+      {
+        "word": "コンタクト",
+        "readings": [
+          "コンタクト"
+        ],
+        "meaning": "contact lenses",
+        "usage": "Worn on the eye",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "眼鏡",
+    "meaning": "glasses, spectacles",
+    "readings": [
+      "めがね"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "眼鏡",
+    "meaning": "glasses, spectacles",
+    "readings": [
+      "めがね"
+    ],
+    "children": [
+      {
+        "word": "眼鏡をかける",
+        "readings": [
+          "めがねをかける"
+        ],
+        "meaning": "to put on glasses",
+        "children": []
+      },
+      {
+        "word": "眼鏡を外す",
+        "readings": [
+          "めがねをはずす"
+        ],
+        "meaning": "to take off glasses",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:22:16.262Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

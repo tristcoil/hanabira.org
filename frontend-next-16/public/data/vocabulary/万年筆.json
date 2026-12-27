@@ -1,0 +1,141 @@
+{
+  "word": "万年筆",
+  "reading": "まんねんひつ",
+  "english": "fountain pen",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_万年筆.mp3",
+  "jmdict": {
+    "original": "万年筆",
+    "hiragana": "まんねんひつ",
+    "englishTranslations": [
+      "fountain pen"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "万",
+      "meanings": [
+        "ten thousand",
+        "10,000"
+      ],
+      "onReadings": [
+        "マン",
+        "バン"
+      ],
+      "kunReadings": [
+        "よろず"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "筆",
+      "meanings": [
+        "writing brush",
+        "writing",
+        "painting brush",
+        "handwriting"
+      ],
+      "onReadings": [
+        "ヒツ"
+      ],
+      "kunReadings": [
+        "ふで"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は万年筆で手紙を書くのが好きです。",
+      "romaji": "Kare wa man'nenhitsu de tegami o kaku no ga suki desu.",
+      "english": "He likes to write letters with a fountain pen."
+    },
+    {
+      "japanese": "私は新しい万年筆を買ったばかりです。",
+      "romaji": "Watashi wa atarashii mannenhitsu o katta bakari desu.",
+      "english": "I just bought a new fountain pen."
+    }
+  ],
+  "synonyms": {
+    "word": "万年筆",
+    "meaning": "fountain pen",
+    "readings": [
+      "まんねんひつ"
+    ],
+    "children": [
+      {
+        "word": "ボールペン",
+        "readings": [
+          "ボールペン"
+        ],
+        "meaning": "ballpoint pen",
+        "usage": "The everyday pen",
+        "children": []
+      },
+      {
+        "word": "ペン",
+        "readings": [
+          "ペン"
+        ],
+        "meaning": "pen",
+        "usage": "Any pen",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "万年筆",
+    "meaning": "fountain pen",
+    "readings": [
+      "まんねんひつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "万年筆",
+    "meaning": "fountain pen",
+    "readings": [
+      "まんねんひつ"
+    ],
+    "children": [
+      {
+        "word": "万年筆で書く",
+        "readings": [
+          "まんねんひつでかく"
+        ],
+        "meaning": "to write with a fountain pen",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:08:46.971Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

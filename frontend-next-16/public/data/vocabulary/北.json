@@ -1,0 +1,108 @@
+{
+  "word": "北",
+  "reading": "きた",
+  "english": "north",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_北.mp3",
+  "jmdict": {
+    "original": "北",
+    "hiragana": "きた",
+    "englishTranslations": [
+      "north"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "北",
+      "meanings": [
+        "north"
+      ],
+      "onReadings": [
+        "ホク"
+      ],
+      "kunReadings": [
+        "きた"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "冬には北の方へ旅行することが好きです。",
+      "romaji": "Fuyu ni wa kita no hou e ryokou suru koto ga suki desu.",
+      "english": "I like to travel to the north in winter."
+    }
+  ],
+  "synonyms": {
+    "word": "北",
+    "meaning": "north",
+    "readings": [
+      "きた"
+    ],
+    "children": [
+      {
+        "word": "北口",
+        "readings": [
+          "きたぐち"
+        ],
+        "meaning": "north exit",
+        "usage": "The north exit of a station",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "北",
+    "meaning": "north",
+    "readings": [
+      "きた"
+    ],
+    "children": [
+      {
+        "word": "南",
+        "readings": [
+          "みなみ"
+        ],
+        "meaning": "south",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "北",
+    "meaning": "north",
+    "readings": [
+      "きた"
+    ],
+    "children": [
+      {
+        "word": "北の方",
+        "readings": [
+          "きたのほう"
+        ],
+        "meaning": "the north, northward",
+        "children": []
+      },
+      {
+        "word": "北海道",
+        "readings": [
+          "ほっかいどう"
+        ],
+        "meaning": "Hokkaido (the northern island)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:40:49.965Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

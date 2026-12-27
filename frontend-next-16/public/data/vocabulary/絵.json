@@ -1,0 +1,110 @@
+{
+  "word": "絵",
+  "reading": "え",
+  "english": "picture, painting, drawing",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_絵.mp3",
+  "jmdict": {
+    "original": "絵",
+    "hiragana": "え",
+    "englishTranslations": [
+      "picture, painting, drawing"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "絵",
+      "meanings": [
+        "picture",
+        "drawing",
+        "painting",
+        "sketch"
+      ],
+      "onReadings": [
+        "カイ",
+        "エ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は素晴らしい絵を描くことができます。",
+      "romaji": "Kanojo wa subarashii e o kaku koto ga dekimasu.",
+      "english": "She can paint wonderful pictures."
+    }
+  ],
+  "synonyms": {
+    "word": "絵",
+    "meaning": "picture, painting, drawing",
+    "readings": [
+      "え"
+    ],
+    "children": [
+      {
+        "word": "写真",
+        "readings": [
+          "しゃしん"
+        ],
+        "meaning": "photo",
+        "usage": "Taken with a camera",
+        "children": []
+      },
+      {
+        "word": "イラスト",
+        "readings": [
+          "イラスト"
+        ],
+        "meaning": "illustration",
+        "usage": "Drawn illustration",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "絵",
+    "meaning": "picture, painting, drawing",
+    "readings": [
+      "え"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "絵",
+    "meaning": "picture, painting, drawing",
+    "readings": [
+      "え"
+    ],
+    "children": [
+      {
+        "word": "絵を描く",
+        "readings": [
+          "えをかく"
+        ],
+        "meaning": "to draw a picture",
+        "children": []
+      },
+      {
+        "word": "絵がうまい",
+        "readings": [
+          "えがうまい"
+        ],
+        "meaning": "good at drawing",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:35:31.933Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

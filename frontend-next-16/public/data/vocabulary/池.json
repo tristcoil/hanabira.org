@@ -1,0 +1,94 @@
+{
+  "word": "池",
+  "reading": "いけ",
+  "english": "pond",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_池.mp3",
+  "jmdict": {
+    "original": "池",
+    "hiragana": "いけ",
+    "englishTranslations": [
+      "pond"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "池",
+      "meanings": [
+        "pond",
+        "cistern",
+        "pool",
+        "reservoir"
+      ],
+      "onReadings": [
+        "チ"
+      ],
+      "kunReadings": [
+        "いけ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園の池に魚がいます。",
+      "romaji": "Kouen no ike ni sakana ga imasu.",
+      "english": "There are fish in the park's pond."
+    }
+  ],
+  "synonyms": {
+    "word": "池",
+    "meaning": "pond",
+    "readings": [
+      "いけ"
+    ],
+    "children": [
+      {
+        "word": "湖",
+        "readings": [
+          "みずうみ"
+        ],
+        "meaning": "lake",
+        "usage": "Much bigger than a pond",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "池",
+    "meaning": "pond",
+    "readings": [
+      "いけ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "池",
+    "meaning": "pond",
+    "readings": [
+      "いけ"
+    ],
+    "children": [
+      {
+        "word": "池の魚",
+        "readings": [
+          "いけのさかな"
+        ],
+        "meaning": "fish in the pond",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:12:11.901Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

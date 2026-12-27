@@ -1,0 +1,119 @@
+{
+  "word": "空",
+  "reading": "そら",
+  "english": "sky",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_空.mp3",
+  "jmdict": {
+    "original": "空",
+    "hiragana": "そら",
+    "englishTranslations": [
+      "sky"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "空",
+      "meanings": [
+        "empty",
+        "sky",
+        "void",
+        "vacant",
+        "vacuum"
+      ],
+      "onReadings": [
+        "クウ"
+      ],
+      "kunReadings": [
+        "そら",
+        "あ.く",
+        "あ.き",
+        "あ.ける",
+        "から",
+        "す.く",
+        "す.かす",
+        "むな.しい"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は空が青くてとても美しいです。",
+      "romaji": "Kyou wa sora ga aokute totemo utsukushii desu.",
+      "english": "Today, the sky is blue and very beautiful."
+    }
+  ],
+  "synonyms": {
+    "word": "空",
+    "meaning": "sky",
+    "readings": [
+      "そら"
+    ],
+    "children": [
+      {
+        "word": "天気",
+        "readings": [
+          "てんき"
+        ],
+        "meaning": "weather",
+        "usage": "What the sky is doing",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "空",
+    "meaning": "sky",
+    "readings": [
+      "そら"
+    ],
+    "children": [
+      {
+        "word": "地面",
+        "readings": [
+          "じめん"
+        ],
+        "meaning": "the ground",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "空",
+    "meaning": "sky",
+    "readings": [
+      "そら"
+    ],
+    "children": [
+      {
+        "word": "青い空",
+        "readings": [
+          "あおいそら"
+        ],
+        "meaning": "a blue sky",
+        "children": []
+      },
+      {
+        "word": "空を見る",
+        "readings": [
+          "そらをみる"
+        ],
+        "meaning": "to look at the sky",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:33:46.946Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

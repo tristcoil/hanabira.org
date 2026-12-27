@@ -1,0 +1,101 @@
+{
+  "word": "とても",
+  "reading": "とても",
+  "english": "very",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_とても.mp3",
+  "jmdict": {
+    "original": "とても",
+    "hiragana": "とても",
+    "englishTranslations": [
+      "very",
+      "(not) at all (with a negative)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼の演奏はとても素晴らしかったです。",
+      "romaji": "Kare no ensou wa totemo subarashikatta desu.",
+      "english": "His performance was very wonderful."
+    }
+  ],
+  "synonyms": {
+    "word": "とても",
+    "meaning": "very",
+    "readings": [
+      "とても"
+    ],
+    "children": [
+      {
+        "word": "すごく",
+        "readings": [
+          "すごく"
+        ],
+        "meaning": "really, very",
+        "usage": "Casual spoken",
+        "children": []
+      },
+      {
+        "word": "大変",
+        "readings": [
+          "たいへん"
+        ],
+        "meaning": "very",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "とても",
+    "meaning": "very",
+    "readings": [
+      "とても"
+    ],
+    "children": [
+      {
+        "word": "少し",
+        "readings": [
+          "すこし"
+        ],
+        "meaning": "a little",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "とても",
+    "meaning": "very",
+    "readings": [
+      "とても"
+    ],
+    "children": [
+      {
+        "word": "とてもおいしい",
+        "readings": [
+          "とてもおいしい"
+        ],
+        "meaning": "very delicious",
+        "children": []
+      },
+      {
+        "word": "とても好き",
+        "readings": [
+          "とてもすき"
+        ],
+        "meaning": "to like a lot",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:29:19.816Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

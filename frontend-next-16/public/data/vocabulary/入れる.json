@@ -1,0 +1,234 @@
+{
+  "word": "入れる",
+  "reading": "いれる",
+  "english": "to put in",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_入れる.mp3",
+  "jmdict": {
+    "original": "入れる",
+    "hiragana": "いれる",
+    "englishTranslations": [
+      "to put in",
+      "to let in",
+      "to make (tea, coffee)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "入",
+      "meanings": [
+        "enter",
+        "insert"
+      ],
+      "onReadings": [
+        "ニュウ",
+        "ジュ"
+      ],
+      "kunReadings": [
+        "い.る",
+        "-い.る",
+        "-い.り",
+        "い.れる",
+        "-い.れ",
+        "はい.る"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私はバッグに本を入れました。",
+      "romaji": "Watashi wa baggu ni hon o iremashita.",
+      "english": "I put a book in my bag."
+    }
+  ],
+  "synonyms": {
+    "word": "入れる",
+    "meaning": "to put in",
+    "readings": [
+      "いれる"
+    ],
+    "children": [
+      {
+        "word": "入る",
+        "readings": [
+          "はいる"
+        ],
+        "meaning": "to enter",
+        "usage": "Intransitive: something goes in by itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "入れる",
+    "meaning": "to put in",
+    "readings": [
+      "いれる"
+    ],
+    "children": [
+      {
+        "word": "出す",
+        "readings": [
+          "だす"
+        ],
+        "meaning": "to take out",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "入れる",
+    "readings": [
+      "いれる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "入れます",
+        "readings": [
+          "いれます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "入れました",
+            "readings": [
+              "いれました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "入れません",
+            "readings": [
+              "いれません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "入れませんでした",
+            "readings": [
+              "いれませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "入れる",
+        "readings": [
+          "いれる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "入れた",
+            "readings": [
+              "いれた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "入れない",
+            "readings": [
+              "いれない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "入れなかった",
+            "readings": [
+              "いれなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "入れて",
+        "readings": [
+          "いれて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "入れている",
+            "readings": [
+              "いれている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "入れられる",
+        "readings": [
+          "いれられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "入れよう",
+        "readings": [
+          "いれよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "入れれば",
+        "readings": [
+          "いれれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "入れる",
+    "meaning": "to put in",
+    "readings": [
+      "いれる"
+    ],
+    "children": [
+      {
+        "word": "かばんに入れる",
+        "readings": [
+          "かばんにいれる"
+        ],
+        "meaning": "to put in a bag",
+        "children": []
+      },
+      {
+        "word": "お茶を入れる",
+        "readings": [
+          "おちゃをいれる"
+        ],
+        "meaning": "to make tea",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:26:04.701Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

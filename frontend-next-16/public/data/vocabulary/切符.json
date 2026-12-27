@@ -1,0 +1,128 @@
+{
+  "word": "切符",
+  "reading": "きっぷ",
+  "english": "ticket",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_切符.mp3",
+  "jmdict": {
+    "original": "切符",
+    "hiragana": "きっぷ",
+    "englishTranslations": [
+      "ticket"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "切",
+      "meanings": [
+        "cut",
+        "cutoff",
+        "be sharp"
+      ],
+      "onReadings": [
+        "セツ",
+        "サイ"
+      ],
+      "kunReadings": [
+        "き.る",
+        "-き.る",
+        "き.り",
+        "-き.り",
+        "-ぎ.り",
+        "き.れる",
+        "-き.れる",
+        "き.れ",
+        "-き.れ",
+        "-ぎ.れ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "符",
+      "meanings": [
+        "token",
+        "sign",
+        "mark",
+        "tally",
+        "charm"
+      ],
+      "onReadings": [
+        "フ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "駅で切符を買うのを忘れました。",
+      "romaji": "Eki de kippu o kau no o wasuremashita.",
+      "english": "I forgot to buy a ticket at the station."
+    }
+  ],
+  "synonyms": {
+    "word": "切符",
+    "meaning": "ticket",
+    "readings": [
+      "きっぷ"
+    ],
+    "children": [
+      {
+        "word": "チケット",
+        "readings": [
+          "チケット"
+        ],
+        "meaning": "ticket",
+        "usage": "For concerts and events; 切符 is mostly for trains",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "切符",
+    "meaning": "ticket",
+    "readings": [
+      "きっぷ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "切符",
+    "meaning": "ticket",
+    "readings": [
+      "きっぷ"
+    ],
+    "children": [
+      {
+        "word": "切符を買う",
+        "readings": [
+          "きっぷをかう"
+        ],
+        "meaning": "to buy a ticket",
+        "children": []
+      },
+      {
+        "word": "切符売り場",
+        "readings": [
+          "きっぷうりば"
+        ],
+        "meaning": "ticket counter",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:44:19.075Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

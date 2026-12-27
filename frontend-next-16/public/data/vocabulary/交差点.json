@@ -1,0 +1,166 @@
+{
+  "word": "交差点",
+  "reading": "こうさてん",
+  "english": "intersection, crossing",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_交差点.mp3",
+  "jmdict": {
+    "original": "交差点",
+    "hiragana": "こうさてん",
+    "englishTranslations": [
+      "intersection, crossing"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "交",
+      "meanings": [
+        "mingle",
+        "mixing",
+        "association",
+        "coming & going"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "まじ.わる",
+        "まじ.える",
+        "ま.じる",
+        "まじ.る",
+        "ま.ざる",
+        "ま.ぜる",
+        "-か.う",
+        "か.わす",
+        "かわ.す",
+        "こもごも"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "2"
+    },
+    {
+      "character": "差",
+      "meanings": [
+        "distinction",
+        "difference",
+        "variation",
+        "discrepancy",
+        "margin",
+        "balance"
+      ],
+      "onReadings": [
+        "サ"
+      ],
+      "kunReadings": [
+        "さ.す",
+        "さ.し"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "点",
+      "meanings": [
+        "spot",
+        "point",
+        "mark",
+        "speck",
+        "decimal point"
+      ],
+      "onReadings": [
+        "テン"
+      ],
+      "kunReadings": [
+        "つ.ける",
+        "つ.く",
+        "た.てる",
+        "さ.す",
+        "とぼ.す",
+        "とも.す",
+        "ぼち"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "その交差点で信号が赤に変わった。",
+      "romaji": "Sono kousaten de shingou ga aka ni kawatta.",
+      "english": "The traffic light turned red at that intersection."
+    }
+  ],
+  "synonyms": {
+    "word": "交差点",
+    "meaning": "intersection, crossing",
+    "readings": [
+      "こうさてん"
+    ],
+    "children": [
+      {
+        "word": "信号",
+        "readings": [
+          "しんごう"
+        ],
+        "meaning": "traffic light",
+        "usage": "The light at the crossing",
+        "children": []
+      },
+      {
+        "word": "角",
+        "readings": [
+          "かど"
+        ],
+        "meaning": "corner",
+        "usage": "The corner of a street",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "交差点",
+    "meaning": "intersection, crossing",
+    "readings": [
+      "こうさてん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "交差点",
+    "meaning": "intersection, crossing",
+    "readings": [
+      "こうさてん"
+    ],
+    "children": [
+      {
+        "word": "交差点を渡る",
+        "readings": [
+          "こうさてんをわたる"
+        ],
+        "meaning": "to cross the intersection",
+        "children": []
+      },
+      {
+        "word": "次の交差点",
+        "readings": [
+          "つぎのこうさてん"
+        ],
+        "meaning": "the next intersection",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:15:17.147Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}
