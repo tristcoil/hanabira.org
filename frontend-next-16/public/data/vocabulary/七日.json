@@ -1,0 +1,123 @@
+{
+  "word": "七日",
+  "reading": "なのか",
+  "english": "the seventh day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_七日.mp3",
+  "jmdict": {
+    "original": "七日",
+    "hiragana": "なのか",
+    "englishTranslations": [
+      "the seventh day of the month",
+      "seven days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "七",
+      "meanings": [
+        "seven"
+      ],
+      "onReadings": [
+        "シチ"
+      ],
+      "kunReadings": [
+        "なな",
+        "なな.つ",
+        "なの"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "七日後に友達の誕生日があります。",
+      "romaji": "Nanoka go ni tomodachi no tanjoubi ga arimasu.",
+      "english": "My friend's birthday is in seven days."
+    }
+  ],
+  "synonyms": {
+    "word": "七日",
+    "meaning": "the seventh day of the month",
+    "readings": [
+      "なのか"
+    ],
+    "children": [
+      {
+        "word": "一週間",
+        "readings": [
+          "いっしゅうかん"
+        ],
+        "meaning": "one week",
+        "usage": "Seven days as a week",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "七日",
+    "meaning": "the seventh day of the month",
+    "readings": [
+      "なのか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "七日",
+    "meaning": "the seventh day of the month",
+    "readings": [
+      "なのか"
+    ],
+    "children": [
+      {
+        "word": "七月七日",
+        "readings": [
+          "しちがつなのか"
+        ],
+        "meaning": "July 7th (Tanabata)",
+        "children": []
+      },
+      {
+        "word": "七日間",
+        "readings": [
+          "なのかかん"
+        ],
+        "meaning": "for seven days",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:43:45.241Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

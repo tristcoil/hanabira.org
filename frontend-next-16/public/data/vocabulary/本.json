@@ -1,0 +1,115 @@
+{
+  "word": "本",
+  "reading": "ほん",
+  "english": "book",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_本.mp3",
+  "jmdict": {
+    "original": "本",
+    "hiragana": "ほん",
+    "englishTranslations": [
+      "book",
+      "counter for long, thin objects (～本)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "本",
+      "meanings": [
+        "book",
+        "present",
+        "main",
+        "origin",
+        "true",
+        "real",
+        "counter for long cylindrical things"
+      ],
+      "onReadings": [
+        "ホン"
+      ],
+      "kunReadings": [
+        "もと"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎晩寝る前に本を読みます。",
+      "romaji": "Kare wa maiban neru mae ni hon o yomimasu.",
+      "english": "He reads a book every night before going to bed."
+    }
+  ],
+  "synonyms": {
+    "word": "本",
+    "meaning": "book",
+    "readings": [
+      "ほん"
+    ],
+    "children": [
+      {
+        "word": "雑誌",
+        "readings": [
+          "ざっし"
+        ],
+        "meaning": "magazine",
+        "usage": "A periodical, not a book",
+        "children": []
+      },
+      {
+        "word": "教科書",
+        "readings": [
+          "きょうかしょ"
+        ],
+        "meaning": "textbook",
+        "usage": "A book for class",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "本",
+    "meaning": "book",
+    "readings": [
+      "ほん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "本",
+    "meaning": "book",
+    "readings": [
+      "ほん"
+    ],
+    "children": [
+      {
+        "word": "本を読む",
+        "readings": [
+          "ほんをよむ"
+        ],
+        "meaning": "to read a book",
+        "children": []
+      },
+      {
+        "word": "本屋",
+        "readings": [
+          "ほんや"
+        ],
+        "meaning": "bookstore",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:56:30.989Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

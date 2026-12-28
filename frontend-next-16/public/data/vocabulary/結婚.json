@@ -1,0 +1,130 @@
+{
+  "word": "結婚",
+  "reading": "けっこん",
+  "english": "marriage",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_結婚.mp3",
+  "jmdict": {
+    "original": "結婚",
+    "hiragana": "けっこん",
+    "englishTranslations": [
+      "marriage"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "結",
+      "meanings": [
+        "tie",
+        "bind",
+        "contract",
+        "join",
+        "organize",
+        "do up hair",
+        "fasten"
+      ],
+      "onReadings": [
+        "ケツ",
+        "ケチ"
+      ],
+      "kunReadings": [
+        "むす.ぶ",
+        "ゆ.う",
+        "ゆ.わえる"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "婚",
+      "meanings": [
+        "marriage"
+      ],
+      "onReadings": [
+        "コン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は来月結婚する予定です。",
+      "romaji": "Kare wa raigetsu kekkon suru yotei desu.",
+      "english": "He is planning to get married next month."
+    }
+  ],
+  "synonyms": {
+    "word": "結婚",
+    "meaning": "marriage",
+    "readings": [
+      "けっこん"
+    ],
+    "children": [
+      {
+        "word": "結婚式",
+        "readings": [
+          "けっこんしき"
+        ],
+        "meaning": "wedding (ceremony)",
+        "usage": "The ceremony",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "結婚",
+    "meaning": "marriage",
+    "readings": [
+      "けっこん"
+    ],
+    "children": [
+      {
+        "word": "離婚",
+        "readings": [
+          "りこん"
+        ],
+        "meaning": "divorce",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "結婚",
+    "meaning": "marriage",
+    "readings": [
+      "けっこん"
+    ],
+    "children": [
+      {
+        "word": "結婚する",
+        "readings": [
+          "けっこんする"
+        ],
+        "meaning": "to get married",
+        "children": []
+      },
+      {
+        "word": "結婚している",
+        "readings": [
+          "けっこんしている"
+        ],
+        "meaning": "to be married",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:11:32.788Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

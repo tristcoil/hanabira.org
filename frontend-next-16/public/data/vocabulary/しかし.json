@@ -1,0 +1,74 @@
+{
+  "word": "しかし",
+  "reading": "しかし",
+  "english": "however, but",
+  "wordType": "Conjunction",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_しかし.mp3",
+  "jmdict": {
+    "original": "しかし",
+    "hiragana": "しかし",
+    "englishTranslations": [
+      "however, but"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "今日は雨が降っています。しかし、外に出ます。",
+      "romaji": "Kyou wa ame ga futteimasu. Shikashi, soto ni demasu.",
+      "english": "It is raining today. However, I will go outside."
+    }
+  ],
+  "synonyms": {
+    "word": "しかし",
+    "meaning": "however, but",
+    "readings": [
+      "しかし"
+    ],
+    "children": [
+      {
+        "word": "でも",
+        "readings": [
+          "でも"
+        ],
+        "meaning": "but",
+        "usage": "Spoken and casual",
+        "children": []
+      },
+      {
+        "word": "けれども",
+        "readings": [
+          "けれども"
+        ],
+        "meaning": "but, although",
+        "usage": "Joins clauses; slightly formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "しかし",
+    "meaning": "however, but",
+    "readings": [
+      "しかし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "しかし",
+    "meaning": "however, but",
+    "readings": [
+      "しかし"
+    ],
+    "children": []
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:45:26.949Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

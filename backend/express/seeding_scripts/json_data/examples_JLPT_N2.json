@@ -1,0 +1,1892 @@
+[
+ {
+  "vocabulary_original": "煙い",
+  "vocabulary_simplified": "けむい",
+  "example_jp": "隣の席の人のたばこで店の中が煙いので、席を替えてもらった。",
+  "example_en": "The restaurant was smoky from the cigarette of the person at the next table, so I asked to change seats.",
+  "example_romaji": "Tonari no seki no hito no tabako de mise no naka ga kemui node, seki o kaete moratta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "蹴る",
+  "vocabulary_simplified": "ける",
+  "example_jp": "弟はボールを遠くまで蹴るのが得意で、サッカー部で活躍している。",
+  "example_en": "My little brother is good at kicking the ball far, and he plays actively on the soccer team.",
+  "example_romaji": "Otōto wa bōru o tōku made keru no ga tokui de, sakkābu de katsuyaku shite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "けれど/けれども",
+  "vocabulary_simplified": "",
+  "example_jp": "「けれど/けれども」は前の文と反対の内容をつなぐ言葉だ。",
+  "example_en": "\"Keredo/keredomo\" is a word that connects a statement to a contrasting one.",
+  "example_romaji": "\"Keredo/keredomo\" wa mae no bun to hantai no naiyō o tsunagu kotoba da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "険しい",
+  "vocabulary_simplified": "けわしい",
+  "example_jp": "山頂へ続く道は険しいので、登山の経験者向けだ。",
+  "example_en": "The path leading to the summit is steep, so it is for experienced climbers.",
+  "example_romaji": "Sanchō e tsuzuku michi wa kewashii node, tozan no keikensha muke da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "見学",
+  "vocabulary_simplified": "けんがく",
+  "example_jp": "社会科の授業で、自動車の工場へ見学に行った。",
+  "example_en": "In social studies class, we went to observe a car factory.",
+  "example_romaji": "Shakaika no jugyō de, jidōsha no kōjō e kengaku ni itta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "謙虚",
+  "vocabulary_simplified": "けんきょ",
+  "example_jp": "彼は大会で優勝しても、謙虚な態度を崩さなかった。",
+  "example_en": "Even after winning the tournament, he never lost his humble attitude.",
+  "example_romaji": "Kare wa taikai de yūshō shite mo, kenkyo na taido o kuzusanakatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "原稿",
+  "vocabulary_simplified": "げんこう",
+  "example_jp": "スピーチの原稿を何度も書き直して、本番に備えた。",
+  "example_en": "I rewrote the manuscript of my speech many times to prepare for the real thing.",
+  "example_romaji": "Supīchi no genkō o nando mo kakinaoshite, honban ni sonaeta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "原産",
+  "vocabulary_simplified": "げんさん",
+  "example_jp": "ジャガイモは南米の原産だと授業で習った。",
+  "example_en": "I learned in class that potatoes originally come from South America.",
+  "example_romaji": "Jagaimo wa Nanbei no gensan da to jugyō de naratta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "原始",
+  "vocabulary_simplified": "げんし",
+  "example_jp": "この島には原始の森が手つかずのまま残っている。",
+  "example_en": "A primeval forest remains untouched on this island.",
+  "example_romaji": "Kono shima ni wa genshi no mori ga tetsukazu no mama nokotte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "研修",
+  "vocabulary_simplified": "けんしゅう",
+  "example_jp": "新入社員は入社後、一か月の研修を受ける。",
+  "example_en": "New employees receive one month of training after joining the company.",
+  "example_romaji": "Shinnyūshain wa nyūsha-go, ikkagetsu no kenshū o ukeru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "厳重",
+  "vocabulary_simplified": "げんじゅう",
+  "example_jp": "国際会議の会場では厳重な持ち物検査が行われた。",
+  "example_en": "A strict baggage inspection was carried out at the venue of the international conference.",
+  "example_romaji": "Kokusai kaigi no kaijō de wa genjū na mochimono kensa ga okonawareta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "謙遜",
+  "vocabulary_simplified": "けんそん",
+  "example_jp": "「私などまだまだです」と彼女は謙遜して言った。",
+  "example_en": "\"Oh, I still have a long way to go,\" she said modestly.",
+  "example_romaji": "\"Watashi nado madamada desu\" to kanojo wa kenson shite itta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "県庁",
+  "vocabulary_simplified": "けんちょう",
+  "example_jp": "パスポートの手続きのために県庁へ行った。",
+  "example_en": "I went to the prefectural office for passport procedures.",
+  "example_romaji": "Pasupōto no tetsuzuki no tame ni kenchō e itta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "限度",
+  "vocabulary_simplified": "げんど",
+  "example_jp": "いくら親しい友達でも、冗談には限度がある。",
+  "example_en": "No matter how close a friend is, there is a limit to jokes.",
+  "example_romaji": "Ikura shitashii tomodachi demo, jōdan ni wa gendo ga aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "現に",
+  "vocabulary_simplified": "げんに",
+  "example_jp": "現に成功した人がいるのだから、無理だと決めつけるな。",
+  "example_en": "There are people who have actually succeeded, so don't just decide it's impossible.",
+  "example_romaji": "Gen ni seikō shita hito ga iru no dakara, muri da to kimetsukeru na.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "顕微鏡",
+  "vocabulary_simplified": "けんびきょう",
+  "example_jp": "理科の授業で、顕微鏡を使って葉の細胞を観察した。",
+  "example_en": "In science class, we observed leaf cells using a microscope.",
+  "example_romaji": "Rika no jugyō de, kenbikyō o tsukatte ha no saibō o kansatsu shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "原理",
+  "vocabulary_simplified": "げんり",
+  "example_jp": "てこの原理を使えば、重い岩も少ない力で動かせる。",
+  "example_en": "If you use the principle of the lever, you can move even a heavy rock with little force.",
+  "example_romaji": "Teko no genri o tsukaeba, omoi iwa mo sukunai chikara de ugokaseru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "原料",
+  "vocabulary_simplified": "げんりょう",
+  "example_jp": "この豆腐の原料は、北海道産の大豆だ。",
+  "example_en": "The raw material of this tofu is soybeans grown in Hokkaido.",
+  "example_romaji": "Kono tōfu no genryō wa, Hokkaidō-san no daizu da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "碁",
+  "vocabulary_simplified": "ご",
+  "example_jp": "祖父は毎週日曜日に、公民館で友人と碁を打っている。",
+  "example_en": "My grandfather plays go with his friend at the community center every Sunday.",
+  "example_romaji": "Sofu wa maishū nichiyōbi ni, kōminkan de yūjin to go o utte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "恋しい",
+  "vocabulary_simplified": "こいしい",
+  "example_jp": "留学して半年、母の手料理が恋しい毎日だ。",
+  "example_en": "Half a year into studying abroad, I miss my mother's home cooking every day.",
+  "example_romaji": "Ryūgaku shite hantoshi, haha no teryōri ga koishii mainichi da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "5"
+ },
+ {
+  "vocabulary_original": "請う",
+  "vocabulary_simplified": "こう",
+  "example_jp": "彼は頭を下げて、師匠に教えを請うつもりだ。",
+  "example_en": "He intends to bow his head and ask his master for instruction.",
+  "example_romaji": "Kare wa atama o sagete, shishō ni oshie o kou tsumori da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "工員",
+  "vocabulary_simplified": "こういん",
+  "example_jp": "父は自動車の部品を作る工場で工員として働いている。",
+  "example_en": "My father works as a factory worker at a plant that makes car parts.",
+  "example_romaji": "Chichi wa jidōsha no buhin o tsukuru kōjō de kōin to shite hataraite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "強引",
+  "vocabulary_simplified": "ごういん",
+  "example_jp": "彼は皆の反対を無視して、強引に計画を進めた。",
+  "example_en": "He ignored everyone's objections and pushed the plan forward forcibly.",
+  "example_romaji": "Kare wa minna no hantai o mushi shite, gōin ni keikaku o susumeta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "公害",
+  "vocabulary_simplified": "こうがい",
+  "example_jp": "昔、この町では工場の煙による公害が大きな問題になった。",
+  "example_en": "Long ago, pollution from factory smoke became a serious problem in this town.",
+  "example_romaji": "Mukashi, kono machi de wa kōjō no kemuri ni yoru kōgai ga ōkina mondai ni natta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "高級",
+  "vocabulary_simplified": "こうきゅう",
+  "example_jp": "結婚記念日に、高級なフランス料理の店を予約した。",
+  "example_en": "For our wedding anniversary, I reserved a high-class French restaurant.",
+  "example_romaji": "Kekkon kinenbi ni, kōkyū na Furansu ryōri no mise o yoyaku shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "公共",
+  "vocabulary_simplified": "こうきょう",
+  "example_jp": "図書館のような公共の施設は、誰でも無料で利用できる。",
+  "example_en": "Public facilities like libraries can be used by anyone free of charge.",
+  "example_romaji": "Toshokan no yō na kōkyō no shisetsu wa, dare demo muryō de riyō dekiru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "工芸",
+  "vocabulary_simplified": "こうげい",
+  "example_jp": "この地方は、竹を使った伝統的な工芸が盛んだ。",
+  "example_en": "Traditional crafts using bamboo flourish in this region.",
+  "example_romaji": "Kono chihō wa, take o tsukatta dentōteki na kōgei ga sakan da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "孝行",
+  "vocabulary_simplified": "こうこう",
+  "example_jp": "就職したら、まず親に孝行をしたいと思っている。",
+  "example_en": "Once I get a job, I want to be dutiful to my parents first of all.",
+  "example_romaji": "Shūshoku shitara, mazu oya ni kōkō o shitai to omotte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "交差",
+  "vocabulary_simplified": "こうさ",
+  "example_jp": "二本の大通りが交差する地点に、大きな信号がある。",
+  "example_en": "There is a big traffic light at the point where the two main streets cross.",
+  "example_romaji": "Nihon no ōdōri ga kōsa suru chiten ni, ōkina shingō ga aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "講師",
+  "vocabulary_simplified": "こうし",
+  "example_jp": "友人は大学で英語の講師をしている。",
+  "example_en": "My friend works as an English lecturer at a university.",
+  "example_romaji": "Yūjin wa daigaku de Eigo no kōshi o shite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "工事",
+  "vocabulary_simplified": "こうじ",
+  "example_jp": "家の前の道路で水道管の工事が行われている。",
+  "example_en": "Water pipe construction work is being done on the road in front of my house.",
+  "example_romaji": "Ie no mae no dōro de suidōkan no kōji ga okonawarete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "公式",
+  "vocabulary_simplified": "こうしき",
+  "example_jp": "数学の試験の前に、面積を求める公式を暗記した。",
+  "example_en": "Before the math exam, I memorized the formula for calculating area.",
+  "example_romaji": "Sūgaku no shiken no mae ni, menseki o motomeru kōshiki o anki shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "口実",
+  "vocabulary_simplified": "こうじつ",
+  "example_jp": "彼は頭痛を口実にして、飲み会を断った。",
+  "example_en": "He used a headache as an excuse to turn down the drinking party.",
+  "example_romaji": "Kare wa zutsū o kōjitsu ni shite, nomikai o kotowatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こうして",
+  "vocabulary_simplified": "こうして",
+  "example_jp": "こうして二人は長い旅を終え、無事に故郷へ戻った。",
+  "example_en": "Thus the two of them finished their long journey and returned safely to their hometown.",
+  "example_romaji": "Kōshite futari wa nagai tabi o oe, buji ni kokyō e modotta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "校舎",
+  "vocabulary_simplified": "こうしゃ",
+  "example_jp": "築五十年の古い校舎が、来年建て替えられる。",
+  "example_en": "The fifty-year-old school building will be rebuilt next year.",
+  "example_romaji": "Chiku gojūnen no furui kōsha ga, rainen tatekaerareru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "公衆",
+  "vocabulary_simplified": "こうしゅう",
+  "example_jp": "公衆の面前で部下を怒鳴るのはよくない。",
+  "example_en": "It is not good to yell at your subordinates in front of the public.",
+  "example_romaji": "Kōshū no menzen de buka o donaru no wa yokunai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "香水",
+  "vocabulary_simplified": "こうすい",
+  "example_jp": "彼女とすれ違うと、バラの香水の香りがした。",
+  "example_en": "When I passed by her, I caught the scent of rose perfume.",
+  "example_romaji": "Kanojo to surechigau to, bara no kōsui no kaori ga shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "公正",
+  "vocabulary_simplified": "こうせい",
+  "example_jp": "審判には、どちらのチームにも公正な判定が求められる。",
+  "example_en": "Referees are expected to make fair judgments for both teams.",
+  "example_romaji": "Shinpan ni wa, dochira no chīmu ni mo kōsei na hantei ga motomerareru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "功績",
+  "vocabulary_simplified": "こうせき",
+  "example_jp": "彼は医学の発展に大きな功績を残した。",
+  "example_en": "He left great achievements in the development of medicine.",
+  "example_romaji": "Kare wa igaku no hatten ni ōkina kōseki o nokoshita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "光線",
+  "vocabulary_simplified": "こうせん",
+  "example_jp": "太陽の光線が雲の切れ間から差し込んできた。",
+  "example_en": "Rays of sunlight came streaming through a break in the clouds.",
+  "example_romaji": "Taiyō no kōsen ga kumo no kirema kara sashikonde kita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "高層",
+  "vocabulary_simplified": "こうそう",
+  "example_jp": "駅前に三十階建ての高層ビルが建設中だ。",
+  "example_en": "A thirty-story high-rise building is under construction in front of the station.",
+  "example_romaji": "Ekimae ni sanjukkai-date no kōsō biru ga kensetsu-chū da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "構造",
+  "vocabulary_simplified": "こうぞう",
+  "example_jp": "この橋は地震に強い構造になっている。",
+  "example_en": "This bridge has a structure that is resistant to earthquakes.",
+  "example_romaji": "Kono hashi wa jishin ni tsuyoi kōzō ni natte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "交替",
+  "vocabulary_simplified": "こうたい",
+  "example_jp": "工場では三つの班が八時間ごとに交替で働いている。",
+  "example_en": "At the factory, three teams work in shifts, changing every eight hours.",
+  "example_romaji": "Kōjō de wa mittsu no han ga hachijikan goto ni kōtai de hataraite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "耕地",
+  "vocabulary_simplified": "こうち",
+  "example_jp": "この村は山ばかりで、米を作れる耕地が少ない。",
+  "example_en": "This village is all mountains, and there is little arable land for growing rice.",
+  "example_romaji": "Kono mura wa yama bakari de, kome o tsukureru kōchi ga sukunai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "交通機関",
+  "vocabulary_simplified": "こうつうきかん",
+  "example_jp": "大雪の影響で、都内の交通機関がすべて止まった。",
+  "example_en": "Due to the heavy snow, all transportation facilities in the city stopped.",
+  "example_romaji": "Ōyuki no eikyō de, tonai no kōtsū kikan ga subete tomatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "校庭",
+  "vocabulary_simplified": "こうてい",
+  "example_jp": "昼休みになると、子供たちは校庭で野球を始めた。",
+  "example_en": "When lunch break came, the children started playing baseball in the schoolyard.",
+  "example_romaji": "Hiruyasumi ni naru to, kodomotachi wa kōtei de yakyū o hajimeta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "肯定",
+  "vocabulary_simplified": "こうてい",
+  "example_jp": "彼は私の提案について、肯定も否定もしなかった。",
+  "example_en": "He neither affirmed nor denied my proposal.",
+  "example_romaji": "Kare wa watashi no teian ni tsuite, kōtei mo hitei mo shinakatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "高度",
+  "vocabulary_simplified": "こうど",
+  "example_jp": "飛行機は高度一万メートルを保って飛んでいる。",
+  "example_en": "The airplane is flying at an altitude of ten thousand meters.",
+  "example_romaji": "Hikōki wa kōdo ichiman mētoru o tamotte tonde iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "高等",
+  "vocabulary_simplified": "こうとう",
+  "example_jp": "より高等な教育を受けるため、彼は大学院に進んだ。",
+  "example_en": "He went on to graduate school to receive a more advanced education.",
+  "example_romaji": "Yori kōtō na kyōiku o ukeru tame, kare wa daigakuin ni susunda.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "合同",
+  "vocabulary_simplified": "ごうどう",
+  "example_jp": "二つの高校が合同で文化祭を開くことになった。",
+  "example_en": "The two high schools decided to hold a joint school festival.",
+  "example_romaji": "Futatsu no kōkō ga gōdō de bunkasai o hiraku koto ni natta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "後輩",
+  "vocabulary_simplified": "こうはい",
+  "example_jp": "部活の後輩に、ラケットの正しい振り方を教えた。",
+  "example_en": "I taught my junior in the club the correct way to swing a racket.",
+  "example_romaji": "Bukatsu no kōhai ni, raketto no tadashii furikata o oshieta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "公表",
+  "vocabulary_simplified": "こうひょう",
+  "example_jp": "政府は調査の結果を来月公表する予定だ。",
+  "example_en": "The government plans to officially announce the results of the survey next month.",
+  "example_romaji": "Seifu wa chōsa no kekka o raigetsu kōhyō suru yotei da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "鉱物",
+  "vocabulary_simplified": "こうぶつ",
+  "example_jp": "この博物館には、世界中の珍しい鉱物が展示されている。",
+  "example_en": "Rare minerals from around the world are on display in this museum.",
+  "example_romaji": "Kono hakubutsukan ni wa, sekaijū no mezurashii kōbutsu ga tenji sarete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "公務",
+  "vocabulary_simplified": "こうむ",
+  "example_jp": "大臣は公務のため、パーティーへの出席を取りやめた。",
+  "example_en": "The minister canceled his attendance at the party due to official business.",
+  "example_romaji": "Daijin wa kōmu no tame, pātī e no shusseki o toriyameta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "項目",
+  "vocabulary_simplified": "こうもく",
+  "example_jp": "申込書のすべての項目に記入してください。",
+  "example_en": "Please fill in every item on the application form.",
+  "example_romaji": "Mōshikomisho no subete no kōmoku ni kinyū shite kudasai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "紅葉",
+  "vocabulary_simplified": "こうよう",
+  "example_jp": "秋になると、この山は紅葉で真っ赤に染まる。",
+  "example_en": "In autumn, this mountain is dyed bright red with autumn leaves.",
+  "example_romaji": "Aki ni naru to, kono yama wa kōyō de makka ni somaru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "合理",
+  "vocabulary_simplified": "ごうり",
+  "example_jp": "彼の説明は合理的で、反対する人は誰もいなかった。",
+  "example_en": "His explanation was rational, and no one objected.",
+  "example_romaji": "Kare no setsumei wa gōriteki de, hantai suru hito wa dare mo inakatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "交流",
+  "vocabulary_simplified": "こうりゅう",
+  "example_jp": "この祭りを通じて、外国人住民との交流が深まった。",
+  "example_en": "Through this festival, exchange with foreign residents deepened.",
+  "example_romaji": "Kono matsuri o tsūjite, gaikokujin jūmin to no kōryū ga fukamatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "合流",
+  "vocabulary_simplified": "ごうりゅう",
+  "example_jp": "この先で二つの川が合流して、大きな流れになる。",
+  "example_en": "Up ahead, the two rivers merge and become one large stream.",
+  "example_romaji": "Kono saki de futatsu no kawa ga gōryū shite, ōkina nagare ni naru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "効力",
+  "vocabulary_simplified": "こうりょく",
+  "example_jp": "この薬の効力は、飲んでから約八時間続く。",
+  "example_en": "The effect of this medicine lasts about eight hours after taking it.",
+  "example_romaji": "Kono kusuri no kōryoku wa, nonde kara yaku hachijikan tsuzuku.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "超える",
+  "vocabulary_simplified": "こえる",
+  "example_jp": "今年の夏は、気温が三十五度を超える日が続いた。",
+  "example_en": "This summer, there was a string of days when the temperature exceeded 35 degrees.",
+  "example_romaji": "Kotoshi no natsu wa, kion ga sanjūgo-do o koeru hi ga tsuzuita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "コース",
+  "vocabulary_simplified": "コース",
+  "example_jp": "マラソンのコースの後半には、急な上り坂がある。",
+  "example_en": "There is a steep uphill in the second half of the marathon course.",
+  "example_romaji": "Marason no kōsu no kōhan ni wa, kyū na noborizaka ga aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "コーラス",
+  "vocabulary_simplified": "コーラス",
+  "example_jp": "母は週に二回、地域のコーラスで歌の練習をしている。",
+  "example_en": "Twice a week, my mother practices singing with the local chorus.",
+  "example_romaji": "Haha wa shū ni nikai, chiiki no kōrasu de uta no renshū o shite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "焦がす",
+  "vocabulary_simplified": "こがす",
+  "example_jp": "電話に出ている間に、鍋の料理を焦がすところだった。",
+  "example_en": "While I was on the phone, I nearly burned the food in the pot.",
+  "example_romaji": "Denwa ni dete iru aida ni, nabe no ryōri o kogasu tokoro datta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "国王",
+  "vocabulary_simplified": "こくおう",
+  "example_jp": "その国では、国王が今も政治に強い力を持っている。",
+  "example_en": "In that country, the king still holds strong power in politics.",
+  "example_romaji": "Sono kuni de wa, kokuō ga ima mo seiji ni tsuyoi chikara o motte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "国籍",
+  "vocabulary_simplified": "こくせき",
+  "example_jp": "彼は日本で生まれ育ったが、国籍はフランスだ。",
+  "example_en": "He was born and raised in Japan, but his nationality is French.",
+  "example_romaji": "Kare wa Nihon de umaresodatta ga, kokuseki wa Furansu da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "国立",
+  "vocabulary_simplified": "こくりつ",
+  "example_jp": "学費のことを考えて、姉は国立の大学を選んだ。",
+  "example_en": "Considering tuition costs, my older sister chose a national university.",
+  "example_romaji": "Gakuhi no koto o kangaete, ane wa kokuritsu no daigaku o eranda.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "ごくろうさま",
+  "vocabulary_simplified": "ごくろうさま",
+  "example_jp": "課長は帰る部下に「ごくろうさま」と声をかけた。",
+  "example_en": "The section chief said \"Good work today\" to his subordinates as they left.",
+  "example_romaji": "Kachō wa kaeru buka ni 'gokurōsama' to koe o kaketa.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "焦げる",
+  "vocabulary_simplified": "こげる",
+  "example_jp": "火が強すぎると、魚の皮がすぐに焦げるので注意しよう。",
+  "example_en": "If the flame is too strong, the fish skin burns right away, so be careful.",
+  "example_romaji": "Hi ga tsuyosugiru to, sakana no kawa ga sugu ni kogeru node chūi shiyō.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "凍える",
+  "vocabulary_simplified": "こごえる",
+  "example_jp": "真冬の駅で一時間も待たされて、体が凍えるかと思った。",
+  "example_en": "I was kept waiting at the station for a whole hour in midwinter and thought my body would freeze.",
+  "example_romaji": "Mafuyu no eki de ichijikan mo matasarete, karada ga kogoeru ka to omotta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "心当たり",
+  "vocabulary_simplified": "こころあたり",
+  "example_jp": "なくした鍵の場所に、何か心当たりはありませんか。",
+  "example_en": "Do you have any idea where the lost key might be?",
+  "example_romaji": "Nakushita kagi no basho ni, nanika kokoroatari wa arimasen ka.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "心得る",
+  "vocabulary_simplified": "こころえる",
+  "example_jp": "接客の基本を心得るまで、新人は先輩について学ぶ。",
+  "example_en": "Until they fully grasp the basics of customer service, new employees learn by following their seniors.",
+  "example_romaji": "Sekkyaku no kihon o kokoroeru made, shinjin wa senpai ni tsuite manabu.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "腰掛け",
+  "vocabulary_simplified": "こしかけ",
+  "example_jp": "庭の桜の木の下に、木製の腰掛けを置いた。",
+  "example_en": "I placed a wooden bench under the cherry tree in the garden.",
+  "example_romaji": "Niwa no sakura no ki no shita ni, mokusei no koshikake o oita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "腰掛ける",
+  "vocabulary_simplified": "こしかける",
+  "example_jp": "公園のベンチに腰掛けると、鳩が足元に寄ってきた。",
+  "example_en": "When I sat down on the park bench, pigeons came up to my feet.",
+  "example_romaji": "Kōen no benchi ni koshikakeru to, hato ga ashimoto ni yotte kita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "五十音",
+  "vocabulary_simplified": "ごじゅうおん",
+  "example_jp": "辞書の見出し語は五十音の順に並んでいる。",
+  "example_en": "The headwords in a dictionary are arranged in the order of the Japanese syllabary.",
+  "example_romaji": "Jisho no midashigo wa gojūon no jun ni narande iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "胡椒",
+  "vocabulary_simplified": "こしょう",
+  "example_jp": "スープの仕上げに、胡椒を少しだけ振った。",
+  "example_en": "To finish the soup, I sprinkled on just a little pepper.",
+  "example_romaji": "Sūpu no shiage ni, koshō o sukoshi dake futta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こしらえる",
+  "vocabulary_simplified": "こしらえる",
+  "example_jp": "母は残り物で手早く夕食をこしらえるのが得意だ。",
+  "example_en": "My mother is good at quickly making dinner out of leftovers.",
+  "example_romaji": "Haha wa nokorimono de tebayaku yūshoku o koshiraeru no ga tokui da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "超す",
+  "vocabulary_simplified": "こす",
+  "example_jp": "祭りの見物客は、毎年十万人を超すそうだ。",
+  "example_en": "The number of festival spectators reportedly exceeds one hundred thousand every year.",
+  "example_romaji": "Matsuri no kenbutsukyaku wa, maitoshi jūmannin o kosu sō da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "擦る",
+  "vocabulary_simplified": "こする",
+  "example_jp": "静かな部屋に、マッチを擦る音が響いた。",
+  "example_en": "The sound of striking a match echoed in the quiet room.",
+  "example_romaji": "Shizuka na heya ni, matchi o suru oto ga hibiita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "ごぞんじですか",
+  "vocabulary_simplified": "ごぞんじですか",
+  "example_jp": "「駅前に新しくできた店をごぞんじですか」と聞かれた。",
+  "example_en": "I was asked, \"Do you know the new shop that opened in front of the station?\"",
+  "example_romaji": "'Ekimae ni atarashiku dekita mise o gozonji desu ka' to kikareta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "個体",
+  "vocabulary_simplified": "こたい",
+  "example_jp": "動物園では、絶滅が心配される動物の個体の数を管理している。",
+  "example_en": "The zoo manages the number of individual animals of species threatened with extinction.",
+  "example_romaji": "Dōbutsuen de wa, zetsumetsu ga shinpai sareru dōbutsu no kotai no kazu o kanri shite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "御馳走",
+  "vocabulary_simplified": "ごちそう",
+  "example_jp": "祖母の家で御馳走になったすき焼きの味が忘れられない。",
+  "example_en": "I can't forget the taste of the sukiyaki feast I was treated to at my grandmother's house.",
+  "example_romaji": "Sobo no ie de gochisō ni natta sukiyaki no aji ga wasurerarenai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "ごちそうさま",
+  "vocabulary_simplified": "ごちそうさま",
+  "example_jp": "食事を終えると、子供は「ごちそうさま」と手を合わせた。",
+  "example_en": "When the meal was over, the child put his hands together and said, \"Thank you for the meal.\"",
+  "example_romaji": "Shokuji o oeru to, kodomo wa 'gochisōsama' to te o awaseta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こちらこそ",
+  "vocabulary_simplified": "こちらこそ",
+  "example_jp": "「こちらこそ、よろしくお願いします」と頭を下げた。",
+  "example_en": "\"The pleasure is mine - I look forward to working with you,\" I said, bowing.",
+  "example_romaji": "'Kochira koso, yoroshiku onegai shimasu' to atama o sageta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "小遣い",
+  "vocabulary_simplified": "こづかい",
+  "example_jp": "中学生の弟は、月に三千円の小遣いをもらっている。",
+  "example_en": "My little brother, a junior high student, gets three thousand yen of pocket money a month.",
+  "example_romaji": "Chūgakusei no otōto wa, tsuki ni sanzen'en no kozukai o moratte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "コック",
+  "vocabulary_simplified": "コック",
+  "example_jp": "父はホテルのレストランでコックとして働いている。",
+  "example_en": "My father works as a cook at a hotel restaurant.",
+  "example_romaji": "Chichi wa hoteru no resutoran de kokku to shite hataraite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こっそり",
+  "vocabulary_simplified": "こっそり",
+  "example_jp": "彼は授業中に、机の下でこっそり漫画を読んでいた。",
+  "example_en": "During class, he was secretly reading manga under his desk.",
+  "example_romaji": "Kare wa jugyōchū ni, tsukue no shita de kossori manga o yonde ita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "古典",
+  "vocabulary_simplified": "こてん",
+  "example_jp": "授業で「源氏物語」などの古典を読んでいる。",
+  "example_en": "In class, we are reading classics such as The Tale of Genji.",
+  "example_romaji": "Jugyō de 'Genji monogatari' nado no koten o yonde iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "琴",
+  "vocabulary_simplified": "こと",
+  "example_jp": "彼女は正月の集まりで、琴の演奏を披露した。",
+  "example_en": "She performed the koto at the New Year's gathering.",
+  "example_romaji": "Kanojo wa shōgatsu no atsumari de, koto no ensō o hirō shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "言付ける",
+  "vocabulary_simplified": "ことづける",
+  "example_jp": "母への手紙を、帰省する兄に言付けることにした。",
+  "example_en": "I decided to entrust a letter for my mother to my older brother, who was returning home.",
+  "example_romaji": "Haha e no tegami o, kisei suru ani ni kotozukeru koto ni shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "言葉遣い",
+  "vocabulary_simplified": "ことばづかい",
+  "example_jp": "目上の人と話すときは、言葉遣いに気をつけなさい。",
+  "example_en": "When speaking with your superiors, be careful about your choice of words.",
+  "example_romaji": "Meue no hito to hanasu toki wa, kotobazukai ni ki o tsukenasai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こないだ",
+  "vocabulary_simplified": "こないだ",
+  "example_jp": "こないだ君に借りた傘を、今日返しに来たよ。",
+  "example_en": "I came today to return the umbrella I borrowed from you the other day.",
+  "example_romaji": "Konaida kimi ni karita kasa o, kyō kaeshi ni kita yo.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "御無沙汰",
+  "vocabulary_simplified": "ごぶさた",
+  "example_jp": "「長い間御無沙汰しておりまして、申し訳ありません」と手紙に書いた。",
+  "example_en": "I wrote in the letter, \"I apologize for not having been in touch for so long.\"",
+  "example_romaji": "'Nagai aida gobusata shite orimashite, mōshiwake arimasen' to tegami ni kaita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こぼす",
+  "vocabulary_simplified": "こぼす",
+  "example_jp": "子供がジュースをこぼすといけないので、ふた付きのコップにした。",
+  "example_en": "Since it would be bad if the child spilled the juice, I used a cup with a lid.",
+  "example_romaji": "Kodomo ga jūsu o kobosu to ikenai node, futa-tsuki no koppu ni shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こぼれる",
+  "vocabulary_simplified": "こぼれる",
+  "example_jp": "コップに水を入れすぎて、今にもこぼれるところだった。",
+  "example_en": "I put too much water in the glass, and it was about to overflow.",
+  "example_romaji": "Koppu ni mizu o iresugite, ima ni mo koboreru tokoro datta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "塵芥",
+  "vocabulary_simplified": "ごみ",
+  "example_jp": "台風の後、川岸には大量の塵芥が打ち上げられていた。",
+  "example_en": "After the typhoon, a large amount of rubbish had washed up on the riverbank.",
+  "example_romaji": "Taifū no ato, kawagishi ni wa tairyō no gomi ga uchiagerarete ita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "ゴム",
+  "vocabulary_simplified": "ゴム",
+  "example_jp": "この長靴はゴムでできているので、水を通さない。",
+  "example_en": "These boots are made of rubber, so they don't let water through.",
+  "example_romaji": "Kono nagagutsu wa gomu de dekite iru node, mizu o tōsanai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "御免",
+  "vocabulary_simplified": "ごめん",
+  "example_jp": "「毎日残業なんて、もう御免だ」と彼は会社を辞めた。",
+  "example_en": "\"I've had enough of overtime every day,\" he said, and quit the company.",
+  "example_romaji": "'Mainichi zangyō nante, mō gomen da' to kare wa kaisha o yameta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "ごめんください",
+  "vocabulary_simplified": "ごめんください",
+  "example_jp": "玄関で「ごめんください」と呼んだが、返事がなかった。",
+  "example_en": "I called out \"Hello, anyone home?\" at the entrance, but there was no answer.",
+  "example_romaji": "Genkan de 'gomen kudasai' to yonda ga, henji ga nakatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "小指",
+  "vocabulary_simplified": "こゆび",
+  "example_jp": "机の角に足の小指をぶつけて、痛くて涙が出た。",
+  "example_en": "I banged my little toe on the corner of the desk, and it hurt so much I teared up.",
+  "example_romaji": "Tsukue no kado ni ashi no koyubi o butsukete, itakute namida ga deta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こらえる",
+  "vocabulary_simplified": "こらえる",
+  "example_jp": "会議の間、彼は必死にあくびをこらえるのに苦労した。",
+  "example_en": "During the meeting, he had a hard time desperately holding back his yawns.",
+  "example_romaji": "Kaigi no aida, kare wa hisshi ni akubi o koraeru no ni kurō shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "娯楽",
+  "vocabulary_simplified": "ごらく",
+  "example_jp": "この村には映画館のような娯楽の施設がほとんどない。",
+  "example_en": "This village has almost no entertainment facilities like movie theaters.",
+  "example_romaji": "Kono mura ni wa eigakan no yō na goraku no shisetsu ga hotondo nai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "御覧",
+  "vocabulary_simplified": "ごらん",
+  "example_jp": "「右手の窓から富士山を御覧いただけます」と案内が流れた。",
+  "example_en": "An announcement said, \"You can see Mt. Fuji from the windows on the right.\"",
+  "example_romaji": "'Migite no mado kara Fujisan o goran itadakemasu' to annai ga nagareta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "コレクション",
+  "vocabulary_simplified": "コレクション",
+  "example_jp": "彼は世界中で集めた切手のコレクションを自慢している。",
+  "example_en": "He boasts about his collection of stamps gathered from around the world.",
+  "example_romaji": "Kare wa sekaijū de atsumeta kitte no korekushon o jiman shite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "転がす",
+  "vocabulary_simplified": "ころがす",
+  "example_jp": "子供たちは雪の玉を転がすうちに、大きな雪だるまを作った。",
+  "example_en": "As the children rolled the ball of snow, they made a big snowman.",
+  "example_romaji": "Kodomotachi wa yuki no tama o korogasu uchi ni, ōkina yukidaruma o tsukutta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "転がる",
+  "vocabulary_simplified": "ころがる",
+  "example_jp": "ボールが坂道を転がるのを、犬が追いかけていった。",
+  "example_en": "The dog chased the ball as it rolled down the slope.",
+  "example_romaji": "Bōru ga sakamichi o korogaru no o, inu ga oikakete itta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "紺",
+  "vocabulary_simplified": "こん",
+  "example_jp": "うちの高校の制服は、紺のジャケットと決まっている。",
+  "example_en": "Our high school uniform is set as a navy blue jacket.",
+  "example_romaji": "Uchi no kōkō no seifuku wa, kon no jaketto to kimatte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "コンクール",
+  "vocabulary_simplified": "コンクール",
+  "example_jp": "彼女はピアノのコンクールで見事に一位になった。",
+  "example_en": "She splendidly took first place in the piano competition.",
+  "example_romaji": "Kanojo wa piano no konkūru de migoto ni ichii ni natta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "コンクリート",
+  "vocabulary_simplified": "コンクリート",
+  "example_jp": "このビルの壁は、厚いコンクリートでできている。",
+  "example_en": "The walls of this building are made of thick concrete.",
+  "example_romaji": "Kono biru no kabe wa, atsui konkurīto de dekite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "混合",
+  "vocabulary_simplified": "こんごう",
+  "example_jp": "この大会には、男女混合のチームで出場した。",
+  "example_en": "We entered this tournament with a mixed team of men and women.",
+  "example_romaji": "Kono taikai ni wa, danjo kongō no chīmu de shutsujō shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "コンセント",
+  "vocabulary_simplified": "コンセント",
+  "example_jp": "掃除機のプラグを壁のコンセントに差し込んだ。",
+  "example_en": "I plugged the vacuum cleaner into the wall outlet.",
+  "example_romaji": "Sōjiki no puragu o kabe no konsento ni sashikonda.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "献立",
+  "vocabulary_simplified": "こんだて",
+  "example_jp": "母は一週間分の夕食の献立を先に決めておく。",
+  "example_en": "My mother decides the dinner menu for the whole week in advance.",
+  "example_romaji": "Haha wa isshūkanbun no yūshoku no kondate o saki ni kimete oku.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "こんばんは",
+  "vocabulary_simplified": "こんばんは",
+  "example_jp": "夜、近所の人に会ったら「こんばんは」と挨拶しましょう。",
+  "example_en": "If you meet a neighbor at night, greet them with \"Good evening.\"",
+  "example_romaji": "Yoru, kinjo no hito ni attara 'konbanwa' to aisatsu shimashō.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "サークル",
+  "vocabulary_simplified": "サークル",
+  "example_jp": "大学では写真のサークルに入って、活動を楽しんでいる。",
+  "example_en": "At university, I joined the photography club and am enjoying its activities.",
+  "example_romaji": "Daigaku de wa shashin no sākuru ni haitte, katsudō o tanoshinde iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "在学",
+  "vocabulary_simplified": "ざいがく",
+  "example_jp": "兄は京都の大学に在学しながら、旅館でアルバイトをしている。",
+  "example_en": "While enrolled at a university in Kyoto, my brother works part-time at an inn.",
+  "example_romaji": "Ani wa Kyōto no daigaku ni zaigaku shinagara, ryokan de arubaito o shite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "再三",
+  "vocabulary_simplified": "さいさん",
+  "example_jp": "再三注意したのに、彼はまた同じ失敗を繰り返した。",
+  "example_en": "Even though I warned him repeatedly, he made the same mistake again.",
+  "example_romaji": "Saisan chūi shita noni, kare wa mata onaji shippai o kurikaeshita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "祭日",
+  "vocabulary_simplified": "さいじつ",
+  "example_jp": "祭日で市役所が閉まっていることをすっかり忘れていた。",
+  "example_en": "I had completely forgotten that the city hall was closed for the national holiday.",
+  "example_romaji": "Saijitsu de shiyakusho ga shimatte iru koto o sukkari wasurete ita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "催促",
+  "vocabulary_simplified": "さいそく",
+  "example_jp": "貸した本をなかなか返してくれないので、友人に催促した。",
+  "example_en": "My friend just wouldn't return the book I lent him, so I pressed him for it.",
+  "example_romaji": "Kashita hon o nakanaka kaeshite kurenai node, yūjin ni saisoku shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "採点",
+  "vocabulary_simplified": "さいてん",
+  "example_jp": "先生は夜遅くまで、試験の答案の採点をしていた。",
+  "example_en": "The teacher was grading the exam papers until late at night.",
+  "example_romaji": "Sensei wa yoru osoku made, shiken no tōan no saiten o shite ita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "災難",
+  "vocabulary_simplified": "さいなん",
+  "example_jp": "旅先で財布を盗まれるとは、とんだ災難だった。",
+  "example_en": "Having my wallet stolen while traveling was a terrible misfortune.",
+  "example_romaji": "Tabisaki de saifu o nusumareru to wa, tonda sainan datta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "6"
+ },
+ {
+  "vocabulary_original": "裁縫",
+  "vocabulary_simplified": "さいほう",
+  "example_jp": "母は裁縫が得意で、私の入学式の服も手作りだった。",
+  "example_en": "My mother is good at sewing; even my clothes for the school entrance ceremony were handmade.",
+  "example_romaji": "Haha wa saihō ga tokui de, watashi no nyūgakushiki no fuku mo tezukuri datta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "材木",
+  "vocabulary_simplified": "ざいもく",
+  "example_jp": "大工は積み上げた材木を切って、家の柱を作った。",
+  "example_en": "The carpenter cut the piled-up lumber and made pillars for the house.",
+  "example_romaji": "Daiku wa tsumiageta zaimoku o kitte, ie no hashira o tsukutta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "サイレン",
+  "vocabulary_simplified": "サイレン",
+  "example_jp": "夜中に救急車のサイレンの音で目が覚めた。",
+  "example_en": "I was woken in the middle of the night by the sound of an ambulance siren.",
+  "example_romaji": "Yonaka ni kyūkyūsha no sairen no oto de me ga sameta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "逆さ",
+  "vocabulary_simplified": "さかさ",
+  "example_jp": "ポスターをうっかり逆さに貼ってしまい、皆に笑われた。",
+  "example_en": "I accidentally put the poster up upside down and everyone laughed at me.",
+  "example_romaji": "Posutā o ukkari sakasa ni hatte shimai, minna ni warawareta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "逆様",
+  "vocabulary_simplified": "さかさま",
+  "example_jp": "箱を逆様にしたら、中身が全部床に落ちてしまった。",
+  "example_en": "When I turned the box upside down, everything inside fell onto the floor.",
+  "example_romaji": "Hako o sakasama ni shitara, nakami ga zenbu yuka ni ochite shimatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "捜す",
+  "vocabulary_simplified": "さがす",
+  "example_jp": "警察は行方不明になった少年を捜すため、山に入った。",
+  "example_en": "The police went into the mountains to search for the missing boy.",
+  "example_romaji": "Keisatsu wa yukuefumei ni natta shōnen o sagasu tame, yama ni haitta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "遡る",
+  "vocabulary_simplified": "さかのぼる",
+  "example_jp": "この祭りの起源は、江戸時代まで遡ると言われている。",
+  "example_en": "The origin of this festival is said to go back to the Edo period.",
+  "example_romaji": "Kono matsuri no kigen wa, Edo jidai made sakanoboru to iwarete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "酒場",
+  "vocabulary_simplified": "さかば",
+  "example_jp": "仕事帰りに、駅裏の小さな酒場で一杯飲むのが楽しみだ。",
+  "example_en": "On the way home from work, I look forward to having a drink at the little bar behind the station.",
+  "example_romaji": "Shigoto-gaeri ni, ekiura no chiisana sakaba de ippai nomu no ga tanoshimi da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "さきおととい",
+  "vocabulary_simplified": "さきおととい",
+  "example_jp": "さきおとといから熱が続いていて、もう三日も寝込んでいる。",
+  "example_en": "I've had a fever since three days ago and have been in bed for three days now.",
+  "example_romaji": "Sakiototoi kara netsu ga tsuzuite ite, mō mikka mo nekonde iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "先程",
+  "vocabulary_simplified": "さきほど",
+  "example_jp": "先程お電話をくださった田中様でいらっしゃいますか。",
+  "example_en": "Are you Mr. Tanaka, who called a short while ago?",
+  "example_romaji": "Sakihodo odenwa o kudasatta Tanaka-sama de irasshaimasu ka.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "裂く",
+  "vocabulary_simplified": "さく",
+  "example_jp": "古いシーツを細く裂くと、丈夫なひもの代わりになる。",
+  "example_en": "If you tear an old sheet into thin strips, they can serve as sturdy string.",
+  "example_romaji": "Furui shītsu o hosoku saku to, jōbu na himo no kawari ni naru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "索引",
+  "vocabulary_simplified": "さくいん",
+  "example_jp": "知らない言葉が出てきたら、巻末の索引でページを調べる。",
+  "example_en": "When an unfamiliar word comes up, I look up the page in the index at the back of the book.",
+  "example_romaji": "Shiranai kotoba ga dete kitara, kanmatsu no sakuin de pēji o shiraberu.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "作者",
+  "vocabulary_simplified": "さくしゃ",
+  "example_jp": "この小説の作者は、わずか十九歳で文学賞を受賞した。",
+  "example_en": "The author of this novel won a literary prize at only nineteen.",
+  "example_romaji": "Kono shōsetsu no sakusha wa, wazuka jūkyūsai de bungakushō o jushō shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "削除",
+  "vocabulary_simplified": "さくじょ",
+  "example_jp": "間違って大切な写真のデータを削除してしまった。",
+  "example_en": "I accidentally deleted the data of some precious photos.",
+  "example_romaji": "Machigatte taisetsu na shashin no dēta o sakujo shite shimatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "作成",
+  "vocabulary_simplified": "さくせい",
+  "example_jp": "明日の会議で配る資料の作成に、三時間もかかった。",
+  "example_en": "It took me a whole three hours to create the handouts for tomorrow's meeting.",
+  "example_romaji": "Ashita no kaigi de kubaru shiryō no sakusei ni, sanjikan mo kakatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "作製",
+  "vocabulary_simplified": "さくせい",
+  "example_jp": "この工場では、注文に合わせて機械の部品を作製している。",
+  "example_en": "This factory manufactures machine parts to order.",
+  "example_romaji": "Kono kōjō de wa, chūmon ni awasete kikai no buhin o sakusei shite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "探る",
+  "vocabulary_simplified": "さぐる",
+  "example_jp": "彼はそれとなく質問して、相手の本心を探るつもりだ。",
+  "example_en": "He intends to probe the other person's true feelings by asking questions casually.",
+  "example_romaji": "Kare wa soretonaku shitsumon shite, aite no honshin o saguru tsumori da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "囁く",
+  "vocabulary_simplified": "ささやく",
+  "example_jp": "図書館では、隣の人に囁くような小さい声で話しなさい。",
+  "example_en": "In the library, speak to the person next to you in a small voice, as if whispering.",
+  "example_romaji": "Toshokan de wa, tonari no hito ni sasayaku yō na chiisai koe de hanashinasai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "刺さる",
+  "vocabulary_simplified": "ささる",
+  "example_jp": "裸足で庭を歩くと、とげが足に刺さる危険がある。",
+  "example_en": "If you walk barefoot in the garden, there is a danger of thorns sticking into your feet.",
+  "example_romaji": "Hadashi de niwa o aruku to, toge ga ashi ni sasaru kiken ga aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "匙",
+  "vocabulary_simplified": "さじ",
+  "example_jp": "粉薬を小さな匙で量って、水に溶かした。",
+  "example_en": "I measured the powdered medicine with a small spoon and dissolved it in water.",
+  "example_romaji": "Konagusuri o chiisana saji de hakatte, mizu ni tokashita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "座敷",
+  "vocabulary_simplified": "ざしき",
+  "example_jp": "旅館の座敷に案内されて、まず温かいお茶を飲んだ。",
+  "example_en": "We were shown to the tatami room of the inn and first drank some hot tea.",
+  "example_romaji": "Ryokan no zashiki ni annai sarete, mazu atatakai ocha o nonda.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "差し支え",
+  "vocabulary_simplified": "さしつかえ",
+  "example_jp": "差し支えなければ、会議を金曜日に変更したいのですが。",
+  "example_en": "If it's no inconvenience, I would like to change the meeting to Friday.",
+  "example_romaji": "Sashitsukae nakereba, kaigi o kin'yōbi ni henkō shitai no desu ga.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "差し引き",
+  "vocabulary_simplified": "さしひき",
+  "example_jp": "売り上げから経費を差し引きすると、利益はわずかだった。",
+  "example_en": "After deducting expenses from sales, the profit was tiny.",
+  "example_romaji": "Uriage kara keihi o sashihiki suru to, rieki wa wazuka datta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "刺身",
+  "vocabulary_simplified": "さしみ",
+  "example_jp": "港の食堂で、取れたての魚の刺身の定食を注文した。",
+  "example_en": "At the harbor diner, I ordered the set meal with sashimi of freshly caught fish.",
+  "example_romaji": "Minato no shokudō de, toretate no sakana no sashimi no teishoku o chūmon shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "刺す",
+  "vocabulary_simplified": "さす",
+  "example_jp": "蜂は巣に近づく相手を刺すことがあるので、注意しよう。",
+  "example_en": "Bees sometimes sting those who approach their nest, so be careful.",
+  "example_romaji": "Hachi wa su ni chikazuku aite o sasu koto ga aru node, chūi shiyō.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "挿す",
+  "vocabulary_simplified": "さす",
+  "example_jp": "玄関の花瓶に、庭で切ったバラを挿すのが母の習慣だ。",
+  "example_en": "It is my mother's habit to put roses cut from the garden into the vase in the entryway.",
+  "example_romaji": "Genkan no kabin ni, niwa de kitta bara o sasu no ga haha no shūkan da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "注す",
+  "vocabulary_simplified": "さす",
+  "example_jp": "宴会では、上司のグラスにビールを注すのが慣例だ。",
+  "example_en": "At banquets, it is customary to pour beer into your boss's glass.",
+  "example_romaji": "Enkai de wa, jōshi no gurasu ni bīru o sasu no ga kanrei da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "射す",
+  "vocabulary_simplified": "さす",
+  "example_jp": "朝日が窓から射す時間に、自然と目が覚めた。",
+  "example_en": "I woke up naturally at the hour when the morning sun shines through the window.",
+  "example_romaji": "Asahi ga mado kara sasu jikan ni, shizen to me ga sameta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "流石",
+  "vocabulary_simplified": "さすが",
+  "example_jp": "流石はプロの料理人だけあって、包丁の使い方が違う。",
+  "example_en": "As you'd expect from a professional chef, the way he handles a knife is on another level.",
+  "example_romaji": "Sasuga wa puro no ryōrinin dake atte, hōchō no tsukaikata ga chigau.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "撮影",
+  "vocabulary_simplified": "さつえい",
+  "example_jp": "この映画の撮影は、北海道の雪山で三か月も続いた。",
+  "example_en": "The filming of this movie went on for three months in the snowy mountains of Hokkaido.",
+  "example_romaji": "Kono eiga no satsuei wa, Hokkaidō no yukiyama de sankagetsu mo tsuzuita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "雑音",
+  "vocabulary_simplified": "ざつおん",
+  "example_jp": "古いラジオは雑音がひどくて、放送がよく聞き取れない。",
+  "example_en": "The old radio has terrible static, and I can't make out the broadcast well.",
+  "example_romaji": "Furui rajio wa zatsuon ga hidokute, hōsō ga yoku kikitorenai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "さっさと",
+  "vocabulary_simplified": "さっさと",
+  "example_jp": "宿題をさっさと済ませて、早く遊びに行きなさい。",
+  "example_en": "Finish your homework quickly and go out to play.",
+  "example_romaji": "Shukudai o sassato sumasete, hayaku asobi ni ikinasai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "早速",
+  "vocabulary_simplified": "さっそく",
+  "example_jp": "新しい炊飯器が届いたので、早速ご飯を炊いてみた。",
+  "example_en": "The new rice cooker arrived, so I tried cooking rice right away.",
+  "example_romaji": "Atarashii suihanki ga todoita node, sassoku gohan o taite mita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "錆",
+  "vocabulary_simplified": "さび",
+  "example_jp": "長年雨ざらしだった自転車のチェーンに錆が出ていた。",
+  "example_en": "Rust had formed on the chain of the bicycle that had been left out in the rain for years.",
+  "example_romaji": "Naganen amazarashi datta jitensha no chēn ni sabi ga dete ita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "錆びる",
+  "vocabulary_simplified": "さびる",
+  "example_jp": "海の近くでは、金属の門やフェンスがすぐ錆びるらしい。",
+  "example_en": "Near the sea, metal gates and fences apparently rust quickly.",
+  "example_romaji": "Umi no chikaku de wa, kinzoku no mon ya fensu ga sugu sabiru rashii.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "座布団",
+  "vocabulary_simplified": "ざぶとん",
+  "example_jp": "お客様のために、床の間の前に座布団を並べた。",
+  "example_en": "I laid out floor cushions in front of the alcove for the guests.",
+  "example_romaji": "Okyakusama no tame ni, tokonoma no mae ni zabuton o narabeta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "冷ます",
+  "vocabulary_simplified": "さます",
+  "example_jp": "赤ちゃんに飲ませるミルクを、少し冷ます必要がある。",
+  "example_en": "You need to cool the milk a little before giving it to the baby.",
+  "example_romaji": "Akachan ni nomaseru miruku o, sukoshi samasu hitsuyō ga aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "妨げる",
+  "vocabulary_simplified": "さまたげる",
+  "example_jp": "夜中の工事の騒音は、住民の眠りを妨げる原因になる。",
+  "example_en": "Noise from construction in the middle of the night can disturb residents' sleep.",
+  "example_romaji": "Yonaka no kōji no sōon wa, jūmin no nemuri o samatageru gen'in ni naru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "冷める",
+  "vocabulary_simplified": "さめる",
+  "example_jp": "スープが冷めるとおいしくないから、温かいうちに飲んで。",
+  "example_en": "The soup isn't good once it gets cold, so drink it while it's warm.",
+  "example_romaji": "Sūpu ga sameru to oishikunai kara, atatakai uchi ni nonde.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "さようなら",
+  "vocabulary_simplified": "さようなら",
+  "example_jp": "卒業式の日、担任の先生に「さようなら」と挨拶して校門を出た。",
+  "example_en": "On graduation day, I said goodbye to my homeroom teacher and walked out the school gate.",
+  "example_romaji": "Sotsugyōshiki no hi, tannin no sensei ni 'sayōnara' to aisatsu shite kōmon o deta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "再来月",
+  "vocabulary_simplified": "さらいげつ",
+  "example_jp": "新しい体育館は、再来月の一日に完成する予定だ。",
+  "example_en": "The new gymnasium is scheduled to be completed on the first of the month after next.",
+  "example_romaji": "Atarashii taiikukan wa, saraigetsu no tsuitachi ni kansei suru yotei da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "再来週",
+  "vocabulary_simplified": "さらいしゅう",
+  "example_jp": "次の打ち合わせは、来週ではなく再来週の火曜日になった。",
+  "example_en": "The next meeting will be not next week but the Tuesday of the week after next.",
+  "example_romaji": "Tsugi no uchiawase wa, raishū de wa naku saraishū no kayōbi ni natta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "再来年",
+  "vocabulary_simplified": "さらいねん",
+  "example_jp": "兄は再来年の春に大学を卒業する予定だ。",
+  "example_en": "My older brother is scheduled to graduate from university in the spring of the year after next.",
+  "example_romaji": "Ani wa sarainen no haru ni daigaku o sotsugyō suru yotei da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "サラリーマン",
+  "vocabulary_simplified": "サラリーマン",
+  "example_jp": "父は三十年間、ごく普通のサラリーマンとして働いてきた。",
+  "example_en": "My father has worked as a perfectly ordinary salaried employee for thirty years.",
+  "example_romaji": "Chichi wa sanjūnenkan, goku futsū no sararīman to shite hataraite kita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "騒がしい",
+  "vocabulary_simplified": "さわがしい",
+  "example_jp": "隣の教室が騒がしいので、先生が注意しに行った。",
+  "example_en": "The classroom next door was noisy, so the teacher went to give them a warning.",
+  "example_romaji": "Tonari no kyōshitsu ga sawagashii node, sensei ga chūi shi ni itta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "さわやか",
+  "vocabulary_simplified": "さわやか",
+  "example_jp": "高原の朝は、さわやかな風が吹いていて気持ちがいい。",
+  "example_en": "Mornings on the plateau feel great, with a refreshing breeze blowing.",
+  "example_romaji": "Kōgen no asa wa, sawayaka na kaze ga fuite ite kimochi ga ii.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "三角",
+  "vocabulary_simplified": "さんかく",
+  "example_jp": "サンドイッチを三角に切って、皿にきれいに並べた。",
+  "example_en": "I cut the sandwiches into triangles and arranged them neatly on a plate.",
+  "example_romaji": "Sandoitchi o sankaku ni kitte, sara ni kirei ni narabeta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "算数",
+  "vocabulary_simplified": "さんすう",
+  "example_jp": "小学生の息子は、算数の割り算でつまずいている。",
+  "example_en": "My son, an elementary schooler, is stumbling over division in arithmetic.",
+  "example_romaji": "Shōgakusei no musuko wa, sansū no warizan de tsumazuite iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "酸性",
+  "vocabulary_simplified": "さんせい",
+  "example_jp": "この温泉は酸性が強いので、長く入らないでください。",
+  "example_en": "This hot spring is strongly acidic, so please don't stay in too long.",
+  "example_romaji": "Kono onsen wa sansei ga tsuyoi node, nagaku hairanaide kudasai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "産地",
+  "vocabulary_simplified": "さんち",
+  "example_jp": "箱には、このみかんの産地は愛媛県だと書いてある。",
+  "example_en": "The box says that these mandarins were produced in Ehime Prefecture.",
+  "example_romaji": "Hako ni wa, kono mikan no sanchi wa Ehime-ken da to kaite aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "サンプル",
+  "vocabulary_simplified": "サンプル",
+  "example_jp": "駅前で新しい化粧品のサンプルを無料で配っていた。",
+  "example_en": "They were handing out free samples of a new cosmetic in front of the station.",
+  "example_romaji": "Ekimae de atarashii keshōhin no sanpuru o muryō de kubatte ita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "山林",
+  "vocabulary_simplified": "さんりん",
+  "example_jp": "祖父は広い山林を持っていて、杉を育てている。",
+  "example_en": "My grandfather owns extensive forest land in the mountains and grows cedars.",
+  "example_romaji": "Sofu wa hiroi sanrin o motte ite, sugi o sodatete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "仕上がる",
+  "vocabulary_simplified": "しあがる",
+  "example_jp": "注文したスーツは、来週の金曜日に仕上がる予定だ。",
+  "example_en": "The suit I ordered is scheduled to be finished next Friday.",
+  "example_romaji": "Chūmon shita sūtsu wa, raishū no kin'yōbi ni shiagaru yotei da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "しあさって",
+  "vocabulary_simplified": "しあさって",
+  "example_jp": "引っ越しはあさってではなく、しあさっての日曜日だ。",
+  "example_en": "The move is not the day after tomorrow, but two days after tomorrow, on Sunday.",
+  "example_romaji": "Hikkoshi wa asatte de wa naku, shiasatte no nichiyōbi da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "シーズン",
+  "vocabulary_simplified": "シーズン",
+  "example_jp": "野球のシーズンが終わると、球場は急に静かになる。",
+  "example_en": "When the baseball season ends, the stadium suddenly becomes quiet.",
+  "example_romaji": "Yakyū no shīzun ga owaru to, kyūjō wa kyū ni shizuka ni naru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "シーツ",
+  "vocabulary_simplified": "シーツ",
+  "example_jp": "ベッドのシーツは、週に一度洗って取り替えている。",
+  "example_en": "I wash and change the bed sheets once a week.",
+  "example_romaji": "Beddo no shītsu wa, shū ni ichido aratte torikaete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "寺院",
+  "vocabulary_simplified": "じいん",
+  "example_jp": "京都には、千年以上の歴史を持つ寺院が数多くある。",
+  "example_en": "Kyoto has many temples with more than a thousand years of history.",
+  "example_romaji": "Kyōto ni wa, sennen ijō no rekishi o motsu jiin ga kazuōku aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "しいんと",
+  "vocabulary_simplified": "（する）",
+  "example_jp": "先生が教室に入ると、騒いでいた生徒たちはしいんとなった。",
+  "example_en": "When the teacher entered the classroom, the students who had been making noise fell dead silent.",
+  "example_romaji": "Sensei ga kyōshitsu ni hairu to, sawaide ita seitotachi wa shīn to natta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "自衛",
+  "vocabulary_simplified": "じえい",
+  "example_jp": "夜道を歩くときは、防犯ブザーなどで自衛の対策をしよう。",
+  "example_en": "When walking at night, take self-defense measures such as carrying a personal alarm.",
+  "example_romaji": "Yomichi o aruku toki wa, bōhan buzā nado de jiei no taisaku o shiyō.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "塩辛い",
+  "vocabulary_simplified": "しおからい",
+  "example_jp": "この漬物は塩辛いので、少しずつご飯と食べるといい。",
+  "example_en": "These pickles are salty, so it's good to eat them little by little with rice.",
+  "example_romaji": "Kono tsukemono wa shiokarai node, sukoshi zutsu gohan to taberu to ii.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "司会",
+  "vocabulary_simplified": "しかい",
+  "example_jp": "結婚式の司会を、大学時代の親友に頼むことにした。",
+  "example_en": "I decided to ask my best friend from university to be the MC at my wedding.",
+  "example_romaji": "Kekkonshiki no shikai o, daigaku jidai no shin'yū ni tanomu koto ni shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "四角",
+  "vocabulary_simplified": "しかく",
+  "example_jp": "色紙を小さな四角に切って、壁の飾りを作った。",
+  "example_en": "I cut colored paper into small squares and made decorations for the wall.",
+  "example_romaji": "Irogami o chiisana shikaku ni kitte, kabe no kazari o tsukutta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "四角い",
+  "vocabulary_simplified": "しかくい",
+  "example_jp": "部屋の真ん中に、四角いテーブルを置いた。",
+  "example_en": "I placed a square table in the middle of the room.",
+  "example_romaji": "Heya no mannaka ni, shikakui tēburu o oita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "時間割",
+  "vocabulary_simplified": "じかんわり",
+  "example_jp": "新学期の時間割では、月曜の一時間目が数学になった。",
+  "example_en": "In the new term's timetable, first period on Monday is now math.",
+  "example_romaji": "Shingakki no jikanwari de wa, getsuyō no ichijikanme ga sūgaku ni natta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "四季",
+  "vocabulary_simplified": "しき",
+  "example_jp": "日本は四季の変化がはっきりしている国だと言われる。",
+  "example_en": "Japan is said to be a country with clearly distinct four seasons.",
+  "example_romaji": "Nihon wa shiki no henka ga hakkiri shite iru kuni da to iwareru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "敷地",
+  "vocabulary_simplified": "しきち",
+  "example_jp": "工場の敷地の中には、社員のための食堂や寮もある。",
+  "example_en": "Within the factory grounds, there are also a cafeteria and dormitory for employees.",
+  "example_romaji": "Kōjō no shikichi no naka ni wa, shain no tame no shokudō ya ryō mo aru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "至急",
+  "vocabulary_simplified": "しきゅう",
+  "example_jp": "至急、応接室までお越しくださいと放送で呼ばれた。",
+  "example_en": "I was called over the loudspeaker to please come to the reception room immediately.",
+  "example_romaji": "Shikyū, ōsetsushitsu made okoshi kudasai to hōsō de yobareta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "敷く",
+  "vocabulary_simplified": "しく",
+  "example_jp": "畳の上に布団を敷くのが、祖母の毎晩の日課だ。",
+  "example_en": "Laying out the futon on the tatami is my grandmother's nightly routine.",
+  "example_romaji": "Tatami no ue ni futon o shiku no ga, sobo no maiban no nikka da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "茂る",
+  "vocabulary_simplified": "しげる",
+  "example_jp": "夏は庭の草が一気に茂るので、手入れが大変だ。",
+  "example_en": "In summer the grass in the garden grows thick all at once, so upkeep is hard.",
+  "example_romaji": "Natsu wa niwa no kusa ga ikki ni shigeru node, teire ga taihen da.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "持参",
+  "vocabulary_simplified": "じさん",
+  "example_jp": "会場に弁当と飲み物を各自で持参してください。",
+  "example_en": "Please bring your own lunch and drinks to the venue.",
+  "example_romaji": "Kaijō ni bentō to nomimono o kakuji de jisan shite kudasai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "磁石",
+  "vocabulary_simplified": "じしゃく",
+  "example_jp": "磁石を近づけると、砂の中から鉄の粉が集まってきた。",
+  "example_en": "When I brought a magnet close, iron powder gathered from within the sand.",
+  "example_romaji": "Jishaku o chikazukeru to, suna no naka kara tetsu no kona ga atsumatte kita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "四捨五入",
+  "vocabulary_simplified": "ししゃごにゅう",
+  "example_jp": "小数点以下を四捨五入すると、答えはちょうど八になる。",
+  "example_en": "If you round off the decimals, the answer comes to exactly eight.",
+  "example_romaji": "Shōsūten ika o shishagonyū suru to, kotae wa chōdo hachi ni naru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "始終",
+  "vocabulary_simplified": "しじゅう",
+  "example_jp": "彼は面接の間、始終落ち着いた笑顔を保っていた。",
+  "example_en": "Throughout the entire interview, he kept a calm smile.",
+  "example_romaji": "Kare wa mensetsu no aida, shijū ochitsuita egao o tamotte ita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "自習",
+  "vocabulary_simplified": "じしゅう",
+  "example_jp": "先生が出張で休みのため、五時間目は自習になった。",
+  "example_en": "Since the teacher was away on a business trip, fifth period became self-study.",
+  "example_romaji": "Sensei ga shutchō de yasumi no tame, gojikanme wa jishū ni natta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "静まる",
+  "vocabulary_simplified": "しずまる",
+  "example_jp": "嵐が静まるまで、船は港から出られなかった。",
+  "example_en": "Until the storm calmed down, the ships couldn't leave the harbor.",
+  "example_romaji": "Arashi ga shizumaru made, fune wa minato kara derarenakatta.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "姿勢",
+  "vocabulary_simplified": "しせい",
+  "example_jp": "猫背にならないように、正しい姿勢で机に向かいなさい。",
+  "example_en": "Sit at your desk with correct posture so you don't hunch your back.",
+  "example_romaji": "Nekoze ni naranai yō ni, tadashii shisei de tsukue ni mukainasai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "自然科学",
+  "vocabulary_simplified": "しぜんかがく",
+  "example_jp": "物理や化学や生物は、まとめて自然科学と呼ばれる。",
+  "example_en": "Physics, chemistry, and biology are collectively called the natural sciences.",
+  "example_romaji": "Butsuri ya kagaku ya seibutsu wa, matomete shizen kagaku to yobareru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "時速",
+  "vocabulary_simplified": "じそく",
+  "example_jp": "この新幹線は、最高で時速三百キロを出すことができる。",
+  "example_en": "This bullet train can reach a top speed of 300 kilometers per hour.",
+  "example_romaji": "Kono shinkansen wa, saikō de jisoku sanbyakkiro o dasu koto ga dekiru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "子孫",
+  "vocabulary_simplified": "しそん",
+  "example_jp": "この祭りは、先祖から子孫へと代々受け継がれてきた。",
+  "example_en": "This festival has been passed down from ancestors to descendants for generations.",
+  "example_romaji": "Kono matsuri wa, senzo kara shison e to daidai uketsugarete kita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "死体",
+  "vocabulary_simplified": "したい",
+  "example_jp": "刑事たちは、川で見つかった死体の身元を調べている。",
+  "example_en": "The detectives are investigating the identity of the body found in the river.",
+  "example_romaji": "Keijitachi wa, kawa de mitsukatta shitai no mimoto o shirabete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "下書き",
+  "vocabulary_simplified": "したがき",
+  "example_jp": "作文はまず下書きをして、直してから清書する。",
+  "example_en": "For compositions, first write a draft, correct it, and then make a clean copy.",
+  "example_romaji": "Sakubun wa mazu shitagaki o shite, naoshite kara seisho suru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "下町",
+  "vocabulary_simplified": "したまち",
+  "example_jp": "浅草のような下町には、昔ながらの商店街が残っている。",
+  "example_en": "In old downtown areas like Asakusa, traditional shopping streets still remain.",
+  "example_romaji": "Asakusa no yō na shitamachi ni wa, mukashi nagara no shōtengai ga nokotte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "自治",
+  "vocabulary_simplified": "じち",
+  "example_jp": "この寮では、規則は学生の自治によって決められている。",
+  "example_en": "In this dormitory, the rules are decided by student self-government.",
+  "example_romaji": "Kono ryō de wa, kisoku wa gakusei no jichi ni yotte kimerarete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "実感",
+  "vocabulary_simplified": "じっかん",
+  "example_jp": "合格したと言われても、まだ実感がわかない。",
+  "example_en": "Even though I've been told I passed, it still doesn't feel real.",
+  "example_romaji": "Gōkaku shita to iwarete mo, mada jikkan ga wakanai.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "湿気",
+  "vocabulary_simplified": "しっけ",
+  "example_jp": "梅雨の時期は湿気が多くて、壁にかびが生えやすい。",
+  "example_en": "During the rainy season there is a lot of humidity, and mold easily grows on the walls.",
+  "example_romaji": "Tsuyu no jiki wa shikke ga ōkute, kabe ni kabi ga haeyasui.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "しつこい",
+  "vocabulary_simplified": "しつこい",
+  "example_jp": "何度断っても電話してくる、しつこい勧誘に困っている。",
+  "example_en": "I'm troubled by persistent sales calls that keep coming no matter how many times I refuse.",
+  "example_romaji": "Nando kotowatte mo denwa shite kuru, shitsukoi kan'yū ni komatte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "実習",
+  "vocabulary_simplified": "じっしゅう",
+  "example_jp": "看護学生は、病院で三週間の実習を受けることになっている。",
+  "example_en": "Nursing students are to undergo three weeks of practical training at a hospital.",
+  "example_romaji": "Kango gakusei wa, byōin de sanshūkan no jisshū o ukeru koto ni natte iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "実績",
+  "vocabulary_simplified": "じっせき",
+  "example_jp": "彼は営業で十年の実績を認められて、部長に昇進した。",
+  "example_en": "His ten-year track record in sales was recognized, and he was promoted to department manager.",
+  "example_romaji": "Kare wa eigyō de jūnen no jisseki o mitomerarete, buchō ni shōshin shita.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "湿度",
+  "vocabulary_simplified": "しつど",
+  "example_jp": "今日は湿度が九十パーセントもあって、蒸し暑い。",
+  "example_en": "Today the humidity is a full ninety percent, and it's muggy.",
+  "example_romaji": "Kyō wa shitsudo ga kyūjuppāsento mo atte, mushiatsui.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ },
+ {
+  "vocabulary_original": "執筆",
+  "vocabulary_simplified": "しっぴつ",
+  "example_jp": "作家は山の別荘にこもって、新作の執筆を続けている。",
+  "example_en": "The author has shut himself away in his mountain villa and continues writing his new work.",
+  "example_romaji": "Sakka wa yama no bessō ni komotte, shinsaku no shippitsu o tsuzukete iru.",
+  "p_tag": "JLPT_N2",
+  "s_tag": "7"
+ }
+]

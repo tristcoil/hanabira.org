@@ -1,0 +1,123 @@
+{
+  "word": "重い",
+  "reading": "おもい",
+  "english": "heavy",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_重い.mp3",
+  "jmdict": {
+    "original": "重い",
+    "hiragana": "おもい",
+    "englishTranslations": [
+      "heavy",
+      "serious (illness)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "重",
+      "meanings": [
+        "heavy",
+        "important",
+        "esteem",
+        "respect",
+        "heap up",
+        "pile up",
+        "nest of boxes",
+        "-fold"
+      ],
+      "onReadings": [
+        "ジュウ",
+        "チョウ"
+      ],
+      "kunReadings": [
+        "え",
+        "おも.い",
+        "おも.り",
+        "おも.なう",
+        "かさ.ねる",
+        "かさ.なる",
+        "おも"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この荷物はとても重いので手伝ってください。",
+      "romaji": "Kono nimotsu wa totemo omoi node tetsudatte kudasai.",
+      "english": "This luggage is very heavy, so please help me."
+    }
+  ],
+  "synonyms": {
+    "word": "重い",
+    "meaning": "heavy",
+    "readings": [
+      "おもい"
+    ],
+    "children": [
+      {
+        "word": "大変",
+        "readings": [
+          "たいへん"
+        ],
+        "meaning": "hard, serious",
+        "usage": "A serious situation, not weight",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "重い",
+    "meaning": "heavy",
+    "readings": [
+      "おもい"
+    ],
+    "children": [
+      {
+        "word": "軽い",
+        "readings": [
+          "かるい"
+        ],
+        "meaning": "light",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "重い",
+    "meaning": "heavy",
+    "readings": [
+      "おもい"
+    ],
+    "children": [
+      {
+        "word": "重い荷物",
+        "readings": [
+          "おもいにもつ"
+        ],
+        "meaning": "heavy luggage",
+        "children": []
+      },
+      {
+        "word": "重い病気",
+        "readings": [
+          "おもいびょうき"
+        ],
+        "meaning": "a serious illness",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:05:17.104Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

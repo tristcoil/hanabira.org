@@ -1,0 +1,147 @@
+{
+  "word": "自動車",
+  "reading": "じどうしゃ",
+  "english": "car, automobile",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_自動車.mp3",
+  "jmdict": {
+    "original": "自動車",
+    "hiragana": "じどうしゃ",
+    "englishTranslations": [
+      "car, automobile"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "自",
+      "meanings": [
+        "oneself"
+      ],
+      "onReadings": [
+        "ジ",
+        "シ"
+      ],
+      "kunReadings": [
+        "みずか.ら",
+        "おの.ずから",
+        "おの.ずと"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "動",
+      "meanings": [
+        "move",
+        "motion",
+        "change",
+        "confusion",
+        "shift",
+        "shake"
+      ],
+      "onReadings": [
+        "ドウ"
+      ],
+      "kunReadings": [
+        "うご.く",
+        "うご.かす"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "車",
+      "meanings": [
+        "car"
+      ],
+      "onReadings": [
+        "シャ"
+      ],
+      "kunReadings": [
+        "くるま"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は自動車で旅行するのが好きです。",
+      "romaji": "Kare wa jidōsha de ryokō suru no ga suki desu.",
+      "english": "He enjoys traveling by car."
+    }
+  ],
+  "synonyms": {
+    "word": "自動車",
+    "meaning": "car, automobile",
+    "readings": [
+      "じどうしゃ"
+    ],
+    "children": [
+      {
+        "word": "車",
+        "readings": [
+          "くるま"
+        ],
+        "meaning": "car",
+        "usage": "The everyday word",
+        "children": []
+      },
+      {
+        "word": "バイク",
+        "readings": [
+          "バイク"
+        ],
+        "meaning": "motorbike",
+        "usage": "Two wheels",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "自動車",
+    "meaning": "car, automobile",
+    "readings": [
+      "じどうしゃ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "自動車",
+    "meaning": "car, automobile",
+    "readings": [
+      "じどうしゃ"
+    ],
+    "children": [
+      {
+        "word": "自動車を運転する",
+        "readings": [
+          "じどうしゃをうんてんする"
+        ],
+        "meaning": "to drive a car",
+        "children": []
+      },
+      {
+        "word": "自動車会社",
+        "readings": [
+          "じどうしゃがいしゃ"
+        ],
+        "meaning": "car company",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:51:51.717Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,105 @@
+{
+  "word": "欲しい",
+  "reading": "ほしい",
+  "english": "to want (a thing)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_欲しい.mp3",
+  "jmdict": {
+    "original": "欲しい",
+    "hiragana": "ほしい",
+    "englishTranslations": [
+      "to want (a thing)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "欲",
+      "meanings": [
+        "longing",
+        "covetousness",
+        "greed",
+        "passion",
+        "desire",
+        "craving"
+      ],
+      "onReadings": [
+        "ヨク"
+      ],
+      "kunReadings": [
+        "ほっ.する",
+        "ほ.しい"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は新しい本が欲しいです。",
+      "romaji": "Watashi wa atarashii hon ga hoshii desu.",
+      "english": "I want a new book."
+    }
+  ],
+  "synonyms": {
+    "word": "欲しい",
+    "meaning": "to want (a thing)",
+    "readings": [
+      "ほしい"
+    ],
+    "children": [
+      {
+        "word": "～たい",
+        "readings": [
+          "～たい"
+        ],
+        "meaning": "to want to (do)",
+        "usage": "For actions: 食べたい; 欲しい is for things",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "欲しい",
+    "meaning": "to want (a thing)",
+    "readings": [
+      "ほしい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "欲しい",
+    "meaning": "to want (a thing)",
+    "readings": [
+      "ほしい"
+    ],
+    "children": [
+      {
+        "word": "～が欲しい",
+        "readings": [
+          "～がほしい"
+        ],
+        "meaning": "to want ~",
+        "children": []
+      },
+      {
+        "word": "何が欲しい",
+        "readings": [
+          "なにがほしい"
+        ],
+        "meaning": "what do you want?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:53:38.431Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

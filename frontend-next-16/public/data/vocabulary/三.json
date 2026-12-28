@@ -1,0 +1,102 @@
+{
+  "word": "三",
+  "reading": "さん",
+  "english": "three",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_三.mp3",
+  "jmdict": {
+    "original": "三",
+    "hiragana": "さん",
+    "englishTranslations": [
+      "three"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "三",
+      "meanings": [
+        "three"
+      ],
+      "onReadings": [
+        "サン",
+        "ゾウ"
+      ],
+      "kunReadings": [
+        "み",
+        "み.つ",
+        "みっ.つ"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "三時に会いましょう。",
+      "romaji": "Sanji ni aimashou.",
+      "english": "Let's meet at three o'clock."
+    }
+  ],
+  "synonyms": {
+    "word": "三",
+    "meaning": "three",
+    "readings": [
+      "さん"
+    ],
+    "children": [
+      {
+        "word": "三つ",
+        "readings": [
+          "みっつ"
+        ],
+        "meaning": "three (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "三",
+    "meaning": "three",
+    "readings": [
+      "さん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "三",
+    "meaning": "three",
+    "readings": [
+      "さん"
+    ],
+    "children": [
+      {
+        "word": "三時",
+        "readings": [
+          "さんじ"
+        ],
+        "meaning": "three o'clock",
+        "children": []
+      },
+      {
+        "word": "三人",
+        "readings": [
+          "さんにん"
+        ],
+        "meaning": "three people",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:42:53.896Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

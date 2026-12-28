@@ -1,0 +1,133 @@
+{
+  "word": "男の子",
+  "reading": "おとこのこ",
+  "english": "boy",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_男の子.mp3",
+  "jmdict": {
+    "original": "男の子",
+    "hiragana": "おとこのこ",
+    "englishTranslations": [
+      "boy"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "男",
+      "meanings": [
+        "male"
+      ],
+      "onReadings": [
+        "ダン",
+        "ナン"
+      ],
+      "kunReadings": [
+        "おとこ",
+        "お"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "子",
+      "meanings": [
+        "child",
+        "sign of the rat",
+        "11PM-1AM",
+        "first sign of Chinese zodiac"
+      ],
+      "onReadings": [
+        "シ",
+        "ス",
+        "ツ"
+      ],
+      "kunReadings": [
+        "こ",
+        "-こ",
+        "ね"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園で男の子がサッカーをしていました。",
+      "romaji": "Kouen de otoko no ko ga sakkaa o shite imashita.",
+      "english": "The boy was playing soccer in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "男の子",
+    "meaning": "boy",
+    "readings": [
+      "おとこのこ"
+    ],
+    "children": [
+      {
+        "word": "少年",
+        "readings": [
+          "しょうねん"
+        ],
+        "meaning": "boy",
+        "usage": "Written, literary",
+        "children": []
+      },
+      {
+        "word": "息子",
+        "readings": [
+          "むすこ"
+        ],
+        "meaning": "son",
+        "usage": "One's son",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "男の子",
+    "meaning": "boy",
+    "readings": [
+      "おとこのこ"
+    ],
+    "children": [
+      {
+        "word": "女の子",
+        "readings": [
+          "おんなのこ"
+        ],
+        "meaning": "girl",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "男の子",
+    "meaning": "boy",
+    "readings": [
+      "おとこのこ"
+    ],
+    "children": [
+      {
+        "word": "元気な男の子",
+        "readings": [
+          "げんきなおとこのこ"
+        ],
+        "meaning": "an energetic boy",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:55:30.622Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

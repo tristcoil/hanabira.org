@@ -1,0 +1,240 @@
+{
+  "word": "働く",
+  "reading": "はたらく",
+  "english": "to work",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_働く.mp3",
+  "jmdict": {
+    "original": "働く",
+    "hiragana": "はたらく",
+    "englishTranslations": [
+      "to work"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "働",
+      "meanings": [
+        "work",
+        "(kokuji)"
+      ],
+      "onReadings": [
+        "ドウ"
+      ],
+      "kunReadings": [
+        "はたら.く"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎日会社で働くのが好きだ。",
+      "romaji": "Kare wa mainichi kaisha de hataraku no ga suki da.",
+      "english": "He likes working at the company every day."
+    },
+    {
+      "japanese": "彼は毎日忙しく働いています。",
+      "romaji": "Kare wa mainichi isogashiku hataraiteimasu.",
+      "english": "He works hard every day."
+    }
+  ],
+  "synonyms": {
+    "word": "働く",
+    "meaning": "to work",
+    "readings": [
+      "はたらく"
+    ],
+    "children": [
+      {
+        "word": "勤める",
+        "readings": [
+          "つとめる"
+        ],
+        "meaning": "to be employed (at)",
+        "usage": "Stresses being employed somewhere",
+        "children": []
+      },
+      {
+        "word": "仕事をする",
+        "readings": [
+          "しごとをする"
+        ],
+        "meaning": "to do work",
+        "usage": "The same idea, more everyday",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "働く",
+    "meaning": "to work",
+    "readings": [
+      "はたらく"
+    ],
+    "children": [
+      {
+        "word": "休む",
+        "readings": [
+          "やすむ"
+        ],
+        "meaning": "to rest",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "働く",
+    "readings": [
+      "はたらく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "働きます",
+        "readings": [
+          "はたらきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "働きました",
+            "readings": [
+              "はたらきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "働きません",
+            "readings": [
+              "はたらきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "働きませんでした",
+            "readings": [
+              "はたらきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "働く",
+        "readings": [
+          "はたらく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "働いた",
+            "readings": [
+              "はたらいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "働かない",
+            "readings": [
+              "はたらかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "働かなかった",
+            "readings": [
+              "はたらかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "働いて",
+        "readings": [
+          "はたらいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "働いている",
+            "readings": [
+              "はたらいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "働ける",
+        "readings": [
+          "はたらける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "働こう",
+        "readings": [
+          "はたらこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "働けば",
+        "readings": [
+          "はたらけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "働く",
+    "meaning": "to work",
+    "readings": [
+      "はたらく"
+    ],
+    "children": [
+      {
+        "word": "会社で働く",
+        "readings": [
+          "かいしゃではたらく"
+        ],
+        "meaning": "to work at a company",
+        "children": []
+      },
+      {
+        "word": "一生懸命働く",
+        "readings": [
+          "いっしょうけんめいはたらく"
+        ],
+        "meaning": "to work hard",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:11:24.737Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

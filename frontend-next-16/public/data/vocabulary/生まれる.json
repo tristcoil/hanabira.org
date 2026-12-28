@@ -1,0 +1,229 @@
+{
+  "word": "生まれる",
+  "reading": "うまれる",
+  "english": "to be born",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_生まれる.mp3",
+  "jmdict": {
+    "original": "生まれる",
+    "hiragana": "うまれる",
+    "englishTranslations": [
+      "to be born"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "生",
+      "meanings": [
+        "life",
+        "genuine",
+        "birth"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "い.きる",
+        "い.かす",
+        "い.ける",
+        "う.まれる",
+        "うま.れる",
+        "う.まれ",
+        "うまれ",
+        "う.む",
+        "お.う",
+        "は.える",
+        "は.やす",
+        "き",
+        "なま",
+        "なま-",
+        "な.る",
+        "な.す",
+        "む.す",
+        "-う"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は東京で生まれました。",
+      "romaji": "Kare wa Tōkyō de umaremashita.",
+      "english": "He was born in Tokyo."
+    }
+  ],
+  "synonyms": {
+    "word": "生まれる",
+    "meaning": "to be born",
+    "readings": [
+      "うまれる"
+    ],
+    "children": [
+      {
+        "word": "誕生する",
+        "readings": [
+          "たんじょうする"
+        ],
+        "meaning": "to be born",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "生まれる",
+    "meaning": "to be born",
+    "readings": [
+      "うまれる"
+    ],
+    "children": [
+      {
+        "word": "死ぬ",
+        "readings": [
+          "しぬ"
+        ],
+        "meaning": "to die",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "生まれる",
+    "readings": [
+      "うまれる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "生まれます",
+        "readings": [
+          "うまれます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "生まれました",
+            "readings": [
+              "うまれました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "生まれません",
+            "readings": [
+              "うまれません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "生まれませんでした",
+            "readings": [
+              "うまれませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "生まれる",
+        "readings": [
+          "うまれる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "生まれた",
+            "readings": [
+              "うまれた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "生まれない",
+            "readings": [
+              "うまれない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "生まれなかった",
+            "readings": [
+              "うまれなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "生まれて",
+        "readings": [
+          "うまれて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "生まれている",
+            "readings": [
+              "うまれている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "生まれれば",
+        "readings": [
+          "うまれれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "生まれる",
+    "meaning": "to be born",
+    "readings": [
+      "うまれる"
+    ],
+    "children": [
+      {
+        "word": "東京で生まれる",
+        "readings": [
+          "とうきょうでうまれる"
+        ],
+        "meaning": "to be born in Tokyo",
+        "children": []
+      },
+      {
+        "word": "生まれた年",
+        "readings": [
+          "うまれたとし"
+        ],
+        "meaning": "the year one was born",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:31:51.259Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

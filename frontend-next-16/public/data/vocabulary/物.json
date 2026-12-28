@@ -1,0 +1,120 @@
+{
+  "word": "物",
+  "reading": "もの",
+  "english": "thing, object",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_物.mp3",
+  "jmdict": {
+    "original": "物",
+    "hiragana": "もの",
+    "englishTranslations": [
+      "thing, object"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は古い物を集めるのが好きです。",
+      "romaji": "Kare wa furui mono o atsumeru no ga suki desu.",
+      "english": "He likes to collect old things."
+    }
+  ],
+  "synonyms": {
+    "word": "物",
+    "meaning": "thing, object",
+    "readings": [
+      "もの"
+    ],
+    "children": [
+      {
+        "word": "事",
+        "readings": [
+          "こと"
+        ],
+        "meaning": "thing, matter",
+        "usage": "Abstract things; 物 is physical",
+        "children": []
+      },
+      {
+        "word": "品物",
+        "readings": [
+          "しなもの"
+        ],
+        "meaning": "goods, article",
+        "usage": "Things for sale",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "物",
+    "meaning": "thing, object",
+    "readings": [
+      "もの"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "物",
+    "meaning": "thing, object",
+    "readings": [
+      "もの"
+    ],
+    "children": [
+      {
+        "word": "食べ物",
+        "readings": [
+          "たべもの"
+        ],
+        "meaning": "food",
+        "children": []
+      },
+      {
+        "word": "飲み物",
+        "readings": [
+          "のみもの"
+        ],
+        "meaning": "drink",
+        "children": []
+      },
+      {
+        "word": "買い物",
+        "readings": [
+          "かいもの"
+        ],
+        "meaning": "shopping",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:25:39.716Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

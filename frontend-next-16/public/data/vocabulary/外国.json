@@ -1,0 +1,119 @@
+{
+  "word": "外国",
+  "reading": "がいこく",
+  "english": "foreign country, abroad",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_外国.mp3",
+  "jmdict": {
+    "original": "外国",
+    "hiragana": "がいこく",
+    "englishTranslations": [
+      "foreign country, abroad"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "外",
+      "meanings": [
+        "outside"
+      ],
+      "onReadings": [
+        "ガイ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "そと",
+        "ほか",
+        "はず.す",
+        "はず.れる",
+        "と-"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "国",
+      "meanings": [
+        "country"
+      ],
+      "onReadings": [
+        "コク"
+      ],
+      "kunReadings": [
+        "くに"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は外国に行くのが好きです。",
+      "romaji": "Kare wa gaikoku ni iku no ga suki desu.",
+      "english": "He likes going to foreign countries."
+    }
+  ],
+  "synonyms": {
+    "word": "外国",
+    "meaning": "foreign country, abroad",
+    "readings": [
+      "がいこく"
+    ],
+    "children": [
+      {
+        "word": "海外",
+        "readings": [
+          "かいがい"
+        ],
+        "meaning": "overseas",
+        "usage": "Stresses being across the sea",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "外国",
+    "meaning": "foreign country, abroad",
+    "readings": [
+      "がいこく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "外国",
+    "meaning": "foreign country, abroad",
+    "readings": [
+      "がいこく"
+    ],
+    "children": [
+      {
+        "word": "外国に行く",
+        "readings": [
+          "がいこくにいく"
+        ],
+        "meaning": "to go abroad",
+        "children": []
+      },
+      {
+        "word": "外国語",
+        "readings": [
+          "がいこくご"
+        ],
+        "meaning": "foreign language",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:11:21.903Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

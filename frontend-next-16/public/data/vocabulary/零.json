@@ -1,0 +1,105 @@
+{
+  "word": "零",
+  "reading": "れい",
+  "english": "zero",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_零.mp3",
+  "jmdict": {
+    "original": "零",
+    "hiragana": "れい",
+    "englishTranslations": [
+      "zero"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "零",
+      "meanings": [
+        "zero",
+        "spill",
+        "overflow",
+        "nothing",
+        "cipher"
+      ],
+      "onReadings": [
+        "レイ"
+      ],
+      "kunReadings": [
+        "ぜろ",
+        "こぼ.す",
+        "こぼ.れる"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今朝の気温は零度でした。",
+      "romaji": "Kesa no kion wa reido deshita.",
+      "english": "This morning the temperature was zero degrees."
+    }
+  ],
+  "synonyms": {
+    "word": "零",
+    "meaning": "zero",
+    "readings": [
+      "れい"
+    ],
+    "children": [
+      {
+        "word": "ゼロ",
+        "readings": [
+          "ゼロ"
+        ],
+        "meaning": "zero",
+        "usage": "The everyday spoken word",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "零",
+    "meaning": "zero",
+    "readings": [
+      "れい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "零",
+    "meaning": "zero",
+    "readings": [
+      "れい"
+    ],
+    "children": [
+      {
+        "word": "零度",
+        "readings": [
+          "れいど"
+        ],
+        "meaning": "zero degrees",
+        "children": []
+      },
+      {
+        "word": "零点",
+        "readings": [
+          "れいてん"
+        ],
+        "meaning": "a score of zero",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:47:35.538Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

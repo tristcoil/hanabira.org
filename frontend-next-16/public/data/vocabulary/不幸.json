@@ -1,0 +1,141 @@
+{
+  "word": "不幸",
+  "reading": "ふこう",
+  "english": "unhappiness, misfortune",
+  "wordType": "Noun",
+  "jlptLevel": "N3",
+  "subTag": "na-adjective",
+  "audioUrl": "/d-api/v1/audio/v_%E4%B8%8D%E5%B9%B8.mp3",
+  "jmdict": {
+    "original": "不幸",
+    "hiragana": "ふこう",
+    "englishTranslations": [
+      "unhappiness, misfortune",
+      "unfortunate"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "不",
+      "meanings": [
+        "negative",
+        "non-",
+        "bad",
+        "ugly",
+        "clumsy"
+      ],
+      "onReadings": [
+        "フ",
+        "ブ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "4"
+    },
+    {
+      "character": "幸",
+      "meanings": [
+        "happiness",
+        "blessing",
+        "fortune"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "さいわ.い",
+        "さち",
+        "しあわ.せ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "不幸な事故が起きてしまいました。",
+      "romaji": "Fukou na jiko ga okite shimaimashita.",
+      "english": "An unfortunate accident happened."
+    },
+    {
+      "japanese": "不幸にも、彼は試験に落ちてしまった。",
+      "romaji": "Fukou ni mo, kare wa shiken ni ochite shimatta.",
+      "english": "Unfortunately, he failed the exam."
+    },
+    {
+      "japanese": "彼女は不幸な子供時代を過ごしました。",
+      "romaji": "Kanojo wa fukou na kodomo jidai o sugoshimashita.",
+      "english": "She had an unhappy childhood."
+    }
+  ],
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:08:04.765Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "synonyms": {
+    "word": "不幸",
+    "meaning": "unhappiness, misfortune",
+    "readings": [
+      "ふこう"
+    ],
+    "children": [
+      {
+        "word": "不運",
+        "readings": [
+          "ふうん"
+        ],
+        "meaning": "bad luck",
+        "usage": "Stresses luck rather than sorrow",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "不幸",
+    "meaning": "unhappiness, misfortune",
+    "readings": [
+      "ふこう"
+    ],
+    "children": [
+      {
+        "word": "不幸な事故",
+        "readings": [
+          "ふこうなじこ"
+        ],
+        "meaning": "an unfortunate accident",
+        "children": []
+      },
+      {
+        "word": "不幸にも",
+        "readings": [
+          "ふこうにも"
+        ],
+        "meaning": "unfortunately",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "不幸",
+    "meaning": "unhappiness, misfortune",
+    "readings": [
+      "ふこう"
+    ],
+    "children": [
+      {
+        "word": "幸せ",
+        "readings": [
+          "しあわせ"
+        ],
+        "meaning": "happiness",
+        "children": []
+      }
+    ]
+  }
+}

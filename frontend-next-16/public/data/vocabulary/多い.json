@@ -1,0 +1,112 @@
+{
+  "word": "多い",
+  "reading": "おおい",
+  "english": "many, numerous, a lot",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_多い.mp3",
+  "jmdict": {
+    "original": "多い",
+    "hiragana": "おおい",
+    "englishTranslations": [
+      "many, numerous, a lot"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "多",
+      "meanings": [
+        "many",
+        "frequent",
+        "much"
+      ],
+      "onReadings": [
+        "タ"
+      ],
+      "kunReadings": [
+        "おお.い",
+        "まさ.に",
+        "まさ.る"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達が多いので、いつも楽しい時間を過ごします。",
+      "romaji": "Tomodachi ga ooi node, itsumo tanoshii jikan o sugoshimasu.",
+      "english": "I have many friends, so I always have a good time."
+    }
+  ],
+  "synonyms": {
+    "word": "多い",
+    "meaning": "many, numerous, a lot",
+    "readings": [
+      "おおい"
+    ],
+    "children": [
+      {
+        "word": "たくさん",
+        "readings": [
+          "たくさん"
+        ],
+        "meaning": "a lot",
+        "usage": "An adverb or noun; 多い is an adjective",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "多い",
+    "meaning": "many, numerous, a lot",
+    "readings": [
+      "おおい"
+    ],
+    "children": [
+      {
+        "word": "少ない",
+        "readings": [
+          "すくない"
+        ],
+        "meaning": "few, little",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "多い",
+    "meaning": "many, numerous, a lot",
+    "readings": [
+      "おおい"
+    ],
+    "children": [
+      {
+        "word": "人が多い",
+        "readings": [
+          "ひとがおおい"
+        ],
+        "meaning": "crowded, many people",
+        "children": []
+      },
+      {
+        "word": "雨が多い",
+        "readings": [
+          "あめがおおい"
+        ],
+        "meaning": "a lot of rain",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:41:33.010Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,1767 @@
+/* Text Parser Design System */
+
+/* Color Variables */
+:root {
+  --color-primary: #6366f1;
+  --color-primary-hover: #4f46e5;
+  --color-secondary: #8b5cf6;
+  --color-success: #10b981;
+  --color-warning: #f59e0b;
+  --color-error: #ef4444;
+  --color-neutral: #6b7280;
+  --color-bg: #f9fafb;
+  --color-surface: #ffffff;
+  --spacing-xs: 4px;
+  --spacing-sm: 8px;
+  --spacing-md: 16px;
+  --spacing-lg: 24px;
+  --spacing-xl: 32px;
+  --radius-sm: 4px;
+  --radius-md: 8px;
+  --radius-lg: 12px;
+  --shadow-sm: 0 1px 3px rgba(0, 0, 0, 0.1);
+  --shadow-md: 0 4px 6px rgba(0, 0, 0, 0.1);
+  --shadow-lg: 0 10px 15px rgba(0, 0, 0, 0.1);
+}
+
+/* ============================================
+   DARK THEME (Dark) - opt-in via .dark
+   ============================================ */
+/* Nord palette */
+.dark {
+  /* base */
+  --nord0: #2e3440; /* main background */
+  --nord1: #3b4252; /* darker overlay */
+  --nord2: #434c5e; /* border/alt */
+  --nord3: #4c566a; /* muted text/borders */
+  --nord4: #d8dee9; /* foreground */
+  --nord5: #e5e9f0; /* brighter fg */
+  --nord6: #eceff4; /* brightest fg */
+  /* accent */
+  --nord7: #8fbcbb; /* teal */
+  --nord8: #88c0d0; /* cyan */
+  --nord9: #81a1c1; /* desat blue */
+  --nord10: #5e81ac; /* blue */
+  --nord11: #bf616a; /* red */
+  --nord12: #d08770; /* orange */
+  --nord13: #ebcb8b; /* yellow */
+  --nord14: #a3be8c; /* green */
+  --nord15: #b48ead; /* purple */
+
+  /* map to design tokens */
+  --color-bg: var(--nord0);
+  --color-surface: var(--nord1);
+  --color-neutral: var(--nord3);
+  --color-primary: var(--nord8);
+  --color-primary-hover: var(--nord10);
+}
+
+/* Dark overrides for the parser surfaces. Everything below is scoped under
+   .text-parser-page (the root class of the pages importing this file):
+   this file is global CSS in the App Router, so once any parser route is
+   visited it stays loaded for the whole session - unscoped .dark/.bg-white/
+   button/.container rules here used to restyle the entire app. Never add a
+   selector without the .text-parser-page prefix. */
+.dark .text-parser-page,
+.dark .text-parser-page .text-parser-container,
+.dark .text-parser-page .card {
+  background-color: var(--nord0) !important;
+  color: var(--nord6) !important;
+}
+
+.dark .text-parser-page .bg-white,
+.dark .text-parser-page .bg-gray-50,
+.dark .text-parser-page .bg-gray-100,
+.dark .text-parser-page .text-input-area,
+.dark .text-parser-page .reading-statistics,
+.dark .text-parser-page .word-analysis-sidebar,
+.dark .text-parser-page .shortcuts-modal,
+.dark .text-parser-page .info-modal {
+  background-color: var(--nord1) !important;
+  color: var(--nord6) !important;
+}
+
+.dark .text-parser-page .border,
+.dark .text-parser-page .border-gray-100,
+.dark .text-parser-page .border-gray-200,
+.dark .text-parser-page .border-gray-300,
+.dark .text-parser-page .word-analysis-sidebar-tabs,
+.dark .text-parser-page .info-modal-header,
+.dark .text-parser-page .info-modal-footer,
+.dark .text-parser-page .reading-statistics-header {
+  border-color: var(--nord3) !important;
+}
+
+.dark .text-parser-page .text-gray-900,
+.dark .text-parser-page .text-gray-800,
+.dark .text-parser-page .text-gray-700,
+.dark .text-parser-page .card-header,
+.dark .text-parser-page .reading-statistics-title,
+.dark .text-parser-page .word-analysis-sidebar-title {
+  color: var(--nord6) !important;
+}
+
+.dark .text-parser-page .text-slate-500,
+.dark .text-parser-page .text-gray-600,
+.dark .text-parser-page .word-analysis-sidebar-furigana,
+.dark .text-parser-page .recent-word-time,
+.dark .text-parser-page .recent-word-furigana,
+.dark .text-parser-page .reading-stat-label {
+  color: var(--nord4) !important;
+}
+
+.dark .text-parser-page .btn-primary,
+.dark .text-parser-page .sidebar-toggle-float,
+.dark .text-parser-page .word-analysis-sidebar-tab.active {
+  background-color: var(--nord8) !important;
+  color: var(--nord0) !important;
+}
+
+.dark .text-parser-page .btn-primary:hover,
+.dark .text-parser-page .sidebar-toggle-float:hover {
+  background-color: var(--nord10) !important;
+}
+
+.dark .text-parser-page .btn-secondary,
+.dark .text-parser-page .info-button,
+.dark .text-parser-page .reading-statistics-reset {
+  background: var(--nord1) !important;
+  color: var(--nord6) !important;
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page .btn-secondary:hover,
+.dark .text-parser-page .info-button:hover,
+.dark .text-parser-page .reading-statistics-reset:hover {
+  background: var(--nord2) !important;
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page .info-button-icon {
+  color: var(--nord8) !important;
+}
+
+/* Tokens and hover states */
+.dark .text-parser-page .word-token.known,
+.dark .text-parser-page .inline-flex.bg-transparent.border {
+  background-color: transparent !important;
+  color: var(--nord6) !important;
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page .word-token.learning,
+.dark .text-parser-page .inline-flex.bg-orange-200 {
+  background-color: rgba(208, 135, 112, 0.4) !important; /* nord12 - increased opacity */
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page .inline-flex.bg-blue-200 {
+  background-color: rgba(94, 129, 172, 0.4) !important; /* nord10 - increased opacity */
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page .word-token:hover,
+.dark .text-parser-page .inline-flex.hover\:bg-orange-300:hover,
+.dark .text-parser-page .inline-flex.hover\:bg-blue-300:hover,
+.dark .text-parser-page .word-analysis-sidebar-tab:hover {
+  background-color: rgba(136, 192, 208, 0.3) !important; /* nord8 - increased opacity */
+  color: var(--nord6) !important;
+}
+
+/* Sidebar specifics */
+.dark .text-parser-page .word-analysis-sidebar-header,
+.dark .text-parser-page .word-analysis-sidebar-tabs {
+  background: var(--nord1) !important;
+}
+.dark .text-parser-page .word-analysis-sidebar-close,
+.dark .text-parser-page .word-analysis-sidebar-pin {
+  color: var(--nord4) !important;
+}
+.dark .text-parser-page .word-analysis-sidebar-close:hover,
+.dark .text-parser-page .word-analysis-sidebar-pin:hover {
+  background-color: var(--nord2) !important;
+  color: var(--nord6) !important;
+}
+
+/* Modals */
+.dark .text-parser-page .shortcuts-modal,
+.dark .text-parser-page .info-modal {
+  background: var(--nord1) !important;
+  color: var(--nord6) !important;
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page .shortcuts-modal-title,
+.dark .text-parser-page .info-modal-title {
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page .info-modal-header,
+.dark .text-parser-page .info-modal-footer {
+  background: var(--nord2) !important;
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page .info-modal-icon {
+  color: var(--nord8) !important;
+}
+.dark .text-parser-page .info-modal-close {
+  color: var(--nord4) !important;
+}
+.dark .text-parser-page .info-modal-close:hover {
+  background: var(--nord3) !important;
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page .info-modal-content h3 {
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page .info-modal-content p,
+.dark .text-parser-page .info-modal-content li {
+  color: var(--nord4) !important;
+}
+.dark .text-parser-page .info-modal-content a {
+  color: var(--nord8) !important;
+}
+.dark .text-parser-page .info-modal-content a:hover {
+  color: var(--nord7) !important;
+}
+.dark .text-parser-page .info-modal-button {
+  background: var(--nord3) !important;
+  color: var(--nord6) !important;
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page .info-modal-button:hover {
+  background: var(--nord2) !important;
+  border-color: var(--nord4) !important;
+}
+
+/* Inputs */
+.dark .text-parser-page .text-input-area {
+  background: var(--nord0) !important;
+  border-color: var(--nord3) !important;
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page .text-input-area:focus {
+  box-shadow: 0 0 0 3px rgba(136, 192, 208, 0.15) !important;
+}
+
+/* Reading Statistics */
+.dark .text-parser-page .reading-statistics {
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page .reading-stat-card {
+  background: linear-gradient(135deg, var(--nord1) 0%, var(--nord2) 100%) !important;
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page .reading-stat-card:hover {
+  background: linear-gradient(135deg, var(--nord2) 0%, var(--nord3) 100%) !important;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.25) !important;
+}
+.dark .text-parser-page .reading-stat-value { color: var(--nord6) !important; }
+.dark .text-parser-page .reading-statistics-message {
+  background: linear-gradient(135deg, rgba(136, 192, 208, 0.15) 0%, rgba(94, 129, 172, 0.15) 100%) !important;
+  border-color: rgba(136, 192, 208, 0.35) !important;
+}
+
+/* Misc elements */
+.dark .text-parser-page .recent-word-button {
+  background: var(--nord1) !important;
+  border-color: var(--nord3) !important;
+  color: var(--nord5) !important;
+}
+.dark .text-parser-page .recent-word-button:hover {
+  background: var(--nord2) !important;
+  border-color: var(--nord8) !important;
+}
+.dark .text-parser-page .notification-toast {
+  background: var(--nord14) !important;
+  color: var(--nord0) !important;
+}
+
+/* JapaneseTextParser inner container (sentence boxes) */
+.dark .text-parser-page .bg-gray-100.p-1.rounded-lg.mb-3 {
+  background-color: var(--nord2) !important;
+}
+
+/* Ensure furigana overlays in Dark are readable */
+.dark .text-parser-page .furigana {
+  color: var(--nord4) !important;
+}
+
+/* Adjust any buttons in the header or form areas */
+.dark .text-parser-page button.bg-slate-500,
+.dark .text-parser-page button.bg-indigo-600 {
+  background-color: var(--nord8) !important;
+  color: var(--nord0) !important;
+}
+.dark .text-parser-page button.bg-slate-500:hover,
+.dark .text-parser-page button.bg-indigo-600:hover {
+  background-color: var(--nord10) !important;
+}
+
+/* ---------------------------------------------- */
+/* Markdown (prose) dark-mode readability tweaks  */
+/* Applies to GrammarExplanation and any .prose   */
+/* ---------------------------------------------- */
+.dark .text-parser-page .prose { color: var(--nord4) !important; }
+.dark .text-parser-page .prose h1,
+.dark .text-parser-page .prose h2,
+.dark .text-parser-page .prose h3,
+.dark .text-parser-page .prose h4,
+.dark .text-parser-page .prose h5,
+.dark .text-parser-page .prose h6 { color: var(--nord6) !important; }
+.dark .text-parser-page .prose strong { color: var(--nord6) !important; }
+.dark .text-parser-page .prose a { color: var(--nord8) !important; }
+.dark .text-parser-page .prose a:hover { color: var(--nord7) !important; }
+.dark .text-parser-page .prose code { 
+  color: #f5c2e7 !important; /* pink-300-ish */
+  background: rgba(46, 52, 64, 0.6) !important; /* nord0 with alpha */
+  border: 1px solid var(--nord3) !important;
+  padding: 0.125rem 0.25rem !important;
+  border-radius: 0.25rem !important;
+}
+.dark .text-parser-page .prose pre {
+  background: var(--nord0) !important;
+  color: var(--nord6) !important;
+  border: 1px solid var(--nord3) !important;
+}
+.dark .text-parser-page .prose pre code { background: transparent !important; border: 0 !important; color: inherit !important; }
+.dark .text-parser-page .prose blockquote { color: var(--nord4) !important; border-left-color: var(--nord3) !important; }
+.dark .text-parser-page .prose hr { border-color: var(--nord3) !important; }
+.dark .text-parser-page .prose ul > li::marker,
+.dark .text-parser-page .prose ol > li::marker { color: var(--nord4) !important; }
+.dark .text-parser-page .prose table { background: var(--nord1) !important; border-color: var(--nord3) !important; }
+.dark .text-parser-page .prose thead th { color: var(--nord6) !important; border-color: var(--nord3) !important; }
+.dark .text-parser-page .prose tbody td { color: var(--nord4) !important; border-color: var(--nord3) !important; }
+
+/* Text labels and headers in dark mode */
+.dark .text-parser-page h2,
+.dark .text-parser-page h3,
+.dark .text-parser-page .text-lg {
+  color: var(--nord6) !important;
+}
+
+/* Placeholder text */
+.dark .text-parser-page .text-input-area::placeholder {
+  color: var(--nord4) !important;
+  opacity: 0.6;
+}
+
+/* Improve contrast for gray text */
+.dark .text-parser-page .text-gray-500 {
+  color: var(--nord4) !important;
+}
+
+/* ---- Furigana (ruby) stability helpers ----
+   Flex column-reverse instead of native ruby layout: `display: block` on an
+   <rt> ejects it from ruby layout, which made the reading render BELOW the
+   base text. Column-reverse guarantees the reading sits above in every
+   browser, and the rt min-height keeps the band reserved so toggling
+   furigana (opacity) causes no layout shift. */
+/* The subtitle line (SubtitleLineFrame) wraps its words like text so the
+   rows can be balanced. Words sit on a common bottom edge (the reading band
+   above each is reserved) with a little air between rows. */
+.subtitle-line > * {
+  vertical-align: bottom;
+  margin-top: 0.125rem;
+  margin-bottom: 0.125rem;
+}
+/* Captions: Japanese is written without spaces, so words sit nearly flush
+   and the line keeps its natural rhythm (hover still shows each word's
+   extent). Reading surfaces (balance off) keep their spacing. */
+.subtitle-caption:lang(ja) [data-subtitle-word] {
+  padding-left: 0.03em;
+  padding-right: 0.03em;
+}
+
+.ruby-fixed {
+  display: inline-flex;
+  flex-direction: column-reverse;
+  align-items: center;
+  vertical-align: bottom;
+  line-height: 1.05; /* minimal leading - the rt row provides the headroom */
+}
+.ruby-rt {
+  font-size: 0.55em;
+  line-height: 1;
+  min-height: 1em; /* Always reserve the furigana band */
+  margin-bottom: 0.12em; /* small gap so the reading doesn't crowd the kanji */
+  text-align: center;
+  /* Prevent pointer events to avoid accidental hover/clicks */
+  pointer-events: none;
+}
+
+/* Red/error text needs to stay visible */
+.dark .text-parser-page .text-red-500 {
+  color: var(--nord11) !important;
+}
+
+/* Loading and disabled states */
+.dark .text-parser-page button:disabled {
+  opacity: 0.5 !important;
+  color: var(--nord4) !important;
+}
+
+/* Paragraph and general text */
+.dark .text-parser-page p {
+  color: var(--nord5) !important;
+}
+
+/* Ensure all text-gray variants are readable */
+.dark .text-parser-page .text-gray-400 {
+  color: var(--nord4) !important;
+}
+
+/* Shadow and depth in dark mode */
+.dark .text-parser-page .shadow-sm,
+.dark .text-parser-page .shadow-md,
+.dark .text-parser-page .shadow-lg {
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.3) !important;
+}
+
+/* Rounded backgrounds need proper contrast */
+.dark .text-parser-page .rounded-lg.shadow-sm.border {
+  background-color: var(--nord1) !important;
+  border-color: var(--nord3) !important;
+}
+
+/* Header in dark */
+.dark .text-parser-page header.bg-white {
+  background-color: var(--nord1) !important;
+  border-bottom-color: var(--nord3) !important;
+}
+.dark .text-parser-page header h1,
+.dark .text-parser-page header .text-gray-700 {
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page header button {
+  color: var(--nord6) !important;
+}
+.dark .text-parser-page header button:hover {
+  color: var(--nord6) !important;
+  background-color: var(--nord2) !important;
+}
+.dark .text-parser-page header .border-gray-200 {
+  border-color: var(--nord3) !important;
+}
+.dark .text-parser-page header .bg-gray-50 {
+  background-color: var(--nord2) !important;
+}
+/* Active state for mode buttons in dark mode */
+.dark .text-parser-page header button.bg-indigo-600 {
+  background-color: var(--nord8) !important;
+  color: var(--nord0) !important;
+}
+.dark .text-parser-page header button.bg-indigo-600:hover {
+  background-color: var(--nord10) !important;
+  color: var(--nord0) !important;
+}
+
+/* Font-size presets for reading containers (text parser, EPUB sheet).
+   The size is set on the container ONLY - no descendant selectors, no
+   !important. Everything inside must size itself relatively (em / inherit),
+   e.g. .ruby-rt readings are 0.55em, so one preset scales the whole reading
+   surface. Class names are fs-* to avoid colliding with Tailwind's
+   font-weight utilities (.font-medium = font-weight: 500). */
+.text-parser-container {
+  line-height: 1.8;
+}
+
+.text-parser-container.fs-small {
+  font-size: 14px;
+}
+
+.text-parser-container.fs-medium {
+  font-size: 16px;
+}
+
+.text-parser-container.fs-large {
+  font-size: 20px;
+}
+
+.text-parser-container.fs-xlarge {
+  font-size: 24px;
+}
+
+/* Word Token Highlighting */
+.word-token {
+  cursor: pointer;
+  padding: 2px 4px;
+  margin: 0 1px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s ease;
+  display: inline-block;
+}
+
+.word-token.known {
+  background-color: #d1fae5;
+  color: #065f46;
+}
+
+.word-token.learning {
+  background-color: #fef3c7;
+  color: #92400e;
+}
+
+.word-token.unknown {
+  color: inherit;
+}
+.word-token:hover {
+  background-color: #e0e7ff;
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-sm);
+}
+
+.word-token.selected {
+  background-color: var(--color-primary);
+  color: white;
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.3);
+  transform: scale(1.05);
+}
+
+/* Smooth Transitions */
+.text-parser-page button,
+.text-parser-page .interactive {
+  transition: all 0.2s ease;
+}
+
+.text-parser-page button:active {
+  transform: scale(0.98);
+}
+
+/* Loading States */
+.loading-shimmer {
+  background: linear-gradient(
+    90deg,
+    #f0f0f0 25%,
+    #e0e0e0 50%,
+    #f0f0f0 75%
+  );
+  background-size: 200% 100%;
+  animation: shimmer 1.5s infinite;
+}
+
+@keyframes shimmer {
+  0% {
+    background-position: -200% 0;
+  }
+  100% {
+    background-position: 200% 0;
+  }
+}
+
+/* Loading Spinner */
+.loading-spinner {
+  border: 3px solid #f3f3f3;
+  border-top: 3px solid var(--color-primary);
+  border-radius: 50%;
+  width: 40px;
+  height: 40px;
+  animation: spin 1s linear infinite;
+}
+
+@keyframes spin {
+  0% { transform: rotate(0deg); }
+  100% { transform: rotate(360deg); }
+}
+
+/* Card Styling */
+.text-parser-page .card {
+  background: var(--color-surface);
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-sm);
+  padding: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+}
+
+.text-parser-page .card-header {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: var(--spacing-md);
+  color: #111827;
+}
+
+/* Input Improvements */
+.text-input-area {
+  width: 100%;
+  min-height: 120px;
+  padding: var(--spacing-md);
+  border: 2px solid #e5e7eb;
+  border-radius: var(--radius-md);
+  font-size: 16px;
+  line-height: 1.5;
+  transition: border-color 0.2s;
+  font-family: inherit;
+}
+
+.text-input-area:focus {
+  outline: none;
+  border-color: var(--color-primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.1);
+}
+
+/* Modal Animations */
+.text-parser-page .modal-overlay {
+  animation: fadeIn 0.2s ease;
+}
+
+.text-parser-page .modal-content {
+  animation: slideUp 0.3s ease;
+}
+
+@keyframes fadeIn {
+  from {
+    opacity: 0;
+  }
+  to {
+    opacity: 1;
+  }
+}
+
+@keyframes slideUp {
+  from {
+    transform: translateY(20px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+/* Button Styles */
+.text-parser-page .btn-primary {
+  background: var(--color-primary);
+  color: white;
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  transition: all 0.2s;
+  border: none;
+  cursor: pointer;
+}
+
+.text-parser-page .btn-primary:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: 0 4px 6px rgba(99, 102, 241, 0.25);
+}
+
+.text-parser-page .btn-secondary {
+  background: white;
+  color: var(--color-neutral);
+  padding: 10px 20px;
+  border-radius: var(--radius-md);
+  font-weight: 500;
+  transition: all 0.2s;
+  border: 1px solid #e5e7eb;
+  cursor: pointer;
+}
+
+.text-parser-page .btn-secondary:hover {
+  background: #f9fafb;
+  border-color: var(--color-primary);
+}
+
+/* Spacing Utilities */
+.text-parser-page .container {
+  padding: var(--spacing-xl);
+}
+
+.text-parser-page .section {
+  margin-bottom: var(--spacing-lg);
+}
+
+.text-parser-page .item {
+  margin-bottom: var(--spacing-md);
+}
+
+.text-parser-page .element {
+  margin-bottom: var(--spacing-sm);
+}
+
+/* Notification Toast */
+.text-parser-page .notification-toast {
+  position: fixed;
+  top: 20px;
+  right: 20px;
+  background: var(--color-success);
+  color: white;
+  padding: 12px 24px;
+  border-radius: var(--radius-md);
+  box-shadow: var(--shadow-lg);
+  animation: slideInRight 0.3s ease;
+  z-index: 9999;
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+    opacity: 0;
+  }
+  to {
+    transform: translateX(0);
+    opacity: 1;
+  }
+}
+
+/* Responsive Adjustments */
+@media (max-width: 768px) {
+  .text-parser-page .card {
+    padding: var(--spacing-md);
+  }
+  
+  .text-parser-page .modal-content {
+    margin: var(--spacing-sm);
+  }
+  
+  .text-parser-page .container {
+    padding: var(--spacing-md);
+  }
+}
+
+/* Accessibility - Focus Indicators */
+.text-parser-page button:focus-visible,
+.text-parser-page a:focus-visible,
+.text-parser-page input:focus-visible,
+.text-parser-page textarea:focus-visible {
+  outline: 2px solid var(--color-primary);
+  outline-offset: 2px;
+}
+
+/* Custom Scrollbar */
+.text-parser-page ::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+
+.text-parser-page ::-webkit-scrollbar-track {
+  background: #f1f1f1;
+}
+
+.text-parser-page ::-webkit-scrollbar-thumb {
+  background: #888;
+  border-radius: 4px;
+}
+
+.text-parser-page ::-webkit-scrollbar-thumb:hover {
+  background: #555;
+}
+
+/* ============================================
+   WORD ANALYSIS SIDEBAR STYLES
+   ============================================ */
+
+/* Sidebar Backdrop */
+.word-analysis-sidebar-backdrop {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  bottom: 0;
+  background-color: rgba(0, 0, 0, 0.3);
+  z-index: 999;
+  animation: fadeIn 0.2s ease;
+}
+
+/* Sidebar Panel */
+.word-analysis-sidebar {
+  position: fixed;
+  top: 0;
+  right: 0;
+  bottom: 0;
+  width: 480px;
+  max-width: 90vw;
+  background: var(--color-surface);
+  box-shadow: -4px 0 24px rgba(0, 0, 0, 0.15);
+  z-index: 1000;
+  display: flex;
+  flex-direction: column;
+  animation: slideInRight 0.3s ease;
+}
+
+/* Hosted in the desktop video player's right-hand column, in the
+   transcript's place: part of the layout, not an overlay - no backdrop, no
+   slide, nothing over the video or the line. */
+.word-analysis-sidebar.inline {
+  position: relative;
+  top: auto;
+  right: auto;
+  bottom: auto;
+  width: 100%;
+  max-width: none;
+  height: 100%;
+  box-shadow: none;
+  z-index: auto;
+  animation: fadeIn 0.15s ease;
+}
+/* The word, its reading and its meaning read as one block */
+.word-analysis-sidebar.inline .word-analysis-sidebar-header {
+  border-bottom: none;
+  padding-bottom: 0.25rem;
+}
+
+/* Pinned sidebar - different appearance */
+.word-analysis-sidebar.pinned {
+  border-left: 3px solid #4f46e5;
+  box-shadow: -2px 0 12px rgba(79, 70, 229, 0.15);
+}
+
+@keyframes slideInRight {
+  from {
+    transform: translateX(100%);
+  }
+  to {
+    transform: translateX(0);
+  }
+}
+
+/* Sidebar Header */
+.word-analysis-sidebar-header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid #e5e7eb;
+  background: var(--color-bg);
+}
+
+.word-analysis-sidebar-controls {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.word-analysis-sidebar-pin {
+  background: none;
+  border: none;
+  font-size: 1.25rem;
+  cursor: pointer;
+  padding: 6px;
+  line-height: 1;
+  transition: all 0.2s ease;
+  border-radius: var(--radius-md);
+  opacity: 0.6;
+}
+
+.word-analysis-sidebar-pin:hover {
+  background-color: #f3f4f6;
+  opacity: 1;
+}
+
+.word-analysis-sidebar.pinned .word-analysis-sidebar-pin {
+  opacity: 1;
+}
+
+.word-analysis-sidebar-title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.word-analysis-sidebar-furigana {
+  font-size: 0.875rem;
+  color: #6b7280;
+  font-weight: 400;
+}
+
+.word-analysis-sidebar-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 8px;
+  line-height: 1;
+  transition: all 0.2s ease;
+  border-radius: var(--radius-md);
+}
+
+.word-analysis-sidebar-close:hover {
+  background-color: #f3f4f6;
+  color: #111827;
+}
+
+/* Sidebar placeholder when pinned but no word selected */
+.word-analysis-sidebar-placeholder {
+  padding: 2rem;
+  text-align: center;
+  color: #6b7280;
+}
+
+.word-analysis-sidebar-placeholder p {
+  margin: 0;
+}
+
+/* Sidebar Tabs */
+.word-analysis-sidebar-tabs {
+  display: flex;
+  gap: 0;
+  padding: 0 var(--spacing-lg);
+  background: var(--color-bg);
+  border-bottom: 2px solid #e5e7eb;
+}
+
+.word-analysis-sidebar-tab {
+  flex: 1;
+  padding: 0.5rem 0.25rem;
+  background: none;
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  position: relative;
+  transition: all 0.2s ease;
+  border-bottom: 3px solid transparent;
+  margin-bottom: -2px;
+  white-space: nowrap;
+}
+
+.word-analysis-sidebar-tab:hover {
+  color: var(--color-primary);
+  background-color: rgba(99, 102, 241, 0.05);
+}
+
+.word-analysis-sidebar-tab.active {
+  color: var(--color-primary);
+  border-bottom-color: var(--color-primary);
+  background-color: var(--color-surface);
+}
+
+/* Sidebar Content */
+.word-analysis-sidebar-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--spacing-lg);
+}
+
+.word-analysis-sidebar-tab-panel {
+  animation: fadeIn 0.2s ease;
+}
+
+/* Responsive - Mobile */
+@media (max-width: 768px) {
+  .word-analysis-sidebar {
+    width: 100%;
+    max-width: 100%;
+  }
+  
+  .word-analysis-sidebar-header {
+    padding: var(--spacing-md);
+  }
+  
+  .word-analysis-sidebar-tabs {
+    padding: 0 var(--spacing-md);
+  }
+  
+  .word-analysis-sidebar-content {
+    padding: var(--spacing-md);
+  }
+}
+
+/* ============================================
+   LAYOUT ADJUSTMENTS FOR SIDEBAR MODE
+   ============================================ */
+
+/* When sidebar is open, adjust main content */
+.main-content-with-sidebar {
+  margin-right: 480px;
+  transition: margin-right 0.3s ease;
+}
+
+@media (max-width: 1280px) {
+  /* On smaller screens, don't adjust content - let sidebar overlay */
+  .main-content-with-sidebar {
+    margin-right: 0;
+  }
+}
+
+/* ============================================
+   ERROR HANDLING & LOADING STATES
+   ============================================ */
+
+/* Error Boundary */
+.error-boundary-container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: 200px;
+  padding: var(--spacing-xl);
+}
+
+.error-boundary-content {
+  text-align: center;
+  max-width: 400px;
+}
+
+.error-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+}
+
+.error-title {
+  font-size: 1.25rem;
+  font-weight: 600;
+  color: #111827;
+  margin-bottom: var(--spacing-sm);
+}
+
+.error-message {
+  color: #6b7280;
+  margin-bottom: var(--spacing-lg);
+  font-size: 0.875rem;
+}
+
+.error-retry-button {
+  background: var(--color-primary);
+  color: white;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.error-retry-button:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+  box-shadow: var(--shadow-md);
+}
+
+/* Inline Error Message */
+.error-message-container {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  padding: var(--spacing-md);
+  background: #fef2f2;
+  border: 1px solid #fecaca;
+  border-radius: var(--radius-md);
+  margin: var(--spacing-md) 0;
+}
+
+.error-message-icon {
+  flex-shrink: 0;
+  font-size: 1.25rem;
+}
+
+.error-message-text {
+  flex: 1;
+  color: #991b1b;
+  font-size: 0.875rem;
+}
+
+.error-message-retry {
+  background: #dc2626;
+  color: white;
+  padding: var(--spacing-xs) var(--spacing-md);
+  border-radius: var(--radius-sm);
+  border: none;
+  font-size: 0.75rem;
+  font-weight: 500;
+  cursor: pointer;
+  transition: background 0.2s;
+}
+
+.error-message-retry:hover {
+  background: #b91c1c;
+}
+
+/* Empty State */
+.empty-state-container {
+  text-align: center;
+  padding: var(--spacing-xl);
+  color: #6b7280;
+}
+
+.empty-state-icon {
+  font-size: 3rem;
+  margin-bottom: var(--spacing-md);
+  opacity: 0.5;
+}
+
+.empty-state-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  color: #374151;
+  margin-bottom: var(--spacing-sm);
+}
+
+.empty-state-description {
+  font-size: 0.875rem;
+  margin-bottom: var(--spacing-lg);
+}
+
+.empty-state-action {
+  background: var(--color-primary);
+  color: white;
+  padding: var(--spacing-sm) var(--spacing-lg);
+  border-radius: var(--radius-md);
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.empty-state-action:hover {
+  background: var(--color-primary-hover);
+  transform: translateY(-1px);
+}
+
+/* Skeleton Loader Lines */
+.skeleton-line {
+  height: 16px;
+  background: linear-gradient(
+    90deg,
+    #f3f4f6 0%,
+    #e5e7eb 50%,
+    #f3f4f6 100%
+  );
+  background-size: 200% 100%;
+  animation: skeleton-loading 1.5s ease-in-out infinite;
+  border-radius: var(--radius-sm);
+  margin-bottom: var(--spacing-sm);
+}
+
+@keyframes skeleton-loading {
+  0% {
+    background-position: 200% 0;
+  }
+  100% {
+    background-position: -200% 0;
+  }
+}
+
+/* ============================================
+   KEYBOARD SHORTCUTS MODAL
+   ============================================ */
+
+.shortcuts-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+  z-index: 999;
+  animation: fadeIn 0.2s ease;
+}
+
+.shortcuts-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-lg);
+  max-width: 600px;
+  width: 90vw;
+  max-height: 80vh;
+  overflow: hidden;
+  z-index: 1000;
+  animation: slideDown 0.3s ease;
+}
+
+.shortcuts-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-lg);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.shortcuts-modal-title {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #111827;
+  margin: 0;
+}
+
+.shortcuts-modal-close {
+  background: none;
+  border: none;
+  font-size: 1.5rem;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+}
+
+.shortcuts-modal-close:hover {
+  background: #f3f4f6;
+  color: #111827;
+}
+
+.shortcuts-modal-content {
+  padding: var(--spacing-lg);
+  overflow-y: auto;
+  max-height: calc(80vh - 100px);
+}
+
+.shortcuts-modal-footer {
+  margin-top: var(--spacing-lg);
+  padding-top: var(--spacing-lg);
+  border-top: 1px solid #e5e7eb;
+  text-align: center;
+}
+
+.keyboard-key {
+  display: inline-block;
+  padding: 4px 8px;
+  background: #f3f4f6;
+  border: 1px solid #d1d5db;
+  border-radius: 4px;
+  font-family: monospace;
+  font-size: 0.75rem;
+  font-weight: 600;
+  color: #374151;
+  box-shadow: 0 1px 2px rgba(0, 0, 0, 0.05);
+}
+
+/* ============================================
+   RECENT WORDS
+   ============================================ */
+
+.recent-words-container {
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.recent-words-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-md);
+  border-bottom: 1px solid #e5e7eb;
+}
+
+.recent-words-title {
+  font-size: 0.875rem;
+  font-weight: 600;
+  color: #374151;
+  margin: 0;
+}
+
+.recent-words-clear {
+  font-size: 0.75rem;
+  color: #ef4444;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+}
+
+.recent-words-clear:hover {
+  background: #fef2f2;
+}
+
+.recent-words-list {
+  flex: 1;
+  overflow-y: auto;
+  padding: var(--spacing-sm);
+}
+
+.recent-word-item {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+  margin-bottom: var(--spacing-xs);
+}
+
+.recent-word-button {
+  flex: 1;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: var(--radius-md);
+  cursor: pointer;
+  transition: all 0.2s;
+  text-align: left;
+}
+
+.recent-word-button:hover {
+  background: #f9fafb;
+  border-color: var(--color-primary);
+  transform: translateX(4px);
+}
+
+.recent-word-main {
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+}
+
+.recent-word-text {
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #111827;
+}
+
+.recent-word-furigana {
+  font-size: 0.75rem;
+  color: #6b7280;
+}
+
+.recent-word-meta {
+  display: flex;
+  align-items: center;
+  gap: var(--spacing-sm);
+}
+
+.recent-word-time {
+  font-size: 0.6875rem;
+  color: #9ca3af;
+}
+
+.recent-word-remove {
+  flex-shrink: 0;
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: none;
+  border: none;
+  color: #9ca3af;
+  cursor: pointer;
+  border-radius: var(--radius-sm);
+  transition: all 0.2s;
+  font-size: 0.875rem;
+}
+
+.recent-word-remove:hover {
+  background: #fef2f2;
+  color: #ef4444;
+}
+
+/* ============================================
+   INFO MODAL (Disclaimer, Help, etc.)
+   ============================================ */
+
+.info-modal-backdrop {
+  position: fixed;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.4);
+  z-index: 999;
+  animation: fadeIn 0.2s ease;
+}
+
+.info-modal {
+  position: fixed;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  background: white;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.15);
+  max-width: 700px;
+  width: 90vw;
+  max-height: 85vh;
+  overflow: hidden;
+  z-index: 1000;
+  animation: slideDown 0.3s ease;
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #e5e7eb;
+}
+
+.info-modal-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 1rem 1.25rem;
+  border-bottom: 1px solid #e5e7eb;
+  background: #fafafa;
+}
+
+.info-modal-title {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin: 0;
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  color: #374151;
+}
+
+.info-modal-icon {
+  font-size: 1.25rem;
+  color: #6b7280;
+}
+
+.info-modal-close {
+  background: transparent;
+  border: none;
+  font-size: 1.25rem;
+  color: #6b7280;
+  cursor: pointer;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: all 0.2s;
+  line-height: 1;
+  font-weight: 300;
+}
+
+.info-modal-close:hover {
+  background: #f3f4f6;
+  color: #374151;
+}
+
+.info-modal-content {
+  flex: 1;
+  overflow-y: auto;
+  padding: 1.25rem;
+}
+
+.info-modal-content h3 {
+  font-size: 1.125rem;
+  font-weight: 600;
+  margin-top: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+  color: #374151;
+}
+
+.info-modal-content h3:first-child {
+  margin-top: 0;
+}
+
+.info-modal-content p {
+  margin-bottom: var(--spacing-md);
+  line-height: 1.6;
+  color: #6b7280;
+}
+
+.info-modal-content ul {
+  margin-left: var(--spacing-lg);
+  margin-bottom: var(--spacing-md);
+}
+
+.info-modal-content li {
+  margin-bottom: var(--spacing-sm);
+  line-height: 1.6;
+  color: #6b7280;
+}
+
+.info-modal-content a {
+  color: #4f46e5;
+  text-decoration: underline;
+}
+
+.info-modal-content a:hover {
+  color: #4338ca;
+}
+
+.info-modal-footer {
+  display: flex;
+  justify-content: flex-end;
+  gap: var(--spacing-sm);
+  padding: 1rem 1.25rem;
+  border-top: 1px solid #e5e7eb;
+  background: #fafafa;
+}
+
+.info-modal-button {
+  background: #f3f4f6;
+  color: #374151;
+  border: 1px solid #d1d5db;
+  padding: 0.5rem 1rem;
+  border-radius: 6px;
+  font-weight: 500;
+  font-size: 0.875rem;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.info-modal-button:hover {
+  background: #e5e7eb;
+  border-color: #9ca3af;
+}
+
+/* Info Buttons in Header */
+.info-buttons-container {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+}
+
+.info-button {
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
+  padding: 6px 12px;
+  background: white;
+  border: 1px solid #e5e7eb;
+  border-radius: 6px;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #374151;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.info-button:hover {
+  background: #f9fafb;
+  border-color: #9ca3af;
+  transform: translateY(-1px);
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.05);
+}
+
+.info-button-icon {
+  font-size: 1rem;
+  color: #6b7280;
+}
+
+@media (max-width: 768px) {
+  .info-modal {
+    width: 95vw;
+    max-height: 90vh;
+  }
+  
+  .info-modal-header {
+    padding: var(--spacing-md);
+  }
+  
+  .info-modal-content {
+    padding: var(--spacing-md);
+  }
+  
+  .info-button {
+    font-size: 0.75rem;
+    padding: 4px 8px;
+  }
+  
+  .info-button span:not(.info-button-icon) {
+    display: none; /* Hide text on mobile, show icon only */
+  }
+}
+
+/* Floating Sidebar Toggle Button */
+.sidebar-toggle-float {
+  position: fixed;
+  right: 0;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 40;
+  background-color: var(--color-primary);
+  color: white;
+  padding: 1rem 0.5rem;
+  border-radius: 0.5rem 0 0 0.5rem;
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.sidebar-toggle-float:hover {
+  background-color: var(--color-primary-hover);
+  padding-right: 0.75rem;
+  box-shadow: 0 10px 15px -3px rgba(0, 0, 0, 0.1), 0 4px 6px -2px rgba(0, 0, 0, 0.05);
+}
+
+.sidebar-toggle-float span {
+  font-size: 1.25rem;
+  font-weight: bold;
+  display: block;
+}
+
+/* Pulse animation for the toggle button */
+@keyframes pulse-subtle {
+  0%, 100% {
+    opacity: 1;
+  }
+  50% {
+    opacity: 0.7;
+  }
+}
+
+.sidebar-toggle-float {
+  animation: pulse-subtle 3s ease-in-out infinite;
+}
+
+.sidebar-toggle-float:hover {
+  animation: none;
+}
+
+/* Reading Statistics Styles */
+.reading-statistics {
+  background: white;
+  border-radius: 0.75rem;
+  padding: 1rem;
+  margin-bottom: 1rem;
+  border: 1px solid #e5e7eb;
+}
+
+.reading-statistics-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 1rem;
+  padding-bottom: 0.75rem;
+  border-bottom: 2px solid #f3f4f6;
+}
+
+.reading-statistics-title {
+  font-size: 1rem;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0;
+}
+
+.reading-statistics-reset {
+  background: #f3f4f6;
+  border: 1px solid #e5e7eb;
+  border-radius: 0.375rem;
+  padding: 0.375rem 0.75rem;
+  font-size: 0.75rem;
+  font-weight: 500;
+  color: #6b7280;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.reading-statistics-reset:hover {
+  background: #e5e7eb;
+  color: #374151;
+}
+
+.reading-statistics-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 0.75rem;
+  margin-bottom: 0.75rem;
+}
+
+.reading-stat-card {
+  background: linear-gradient(135deg, #f9fafb 0%, #f3f4f6 100%);
+  border: 1px solid #e5e7eb;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  display: flex;
+  align-items: center;
+  gap: 0.75rem;
+  transition: all 0.2s ease;
+}
+
+.reading-stat-card:hover {
+  background: linear-gradient(135deg, #f3f4f6 0%, #e5e7eb 100%);
+  transform: translateY(-2px);
+  box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1);
+}
+
+.reading-stat-icon {
+  font-size: 1.5rem;
+  line-height: 1;
+}
+
+.reading-stat-content {
+  flex: 1;
+  min-width: 0;
+}
+
+.reading-stat-value {
+  font-size: 1.25rem;
+  font-weight: 700;
+  color: #1f2937;
+  line-height: 1.2;
+}
+
+.reading-stat-label {
+  font-size: 0.625rem;
+  font-weight: 500;
+  color: #6b7280;
+  text-transform: uppercase;
+  letter-spacing: 0.025em;
+  margin-top: 0.125rem;
+}
+
+.reading-statistics-message {
+  background: linear-gradient(135deg, #eef2ff 0%, #e0e7ff 100%);
+  border: 1px solid #c7d2fe;
+  border-radius: 0.5rem;
+  padding: 0.75rem;
+  text-align: center;
+}
+
+.reading-statistics-message p {
+  margin: 0;
+  font-size: 0.875rem;
+  font-weight: 500;
+  color: #4338ca;
+}
+
+/* Responsive adjustments */
+@media (max-width: 640px) {
+  .reading-statistics-grid {
+    grid-template-columns: 1fr;
+  }
+  
+  .reading-stat-value {
+    font-size: 1.125rem;
+  }
+  
+  .reading-stat-icon {
+    font-size: 1.25rem;
+  }
+}
+
+/* ============================================
+   SUBTITLE HERO - typography & motion
+   ============================================ */
+/* CJK-optimized stack for the subtitle display; falls back gracefully
+   when Noto/Hiragino aren't installed. */
+/* Gentle fade+rise when the subtitle line changes (keyed remount) */
+@keyframes subtitle-line-enter {
+  from {
+    opacity: 0;
+    transform: translateY(4px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+.subtitle-line-enter {
+  animation: subtitle-line-enter 180ms ease-out both;
+}
+@media (prefers-reduced-motion: reduce) {
+  .subtitle-line-enter {
+    animation: none;
+  }
+}
+
+/* ============================================
+   TOUCH INPUTS - no iOS focus zoom
+   ============================================ */
+/* iOS Safari zooms the whole page when an input under 16px gets focus and
+   leaves it zoomed - mining a word (translation / notes fields) knocked the
+   phone layout out of scale. Touch devices get 16px form text. */
+@media (pointer: coarse) {
+  .text-parser-page input:not([type="checkbox"]):not([type="radio"]):not([type="range"]):not([type="file"]),
+  .text-parser-page textarea,
+  .text-parser-page select {
+    font-size: 16px;
+  }
+}
+
+/* Desktop player controls: one row. When the column narrows (word side panel
+   open, small laptop) the ±5 s buttons (still on Shift+←/→) and the line
+   counter step aside so the settings button never clips. */
+.yt-desk-controls {
+  container-type: inline-size;
+}
+@container (max-width: 480px) {
+  .yt-desk-controls .yt-narrow-hide {
+    display: none;
+  }
+}
+
+/* Nord accents for the pinned sidebar and modal links (the light values above are indigo) */
+.dark .text-parser-page .word-analysis-sidebar.pinned {
+  border-left-color: var(--nord10);
+  box-shadow: -2px 0 12px rgba(94, 129, 172, 0.2);
+}
+.dark .text-parser-page .info-modal-content a {
+  color: var(--nord8);
+}

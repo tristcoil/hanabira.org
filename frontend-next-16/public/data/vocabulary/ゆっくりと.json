@@ -1,0 +1,101 @@
+{
+  "word": "ゆっくりと",
+  "reading": "ゆっくりと",
+  "english": "slowly, without hurrying",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ゆっくりと.mp3",
+  "jmdict": {
+    "original": "ゆっくりと",
+    "hiragana": "ゆっくりと",
+    "englishTranslations": [
+      "slowly, without hurrying",
+      "(take it) easy, at leisure"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はゆっくりと本を読み始めました。",
+      "romaji": "Kare wa yukkuri to hon o yomihajimemashita.",
+      "english": "He started to read the book slowly."
+    }
+  ],
+  "synonyms": {
+    "word": "ゆっくりと",
+    "meaning": "slowly, without hurrying",
+    "readings": [
+      "ゆっくりと"
+    ],
+    "children": [
+      {
+        "word": "ゆっくり",
+        "readings": [
+          "ゆっくり"
+        ],
+        "meaning": "slowly",
+        "usage": "Same word without と; more common in speech",
+        "children": []
+      },
+      {
+        "word": "のんびり",
+        "readings": [
+          "のんびり"
+        ],
+        "meaning": "leisurely, carefree",
+        "usage": "About a relaxed mood, not just speed",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ゆっくりと",
+    "meaning": "slowly, without hurrying",
+    "readings": [
+      "ゆっくりと"
+    ],
+    "children": [
+      {
+        "word": "急いで",
+        "readings": [
+          "いそいで"
+        ],
+        "meaning": "in a hurry",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "ゆっくりと",
+    "meaning": "slowly, without hurrying",
+    "readings": [
+      "ゆっくりと"
+    ],
+    "children": [
+      {
+        "word": "ゆっくりと話す",
+        "readings": [
+          "ゆっくりとはなす"
+        ],
+        "meaning": "to speak slowly",
+        "children": []
+      },
+      {
+        "word": "ゆっくりと休む",
+        "readings": [
+          "ゆっくりとやすむ"
+        ],
+        "meaning": "to rest well",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:35:28.353Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

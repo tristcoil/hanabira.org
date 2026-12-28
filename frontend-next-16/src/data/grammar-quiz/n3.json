@@ -1,0 +1,3406 @@
+[
+  {
+    "id": "gp3",
+    "grammarPointJP": "〜ないことはない",
+    "grammarPointEn": "it’s not that…not…",
+    "exercises": [
+      {
+        "id": "ex3c",
+        "hints": {
+          "english": "If you use the highway, it’s not impossible to do a day trip far away, but you’ll be quite tired.",
+          "romaji": "Kōsokudōro o tsukaeba, tōku made higaeri ryokō mo fukanō na koto wa nai ga, kanari tsukareru darō.",
+          "full": "高速道路を使えば、遠くまで日帰り旅行も不可能なことはないが、かなり疲れるだろう。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "高速道路を使えば、遠くまで日帰り旅行も"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "が、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "不可能なことはない"
+          },
+          {
+            "id": "bank2",
+            "content": "かなり疲れるだろう"
+          },
+          {
+            "id": "bankX",
+            "content": "すぐ着ける"
+          },
+          {
+            "id": "bankY",
+            "content": "あきらめるしかない"
+          },
+          {
+            "id": "bankZ",
+            "content": "長時間かかる"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex3c.mp3"
+      },
+      {
+        "id": "ex3d",
+        "hints": {
+          "english": "It’s not that I can’t read the entire Japanese newspaper, but it takes too much time.",
+          "romaji": "Nihongo no shinbun wa zenbu yomenai koto wa nai keredo, totemo jikan ga kakaru.",
+          "full": "日本語の新聞は全部読めないことはないけれど、とても時間がかかる。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "日本語の新聞は全部"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "けれど、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "読めないことはない"
+          },
+          {
+            "id": "bank2",
+            "content": "とても時間がかかる"
+          },
+          {
+            "id": "bankX",
+            "content": "すぐ読める"
+          },
+          {
+            "id": "bankY",
+            "content": "理解できない"
+          },
+          {
+            "id": "bankZ",
+            "content": "簡単ではない"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex3d.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ないことはない (〜nai koto wa nai)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "70"
+    },
+    "explanation": "Express the idea that 'it's not that it's impossible' or 'it's not that it cannot be done'."
+  },
+  {
+    "id": "gp4",
+    "grammarPointJP": "〜ないと",
+    "grammarPointEn": "must / have to (if you don't…, then…)",
+    "exercises": [
+      {
+        "id": "ex4c",
+        "hints": {
+          "english": "Tomorrow is the report deadline, so if I don't write it tonight, I won't make it in time.",
+          "romaji": "Ashita wa repōto no teishutsu kigen nanode, kon'ya-jū ni kakanai to, maniawanai.",
+          "full": "明日はレポートの提出期限なので、今夜中に書かないと、間に合わない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "明日はレポートの提出期限なので、"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "今夜中に書かないと"
+          },
+          {
+            "id": "bank2",
+            "content": "間に合わない"
+          },
+          {
+            "id": "bankX",
+            "content": "早めに終わらせて"
+          },
+          {
+            "id": "bankY",
+            "content": "遅れてしまう"
+          },
+          {
+            "id": "bankZ",
+            "content": "提出できる"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex4c.mp3"
+      },
+      {
+        "id": "ex4d",
+        "hints": {
+          "english": "Since the train will depart, if you don’t arrive at the station quickly, you’ll miss it.",
+          "romaji": "Densha ga hassha shite shimau kara, hayaku eki ni tsukanai to, noriokurete shimau yo.",
+          "full": "電車が発車してしまうから、早く駅に着かないと、乗り遅れてしまうよ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "電車が発車してしまうから、早く駅に"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "よ。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "着かないと"
+          },
+          {
+            "id": "bank2",
+            "content": "乗り遅れてしまう"
+          },
+          {
+            "id": "bankX",
+            "content": "間に合えば"
+          },
+          {
+            "id": "bankY",
+            "content": "出発してしまう"
+          },
+          {
+            "id": "bankZ",
+            "content": "のが早い"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex4d.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ないと (〜nai to)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Express a condition; 'if... not', 'unless', 'must'."
+  },
+  {
+    "id": "gp5",
+    "grammarPointJP": "〜なぜなら",
+    "grammarPointEn": "the reason is…",
+    "exercises": [
+      {
+        "id": "ex5a",
+        "hints": {
+          "english": "Tomorrow’s meeting was postponed. The reason is that the visiting lecturer’s plane was delayed.",
+          "romaji": "Ashita no kaigi wa enchō ni natta. Nazenara kaigai kara kuru kōshi no hikōki ga okurete shimatta kara da.",
+          "full": "明日の会議は延期になった。なぜなら海外から来る講師の飛行機が遅れてしまったからだ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "明日の会議は"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。なぜなら"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "延期になった"
+          },
+          {
+            "id": "bank2",
+            "content": "なぜなら海外から来る講師の飛行機が遅れてしまったからだ"
+          },
+          {
+            "id": "bankX",
+            "content": "中止になった"
+          },
+          {
+            "id": "bankY",
+            "content": "なぜなら講師が来られなかったからだ"
+          },
+          {
+            "id": "bankZ",
+            "content": "時間通りに着いたからだ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex5a.mp3"
+      },
+      {
+        "id": "ex5b",
+        "hints": {
+          "english": "She left the project. The reason is that she was transferred to a new department.",
+          "romaji": "Kanojo wa purojekuto kara hazureta. Nazenara atarashii busho ni natta kara da.",
+          "full": "彼女はプロジェクトから外れた。なぜなら新しい部署になったからだ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "彼女は"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "。なぜなら"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "プロジェクトから外れた"
+          },
+          {
+            "id": "bank2",
+            "content": "なぜなら新しい部署になったからだ"
+          },
+          {
+            "id": "bankX",
+            "content": "プロジェクトを始めた"
+          },
+          {
+            "id": "bankY",
+            "content": "なぜなら給料が上がったからだ"
+          },
+          {
+            "id": "bankZ",
+            "content": "会議に出席したからだ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex5b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～なぜなら (〜nazenara)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Express a reason or explanation; 'because', 'the reason is'."
+  },
+  {
+    "id": "gp6",
+    "grammarPointJP": "〜など",
+    "grammarPointEn": "listing examples",
+    "exercises": [
+      {
+        "id": "ex6a",
+        "hints": {
+          "english": "In addition to hobbies like music and movies, I’ve recently been trying my hand at drawing.",
+          "romaji": "Ongaku ya eiga nado no shumi ni kuwaete, saikin wa e o kaku koto ni mo chōsen shite iru.",
+          "full": "音楽や映画などの趣味に加えて、最近は絵を描くことにも挑戦している。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "音楽や映画"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、最近は"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "などの趣味に加えて"
+          },
+          {
+            "id": "bank2",
+            "content": "絵を描くことにも挑戦している"
+          },
+          {
+            "id": "bankX",
+            "content": "だけの趣味に"
+          },
+          {
+            "id": "bankY",
+            "content": "以外で"
+          },
+          {
+            "id": "bankZ",
+            "content": "写真を撮ることにも挑戦している"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex6a.mp3"
+      },
+      {
+        "id": "ex6b",
+        "hints": {
+          "english": "After presentations like essays and speeches finish, you always have to answer questions.",
+          "romaji": "Sakubun, supīchi nado no happyō ga owatta ato wa, kanarazu shitsumon ni kotaenakereba ikenai.",
+          "full": "作文、スピーチなどの発表が終わった後は、必ず質問に答えなければいけない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "作文、スピーチ"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "発表が終わった後は、必ず質問"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "などの"
+          },
+          {
+            "id": "bank2",
+            "content": "に答えなければいけない"
+          },
+          {
+            "id": "bankX",
+            "content": "だけの"
+          },
+          {
+            "id": "bankY",
+            "content": "以外の"
+          },
+          {
+            "id": "bankZ",
+            "content": "を聞かなければいけない"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex6b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～など (〜nado)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Indicates a non-exhaustive list of examples; 'such as', 'things like', 'among others'."
+  },
+  {
+    "id": "gp7",
+    "grammarPointJP": "〜なんか",
+    "grammarPointEn": "derogatory/exemplifying “things like…”",
+    "exercises": [
+      {
+        "id": "ex7a",
+        "hints": {
+          "english": "I never expected someone like me to be honored, so I couldn’t hide my surprise.",
+          "romaji": "Jibun nanka ga hyōshō sareru to wa omotte mo minakatta node, odoroki o kakusenakatta.",
+          "full": "自分なんかが表彰されるとは思ってもみなかったので、驚きを隠せなかった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "自分"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "表彰されるとは思ってもみなかったので、驚きを"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "なんかが"
+          },
+          {
+            "id": "bankX",
+            "content": "などが"
+          },
+          {
+            "id": "bankY",
+            "content": "なんてが"
+          },
+          {
+            "id": "bankZ",
+            "content": "しかが"
+          },
+          {
+            "id": "bank2",
+            "content": "隠せなかった"
+          },
+          {
+            "id": "bankA",
+            "content": "言えなかった"
+          },
+          {
+            "id": "bankB",
+            "content": "感謝したかった"
+          },
+          {
+            "id": "bankC",
+            "content": "止められなかった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex7a.mp3"
+      },
+      {
+        "id": "ex7b",
+        "hints": {
+          "english": "Rather than taking a difficult exam, I think it’s better to enjoy language learning more freely.",
+          "romaji": "Muzukashii shiken nanka ukeru yori, motto kiraku ni gogaku o tanoshinda hō ga ii to omou yo.",
+          "full": "難しい試験なんか受けるより、もっと気楽に語学を楽しんだほうがいいと思うよ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "難しい試験"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、もっと気楽に語学を"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "と思うよ。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "なんか受けるより"
+          },
+          {
+            "id": "bankX",
+            "content": "なんて受けるより"
+          },
+          {
+            "id": "bankY",
+            "content": "などを受けるより"
+          },
+          {
+            "id": "bankZ",
+            "content": "しか受けないより"
+          },
+          {
+            "id": "bank2",
+            "content": "楽しんだほうがいい"
+          },
+          {
+            "id": "bankA",
+            "content": "勉強したほうがいい"
+          },
+          {
+            "id": "bankB",
+            "content": "考えたほうがいい"
+          },
+          {
+            "id": "bankC",
+            "content": "休んだほうがいい"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex7b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～なんか (〜nanka)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Expresses the idea of 'things like' or 'something like', used for listing examples or downplaying something."
+  },
+  {
+    "id": "gp8",
+    "grammarPointJP": "〜において",
+    "grammarPointEn": "in/at (formal location/time marker)",
+    "exercises": [
+      {
+        "id": "ex8a",
+        "hints": {
+          "english": "This research has the potential to bring about great advances in the medical field.",
+          "romaji": "Kono kenkyū wa iryō bun'ya ni oite ōkina shinten o motarasu kanōsei ga aru.",
+          "full": "この研究は医療分野において大きな進展をもたらす可能性がある。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "この研究は医療分野"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "大きな進展をもたらす"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "において"
+          },
+          {
+            "id": "bank2",
+            "content": "可能性がある"
+          },
+          {
+            "id": "bankX",
+            "content": "に比べて"
+          },
+          {
+            "id": "bankY",
+            "content": "について"
+          },
+          {
+            "id": "bankZ",
+            "content": "をもたらす"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex8a.mp3"
+      },
+      {
+        "id": "ex8b",
+        "hints": {
+          "english": "It’s a source of pride for Japan that many new records were set at the Olympics.",
+          "romaji": "Orinpikku ni oite tasū no shin kiroku ga juritsu sareta koto wa, Nihon ni totte hokorashii.",
+          "full": "オリンピックにおいて多数の新記録が樹立されたことは、日本にとって誇らしい。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "オリンピック"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "多数の新記録が樹立されたことは、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "において"
+          },
+          {
+            "id": "bank2",
+            "content": "日本にとって誇らしい"
+          },
+          {
+            "id": "bankX",
+            "content": "に比べて"
+          },
+          {
+            "id": "bankY",
+            "content": "について"
+          },
+          {
+            "id": "bankZ",
+            "content": "においても"
+          },
+          {
+            "id": "bankA",
+            "content": "日本において誇らしい"
+          },
+          {
+            "id": "bankB",
+            "content": "日本にとって悲しい"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex8b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～において (〜ni oite)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Indicates the place, time, or context where an action or situation takes place."
+  },
+  {
+    "id": "gp9",
+    "grammarPointJP": "〜にかわって",
+    "grammarPointEn": "in place of; on behalf of",
+    "exercises": [
+      {
+        "id": "ex9a",
+        "hints": {
+          "english": "In place of the department manager, I will be in charge of tomorrow’s presentation.",
+          "romaji": "Buchō ni kawatte watashi ga ashita no purezentēshon o tantō suru koto ni natta.",
+          "full": "部長にかわって私が明日のプレゼンテーションを担当することになった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "部長"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "私が"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にかわって"
+          },
+          {
+            "id": "bank2",
+            "content": "明日のプレゼンテーションを担当することになった"
+          },
+          {
+            "id": "bankX",
+            "content": "にかわっても"
+          },
+          {
+            "id": "bankY",
+            "content": "次の会議を主催することになった"
+          },
+          {
+            "id": "bankZ",
+            "content": "部長が担当することになった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex9a.mp3"
+      },
+      {
+        "id": "ex9b",
+        "hints": {
+          "english": "On behalf of the injured her, Yamada-san will suddenly take part in the match.",
+          "romaji": "Kega o shita kanojo ni kawatte, kyūkyō Yamada-san ga shiai ni shutsujō suru koto ni natta.",
+          "full": "けがをした彼女にかわって、急きょ山田さんが試合に出場することになった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "けがをした彼女"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "急きょ山田さんが"
+          },
+          {
+            "id": "b3",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にかわって"
+          },
+          {
+            "id": "bank2",
+            "content": "試合に出場することになった"
+          },
+          {
+            "id": "bankX",
+            "content": "にかわっても"
+          },
+          {
+            "id": "bankY",
+            "content": "急きょ山田さんが"
+          },
+          {
+            "id": "bankZ",
+            "content": "参加することになった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex9b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～にかわって (〜ni kawatte)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Expresses 'in place of', 'on behalf of', or 'instead of'."
+  },
+  {
+    "id": "gp10",
+    "grammarPointJP": "〜にしては",
+    "grammarPointEn": "for; considering",
+    "exercises": [
+      {
+        "id": "ex10a",
+        "hints": {
+          "english": "For a beginner, they play the piano surprisingly well.",
+          "romaji": "Shoshinsha ni shite wa, kanari jōzu ni piano o hiite ite odoroita.",
+          "full": "初心者にしては、かなり上手にピアノを弾いていて驚いた。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "初心者"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、かなり上手にピアノを弾いていて"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にしては"
+          },
+          {
+            "id": "bankX",
+            "content": "に比べて"
+          },
+          {
+            "id": "bankY",
+            "content": "だから"
+          },
+          {
+            "id": "bankZ",
+            "content": "としては"
+          },
+          {
+            "id": "bank2",
+            "content": "驚いた"
+          },
+          {
+            "id": "bankA",
+            "content": "納得した"
+          },
+          {
+            "id": "bankB",
+            "content": "感心した"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex10a.mp3"
+      },
+      {
+        "id": "ex10b",
+        "hints": {
+          "english": "For someone with only six months at the company, they run meetings very calmly.",
+          "romaji": "Shain-reki hantoshi ni shite wa, kaigi no shinkō ga hijō ni ochitsuite iru.",
+          "full": "社員歴半年にしては、会議の進行が非常に落ち着いている。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "社員歴半年"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、会議の進行が非常に"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "いる。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にしては"
+          },
+          {
+            "id": "bankX",
+            "content": "としては"
+          },
+          {
+            "id": "bankY",
+            "content": "に比べて"
+          },
+          {
+            "id": "bankZ",
+            "content": "だからこそ"
+          },
+          {
+            "id": "bank2",
+            "content": "落ち着いて"
+          },
+          {
+            "id": "bankA",
+            "content": "慌てて"
+          },
+          {
+            "id": "bankB",
+            "content": "遅れて"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex10b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～にしては (〜ni shite wa)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Express 'for' or 'considering' in the sense of being unusual or unexpected."
+  },
+  {
+    "id": "gp11",
+    "grammarPointJP": "〜にしても",
+    "grammarPointEn": "even if; no matter how",
+    "exercises": [
+      {
+        "id": "ex11a",
+        "hints": {
+          "english": "Even if it’s difficult, if you think it through calmly a bit more, you might be able to solve this problem.",
+          "romaji": "Muzukashii ni shitemo, kono mondai wa mō sukoshi ochitsuite kangaereba toke sō da.",
+          "full": "難しいにしても、この問題はもう少し落ち着いて考えれば解けそうだ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "難しい"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、この問題はもう少し"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "解けそうだ。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にしても"
+          },
+          {
+            "id": "bank2",
+            "content": "落ち着いて考えれば"
+          },
+          {
+            "id": "bankX",
+            "content": "にしては"
+          },
+          {
+            "id": "bankY",
+            "content": "早く考えれば"
+          },
+          {
+            "id": "bankZ",
+            "content": "簡単に解けそうだ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex11a.mp3"
+      },
+      {
+        "id": "ex11b",
+        "hints": {
+          "english": "Even if you’re busy, I think a morning jog every day is indispensable for maintaining health.",
+          "romaji": "Isogashii ni shitemo, maiasa no jogingu wa kenkō iji ni kakasenai to omou.",
+          "full": "忙しいにしても、毎朝のジョギングは健康維持に欠かせないと思う。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "忙しい"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、毎朝のジョギングは健康維持に"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "と思う。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にしても"
+          },
+          {
+            "id": "bank2",
+            "content": "欠かせない"
+          },
+          {
+            "id": "bankX",
+            "content": "にしては"
+          },
+          {
+            "id": "bankY",
+            "content": "必要だ"
+          },
+          {
+            "id": "bankZ",
+            "content": "役立つ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex11b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～にしても (〜ni shitemo)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Expresses 'even if', 'no matter', 'regardless of'"
+  },
+  {
+    "id": "gp12",
+    "grammarPointJP": "〜について",
+    "grammarPointEn": "about; concerning",
+    "exercises": [
+      {
+        "id": "ex12a",
+        "hints": {
+          "english": "Please submit a detailed proposal about the development of the new product by next week.",
+          "romaji": "Shin shōhin no kaihatsu ni tsuite, raishū made ni shōsai na kikakusho o teishutsu shite kudasai.",
+          "full": "新商品の開発について、来週までに詳細な企画書を提出してください。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "新商品の開発"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、来週までに"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "について"
+          },
+          {
+            "id": "bank2",
+            "content": "提出してください"
+          },
+          {
+            "id": "bankX",
+            "content": "に対して"
+          },
+          {
+            "id": "bankY",
+            "content": "を提出しなさい"
+          },
+          {
+            "id": "bankZ",
+            "content": "についても"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex12a.mp3"
+      },
+      {
+        "id": "ex12b",
+        "hints": {
+          "english": "I want to discuss and think of effective measures together about global warming.",
+          "romaji": "Chikyū ondanka ni tsuite minna de iken o kōkan shi, yūkō na taisaku o kangaetai.",
+          "full": "地球温暖化についてみんなで意見を交換し、有効な対策を考えたい。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "地球温暖化"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "みんなで意見を交換し、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "について"
+          },
+          {
+            "id": "bank2",
+            "content": "考えたい"
+          },
+          {
+            "id": "bankX",
+            "content": "に関して"
+          },
+          {
+            "id": "bankY",
+            "content": "を議論したい"
+          },
+          {
+            "id": "bankZ",
+            "content": "にとって"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex12b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～について (〜ni tsuite)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Expressing 'about', 'concerning', or 'regarding'."
+  },
+  {
+    "id": "gp13",
+    "grammarPointJP": "〜にとって",
+    "grammarPointEn": "for; from the perspective of",
+    "exercises": [
+      {
+        "id": "ex13a",
+        "hints": {
+          "english": "Health is one of the most important assets for everyone.",
+          "romaji": "Kenkō wa dare ni totte mo mottomo taisetsu na zaisan no hitotsu da.",
+          "full": "健康は誰にとっても最も大切な財産のひとつだ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "健康は誰"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "最も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にとっても"
+          },
+          {
+            "id": "bank2",
+            "content": "大切な財産のひとつだ"
+          },
+          {
+            "id": "bankX",
+            "content": "にとって"
+          },
+          {
+            "id": "bankY",
+            "content": "かけがえのない財産だ"
+          },
+          {
+            "id": "bankZ",
+            "content": "に対して"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex13a.mp3"
+      },
+      {
+        "id": "ex13b",
+        "hints": {
+          "english": "Living abroad experience became an irreplaceable asset for me when I was young.",
+          "romaji": "Kaigai de no seikatsu keiken wa, wakai watashi ni totte kakegaenai zaisan ni natta.",
+          "full": "海外での生活経験は、若い私にとってかけがえのない財産になった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "海外での生活経験は、若い私"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "にとって"
+          },
+          {
+            "id": "bank2",
+            "content": "かけがえのない財産になった"
+          },
+          {
+            "id": "bankX",
+            "content": "について"
+          },
+          {
+            "id": "bankY",
+            "content": "大切な財産のひとつだ"
+          },
+          {
+            "id": "bankZ",
+            "content": "に関して"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex13b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～にとって (〜ni totte)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "80"
+    },
+    "explanation": "Express the meaning 'for', 'to', 'from the perspective of'."
+  },
+  {
+    "id": "gp14",
+    "grammarPointJP": "〜によって",
+    "grammarPointEn": "depending on; by means of",
+    "exercises": [
+      {
+        "id": "ex14a",
+        "hints": {
+          "english": "Because climate and culture vary greatly depending on the region, it's best to research before traveling.",
+          "romaji": "Chiiki ni yotte kikō mo bunka mo ōkiku kotonaru node, ryokō mae ni shirabete oku to anshin da.",
+          "full": "地域によって気候も文化も大きく異なるので、旅行前に調べておくと安心だ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "地域"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "気候も文化も大きく異なるので、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "と安心だ。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "によって"
+          },
+          {
+            "id": "bank2",
+            "content": "旅行前に調べておく"
+          },
+          {
+            "id": "bankX",
+            "content": "において"
+          },
+          {
+            "id": "bankY",
+            "content": "でも"
+          },
+          {
+            "id": "bankZ",
+            "content": "から"
+          },
+          {
+            "id": "bankA",
+            "content": "旅行後に調べておく"
+          },
+          {
+            "id": "bankB",
+            "content": "旅行前に忘れておく"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex14a.mp3"
+      },
+      {
+        "id": "ex14b",
+        "hints": {
+          "english": "Since travel time can vary greatly depending on the mode of transportation, plan with some leeway.",
+          "romaji": "Kōtsūshudan ni yotte shoyō jikan ga ōkiku kawaru koto ga aru kara, yoyū o motte keikaku shiyō.",
+          "full": "交通手段によって所要時間が大きく変わることがあるから、余裕をもって計画しよう。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "交通手段"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "所要時間が大きく変わることがあるから、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "しよう。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "によって"
+          },
+          {
+            "id": "bank2",
+            "content": "余裕をもって計画"
+          },
+          {
+            "id": "bankX",
+            "content": "にとって"
+          },
+          {
+            "id": "bankY",
+            "content": "だから"
+          },
+          {
+            "id": "bankZ",
+            "content": "という理由で"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex14b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～によって (〜ni yotte)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Indicates the reason or cause, difference depending on a factor, or methods used."
+  },
+  {
+    "id": "gp15",
+    "grammarPointJP": "〜によれば",
+    "grammarPointEn": "according to…",
+    "exercises": [
+      {
+        "id": "ex15a",
+        "hints": {
+          "english": "According to the Meteorological Agency, record heavy rain is expected to continue next week.",
+          "romaji": "Kishōchō ni yoreba, raishū wa kirokuteki na ōame ga tsuzuku mikomi da.",
+          "full": "気象庁によれば、来週は記録的な大雨が続く見込みだ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "気象庁"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、来週は記録的な大雨が"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "によれば"
+          },
+          {
+            "id": "bank2",
+            "content": "続く見込みだ"
+          },
+          {
+            "id": "bankX",
+            "content": "によって"
+          },
+          {
+            "id": "bankY",
+            "content": "には"
+          },
+          {
+            "id": "bankZ",
+            "content": "では"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex15a.mp3"
+      },
+      {
+        "id": "ex15b",
+        "hints": {
+          "english": "According to a newspaper survey, young people are increasingly turning away from reading.",
+          "romaji": "Shinbunsha no chōsa ni yoreba, wakamono no dokusho banare ga shinkokuka shite iru rashii.",
+          "full": "新聞社の調査によれば、若者の読書離れが深刻化しているらしい。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "新聞社の調査"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、若者の読書離れが"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "らしい。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "によれば"
+          },
+          {
+            "id": "bank2",
+            "content": "深刻化している"
+          },
+          {
+            "id": "bankX",
+            "content": "によると"
+          },
+          {
+            "id": "bankY",
+            "content": "にとって"
+          },
+          {
+            "id": "bankZ",
+            "content": "について"
+          },
+          {
+            "id": "bankA",
+            "content": "解消しつつある"
+          },
+          {
+            "id": "bankB",
+            "content": "人気になっている"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex15b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～によれば (〜ni yoreba)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Means 'according to', 'based on' or 'by'."
+  },
+  {
+    "id": "gp16",
+    "grammarPointJP": "〜に対して",
+    "grammarPointEn": "towards; regarding; in contrast to",
+    "exercises": [
+      {
+        "id": "ex16a",
+        "hints": {
+          "english": "In response to the boss’s proposal, many employees voiced their support.",
+          "romaji": "Jōshi no teian ni taishite, ōku no shain ga sansei iken o nobeta.",
+          "full": "上司の提案に対して、多くの社員が賛成意見を述べた。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "上司の提案"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、多くの社員が"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "に対して"
+          },
+          {
+            "id": "bank2",
+            "content": "賛成意見を述べた"
+          },
+          {
+            "id": "bankX",
+            "content": "に関して"
+          },
+          {
+            "id": "bankY",
+            "content": "反対意見を述べた"
+          },
+          {
+            "id": "bankZ",
+            "content": "意見をまとめた"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex16a.mp3"
+      },
+      {
+        "id": "ex16b",
+        "hints": {
+          "english": "In regard to the child’s complaints, the parents showed understanding.",
+          "romaji": "Kodomo no iiwake ni taishite, oya wa rikai o shimeshita.",
+          "full": "子どもの言い分に対して、親は理解を示した。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "子どもの言い分"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、親は"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "に対して"
+          },
+          {
+            "id": "bank2",
+            "content": "理解を示した"
+          },
+          {
+            "id": "bankX",
+            "content": "を理解した"
+          },
+          {
+            "id": "bankY",
+            "content": "に感謝した"
+          },
+          {
+            "id": "bankZ",
+            "content": "に反対した"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex16b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～に対して (～ni taishite)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Indicates a target or contrast; 'toward', 'against', 'in contrast to', 'in response to'."
+  },
+  {
+    "id": "gp17",
+    "grammarPointJP": "〜に比べて",
+    "grammarPointEn": "compared to…",
+    "exercises": [
+      {
+        "id": "ex17a",
+        "hints": {
+          "english": "Compared to last year, this year’s sales have increased by 15% and are doing very well.",
+          "romaji": "Kyonen ni kurabete kotoshi no uriage wa jūgopāsento mo zōka shiteori, hijō ni kōchō da.",
+          "full": "去年に比べて今年の売上は15％も増加しており、非常に好調だ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "去年"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、今年の売上は15％も増加しており、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "に比べて"
+          },
+          {
+            "id": "bank2",
+            "content": "非常に好調だ"
+          },
+          {
+            "id": "bankX",
+            "content": "に対して"
+          },
+          {
+            "id": "bankY",
+            "content": "のうえに"
+          },
+          {
+            "id": "bankZ",
+            "content": "ほどではない"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex17a.mp3"
+      },
+      {
+        "id": "ex17b",
+        "hints": {
+          "english": "Compared to urban areas, rural areas have cheaper rents and I think the natural environment is also nice.",
+          "romaji": "Toshibu ni kurabete chihō wa yachin ga yasui ue ni, shizen kankyō mo ii to omou.",
+          "full": "都市部に比べて地方は家賃が安いうえに、自然環境もいいと思う。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "都市部"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "地方は家賃が安いうえに、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "に比べて"
+          },
+          {
+            "id": "bank2",
+            "content": "自然環境もいいと思う"
+          },
+          {
+            "id": "bankX",
+            "content": "に対して"
+          },
+          {
+            "id": "bankY",
+            "content": "より"
+          },
+          {
+            "id": "bankZ",
+            "content": "ほど"
+          },
+          {
+            "id": "bankA",
+            "content": "自然環境も悪いと思う"
+          },
+          {
+            "id": "bankB",
+            "content": "家賃も高いと思う"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex17b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～に比べて (〜ni kurabete)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Comparing to; in comparison with; as opposed to."
+  },
+  {
+    "id": "gp18",
+    "grammarPointJP": "〜に関して",
+    "grammarPointEn": "regarding; concerning",
+    "exercises": [
+      {
+        "id": "ex18a",
+        "hints": {
+          "english": "I attended an expert seminar to hear detailed information regarding companies’ overseas expansion.",
+          "romaji": "Kigyō no kaigai shinshutsu ni kanshite, senmonka no seminā ni sanka shite kuwashii hanashi o kiita.",
+          "full": "企業の海外進出に関して、専門家のセミナーに参加して詳しい話を聞いた。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "企業の海外進出"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、専門家のセミナーに参加して"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "に関して"
+          },
+          {
+            "id": "bank2",
+            "content": "詳しい話を聞いた"
+          },
+          {
+            "id": "bankX",
+            "content": "について"
+          },
+          {
+            "id": "bankY",
+            "content": "を聞いた"
+          },
+          {
+            "id": "bankZ",
+            "content": "に対して"
+          },
+          {
+            "id": "bankA",
+            "content": "詳しい話を話した"
+          },
+          {
+            "id": "bankB",
+            "content": "簡単な話を断った"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex18a.mp3"
+      },
+      {
+        "id": "ex18b",
+        "hints": {
+          "english": "Regarding food safety, strict checks are carried out to gain consumers’ trust.",
+          "romaji": "Shokuhin no anzensei ni kanshite wa, shōhisha no shinrai o eru tame ni kibishii chekku ga okonawarete iru.",
+          "full": "食品の安全性に関しては、消費者の信頼を得るために厳しいチェックが行われている。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "食品の安全性"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、消費者の信頼を得るために"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "に関しては"
+          },
+          {
+            "id": "bank2",
+            "content": "厳しいチェックが行われている"
+          },
+          {
+            "id": "bankX",
+            "content": "については"
+          },
+          {
+            "id": "bankY",
+            "content": "を行う"
+          },
+          {
+            "id": "bankZ",
+            "content": "について"
+          },
+          {
+            "id": "bankA",
+            "content": "厳しいチェックが禁止されている"
+          },
+          {
+            "id": "bankB",
+            "content": "簡単なチェックが省かれている"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex18b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～に関して (〜ni kanshite)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Regarding, concerning, about, with respect to."
+  },
+  {
+    "id": "gp19",
+    "grammarPointJP": "〜の〜",
+    "grammarPointEn": "X’s Y (possessive/attributive)",
+    "exercises": [
+      {
+        "id": "ex19a",
+        "hints": {
+          "english": "I haven’t yet seen all the photos from yesterday’s party.",
+          "romaji": "Kinō no pātī no shashin o mada zenbu miteinai.",
+          "full": "昨日のパーティーの写真をまだ全部見ていない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "昨日"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "をまだ全部"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "のパーティーの写真"
+          },
+          {
+            "id": "bank2",
+            "content": "見ていない"
+          },
+          {
+            "id": "bankX",
+            "content": "の写真"
+          },
+          {
+            "id": "bankY",
+            "content": "撮っていない"
+          },
+          {
+            "id": "bankZ",
+            "content": "全部見た"
+          },
+          {
+            "id": "bankA",
+            "content": "見た"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex19a.mp3"
+      },
+      {
+        "id": "ex19b",
+        "hints": {
+          "english": "I’m always impressed by the speed of the president’s decisions.",
+          "romaji": "Shachō no ketsudan no hayasa ni wa itsumo kanshin saserareru.",
+          "full": "社長の決断の速さにはいつも感心させられる。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "社長"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "いつも"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "の決断の速さには"
+          },
+          {
+            "id": "bank2",
+            "content": "感心させられる"
+          },
+          {
+            "id": "bankX",
+            "content": "の考えには"
+          },
+          {
+            "id": "bankY",
+            "content": "に感謝している"
+          },
+          {
+            "id": "bankZ",
+            "content": "を尊敬している"
+          },
+          {
+            "id": "bankA",
+            "content": "を理解している"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex19b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～の～ (〜no 〜)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Indicates possession, attribution, or connection between two nouns."
+  },
+  {
+    "id": "gp20",
+    "grammarPointJP": "〜ばかり",
+    "grammarPointEn": "only; nothing but",
+    "exercises": [
+      {
+        "id": "ex20a",
+        "hints": {
+          "english": "On his days off, he does nothing but play games and doesn’t go outside at all.",
+          "romaji": "Kare wa yasumi no hi ni gēmu o shite iru bakari de, mattaku soto ni deyō to shinai.",
+          "full": "彼は休みの日にゲームをしているばかりで、まったく外に出ようとしない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "彼は休みの日に"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "で、まったく"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "としない。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "ゲームをしているばかり"
+          },
+          {
+            "id": "bank2",
+            "content": "外に出よう"
+          },
+          {
+            "id": "bankX",
+            "content": "ゲームだけしている"
+          },
+          {
+            "id": "bankY",
+            "content": "勉強しているばかり"
+          },
+          {
+            "id": "bankZ",
+            "content": "外に出られない"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex20a.mp3"
+      },
+      {
+        "id": "ex20b",
+        "hints": {
+          "english": "Lately I’ve been eating nothing but sweets, so I’ve started worrying about my health checkup numbers.",
+          "romaji": "Saikin amaimono bakari tabete iru node, kenkō shindan no sūchi ga ki ni naru yō ni natta.",
+          "full": "最近甘い物ばかり食べているので、健康診断の数値が気になるようになった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "最近"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "ので、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "ようになった。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "甘い物ばかり食べている"
+          },
+          {
+            "id": "bank2",
+            "content": "気になるようになった"
+          },
+          {
+            "id": "bankX",
+            "content": "野菜ばかり食べている"
+          },
+          {
+            "id": "bankY",
+            "content": "健康診断を受けている"
+          },
+          {
+            "id": "bankZ",
+            "content": "痩せるようになった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex20b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ばかり (〜bakari)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Expresses 'only', 'nothing but', 'always', 'just'."
+  },
+  {
+    "id": "gp21",
+    "grammarPointJP": "〜ばかりか～も",
+    "grammarPointEn": "not only…but also",
+    "exercises": [
+      {
+        "id": "ex21a",
+        "hints": {
+          "english": "She’s not only good at English, but she can also speak French fluently.",
+          "romaji": "Kanojo wa eigo ga tokui na bakari ka, furansugo mo ryūchō ni hanaseru.",
+          "full": "彼女は英語が得意なばかりか、フランス語も流暢に話せる。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "彼女は英語が"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、フランス語も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "得意なばかりか"
+          },
+          {
+            "id": "bank2",
+            "content": "流暢に話せる"
+          },
+          {
+            "id": "bankX",
+            "content": "苦手なだけで"
+          },
+          {
+            "id": "bankY",
+            "content": "勉強しただけで"
+          },
+          {
+            "id": "bankZ",
+            "content": "興味がある"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex21a.mp3"
+      },
+      {
+        "id": "ex21b",
+        "hints": {
+          "english": "This restaurant not only has a great atmosphere but also serves very delicious food.",
+          "romaji": "Kono resutoran wa fun'iki ga ii bakari ka, ryōri mo totemo oishii.",
+          "full": "このレストランは雰囲気がいいばかりか、料理もとてもおいしい。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "このレストランは雰囲気が"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、料理も"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "いいばかりか"
+          },
+          {
+            "id": "bank2",
+            "content": "とてもおいしい"
+          },
+          {
+            "id": "bankX",
+            "content": "悪いだけで"
+          },
+          {
+            "id": "bankY",
+            "content": "高いだけで"
+          },
+          {
+            "id": "bankZ",
+            "content": "居心地がいい"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex21b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ばかりか (〜bakarika) ～も (mo)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Not only... but also; more than just; not just"
+  },
+  {
+    "id": "gp22",
+    "grammarPointJP": "〜はずだ",
+    "grammarPointEn": "should; ought to",
+    "exercises": [
+      {
+        "id": "ex22a",
+        "hints": {
+          "english": "He should be at the airport by now, but I’m a bit worried since I can’t reach him.",
+          "romaji": "Kare wa imagoro kūkō ni iru hazu da ga, renraku ga torenakute sukoshi shinpai da.",
+          "full": "彼は今頃空港にいるはずだが、連絡が取れなくて少し心配だ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "彼は今頃空港に"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "が、連絡が取れなくて少し"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "いるはずだ"
+          },
+          {
+            "id": "bank2",
+            "content": "心配だ"
+          },
+          {
+            "id": "bankX",
+            "content": "いるかもしれない"
+          },
+          {
+            "id": "bankY",
+            "content": "行っているはずだ"
+          },
+          {
+            "id": "bankZ",
+            "content": "着いているだろう"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex22a.mp3"
+      },
+      {
+        "id": "ex22b",
+        "hints": {
+          "english": "Her work has a good reputation, so she’s sure to win an award.",
+          "romaji": "Kanojo no sakuhin wa hyōban ga ii kara, kitto jushō suru hazu da.",
+          "full": "彼女の作品は評判がいいから、きっと受賞するはずだ。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "彼女の作品は"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "きっと"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "評判がいいから"
+          },
+          {
+            "id": "bank2",
+            "content": "受賞するはずだ"
+          },
+          {
+            "id": "bankX",
+            "content": "受賞できるかもしれない"
+          },
+          {
+            "id": "bankY",
+            "content": "賞を逃すはずだ"
+          },
+          {
+            "id": "bankZ",
+            "content": "評価されるはずだ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex22b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～はずだ (〜hazu da)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Expresses an expectation, 'should' or 'it is supposed to'."
+  },
+  {
+    "id": "gp23",
+    "grammarPointJP": "〜ば〜のに",
+    "grammarPointEn": "if only… (regret)",
+    "exercises": [
+      {
+        "id": "ex23a",
+        "hints": {
+          "english": "I wish you had told me sooner; it turned into a wasted trip.",
+          "romaji": "Motto hayaku oshiete kurereba yokatta noni, mudaashi ni natte shimatta.",
+          "full": "もっと早く教えてくれればよかったのに、無駄足になってしまった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "もっと早く"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "教えてくれればよかったのに"
+          },
+          {
+            "id": "bank2",
+            "content": "無駄足になってしまった"
+          },
+          {
+            "id": "bankX",
+            "content": "教えてくれたらよかったのに"
+          },
+          {
+            "id": "bankY",
+            "content": "早く知らせてくれればよかったのに"
+          },
+          {
+            "id": "bankZ",
+            "content": "遅れてしまった"
+          },
+          {
+            "id": "bankA",
+            "content": "ありがとうと言いたかった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex23a.mp3"
+      },
+      {
+        "id": "ex23b",
+        "hints": {
+          "english": "I should have gone with you; I felt so lonely going alone.",
+          "romaji": "Issho ni ikeba yokatta noni, hitori de itta node kokorobosokatta.",
+          "full": "一緒に行けばよかったのに、一人で行ったので心細かった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "一緒に"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、一人で行ったので"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "行けばよかったのに"
+          },
+          {
+            "id": "bank2",
+            "content": "心細かった"
+          },
+          {
+            "id": "bankX",
+            "content": "来ればよかったのに"
+          },
+          {
+            "id": "bankY",
+            "content": "行きたかったのに"
+          },
+          {
+            "id": "bankZ",
+            "content": "楽しかった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex23b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ば～のに (〜ba 〜noni)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "90"
+    },
+    "explanation": "Expresses regret or dissatisfaction; 'if only', 'wish'"
+  },
+  {
+    "id": "gp24",
+    "grammarPointJP": "〜ば〜ほど",
+    "grammarPointEn": "the more… the more…",
+    "exercises": [
+      {
+        "id": "ex24a",
+        "hints": {
+          "english": "The more you practice, the more your skills improve, so let’s keep going without giving up.",
+          "romaji": "Renshū sureba suru hodo gijutsu ga kōjō suru kara, akiramezu ni tsuzukeyō.",
+          "full": "練習すればするほど技術が向上するから、あきらめずに続けよう。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "練習"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "技術が向上するから、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "すればするほど"
+          },
+          {
+            "id": "bank2",
+            "content": "あきらめずに続けよう"
+          },
+          {
+            "id": "bankX",
+            "content": "したら技術が"
+          },
+          {
+            "id": "bankY",
+            "content": "するほど"
+          },
+          {
+            "id": "bankZ",
+            "content": "辞めずに努力しよう"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex24a.mp3"
+      },
+      {
+        "id": "ex24b",
+        "hints": {
+          "english": "The more you travel, the more new discoveries you make, so you can’t stop.",
+          "romaji": "Tabi o sureba suru hodo atarashii hakken ga aru node, yamerarenai.",
+          "full": "旅をすればするほど新しい発見があるので、やめられない。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "旅を"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "新しい発見があるので、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "すればするほど"
+          },
+          {
+            "id": "bank2",
+            "content": "やめられない"
+          },
+          {
+            "id": "bankX",
+            "content": "するほど"
+          },
+          {
+            "id": "bankY",
+            "content": "止められない"
+          },
+          {
+            "id": "bankZ",
+            "content": "楽しみだ"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex24b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ば～ほど (〜ba 〜hodo)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "100"
+    },
+    "explanation": "Expresses 'the more ~, the more ~'; a proportional relationship between two phrases."
+  },
+  {
+    "id": "gp25",
+    "grammarPointJP": "〜はもちろん〜も",
+    "grammarPointEn": "not only…but also",
+    "exercises": [
+      {
+        "id": "ex25a",
+        "hints": {
+          "english": "He not only cooks but also does cleaning and laundry perfectly.",
+          "romaji": "Kare wa ryōri wa mochiron, sōji ya sentaku made mo kanpeki ni suru.",
+          "full": "彼は料理はもちろん、掃除や洗濯までも完璧にする。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "彼は"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、掃除や洗濯までも"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "料理はもちろん"
+          },
+          {
+            "id": "bankX",
+            "content": "掃除はもちろん"
+          },
+          {
+            "id": "bankY",
+            "content": "料理も"
+          },
+          {
+            "id": "bankZ",
+            "content": "掃除や洗濯は"
+          },
+          {
+            "id": "bank2",
+            "content": "完璧にする"
+          },
+          {
+            "id": "bankA",
+            "content": "得意だ"
+          },
+          {
+            "id": "bankB",
+            "content": "適当にする"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex25a.mp3"
+      },
+      {
+        "id": "ex25b",
+        "hints": {
+          "english": "This hotel not only has clean rooms but also offers very high-quality service.",
+          "romaji": "Kono hoteru wa heya no seiketsusa wa mochiron, sābisu no shitsu mo hijō ni takai.",
+          "full": "このホテルは部屋の清潔さはもちろん、サービスの質も非常に高い。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "このホテルは"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "部屋の清潔さはもちろん"
+          },
+          {
+            "id": "bankX",
+            "content": "サービスはもちろん"
+          },
+          {
+            "id": "bankY",
+            "content": "部屋も清潔だ"
+          },
+          {
+            "id": "bankZ",
+            "content": "清潔さも"
+          },
+          {
+            "id": "bank2",
+            "content": "サービスの質も非常に高い"
+          },
+          {
+            "id": "bankA",
+            "content": "料金も安い"
+          },
+          {
+            "id": "bankB",
+            "content": "雰囲気もいい"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex25b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～はもちろん～も (〜wa mochiron 〜mo)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "100"
+    },
+    "explanation": "This grammar point is used for emphasizing that not only one thing but also another thing is included. It means 'not only... but also' or 'of course... and...'."
+  },
+  {
+    "id": "gp26",
+    "grammarPointJP": "〜ばよかった",
+    "grammarPointEn": "should have / if only (regret)",
+    "exercises": [
+      {
+        "id": "ex26a",
+        "hints": {
+          "english": "I should have gone to bed earlier so I could concentrate in class.",
+          "romaji": "Jugyō ni shūchū dekiru yō ni, motto hayaku nereba yokatta.",
+          "full": "授業に集中できるように、もっと早く寝ればよかった。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "授業に集中できるように、"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": ""
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "もっと早く"
+          },
+          {
+            "id": "bank2",
+            "content": "寝ればよかった"
+          },
+          {
+            "id": "bankX",
+            "content": "集中できなかった"
+          },
+          {
+            "id": "bankY",
+            "content": "寝るべきだった"
+          },
+          {
+            "id": "bankZ",
+            "content": "早く起きればよかった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex26a.mp3"
+      },
+      {
+        "id": "ex26b",
+        "hints": {
+          "english": "I still regret not having more courage to apologize back then.",
+          "romaji": "Ano toki motto yūki o dashite akeyreba yokatta to, ima demo kōkai shite iru.",
+          "full": "あの時もっと勇気を出して謝ればよかったと、今でも後悔している。"
+        },
+        "sentence": [
+          {
+            "id": "w1",
+            "type": "text",
+            "content": "あの時"
+          },
+          {
+            "id": "b1",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank1",
+            "isCorrect": false
+          },
+          {
+            "id": "w2",
+            "type": "text",
+            "content": "、"
+          },
+          {
+            "id": "b2",
+            "type": "blank",
+            "content": null,
+            "correctWordId": "bank2",
+            "isCorrect": false
+          },
+          {
+            "id": "w3",
+            "type": "text",
+            "content": "と、今でも後悔している。"
+          }
+        ],
+        "wordBank": [
+          {
+            "id": "bank1",
+            "content": "もっと勇気を出して"
+          },
+          {
+            "id": "bank2",
+            "content": "謝ればよかった"
+          },
+          {
+            "id": "bankX",
+            "content": "謝ってよかった"
+          },
+          {
+            "id": "bankY",
+            "content": "行けばよかった"
+          },
+          {
+            "id": "bankZ",
+            "content": "感謝すればよかった"
+          }
+        ],
+        "audioSrc": "/audio/japanese/quiz/ex26b.mp3"
+      }
+    ],
+    "srs": {
+      "title": "～ばよかった (〜ba yokatta)",
+      "p_tag": "JLPT_N3",
+      "s_tag": "100"
+    },
+    "explanation": "Express a sense of regret; 'I wish', 'it would have been better if'."
+  }
+]

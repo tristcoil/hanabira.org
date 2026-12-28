@@ -1,0 +1,230 @@
+{
+  "word": "吸う",
+  "reading": "すう",
+  "english": "to smoke",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_吸う.mp3",
+  "jmdict": {
+    "original": "吸う",
+    "hiragana": "すう",
+    "englishTranslations": [
+      "to smoke",
+      "to breathe in",
+      "to suck"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "吸",
+      "meanings": [
+        "suck",
+        "imbibe",
+        "inhale",
+        "sip"
+      ],
+      "onReadings": [
+        "キュウ"
+      ],
+      "kunReadings": [
+        "す.う"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はタバコを吸うのが好きです。",
+      "romaji": "Kare wa tabako o suu no ga suki desu.",
+      "english": "He likes to smoke cigarettes."
+    }
+  ],
+  "synonyms": {
+    "word": "吸う",
+    "meaning": "to smoke",
+    "readings": [
+      "すう"
+    ],
+    "children": [
+      {
+        "word": "飲む",
+        "readings": [
+          "のむ"
+        ],
+        "meaning": "to drink",
+        "usage": "Swallowing liquid",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "吸う",
+    "meaning": "to smoke",
+    "readings": [
+      "すう"
+    ],
+    "children": [
+      {
+        "word": "吐く",
+        "readings": [
+          "はく"
+        ],
+        "meaning": "to breathe out",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "吸う",
+    "readings": [
+      "すう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "吸います",
+        "readings": [
+          "すいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "吸いました",
+            "readings": [
+              "すいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "吸いません",
+            "readings": [
+              "すいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "吸いませんでした",
+            "readings": [
+              "すいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "吸う",
+        "readings": [
+          "すう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "吸った",
+            "readings": [
+              "すった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "吸わない",
+            "readings": [
+              "すわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "吸わなかった",
+            "readings": [
+              "すわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "吸って",
+        "readings": [
+          "すって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "吸っている",
+            "readings": [
+              "すっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "吸える",
+        "readings": [
+          "すえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "吸おう",
+        "readings": [
+          "すおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "吸えば",
+        "readings": [
+          "すえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "吸う",
+    "meaning": "to smoke",
+    "readings": [
+      "すう"
+    ],
+    "children": [
+      {
+        "word": "たばこを吸う",
+        "readings": [
+          "たばこをすう"
+        ],
+        "meaning": "to smoke",
+        "children": []
+      },
+      {
+        "word": "空気を吸う",
+        "readings": [
+          "くうきをすう"
+        ],
+        "meaning": "to breathe air",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:09:45.997Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

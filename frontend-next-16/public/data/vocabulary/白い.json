@@ -1,0 +1,111 @@
+{
+  "word": "白い",
+  "reading": "しろい",
+  "english": "white",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_白い.mp3",
+  "jmdict": {
+    "original": "白い",
+    "hiragana": "しろい",
+    "englishTranslations": [
+      "white"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "白",
+      "meanings": [
+        "white"
+      ],
+      "onReadings": [
+        "ハク",
+        "ビャク"
+      ],
+      "kunReadings": [
+        "しろ",
+        "しら-",
+        "しろ.い"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は白いドレスを着ていました。",
+      "romaji": "Kanojo wa shiroi doresu o kite imashita.",
+      "english": "She was wearing a white dress."
+    }
+  ],
+  "synonyms": {
+    "word": "白い",
+    "meaning": "white",
+    "readings": [
+      "しろい"
+    ],
+    "children": [
+      {
+        "word": "白",
+        "readings": [
+          "しろ"
+        ],
+        "meaning": "white",
+        "usage": "The noun: the color itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "白い",
+    "meaning": "white",
+    "readings": [
+      "しろい"
+    ],
+    "children": [
+      {
+        "word": "黒い",
+        "readings": [
+          "くろい"
+        ],
+        "meaning": "black",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "白い",
+    "meaning": "white",
+    "readings": [
+      "しろい"
+    ],
+    "children": [
+      {
+        "word": "白い雪",
+        "readings": [
+          "しろいゆき"
+        ],
+        "meaning": "white snow",
+        "children": []
+      },
+      {
+        "word": "白いシャツ",
+        "readings": [
+          "しろいシャツ"
+        ],
+        "meaning": "a white shirt",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:07:35.880Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

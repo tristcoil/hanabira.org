@@ -1,0 +1,110 @@
+{
+  "word": "少ない",
+  "reading": "すくない",
+  "english": "few, little, scarce",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_少ない.mp3",
+  "jmdict": {
+    "original": "少ない",
+    "hiragana": "すくない",
+    "englishTranslations": [
+      "few, little, scarce"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "少",
+      "meanings": [
+        "few",
+        "little"
+      ],
+      "onReadings": [
+        "ショウ"
+      ],
+      "kunReadings": [
+        "すく.ない",
+        "すこ.し"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この町は人が少ないです。",
+      "romaji": "Kono machi wa hito ga sukunai desu.",
+      "english": "This town doesn't have many people."
+    }
+  ],
+  "synonyms": {
+    "word": "少ない",
+    "meaning": "few, little, scarce",
+    "readings": [
+      "すくない"
+    ],
+    "children": [
+      {
+        "word": "少し",
+        "readings": [
+          "すこし"
+        ],
+        "meaning": "a little",
+        "usage": "An adverb; 少ない is an adjective",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "少ない",
+    "meaning": "few, little, scarce",
+    "readings": [
+      "すくない"
+    ],
+    "children": [
+      {
+        "word": "多い",
+        "readings": [
+          "おおい"
+        ],
+        "meaning": "many",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "少ない",
+    "meaning": "few, little, scarce",
+    "readings": [
+      "すくない"
+    ],
+    "children": [
+      {
+        "word": "人が少ない",
+        "readings": [
+          "ひとがすくない"
+        ],
+        "meaning": "there are few people",
+        "children": []
+      },
+      {
+        "word": "雨が少ない",
+        "readings": [
+          "あめがすくない"
+        ],
+        "meaning": "there is little rain",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:11:47.902Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

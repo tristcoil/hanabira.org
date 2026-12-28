@@ -1,0 +1,111 @@
+{
+  "word": "一つ",
+  "reading": "ひとつ",
+  "english": "one (thing)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一つ.mp3",
+  "jmdict": {
+    "original": "一つ",
+    "hiragana": "ひとつ",
+    "englishTranslations": [
+      "one (thing)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "りんごを一つください。",
+      "romaji": "ringo o hitotsu kudasai.",
+      "english": "Please give me one apple."
+    }
+  ],
+  "synonyms": {
+    "word": "一つ",
+    "meaning": "one (thing)",
+    "readings": [
+      "ひとつ"
+    ],
+    "children": [
+      {
+        "word": "一個",
+        "readings": [
+          "いっこ"
+        ],
+        "meaning": "one (small item)",
+        "usage": "Uses the counter 個",
+        "children": []
+      },
+      {
+        "word": "一",
+        "readings": [
+          "いち"
+        ],
+        "meaning": "one",
+        "usage": "The Sino-Japanese number, used with most counters",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一つ",
+    "meaning": "one (thing)",
+    "readings": [
+      "ひとつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "一つ",
+    "meaning": "one (thing)",
+    "readings": [
+      "ひとつ"
+    ],
+    "children": [
+      {
+        "word": "一つください",
+        "readings": [
+          "ひとつください"
+        ],
+        "meaning": "one, please",
+        "children": []
+      },
+      {
+        "word": "もう一つ",
+        "readings": [
+          "もうひとつ"
+        ],
+        "meaning": "one more",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:29:14.595Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

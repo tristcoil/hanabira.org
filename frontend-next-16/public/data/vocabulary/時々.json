@@ -1,0 +1,111 @@
+{
+  "word": "時々",
+  "reading": "ときどき",
+  "english": "sometimes",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_時々.mp3",
+  "jmdict": {
+    "original": "時々",
+    "hiragana": "ときどき",
+    "englishTranslations": [
+      "sometimes"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "時",
+      "meanings": [
+        "time",
+        "hour"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "とき",
+        "-どき"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "時々、友達と映画を見に行きます。",
+      "romaji": "Tokidoki, tomodachi to eiga o mi ni ikimasu.",
+      "english": "Sometimes, I go to watch movies with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "時々",
+    "meaning": "sometimes",
+    "readings": [
+      "ときどき"
+    ],
+    "children": [
+      {
+        "word": "たまに",
+        "readings": [
+          "たまに"
+        ],
+        "meaning": "occasionally",
+        "usage": "Less often than ときどき",
+        "children": []
+      },
+      {
+        "word": "よく",
+        "readings": [
+          "よく"
+        ],
+        "meaning": "often",
+        "usage": "More often than ときどき",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "時々",
+    "meaning": "sometimes",
+    "readings": [
+      "ときどき"
+    ],
+    "children": [
+      {
+        "word": "いつも",
+        "readings": [
+          "いつも"
+        ],
+        "meaning": "always",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "時々",
+    "meaning": "sometimes",
+    "readings": [
+      "ときどき"
+    ],
+    "children": [
+      {
+        "word": "時々行く",
+        "readings": [
+          "ときどきいく"
+        ],
+        "meaning": "to go sometimes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:24:57.053Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

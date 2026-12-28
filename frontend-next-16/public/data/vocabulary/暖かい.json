@@ -1,0 +1,112 @@
+{
+  "word": "暖かい",
+  "reading": "あたたかい",
+  "english": "warm (weather, air)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_暖かい.mp3",
+  "jmdict": {
+    "original": "暖かい",
+    "hiragana": "あたたかい",
+    "englishTranslations": [
+      "warm (weather, air)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "暖",
+      "meanings": [
+        "warmth"
+      ],
+      "onReadings": [
+        "ダン",
+        "ノン"
+      ],
+      "kunReadings": [
+        "あたた.か",
+        "あたた.かい",
+        "あたた.まる",
+        "あたた.める"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日はとても暖かいです、外に出ましょう。",
+      "romaji": "Kyou wa totemo atatakai desu, soto ni demashou.",
+      "english": "It's very warm today, let's go outside."
+    }
+  ],
+  "synonyms": {
+    "word": "暖かい",
+    "meaning": "warm (weather, air)",
+    "readings": [
+      "あたたかい"
+    ],
+    "children": [
+      {
+        "word": "温かい",
+        "readings": [
+          "あたたかい"
+        ],
+        "meaning": "warm (things, people)",
+        "usage": "Same sound: 温かい for food, drinks and kindness",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "暖かい",
+    "meaning": "warm (weather, air)",
+    "readings": [
+      "あたたかい"
+    ],
+    "children": [
+      {
+        "word": "涼しい",
+        "readings": [
+          "すずしい"
+        ],
+        "meaning": "cool",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "暖かい",
+    "meaning": "warm (weather, air)",
+    "readings": [
+      "あたたかい"
+    ],
+    "children": [
+      {
+        "word": "暖かい日",
+        "readings": [
+          "あたたかいひ"
+        ],
+        "meaning": "a warm day",
+        "children": []
+      },
+      {
+        "word": "暖かい部屋",
+        "readings": [
+          "あたたかいへや"
+        ],
+        "meaning": "a warm room",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:50:35.216Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

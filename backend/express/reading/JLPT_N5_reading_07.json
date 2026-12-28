@@ -1,0 +1,152 @@
+{
+  "key": "jlpt_n5_reading_07",
+  "title": "Going Shopping",
+  "titleRomaji": "Kaimono",
+  "titleJp": "買い物",
+  "p_tag": "jlpt_n5",
+  "s_tag": "daily_life",
+  "shortDescription": "A beginner story about a shopping trip to the supermarket. Practices 〜がほしい (want), だから (so), counters, and shopping vocabulary.",
+  "shortDescriptionRomaji": "Haha to suupaa e kaimono ni iku hanashi desu.",
+  "shortDescriptionJp": "母とスーパーへ買い物に行く話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n5_reading_07/jlpt_n5_reading_07_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n5_reading_07/jlpt_n5_reading_07_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n5_reading_07/jlpt_n5_reading_07_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n5_reading_07/jlpt_n5_reading_07_en_full.mp3",
+  "japaneseText": [
+    "今日、母とスーパーへ買い物に行きました。スーパーは家から近いです。私たちは野菜と果物を買いました。りんごは一つ百円でした。",
+    "母は魚と肉も買いました。私はおかしがほしかったです。でも、お金が少なかったです。だから、安いチョコレートを一つ買いました。",
+    "レジで、お金を払いました。買い物の後で、カフェでお茶を飲みました。荷物は重かったです。でも、楽しい一日でした。"
+  ],
+  "romanizedText": [
+    "Kyou, haha to suupaa e kaimono ni ikimashita. Suupaa wa ie kara chikai desu. Watashitachi wa yasai to kudamono wo kaimashita. Ringo wa hitotsu hyaku-en deshita.",
+    "Haha wa sakana to niku mo kaimashita. Watashi wa okashi ga hoshikatta desu. Demo, okane ga sukunakatta desu. Dakara, yasui chokoreeto wo hitotsu kaimashita.",
+    "Reji de, okane wo haraimashita. Kaimono no ato de, kafe de ocha wo nomimashita. Nimotsu wa omokatta desu. Demo, tanoshii ichinichi deshita."
+  ],
+  "englishTranslation": [
+    "Today, I went shopping at the supermarket with my mother. The supermarket is close to my house. We bought vegetables and fruit. Apples were one hundred yen each.",
+    "My mother also bought fish and meat. I wanted sweets. But I had little money. So, I bought one cheap chocolate.",
+    "At the register, we paid the money. After shopping, we drank tea at a cafe. The bags were heavy. But it was a fun day."
+  ],
+  "readingVocabulary": [
+    "買い物 (かいもの) - Kaimono - Shopping",
+    "野菜 (やさい) - Yasai - Vegetables",
+    "果物 (くだもの) - Kudamono - Fruit",
+    "魚 (さかな) - Sakana - Fish",
+    "肉 (にく) - Niku - Meat",
+    "安い (やすい) - Yasui - Cheap",
+    "お金 (おかね) - Okane - Money",
+    "重い (おもい) - Omoi - Heavy",
+    "母 (はは) - Haha - Mother",
+    "円 (えん) - En - Yen"
+  ],
+  "readingVocabularyEn": [
+    "shopping (買い物) - I went shopping with my mother. Buying things at a store.",
+    "vegetables (野菜) - We bought vegetables. Plants eaten as food.",
+    "fruit (果物) - We bought fruit. Sweet food that grows on trees.",
+    "fish (魚) - My mother bought fish. An animal that lives in water.",
+    "meat (肉) - My mother bought meat. The flesh of animals eaten as food.",
+    "cheap (安い) - I bought cheap chocolate. Low in price.",
+    "money (お金) - I had little money. What you use to buy things.",
+    "heavy (重い) - The bags were heavy. Having a lot of weight.",
+    "mother (母) - I went shopping with my mother. A female parent.",
+    "yen (円) - Apples were one hundred yen. The money used in Japan."
+  ],
+  "readingGrammar": [
+    "〜に行きました - ni ikimashita - Means 'went to do something'. Example: 買い物に行きました (I went shopping).",
+    "〜から (place) - kara - Means 'from'. Example: 家から近いです (It is close to my house).",
+    "〜がほしい - ga hoshii - Expresses wanting a thing. Example: おかしがほしかったです (I wanted sweets).",
+    "だから - dakara - Means 'so' or 'therefore'. Example: だから、買いました (So I bought it).",
+    "〜でした - deshita - Past tense of the noun copula. Example: 百円でした (It was one hundred yen)."
+  ],
+  "readingGrammarEn": [
+    "'I went shopping' - 買い物に行きました - Using 〜に行きました for going somewhere to do something.",
+    "'I wanted sweets' - おかしがほしかったです - Using 〜がほしい (past) to express a want.",
+    "'So I bought it' - だから、買いました - Using だから to show cause and result."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "今日、母とスーパーへ買い物に行きました。",
+      "romanization": "Kyou, haha to suupaa e kaimono ni ikimashita.",
+      "translation": "Today, I went shopping at the supermarket with my mother.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_01.mp3"
+    },
+    {
+      "japanese": "スーパーは家から近いです。",
+      "romanization": "Suupaa wa ie kara chikai desu.",
+      "translation": "The supermarket is close to my house.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_02.mp3"
+    },
+    {
+      "japanese": "私たちは野菜と果物を買いました。",
+      "romanization": "Watashitachi wa yasai to kudamono wo kaimashita.",
+      "translation": "We bought vegetables and fruit.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_03.mp3"
+    },
+    {
+      "japanese": "りんごは一つ百円でした。",
+      "romanization": "Ringo wa hitotsu hyaku-en deshita.",
+      "translation": "Apples were one hundred yen each.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_04.mp3"
+    },
+    {
+      "japanese": "母は魚と肉も買いました。",
+      "romanization": "Haha wa sakana to niku mo kaimashita.",
+      "translation": "My mother also bought fish and meat.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_05.mp3"
+    },
+    {
+      "japanese": "私はおかしがほしかったです。",
+      "romanization": "Watashi wa okashi ga hoshikatta desu.",
+      "translation": "I wanted sweets.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_06.mp3"
+    },
+    {
+      "japanese": "でも、お金が少なかったです。",
+      "romanization": "Demo, okane ga sukunakatta desu.",
+      "translation": "But I had little money.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_07.mp3"
+    },
+    {
+      "japanese": "だから、安いチョコレートを一つ買いました。",
+      "romanization": "Dakara, yasui chokoreeto wo hitotsu kaimashita.",
+      "translation": "So, I bought one cheap chocolate.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_08.mp3"
+    },
+    {
+      "japanese": "レジで、お金を払いました。",
+      "romanization": "Reji de, okane wo haraimashita.",
+      "translation": "At the register, we paid the money.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_09.mp3"
+    },
+    {
+      "japanese": "買い物の後で、カフェでお茶を飲みました。",
+      "romanization": "Kaimono no ato de, kafe de ocha wo nomimashita.",
+      "translation": "After shopping, we drank tea at a cafe.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_10.mp3"
+    },
+    {
+      "japanese": "荷物は重かったです。",
+      "romanization": "Nimotsu wa omokatta desu.",
+      "translation": "The bags were heavy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_11.mp3"
+    },
+    {
+      "japanese": "でも、楽しい一日でした。",
+      "romanization": "Demo, tanoshii ichinichi deshita.",
+      "translation": "But it was a fun day.",
+      "audioPath": "/audio/japanese/reading/jlpt_n5_reading_07/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n5_reading_07/r_en_12.mp3"
+    }
+  ]
+}

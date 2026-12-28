@@ -1,0 +1,104 @@
+{
+  "word": "所",
+  "reading": "ところ",
+  "english": "place",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_所.mp3",
+  "jmdict": {
+    "original": "所",
+    "hiragana": "ところ",
+    "englishTranslations": [
+      "place",
+      "point, part"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "所",
+      "meanings": [
+        "place",
+        "extent"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "ところ",
+        "-ところ",
+        "どころ",
+        "とこ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "静かな所に住みたいです。",
+      "romaji": "Shizuka na tokoro ni sumitai desu.",
+      "english": "I want to live somewhere quiet."
+    }
+  ],
+  "synonyms": {
+    "word": "所",
+    "meaning": "place",
+    "readings": [
+      "ところ"
+    ],
+    "children": [
+      {
+        "word": "場所",
+        "readings": [
+          "ばしょ"
+        ],
+        "meaning": "place, location",
+        "usage": "A specific location; 所 is broader",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "所",
+    "meaning": "place",
+    "readings": [
+      "ところ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "所",
+    "meaning": "place",
+    "readings": [
+      "ところ"
+    ],
+    "children": [
+      {
+        "word": "静かな所",
+        "readings": [
+          "しずかなところ"
+        ],
+        "meaning": "a quiet place",
+        "children": []
+      },
+      {
+        "word": "いい所",
+        "readings": [
+          "いいところ"
+        ],
+        "meaning": "a good place; a good point",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:26:36.871Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

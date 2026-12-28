@@ -1,0 +1,121 @@
+{
+  "word": "今年",
+  "reading": "ことし",
+  "english": "this year",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_今年.mp3",
+  "jmdict": {
+    "original": "今年",
+    "hiragana": "ことし",
+    "englishTranslations": [
+      "this year"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "今",
+      "meanings": [
+        "now"
+      ],
+      "onReadings": [
+        "コン",
+        "キン"
+      ],
+      "kunReadings": [
+        "いま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今年は新しいプロジェクトに取り組む予定です。",
+      "romaji": "Kotoshi wa atarashii purojekuto ni torikumu yotei desu.",
+      "english": "This year, I plan to work on a new project."
+    },
+    {
+      "japanese": "今年は旅行にたくさん行きたいです。",
+      "romaji": "Kotoshi wa ryokou ni takusan ikitai desu.",
+      "english": "I want to go on many trips this year."
+    }
+  ],
+  "synonyms": {
+    "word": "今年",
+    "meaning": "this year",
+    "readings": [
+      "ことし"
+    ],
+    "children": [
+      {
+        "word": "本年",
+        "readings": [
+          "ほんねん"
+        ],
+        "meaning": "this year",
+        "usage": "Formal, in business letters",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "今年",
+    "meaning": "this year",
+    "readings": [
+      "ことし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "今年",
+    "meaning": "this year",
+    "readings": [
+      "ことし"
+    ],
+    "children": [
+      {
+        "word": "今年の夏",
+        "readings": [
+          "ことしのなつ"
+        ],
+        "meaning": "this summer",
+        "children": []
+      },
+      {
+        "word": "今年もよろしく",
+        "readings": [
+          "ことしもよろしく"
+        ],
+        "meaning": "please be good to me again this year",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:25:35.779Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

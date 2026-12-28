@@ -1,0 +1,102 @@
+{
+  "word": "兄",
+  "reading": "あに",
+  "english": "(my) older brother",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_兄.mp3",
+  "jmdict": {
+    "original": "兄",
+    "hiragana": "あに",
+    "englishTranslations": [
+      "(my) older brother"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "兄",
+      "meanings": [
+        "elder brother",
+        "big brother"
+      ],
+      "onReadings": [
+        "ケイ",
+        "キョウ"
+      ],
+      "kunReadings": [
+        "あに"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の兄は毎朝ジョギングをしています。",
+      "romaji": "Watashi no ani wa maiasa jogingu o shiteimasu.",
+      "english": "My older brother goes jogging every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "兄",
+    "meaning": "(my) older brother",
+    "readings": [
+      "あに"
+    ],
+    "children": [
+      {
+        "word": "お兄さん",
+        "readings": [
+          "おにいさん"
+        ],
+        "meaning": "older brother",
+        "usage": "Polite; used for someone else's brother or to address your own",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "兄",
+    "meaning": "(my) older brother",
+    "readings": [
+      "あに"
+    ],
+    "children": [
+      {
+        "word": "弟",
+        "readings": [
+          "おとうと"
+        ],
+        "meaning": "younger brother",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "兄",
+    "meaning": "(my) older brother",
+    "readings": [
+      "あに"
+    ],
+    "children": [
+      {
+        "word": "私の兄",
+        "readings": [
+          "わたしのあに"
+        ],
+        "meaning": "my older brother",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:56:20.031Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

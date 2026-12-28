@@ -1,0 +1,24 @@
+# CPU-only PyTorch - MUST be listed first so transitive deps pulled by
+# mokuro/comic-text-detector/manga-ocr are already satisfied from the CPU index.
+--extra-index-url https://download.pytorch.org/whl/cpu
+torch
+torchvision
+
+# Mokuro pipeline (comic-text-detector + manga-ocr; pulls in transformers)
+mokuro
+scipy
+opencv-python-headless
+
+# Image handling
+Pillow
+
+# NDLOCR-Lite novel OCR (inference-only subset; source cloned in Dockerfile)
+onnxruntime
+lxml
+networkx
+PyYAML
+
+# Web framework
+fastapi
+uvicorn
+pydantic

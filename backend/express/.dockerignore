@@ -1,2 +1,26 @@
 node_modules/
 python_audio_creation/
+
+# --- never send secrets or local runtime state into an image ---
+**/.env
+**/.env.*
+!.env.example
+!.env.production
+**/config.json
+**/config.json.*
+!config.json.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*secret*
+**/*password*
+**/*credential*
+**/callCount.json
+**/deeplCallCount.json
+
+# docs, caches and dev leftovers never belong in the image
+*.md
+cache/
+*.log
+*.sh
+!seed_db_wrapper.sh

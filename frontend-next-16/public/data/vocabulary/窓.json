@@ -1,0 +1,103 @@
+{
+  "word": "窓",
+  "reading": "まど",
+  "english": "window",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_窓.mp3",
+  "jmdict": {
+    "original": "窓",
+    "hiragana": "まど",
+    "englishTranslations": [
+      "window"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "窓",
+      "meanings": [
+        "window",
+        "pane"
+      ],
+      "onReadings": [
+        "ソウ",
+        "ス"
+      ],
+      "kunReadings": [
+        "まど",
+        "てんまど",
+        "けむだし"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は窓から外を見ていました。",
+      "romaji": "Kare wa mado kara soto o miteimashita.",
+      "english": "He was looking outside through the window."
+    }
+  ],
+  "synonyms": {
+    "word": "窓",
+    "meaning": "window",
+    "readings": [
+      "まど"
+    ],
+    "children": [
+      {
+        "word": "窓口",
+        "readings": [
+          "まどぐち"
+        ],
+        "meaning": "(service) window, counter",
+        "usage": "A counter at a bank or station",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "窓",
+    "meaning": "window",
+    "readings": [
+      "まど"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "窓",
+    "meaning": "window",
+    "readings": [
+      "まど"
+    ],
+    "children": [
+      {
+        "word": "窓を開ける",
+        "readings": [
+          "まどをあける"
+        ],
+        "meaning": "to open the window",
+        "children": []
+      },
+      {
+        "word": "窓を閉める",
+        "readings": [
+          "まどをしめる"
+        ],
+        "meaning": "to close the window",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:07:05.191Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

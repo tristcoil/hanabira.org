@@ -1,0 +1,99 @@
+{
+  "word": "耳",
+  "reading": "みみ",
+  "english": "ear",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_耳.mp3",
+  "jmdict": {
+    "original": "耳",
+    "hiragana": "みみ",
+    "englishTranslations": [
+      "ear"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "耳",
+      "meanings": [
+        "ear"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "みみ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は耳をすませて、不思議な音を聞いた。",
+      "romaji": "Kanojo wa mimi o sumasete, fushigina oto o kiita.",
+      "english": "She listened carefully and heard a strange sound."
+    }
+  ],
+  "synonyms": {
+    "word": "耳",
+    "meaning": "ear",
+    "readings": [
+      "みみ"
+    ],
+    "children": [
+      {
+        "word": "聞く",
+        "readings": [
+          "きく"
+        ],
+        "meaning": "to hear",
+        "usage": "What ears do",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "耳",
+    "meaning": "ear",
+    "readings": [
+      "みみ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "耳",
+    "meaning": "ear",
+    "readings": [
+      "みみ"
+    ],
+    "children": [
+      {
+        "word": "耳が痛い",
+        "readings": [
+          "みみがいたい"
+        ],
+        "meaning": "one's ears hurt; to hear an unpleasant truth",
+        "children": []
+      },
+      {
+        "word": "耳をすます",
+        "readings": [
+          "みみをすます"
+        ],
+        "meaning": "to listen carefully",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:16:12.786Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "word": "あなた",
+  "reading": "あなた",
+  "english": "you",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_あなた.mp3",
+  "jmdict": {
+    "original": "貴方",
+    "hiragana": "あなた",
+    "englishTranslations": [
+      "you"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あなたはどこに行くつもりですか？",
+      "romaji": "Anata wa doko ni iku tsumori desu ka?",
+      "english": "Where are you planning to go?"
+    }
+  ],
+  "synonyms": {
+    "word": "あなた",
+    "meaning": "you",
+    "readings": [
+      "あなた"
+    ],
+    "children": [
+      {
+        "word": "きみ",
+        "readings": [
+          "きみ"
+        ],
+        "meaning": "you (casual)",
+        "usage": "Used to equals or juniors, often by men",
+        "children": []
+      },
+      {
+        "word": "あなたたち",
+        "readings": [
+          "あなたたち"
+        ],
+        "meaning": "you (plural)",
+        "usage": "Plural of あなた",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "あなた",
+    "meaning": "you",
+    "readings": [
+      "あなた"
+    ],
+    "children": [
+      {
+        "word": "わたし",
+        "readings": [
+          "わたし"
+        ],
+        "meaning": "I, me",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "あなた",
+    "meaning": "you",
+    "readings": [
+      "あなた"
+    ],
+    "children": [
+      {
+        "word": "あなたの名前",
+        "readings": [
+          "あなたのなまえ"
+        ],
+        "meaning": "your name",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:55:39.829Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

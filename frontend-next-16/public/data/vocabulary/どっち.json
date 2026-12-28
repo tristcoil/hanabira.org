@@ -1,0 +1,83 @@
+{
+  "word": "どっち",
+  "reading": "どっち",
+  "english": "which (of two, casual)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どっち.mp3",
+  "jmdict": {
+    "original": "どっち",
+    "hiragana": "どっち",
+    "englishTranslations": [
+      "which (of two, casual)",
+      "which way"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "今日はどっちの道を行くべきですか。",
+      "romaji": "Kyou wa docchi no michi o iku beki desu ka.",
+      "english": "Which way should we take today?"
+    }
+  ],
+  "synonyms": {
+    "word": "どっち",
+    "meaning": "which (of two, casual)",
+    "readings": [
+      "どっち"
+    ],
+    "children": [
+      {
+        "word": "どちら",
+        "readings": [
+          "どちら"
+        ],
+        "meaning": "which",
+        "usage": "Polite form",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どっち",
+    "meaning": "which (of two, casual)",
+    "readings": [
+      "どっち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どっち",
+    "meaning": "which (of two, casual)",
+    "readings": [
+      "どっち"
+    ],
+    "children": [
+      {
+        "word": "どっちがいい",
+        "readings": [
+          "どっちがいい"
+        ],
+        "meaning": "which is better?",
+        "children": []
+      },
+      {
+        "word": "どっちでもいい",
+        "readings": [
+          "どっちでもいい"
+        ],
+        "meaning": "either is fine",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:28:47.664Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

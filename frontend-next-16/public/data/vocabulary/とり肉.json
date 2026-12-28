@@ -1,0 +1,100 @@
+{
+  "word": "とり肉",
+  "reading": "とりにく",
+  "english": "chicken (meat)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_とり肉.mp3",
+  "jmdict": {
+    "original": "鶏肉",
+    "hiragana": "とりにく",
+    "englishTranslations": [
+      "chicken (meat)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "肉",
+      "meanings": [
+        "meat"
+      ],
+      "onReadings": [
+        "ニク"
+      ],
+      "kunReadings": [
+        "しし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夕食にはとり肉の照り焼きを作りました。",
+      "romaji": "Yūshoku ni wa tori niku no teriyaki o tsukurimashita.",
+      "english": "I made teriyaki chicken for dinner."
+    }
+  ],
+  "synonyms": {
+    "word": "とり肉",
+    "meaning": "chicken (meat)",
+    "readings": [
+      "とりにく"
+    ],
+    "children": [
+      {
+        "word": "牛肉",
+        "readings": [
+          "ぎゅうにく"
+        ],
+        "meaning": "beef",
+        "usage": "Another kind of meat",
+        "children": []
+      },
+      {
+        "word": "豚肉",
+        "readings": [
+          "ぶたにく"
+        ],
+        "meaning": "pork",
+        "usage": "Another kind of meat",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "とり肉",
+    "meaning": "chicken (meat)",
+    "readings": [
+      "とりにく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "とり肉",
+    "meaning": "chicken (meat)",
+    "readings": [
+      "とりにく"
+    ],
+    "children": [
+      {
+        "word": "とり肉を焼く",
+        "readings": [
+          "とりにくをやく"
+        ],
+        "meaning": "to grill chicken",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:34:54.645Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

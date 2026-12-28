@@ -1,9 +1,7 @@
-const express = require("express");
 const mongoose = require("mongoose");
 const fs = require("fs"); // Import the fs module to read files
 
 // Create Express app
-const app = express();
 
 // Connect to MongoDB
 mongoose.connect("mongodb://localhost:27017/zenRelationshipsAutomated", {
@@ -29,6 +27,13 @@ const kanjiSchema = new mongoose.Schema({
   audio: String,
   p_tag: String,
   s_tag: String,
+  // Curriculum content - keep in step with models/kanji.js
+  meanings: [String],
+  on_readings: [String],
+  kun_readings: [String],
+  mnemonic_meaning: String,
+  mnemonic_reading: String,
+  parts: [{ _id: false, c: String, n: String }],
 });
 
 // Create a model for kanji

@@ -1,0 +1,102 @@
+{
+  "word": "四",
+  "reading": "し / よん",
+  "english": "four",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_四.mp3",
+  "jmdict": {
+    "original": "四",
+    "hiragana": "し / よん",
+    "englishTranslations": [
+      "four"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "四",
+      "meanings": [
+        "four"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "よ",
+        "よ.つ",
+        "よっ.つ",
+        "よん"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "授業は四時に終わります。",
+      "romaji": "Jugyou wa yoji ni owarimasu.",
+      "english": "Class ends at four."
+    }
+  ],
+  "synonyms": {
+    "word": "四",
+    "meaning": "four",
+    "readings": [
+      "し / よん"
+    ],
+    "children": [
+      {
+        "word": "四つ",
+        "readings": [
+          "よっつ"
+        ],
+        "meaning": "four (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "四",
+    "meaning": "four",
+    "readings": [
+      "し / よん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "四",
+    "meaning": "four",
+    "readings": [
+      "し / よん"
+    ],
+    "children": [
+      {
+        "word": "四時",
+        "readings": [
+          "よじ"
+        ],
+        "meaning": "four o'clock",
+        "children": []
+      },
+      {
+        "word": "四月",
+        "readings": [
+          "しがつ"
+        ],
+        "meaning": "April",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:44:13.447Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

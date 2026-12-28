@@ -1,0 +1,113 @@
+{
+  "word": "方",
+  "reading": "かた",
+  "english": "person (polite)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_方.mp3",
+  "jmdict": {
+    "original": "方",
+    "hiragana": "かた",
+    "englishTranslations": [
+      "person (polite)",
+      "way of doing (～方, かた)",
+      "direction, side (read ほう)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "方",
+      "meanings": [
+        "direction",
+        "person",
+        "alternative"
+      ],
+      "onReadings": [
+        "ホウ"
+      ],
+      "kunReadings": [
+        "かた",
+        "-かた",
+        "-がた"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "あの方はどなたですか。",
+      "romaji": "Ano kata wa donata desu ka.",
+      "english": "Who is that person?"
+    }
+  ],
+  "synonyms": {
+    "word": "方",
+    "meaning": "person (polite)",
+    "readings": [
+      "かた"
+    ],
+    "children": [
+      {
+        "word": "人",
+        "readings": [
+          "ひと"
+        ],
+        "meaning": "person",
+        "usage": "Neutral word; 方 is respectful",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "方",
+    "meaning": "person (polite)",
+    "readings": [
+      "かた"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "方",
+    "meaning": "person (polite)",
+    "readings": [
+      "かた"
+    ],
+    "children": [
+      {
+        "word": "あの方",
+        "readings": [
+          "あのかた"
+        ],
+        "meaning": "that person (polite)",
+        "children": []
+      },
+      {
+        "word": "読み方",
+        "readings": [
+          "よみかた"
+        ],
+        "meaning": "way of reading",
+        "children": []
+      },
+      {
+        "word": "使い方",
+        "readings": [
+          "つかいかた"
+        ],
+        "meaning": "how to use",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:24:38.623Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

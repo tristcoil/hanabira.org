@@ -1,0 +1,124 @@
+{
+  "word": "音楽",
+  "reading": "おんがく",
+  "english": "music",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_音楽.mp3",
+  "jmdict": {
+    "original": "音楽",
+    "hiragana": "おんがく",
+    "englishTranslations": [
+      "music"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "音",
+      "meanings": [
+        "sound",
+        "noise"
+      ],
+      "onReadings": [
+        "オン",
+        "イン",
+        "-ノン"
+      ],
+      "kunReadings": [
+        "おと",
+        "ね"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "1"
+    },
+    {
+      "character": "楽",
+      "meanings": [
+        "music",
+        "comfort",
+        "ease"
+      ],
+      "onReadings": [
+        "ガク",
+        "ラク",
+        "ゴウ"
+      ],
+      "kunReadings": [
+        "たの.しい",
+        "たの.しむ",
+        "この.む"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は音楽を聴くのが大好きです。",
+      "romaji": "Kare wa ongaku o kiku no ga daisuki desu.",
+      "english": "He loves listening to music."
+    }
+  ],
+  "synonyms": {
+    "word": "音楽",
+    "meaning": "music",
+    "readings": [
+      "おんがく"
+    ],
+    "children": [
+      {
+        "word": "歌",
+        "readings": [
+          "うた"
+        ],
+        "meaning": "song",
+        "usage": "Music with singing",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "音楽",
+    "meaning": "music",
+    "readings": [
+      "おんがく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "音楽",
+    "meaning": "music",
+    "readings": [
+      "おんがく"
+    ],
+    "children": [
+      {
+        "word": "音楽を聞く",
+        "readings": [
+          "おんがくをきく"
+        ],
+        "meaning": "to listen to music",
+        "children": []
+      },
+      {
+        "word": "音楽が好き",
+        "readings": [
+          "おんがくがすき"
+        ],
+        "meaning": "to like music",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:09:20.697Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

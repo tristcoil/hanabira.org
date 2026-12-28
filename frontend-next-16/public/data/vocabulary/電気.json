@@ -1,0 +1,118 @@
+{
+  "word": "電気",
+  "reading": "でんき",
+  "english": "electricity",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_電気.mp3",
+  "jmdict": {
+    "original": "電気",
+    "hiragana": "でんき",
+    "englishTranslations": [
+      "electricity",
+      "(electric) light"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "電",
+      "meanings": [
+        "electricity"
+      ],
+      "onReadings": [
+        "デン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "気",
+      "meanings": [
+        "spirit",
+        "mind",
+        "air",
+        "atmosphere",
+        "mood"
+      ],
+      "onReadings": [
+        "キ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "き"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "部屋の電気を消してください。",
+      "romaji": "Heya no denki o keshite kudasai.",
+      "english": "Please turn off the light in the room."
+    }
+  ],
+  "synonyms": {
+    "word": "電気",
+    "meaning": "electricity",
+    "readings": [
+      "でんき"
+    ],
+    "children": [
+      {
+        "word": "明かり",
+        "readings": [
+          "あかり"
+        ],
+        "meaning": "light",
+        "usage": "Any light, including lamps",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "電気",
+    "meaning": "electricity",
+    "readings": [
+      "でんき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "電気",
+    "meaning": "electricity",
+    "readings": [
+      "でんき"
+    ],
+    "children": [
+      {
+        "word": "電気をつける",
+        "readings": [
+          "でんきをつける"
+        ],
+        "meaning": "to turn on the light",
+        "children": []
+      },
+      {
+        "word": "電気を消す",
+        "readings": [
+          "でんきをけす"
+        ],
+        "meaning": "to turn off the light",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:16:38.130Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

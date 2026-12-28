@@ -1,0 +1,140 @@
+{
+  "word": "大切",
+  "reading": "たいせつ",
+  "english": "important, precious",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大切.mp3",
+  "jmdict": {
+    "original": "大切",
+    "hiragana": "たいせつ",
+    "englishTranslations": [
+      "important, precious",
+      "careful (to take good care of)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "切",
+      "meanings": [
+        "cut",
+        "cutoff",
+        "be sharp"
+      ],
+      "onReadings": [
+        "セツ",
+        "サイ"
+      ],
+      "kunReadings": [
+        "き.る",
+        "-き.る",
+        "き.り",
+        "-き.り",
+        "-ぎ.り",
+        "き.れる",
+        "-き.れる",
+        "き.れ",
+        "-き.れ",
+        "-ぎ.れ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "家族は私にとってとても大切な存在です。",
+      "romaji": "Kazoku wa watashi ni totte totemo taisetsu na sonzai desu.",
+      "english": "My family is a very important presence to me."
+    }
+  ],
+  "synonyms": {
+    "word": "大切",
+    "meaning": "important, precious",
+    "readings": [
+      "たいせつ"
+    ],
+    "children": [
+      {
+        "word": "大事",
+        "readings": [
+          "だいじ"
+        ],
+        "meaning": "important",
+        "usage": "Almost the same; 大事 is a little more casual",
+        "children": []
+      },
+      {
+        "word": "重要",
+        "readings": [
+          "じゅうよう"
+        ],
+        "meaning": "important",
+        "usage": "Formal; for issues and information",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "大切",
+    "meaning": "important, precious",
+    "readings": [
+      "たいせつ"
+    ],
+    "children": [
+      {
+        "word": "大切な人",
+        "readings": [
+          "たいせつなひと"
+        ],
+        "meaning": "someone precious to you",
+        "children": []
+      },
+      {
+        "word": "大切にする",
+        "readings": [
+          "たいせつにする"
+        ],
+        "meaning": "to take good care of, to cherish",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:05:23.780Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "antonyms": {
+    "word": "大切",
+    "meaning": "important, precious",
+    "readings": [
+      "たいせつ"
+    ],
+    "children": []
+  }
+}

@@ -1,0 +1,92 @@
+{
+  "word": "まずい",
+  "reading": "まずい",
+  "english": "bad-tasting",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_まずい.mp3",
+  "jmdict": {
+    "original": "不味い",
+    "hiragana": "まずい",
+    "englishTranslations": [
+      "bad-tasting",
+      "awkward, bad (situation)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この料理はとてもまずいので食べられません。",
+      "romaji": "Kono ryouri wa totemo mazuu node taberaremasen.",
+      "english": "This dish is very bad, so I can't eat it."
+    }
+  ],
+  "synonyms": {
+    "word": "まずい",
+    "meaning": "bad-tasting",
+    "readings": [
+      "まずい"
+    ],
+    "children": [
+      {
+        "word": "おいしくない",
+        "readings": [
+          "おいしくない"
+        ],
+        "meaning": "not tasty",
+        "usage": "Softer than まずい",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "まずい",
+    "meaning": "bad-tasting",
+    "readings": [
+      "まずい"
+    ],
+    "children": [
+      {
+        "word": "おいしい",
+        "readings": [
+          "おいしい"
+        ],
+        "meaning": "delicious",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "まずい",
+    "meaning": "bad-tasting",
+    "readings": [
+      "まずい"
+    ],
+    "children": [
+      {
+        "word": "まずい料理",
+        "readings": [
+          "まずいりょうり"
+        ],
+        "meaning": "bad-tasting food",
+        "children": []
+      },
+      {
+        "word": "それはまずい",
+        "readings": [
+          "それはまずい"
+        ],
+        "meaning": "that's bad (trouble)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:02:49.729Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

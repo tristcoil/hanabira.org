@@ -1,0 +1,235 @@
+{
+  "word": "借りる",
+  "reading": "かりる",
+  "english": "to borrow",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_借りる.mp3",
+  "jmdict": {
+    "original": "借りる",
+    "hiragana": "かりる",
+    "englishTranslations": [
+      "to borrow",
+      "to rent"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "借",
+      "meanings": [
+        "borrow",
+        "rent"
+      ],
+      "onReadings": [
+        "シャク"
+      ],
+      "kunReadings": [
+        "か.りる"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達から本を借りるつもりです。",
+      "romaji": "Tomodachi kara hon o kariru tsumori desu.",
+      "english": "I plan to borrow a book from my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "借りる",
+    "meaning": "to borrow",
+    "readings": [
+      "かりる"
+    ],
+    "children": [
+      {
+        "word": "レンタルする",
+        "readings": [
+          "レンタルする"
+        ],
+        "meaning": "to rent",
+        "usage": "Paying to borrow",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "借りる",
+    "meaning": "to borrow",
+    "readings": [
+      "かりる"
+    ],
+    "children": [
+      {
+        "word": "貸す",
+        "readings": [
+          "かす"
+        ],
+        "meaning": "to lend",
+        "children": []
+      },
+      {
+        "word": "返す",
+        "readings": [
+          "かえす"
+        ],
+        "meaning": "to return",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "借りる",
+    "readings": [
+      "かりる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "借ります",
+        "readings": [
+          "かります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "借りました",
+            "readings": [
+              "かりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "借りません",
+            "readings": [
+              "かりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "借りませんでした",
+            "readings": [
+              "かりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "借りる",
+        "readings": [
+          "かりる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "借りた",
+            "readings": [
+              "かりた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "借りない",
+            "readings": [
+              "かりない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "借りなかった",
+            "readings": [
+              "かりなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "借りて",
+        "readings": [
+          "かりて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "借りている",
+            "readings": [
+              "かりている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "借りられる",
+        "readings": [
+          "かりられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "借りよう",
+        "readings": [
+          "かりよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "借りれば",
+        "readings": [
+          "かりれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "借りる",
+    "meaning": "to borrow",
+    "readings": [
+      "かりる"
+    ],
+    "children": [
+      {
+        "word": "本を借りる",
+        "readings": [
+          "ほんをかりる"
+        ],
+        "meaning": "to borrow a book",
+        "children": []
+      },
+      {
+        "word": "お金を借りる",
+        "readings": [
+          "おかねをかりる"
+        ],
+        "meaning": "to borrow money",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:32:34.351Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,121 @@
+{
+  "word": "意味",
+  "reading": "いみ",
+  "english": "meaning, sense",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_意味.mp3",
+  "jmdict": {
+    "original": "意味",
+    "hiragana": "いみ",
+    "englishTranslations": [
+      "meaning, sense"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "意",
+      "meanings": [
+        "idea",
+        "mind",
+        "heart",
+        "taste",
+        "thought",
+        "desire",
+        "care",
+        "liking"
+      ],
+      "onReadings": [
+        "イ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "13",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "味",
+      "meanings": [
+        "flavor",
+        "taste"
+      ],
+      "onReadings": [
+        "ミ"
+      ],
+      "kunReadings": [
+        "あじ",
+        "あじ.わう"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の言葉の意味を理解するのは難しい。",
+      "romaji": "Kare no kotoba no imi o rikai suru no wa muzukashii.",
+      "english": "It is difficult to understand the meaning of his words."
+    }
+  ],
+  "synonyms": {
+    "word": "意味",
+    "meaning": "meaning, sense",
+    "readings": [
+      "いみ"
+    ],
+    "children": [
+      {
+        "word": "意義",
+        "readings": [
+          "いぎ"
+        ],
+        "meaning": "significance",
+        "usage": "Formal; the value or purpose of something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "意味",
+    "meaning": "meaning, sense",
+    "readings": [
+      "いみ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "意味",
+    "meaning": "meaning, sense",
+    "readings": [
+      "いみ"
+    ],
+    "children": [
+      {
+        "word": "意味が分かる",
+        "readings": [
+          "いみがわかる"
+        ],
+        "meaning": "to understand the meaning",
+        "children": []
+      },
+      {
+        "word": "どういう意味",
+        "readings": [
+          "どういういみ"
+        ],
+        "meaning": "what does it mean?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:21:45.222Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

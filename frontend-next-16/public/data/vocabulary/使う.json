@@ -1,0 +1,234 @@
+{
+  "word": "使う",
+  "reading": "つかう",
+  "english": "to use",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_使う.mp3",
+  "jmdict": {
+    "original": "使う",
+    "hiragana": "つかう",
+    "englishTranslations": [
+      "to use",
+      "to spend (money, time)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "使",
+      "meanings": [
+        "use",
+        "send on a mission",
+        "order",
+        "messenger",
+        "envoy",
+        "ambassador",
+        "cause"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "つか.う",
+        "つか.い",
+        "-つか.い",
+        "-づか.い"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この道具を使うと、仕事が楽になります。",
+      "romaji": "Kono dougu o tsukau to, shigoto ga raku ni narimasu.",
+      "english": "Using this tool makes the work easier."
+    }
+  ],
+  "antonyms": {
+    "word": "使う",
+    "meaning": "to use",
+    "readings": [
+      "つかう"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "使う",
+    "readings": [
+      "つかう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "使います",
+        "readings": [
+          "つかいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "使いました",
+            "readings": [
+              "つかいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "使いません",
+            "readings": [
+              "つかいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "使いませんでした",
+            "readings": [
+              "つかいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "使う",
+        "readings": [
+          "つかう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "使った",
+            "readings": [
+              "つかった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "使わない",
+            "readings": [
+              "つかわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "使わなかった",
+            "readings": [
+              "つかわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "使って",
+        "readings": [
+          "つかって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "使っている",
+            "readings": [
+              "つかっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "使える",
+        "readings": [
+          "つかえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "使おう",
+        "readings": [
+          "つかおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "使えば",
+        "readings": [
+          "つかえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "使う",
+    "meaning": "to use",
+    "readings": [
+      "つかう"
+    ],
+    "children": [
+      {
+        "word": "はしを使う",
+        "readings": [
+          "はしをつかう"
+        ],
+        "meaning": "to use chopsticks",
+        "children": []
+      },
+      {
+        "word": "お金を使う",
+        "readings": [
+          "おかねをつかう"
+        ],
+        "meaning": "to spend money",
+        "children": []
+      },
+      {
+        "word": "電話を使う",
+        "readings": [
+          "でんわをつかう"
+        ],
+        "meaning": "to use the phone",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:06:03.981Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  },
+  "synonyms": {
+    "word": "使う",
+    "meaning": "to use",
+    "readings": [
+      "つかう"
+    ],
+    "children": [
+      {
+        "word": "利用する",
+        "readings": [
+          "りようする"
+        ],
+        "meaning": "to make use of",
+        "usage": "Formal; for services and facilities",
+        "children": []
+      }
+    ]
+  }
+}

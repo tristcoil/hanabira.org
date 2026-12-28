@@ -1,0 +1,220 @@
+{
+  "word": "呼ぶ",
+  "reading": "よぶ",
+  "english": "to call (out to)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_呼ぶ.mp3",
+  "jmdict": {
+    "original": "呼ぶ",
+    "hiragana": "よぶ",
+    "englishTranslations": [
+      "to call (out to)",
+      "to invite",
+      "to name"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "呼",
+      "meanings": [
+        "call",
+        "call out to",
+        "invite"
+      ],
+      "onReadings": [
+        "コ"
+      ],
+      "kunReadings": [
+        "よ.ぶ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達を呼んで、みんなで遊びたいです。",
+      "romaji": "Tomodachi o yonde, minna de asobitai desu.",
+      "english": "I want to call my friends and play together."
+    }
+  ],
+  "synonyms": {
+    "word": "呼ぶ",
+    "meaning": "to call (out to)",
+    "readings": [
+      "よぶ"
+    ],
+    "children": [
+      {
+        "word": "招く",
+        "readings": [
+          "まねく"
+        ],
+        "meaning": "to invite",
+        "usage": "Formal; only the invite sense",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "呼ぶ",
+    "meaning": "to call (out to)",
+    "readings": [
+      "よぶ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "呼ぶ",
+    "readings": [
+      "よぶ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "呼びます",
+        "readings": [
+          "よびます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "呼びました",
+            "readings": [
+              "よびました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "呼びません",
+            "readings": [
+              "よびません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "呼びませんでした",
+            "readings": [
+              "よびませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "呼ぶ",
+        "readings": [
+          "よぶ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "呼んだ",
+            "readings": [
+              "よんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "呼ばない",
+            "readings": [
+              "よばない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "呼ばなかった",
+            "readings": [
+              "よばなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "呼んで",
+        "readings": [
+          "よんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "呼んでいる",
+            "readings": [
+              "よんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "呼べる",
+        "readings": [
+          "よべる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "呼ぼう",
+        "readings": [
+          "よぼう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "呼べば",
+        "readings": [
+          "よべば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "呼ぶ",
+    "meaning": "to call (out to)",
+    "readings": [
+      "よぶ"
+    ],
+    "children": [
+      {
+        "word": "名前を呼ぶ",
+        "readings": [
+          "なまえをよぶ"
+        ],
+        "meaning": "to call someone's name",
+        "children": []
+      },
+      {
+        "word": "タクシーを呼ぶ",
+        "readings": [
+          "タクシーをよぶ"
+        ],
+        "meaning": "to call a taxi",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:39:32.565Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

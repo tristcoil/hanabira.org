@@ -1,0 +1,131 @@
+{
+  "word": "飲み物",
+  "reading": "のみもの",
+  "english": "drink, beverage",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_飲み物.mp3",
+  "jmdict": {
+    "original": "飲み物",
+    "hiragana": "のみもの",
+    "englishTranslations": [
+      "drink, beverage"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "飲",
+      "meanings": [
+        "drink",
+        "smoke",
+        "take"
+      ],
+      "onReadings": [
+        "イン",
+        "オン"
+      ],
+      "kunReadings": [
+        "の.む",
+        "-の.み"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "4",
+      "grade": "3"
+    },
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "暑い日は冷たい飲み物がとても美味しいです。",
+      "romaji": "Atsui hi wa tsumetai nomimono ga totemo oishii desu.",
+      "english": "On hot days, cold drinks are very delicious."
+    }
+  ],
+  "synonyms": {
+    "word": "飲み物",
+    "meaning": "drink, beverage",
+    "readings": [
+      "のみもの"
+    ],
+    "children": [
+      {
+        "word": "ジュース",
+        "readings": [
+          "ジュース"
+        ],
+        "meaning": "juice, soft drink",
+        "usage": "A sweet drink",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "飲み物",
+    "meaning": "drink, beverage",
+    "readings": [
+      "のみもの"
+    ],
+    "children": [
+      {
+        "word": "食べ物",
+        "readings": [
+          "たべもの"
+        ],
+        "meaning": "food",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "飲み物",
+    "meaning": "drink, beverage",
+    "readings": [
+      "のみもの"
+    ],
+    "children": [
+      {
+        "word": "冷たい飲み物",
+        "readings": [
+          "つめたいのみもの"
+        ],
+        "meaning": "a cold drink",
+        "children": []
+      },
+      {
+        "word": "飲み物を買う",
+        "readings": [
+          "のみものをかう"
+        ],
+        "meaning": "to buy a drink",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:57:44.588Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

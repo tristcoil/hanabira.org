@@ -1,0 +1,228 @@
+{
+  "word": "貼る",
+  "reading": "はる",
+  "english": "to stick, to paste",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_貼る.mp3",
+  "jmdict": {
+    "original": "貼る",
+    "hiragana": "はる",
+    "englishTranslations": [
+      "to stick, to paste"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "貼",
+      "meanings": [
+        "stick",
+        "paste",
+        "apply"
+      ],
+      "onReadings": [
+        "テン",
+        "チョウ"
+      ],
+      "kunReadings": [
+        "は.る",
+        "つ.く"
+      ],
+      "strokeCount": "12",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "壁にポスターを貼るのが好きです。",
+      "romaji": "Kabe ni posutā o haru no ga suki desu.",
+      "english": "I like to put posters on the wall."
+    }
+  ],
+  "synonyms": {
+    "word": "貼る",
+    "meaning": "to stick, to paste",
+    "readings": [
+      "はる"
+    ],
+    "children": [
+      {
+        "word": "付ける",
+        "readings": [
+          "つける"
+        ],
+        "meaning": "to attach",
+        "usage": "Attaching in general",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "貼る",
+    "meaning": "to stick, to paste",
+    "readings": [
+      "はる"
+    ],
+    "children": [
+      {
+        "word": "はがす",
+        "readings": [
+          "はがす"
+        ],
+        "meaning": "to peel off",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "貼る",
+    "readings": [
+      "はる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "貼ります",
+        "readings": [
+          "はります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "貼りました",
+            "readings": [
+              "はりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "貼りません",
+            "readings": [
+              "はりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "貼りませんでした",
+            "readings": [
+              "はりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "貼る",
+        "readings": [
+          "はる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "貼った",
+            "readings": [
+              "はった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "貼らない",
+            "readings": [
+              "はらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "貼らなかった",
+            "readings": [
+              "はらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "貼って",
+        "readings": [
+          "はって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "貼っている",
+            "readings": [
+              "はっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "貼れる",
+        "readings": [
+          "はれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "貼ろう",
+        "readings": [
+          "はろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "貼れば",
+        "readings": [
+          "はれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "貼る",
+    "meaning": "to stick, to paste",
+    "readings": [
+      "はる"
+    ],
+    "children": [
+      {
+        "word": "切手を貼る",
+        "readings": [
+          "きってをはる"
+        ],
+        "meaning": "to put on a stamp",
+        "children": []
+      },
+      {
+        "word": "ポスターを貼る",
+        "readings": [
+          "ポスターをはる"
+        ],
+        "meaning": "to put up a poster",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:18:00.523Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

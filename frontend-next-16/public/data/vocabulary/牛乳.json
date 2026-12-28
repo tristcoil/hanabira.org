@@ -1,0 +1,108 @@
+{
+  "word": "牛乳",
+  "reading": "ぎゅうにゅう",
+  "english": "(cow's) milk",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_牛乳.mp3",
+  "jmdict": {
+    "original": "牛乳",
+    "hiragana": "ぎゅうにゅう",
+    "englishTranslations": [
+      "(cow's) milk"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "牛",
+      "meanings": [
+        "cow"
+      ],
+      "onReadings": [
+        "ギュウ"
+      ],
+      "kunReadings": [
+        "うし"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "乳",
+      "meanings": [
+        "milk",
+        "breasts"
+      ],
+      "onReadings": [
+        "ニュウ"
+      ],
+      "kunReadings": [
+        "ちち",
+        "ち"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "朝ごはんには必ず牛乳を飲みます。",
+      "romaji": "Asagohan ni wa kanarazu gyuunyuu o nomimasu.",
+      "english": "I always drink milk for breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "牛乳",
+    "meaning": "(cow's) milk",
+    "readings": [
+      "ぎゅうにゅう"
+    ],
+    "children": [
+      {
+        "word": "ミルク",
+        "readings": [
+          "ミルク"
+        ],
+        "meaning": "milk",
+        "usage": "Loanword, often in coffee or for babies",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "牛乳",
+    "meaning": "(cow's) milk",
+    "readings": [
+      "ぎゅうにゅう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "牛乳",
+    "meaning": "(cow's) milk",
+    "readings": [
+      "ぎゅうにゅう"
+    ],
+    "children": [
+      {
+        "word": "牛乳を飲む",
+        "readings": [
+          "ぎゅうにゅうをのむ"
+        ],
+        "meaning": "to drink milk",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:46:53.287Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

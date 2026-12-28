@@ -1,0 +1,234 @@
+{
+  "word": "置く",
+  "reading": "おく",
+  "english": "to put, to place",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_置く.mp3",
+  "jmdict": {
+    "original": "置く",
+    "hiragana": "おく",
+    "englishTranslations": [
+      "to put, to place",
+      "to leave (behind)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "置",
+      "meanings": [
+        "placement",
+        "put",
+        "set",
+        "deposit",
+        "leave behind",
+        "keep",
+        "employ",
+        "pawn"
+      ],
+      "onReadings": [
+        "チ"
+      ],
+      "kunReadings": [
+        "お.く",
+        "-お.き"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "テーブルの上に本を置いてください。",
+      "romaji": "Tēburu no ue ni hon o oite kudasai.",
+      "english": "Please put the book on the table."
+    }
+  ],
+  "synonyms": {
+    "word": "置く",
+    "meaning": "to put, to place",
+    "readings": [
+      "おく"
+    ],
+    "children": [
+      {
+        "word": "入れる",
+        "readings": [
+          "いれる"
+        ],
+        "meaning": "to put in",
+        "usage": "Putting inside something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "置く",
+    "meaning": "to put, to place",
+    "readings": [
+      "おく"
+    ],
+    "children": [
+      {
+        "word": "取る",
+        "readings": [
+          "とる"
+        ],
+        "meaning": "to pick up",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "置く",
+    "readings": [
+      "おく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "置きます",
+        "readings": [
+          "おきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "置きました",
+            "readings": [
+              "おきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "置きません",
+            "readings": [
+              "おきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "置きませんでした",
+            "readings": [
+              "おきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "置く",
+        "readings": [
+          "おく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "置いた",
+            "readings": [
+              "おいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "置かない",
+            "readings": [
+              "おかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "置かなかった",
+            "readings": [
+              "おかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "置いて",
+        "readings": [
+          "おいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "置いている",
+            "readings": [
+              "おいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "置ける",
+        "readings": [
+          "おける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "置こう",
+        "readings": [
+          "おこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "置けば",
+        "readings": [
+          "おけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "置く",
+    "meaning": "to put, to place",
+    "readings": [
+      "おく"
+    ],
+    "children": [
+      {
+        "word": "机の上に置く",
+        "readings": [
+          "つくえのうえにおく"
+        ],
+        "meaning": "to put on the desk",
+        "children": []
+      },
+      {
+        "word": "荷物を置く",
+        "readings": [
+          "にもつをおく"
+        ],
+        "meaning": "to put down one's luggage",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:47:04.595Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

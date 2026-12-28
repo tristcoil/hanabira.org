@@ -1,0 +1,239 @@
+{
+  "word": "帰る",
+  "reading": "かえる",
+  "english": "to go home, to return",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_帰る.mp3",
+  "jmdict": {
+    "original": "帰る",
+    "hiragana": "かえる",
+    "englishTranslations": [
+      "to go home, to return"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "帰",
+      "meanings": [
+        "homecoming",
+        "arrive at",
+        "lead to",
+        "result in"
+      ],
+      "onReadings": [
+        "キ"
+      ],
+      "kunReadings": [
+        "かえ.る",
+        "かえ.す",
+        "おく.る",
+        "とつ.ぐ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は早く帰るつもりです。",
+      "romaji": "Kyou wa hayaku kaeru tsumori desu.",
+      "english": "I plan to go home early today."
+    }
+  ],
+  "synonyms": {
+    "word": "帰る",
+    "meaning": "to go home, to return",
+    "readings": [
+      "かえる"
+    ],
+    "children": [
+      {
+        "word": "戻る",
+        "readings": [
+          "もどる"
+        ],
+        "meaning": "to go back, to return",
+        "usage": "Back to any place you were; 帰る is to your home base",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "帰る",
+    "meaning": "to go home, to return",
+    "readings": [
+      "かえる"
+    ],
+    "children": [
+      {
+        "word": "出かける",
+        "readings": [
+          "でかける"
+        ],
+        "meaning": "to go out",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "帰る",
+    "readings": [
+      "かえる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "帰ります",
+        "readings": [
+          "かえります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "帰りました",
+            "readings": [
+              "かえりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "帰りません",
+            "readings": [
+              "かえりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "帰りませんでした",
+            "readings": [
+              "かえりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "帰る",
+        "readings": [
+          "かえる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "帰った",
+            "readings": [
+              "かえった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "帰らない",
+            "readings": [
+              "かえらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "帰らなかった",
+            "readings": [
+              "かえらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "帰って",
+        "readings": [
+          "かえって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "帰っている",
+            "readings": [
+              "かえっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "帰れる",
+        "readings": [
+          "かえれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "帰ろう",
+        "readings": [
+          "かえろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "帰れば",
+        "readings": [
+          "かえれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "帰る",
+    "meaning": "to go home, to return",
+    "readings": [
+      "かえる"
+    ],
+    "children": [
+      {
+        "word": "家に帰る",
+        "readings": [
+          "いえにかえる"
+        ],
+        "meaning": "to go home",
+        "children": []
+      },
+      {
+        "word": "国に帰る",
+        "readings": [
+          "くににかえる"
+        ],
+        "meaning": "to return to one's country",
+        "children": []
+      },
+      {
+        "word": "早く帰る",
+        "readings": [
+          "はやくかえる"
+        ],
+        "meaning": "to go home early",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:16:38.518Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

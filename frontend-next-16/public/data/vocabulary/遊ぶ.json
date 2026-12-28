@@ -1,0 +1,239 @@
+{
+  "word": "遊ぶ",
+  "reading": "あそぶ",
+  "english": "to play",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_遊ぶ.mp3",
+  "jmdict": {
+    "original": "遊ぶ",
+    "hiragana": "あそぶ",
+    "englishTranslations": [
+      "to play",
+      "to hang out, to have fun"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "遊",
+      "meanings": [
+        "play"
+      ],
+      "onReadings": [
+        "ユウ",
+        "ユ"
+      ],
+      "kunReadings": [
+        "あそ.ぶ",
+        "あそ.ばす"
+      ],
+      "strokeCount": [
+        "12",
+        "11"
+      ],
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "子供たちが公園で楽しそうに遊んでいます。",
+      "romaji": "Kodomotachi ga kouen de tanoshisou ni asobiteimasu.",
+      "english": "The children are happily playing in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "遊ぶ",
+    "meaning": "to play",
+    "readings": [
+      "あそぶ"
+    ],
+    "children": [
+      {
+        "word": "楽しむ",
+        "readings": [
+          "たのしむ"
+        ],
+        "meaning": "to enjoy",
+        "usage": "Enjoying an activity",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "遊ぶ",
+    "meaning": "to play",
+    "readings": [
+      "あそぶ"
+    ],
+    "children": [
+      {
+        "word": "働く",
+        "readings": [
+          "はたらく"
+        ],
+        "meaning": "to work",
+        "children": []
+      },
+      {
+        "word": "勉強する",
+        "readings": [
+          "べんきょうする"
+        ],
+        "meaning": "to study",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "遊ぶ",
+    "readings": [
+      "あそぶ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "遊びます",
+        "readings": [
+          "あそびます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "遊びました",
+            "readings": [
+              "あそびました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "遊びません",
+            "readings": [
+              "あそびません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "遊びませんでした",
+            "readings": [
+              "あそびませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "遊ぶ",
+        "readings": [
+          "あそぶ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "遊んだ",
+            "readings": [
+              "あそんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "遊ばない",
+            "readings": [
+              "あそばない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "遊ばなかった",
+            "readings": [
+              "あそばなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "遊んで",
+        "readings": [
+          "あそんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "遊んでいる",
+            "readings": [
+              "あそんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "遊べる",
+        "readings": [
+          "あそべる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "遊ぼう",
+        "readings": [
+          "あそぼう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "遊べば",
+        "readings": [
+          "あそべば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "遊ぶ",
+    "meaning": "to play",
+    "readings": [
+      "あそぶ"
+    ],
+    "children": [
+      {
+        "word": "公園で遊ぶ",
+        "readings": [
+          "こうえんであそぶ"
+        ],
+        "meaning": "to play in the park",
+        "children": []
+      },
+      {
+        "word": "友達と遊ぶ",
+        "readings": [
+          "ともだちとあそぶ"
+        ],
+        "meaning": "to hang out with friends",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:50:22.680Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,229 @@
+{
+  "word": "座る",
+  "reading": "すわる",
+  "english": "to sit (down)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_座る.mp3",
+  "jmdict": {
+    "original": "座る",
+    "hiragana": "すわる",
+    "englishTranslations": [
+      "to sit (down)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "座",
+      "meanings": [
+        "squat",
+        "seat",
+        "cushion",
+        "gathering",
+        "sit"
+      ],
+      "onReadings": [
+        "ザ"
+      ],
+      "kunReadings": [
+        "すわ.る"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園のベンチに座って本を読みます。",
+      "romaji": "Kouen no benchi ni suwatte hon o yomimasu.",
+      "english": "I sit on the park bench and read a book."
+    }
+  ],
+  "synonyms": {
+    "word": "座る",
+    "meaning": "to sit (down)",
+    "readings": [
+      "すわる"
+    ],
+    "children": [
+      {
+        "word": "腰かける",
+        "readings": [
+          "こしかける"
+        ],
+        "meaning": "to sit down (on a chair)",
+        "usage": "A bit formal; only on seats",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "座る",
+    "meaning": "to sit (down)",
+    "readings": [
+      "すわる"
+    ],
+    "children": [
+      {
+        "word": "立つ",
+        "readings": [
+          "たつ"
+        ],
+        "meaning": "to stand",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "座る",
+    "readings": [
+      "すわる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "座ります",
+        "readings": [
+          "すわります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "座りました",
+            "readings": [
+              "すわりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "座りません",
+            "readings": [
+              "すわりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "座りませんでした",
+            "readings": [
+              "すわりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "座る",
+        "readings": [
+          "すわる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "座った",
+            "readings": [
+              "すわった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "座らない",
+            "readings": [
+              "すわらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "座らなかった",
+            "readings": [
+              "すわらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "座って",
+        "readings": [
+          "すわって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "座っている",
+            "readings": [
+              "すわっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "座れる",
+        "readings": [
+          "すわれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "座ろう",
+        "readings": [
+          "すわろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "座れば",
+        "readings": [
+          "すわれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "座る",
+    "meaning": "to sit (down)",
+    "readings": [
+      "すわる"
+    ],
+    "children": [
+      {
+        "word": "いすに座る",
+        "readings": [
+          "いすにすわる"
+        ],
+        "meaning": "to sit on a chair",
+        "children": []
+      },
+      {
+        "word": "座ってください",
+        "readings": [
+          "すわってください"
+        ],
+        "meaning": "please sit down",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:19:27.984Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

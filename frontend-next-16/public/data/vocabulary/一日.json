@@ -1,0 +1,123 @@
+{
+  "word": "一日",
+  "reading": "ついたち",
+  "english": "the first day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一日.mp3",
+  "jmdict": {
+    "original": "一日",
+    "hiragana": "ついたち",
+    "englishTranslations": [
+      "the first day of the month"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "四月一日は私の誕生日です。",
+      "romaji": "Shigatsu tsuitachi wa watashi no tanjoubi desu.",
+      "english": "April 1st is my birthday."
+    }
+  ],
+  "synonyms": {
+    "word": "一日",
+    "meaning": "the first day of the month",
+    "readings": [
+      "ついたち"
+    ],
+    "children": [
+      {
+        "word": "一日",
+        "readings": [
+          "いちにち"
+        ],
+        "meaning": "one day, all day",
+        "usage": "Same kanji read いちにち: a day's length",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一日",
+    "meaning": "the first day of the month",
+    "readings": [
+      "ついたち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "一日",
+    "meaning": "the first day of the month",
+    "readings": [
+      "ついたち"
+    ],
+    "children": [
+      {
+        "word": "四月一日",
+        "readings": [
+          "しがつついたち"
+        ],
+        "meaning": "April 1st",
+        "children": []
+      },
+      {
+        "word": "一日から",
+        "readings": [
+          "ついたちから"
+        ],
+        "meaning": "from the 1st",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:57:59.940Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

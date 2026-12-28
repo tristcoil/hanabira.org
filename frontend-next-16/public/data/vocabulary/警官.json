@@ -1,0 +1,116 @@
+{
+  "word": "警官",
+  "reading": "けいかん",
+  "english": "police officer",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_警官.mp3",
+  "jmdict": {
+    "original": "警官",
+    "hiragana": "けいかん",
+    "englishTranslations": [
+      "police officer"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "警",
+      "meanings": [
+        "admonish",
+        "commandment"
+      ],
+      "onReadings": [
+        "ケイ"
+      ],
+      "kunReadings": [
+        "いまし.める"
+      ],
+      "strokeCount": "19",
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "官",
+      "meanings": [
+        "bureaucrat",
+        "the government",
+        "organ"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "警官が道を渡る人々を見守っている。",
+      "romaji": "Keikan ga michi o wataru hitobito o mimamotte iru.",
+      "english": "The police officer is watching the people crossing the street."
+    }
+  ],
+  "synonyms": {
+    "word": "警官",
+    "meaning": "police officer",
+    "readings": [
+      "けいかん"
+    ],
+    "children": [
+      {
+        "word": "警察官",
+        "readings": [
+          "けいさつかん"
+        ],
+        "meaning": "police officer",
+        "usage": "The full, formal title",
+        "children": []
+      },
+      {
+        "word": "おまわりさん",
+        "readings": [
+          "おまわりさん"
+        ],
+        "meaning": "police officer",
+        "usage": "Friendly word",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "警官",
+    "meaning": "police officer",
+    "readings": [
+      "けいかん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "警官",
+    "meaning": "police officer",
+    "readings": [
+      "けいかん"
+    ],
+    "children": [
+      {
+        "word": "警官に聞く",
+        "readings": [
+          "けいかんにきく"
+        ],
+        "meaning": "to ask a police officer",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:08:34.988Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

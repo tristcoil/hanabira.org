@@ -1,0 +1,83 @@
+{
+  "word": "どうも",
+  "reading": "どうも",
+  "english": "thanks",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どうも.mp3",
+  "jmdict": {
+    "original": "どうも",
+    "hiragana": "どうも",
+    "englishTranslations": [
+      "thanks",
+      "very (much), really"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "どうもありがとうございます。",
+      "romaji": "Doumo arigatou gozaimasu.",
+      "english": "Thank you very much."
+    }
+  ],
+  "synonyms": {
+    "word": "どうも",
+    "meaning": "thanks",
+    "readings": [
+      "どうも"
+    ],
+    "children": [
+      {
+        "word": "ありがとう",
+        "readings": [
+          "ありがとう"
+        ],
+        "meaning": "thank you",
+        "usage": "Fuller thanks; どうも alone is quick and casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どうも",
+    "meaning": "thanks",
+    "readings": [
+      "どうも"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どうも",
+    "meaning": "thanks",
+    "readings": [
+      "どうも"
+    ],
+    "children": [
+      {
+        "word": "どうもありがとう",
+        "readings": [
+          "どうもありがとう"
+        ],
+        "meaning": "thank you very much",
+        "children": []
+      },
+      {
+        "word": "どうもすみません",
+        "readings": [
+          "どうもすみません"
+        ],
+        "meaning": "I'm very sorry",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:23:14.475Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

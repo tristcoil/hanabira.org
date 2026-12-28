@@ -1,0 +1,108 @@
+{
+  "word": "冬",
+  "reading": "ふゆ",
+  "english": "winter",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_冬.mp3",
+  "jmdict": {
+    "original": "冬",
+    "hiragana": "ふゆ",
+    "englishTranslations": [
+      "winter"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "冬",
+      "meanings": [
+        "winter"
+      ],
+      "onReadings": [
+        "トウ"
+      ],
+      "kunReadings": [
+        "ふゆ"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "冬になると雪がよく降りますね。",
+      "romaji": "Fuyu ni naru to yuki ga yoku furimasu ne.",
+      "english": "In winter, it often snows, doesn't it?"
+    }
+  ],
+  "synonyms": {
+    "word": "冬",
+    "meaning": "winter",
+    "readings": [
+      "ふゆ"
+    ],
+    "children": [
+      {
+        "word": "冬休み",
+        "readings": [
+          "ふゆやすみ"
+        ],
+        "meaning": "winter vacation",
+        "usage": "The school holiday in winter",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "冬",
+    "meaning": "winter",
+    "readings": [
+      "ふゆ"
+    ],
+    "children": [
+      {
+        "word": "夏",
+        "readings": [
+          "なつ"
+        ],
+        "meaning": "summer",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "冬",
+    "meaning": "winter",
+    "readings": [
+      "ふゆ"
+    ],
+    "children": [
+      {
+        "word": "冬になる",
+        "readings": [
+          "ふゆになる"
+        ],
+        "meaning": "winter comes",
+        "children": []
+      },
+      {
+        "word": "寒い冬",
+        "readings": [
+          "さむいふゆ"
+        ],
+        "meaning": "a cold winter",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:42:05.604Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

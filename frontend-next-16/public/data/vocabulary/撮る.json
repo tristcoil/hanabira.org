@@ -1,0 +1,220 @@
+{
+  "word": "撮る",
+  "reading": "とる",
+  "english": "to take (a photo)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_撮る.mp3",
+  "jmdict": {
+    "original": "撮る",
+    "hiragana": "とる",
+    "englishTranslations": [
+      "to take (a photo)",
+      "to film"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "撮",
+      "meanings": [
+        "snapshot",
+        "take pictures"
+      ],
+      "onReadings": [
+        "サツ"
+      ],
+      "kunReadings": [
+        "と.る",
+        "つま.む",
+        "-ど.り"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達と一緒に写真を撮るのが楽しいです。",
+      "romaji": "Tomodachi to issho ni shashin o toru no ga tanoshii desu.",
+      "english": "It is fun to take photos with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "撮る",
+    "meaning": "to take (a photo)",
+    "readings": [
+      "とる"
+    ],
+    "children": [
+      {
+        "word": "取る",
+        "readings": [
+          "とる"
+        ],
+        "meaning": "to take",
+        "usage": "Same sound, different kanji: for taking in general",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "撮る",
+    "meaning": "to take (a photo)",
+    "readings": [
+      "とる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "撮る",
+    "readings": [
+      "とる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "撮ります",
+        "readings": [
+          "とります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "撮りました",
+            "readings": [
+              "とりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "撮りません",
+            "readings": [
+              "とりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "撮りませんでした",
+            "readings": [
+              "とりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "撮る",
+        "readings": [
+          "とる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "撮った",
+            "readings": [
+              "とった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "撮らない",
+            "readings": [
+              "とらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "撮らなかった",
+            "readings": [
+              "とらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "撮って",
+        "readings": [
+          "とって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "撮っている",
+            "readings": [
+              "とっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "撮れる",
+        "readings": [
+          "とれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "撮ろう",
+        "readings": [
+          "とろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "撮れば",
+        "readings": [
+          "とれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "撮る",
+    "meaning": "to take (a photo)",
+    "readings": [
+      "とる"
+    ],
+    "children": [
+      {
+        "word": "写真を撮る",
+        "readings": [
+          "しゃしんをとる"
+        ],
+        "meaning": "to take a photo",
+        "children": []
+      },
+      {
+        "word": "ビデオを撮る",
+        "readings": [
+          "ビデオをとる"
+        ],
+        "meaning": "to film a video",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:36:28.833Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

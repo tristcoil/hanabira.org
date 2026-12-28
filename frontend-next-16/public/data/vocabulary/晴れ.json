@@ -1,0 +1,120 @@
+{
+  "word": "晴れ",
+  "reading": "はれ",
+  "english": "clear weather, sunny",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_晴れ.mp3",
+  "jmdict": {
+    "original": "晴れ",
+    "hiragana": "はれ",
+    "englishTranslations": [
+      "clear weather, sunny"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "晴",
+      "meanings": [
+        "clear up"
+      ],
+      "onReadings": [
+        "セイ"
+      ],
+      "kunReadings": [
+        "は.れる",
+        "は.れ",
+        "は.れ-",
+        "-ば.れ",
+        "は.らす"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は晴れなので、ピクニックに行きましょう。",
+      "romaji": "Kyou wa hare nanode, pikunikku ni ikimashou.",
+      "english": "It's sunny today, so let's go for a picnic."
+    }
+  ],
+  "synonyms": {
+    "word": "晴れ",
+    "meaning": "clear weather, sunny",
+    "readings": [
+      "はれ"
+    ],
+    "children": [
+      {
+        "word": "快晴",
+        "readings": [
+          "かいせい"
+        ],
+        "meaning": "clear, cloudless weather",
+        "usage": "Completely clear sky",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "晴れ",
+    "meaning": "clear weather, sunny",
+    "readings": [
+      "はれ"
+    ],
+    "children": [
+      {
+        "word": "雨",
+        "readings": [
+          "あめ"
+        ],
+        "meaning": "rain",
+        "children": []
+      },
+      {
+        "word": "曇り",
+        "readings": [
+          "くもり"
+        ],
+        "meaning": "cloudy",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "晴れ",
+    "meaning": "clear weather, sunny",
+    "readings": [
+      "はれ"
+    ],
+    "children": [
+      {
+        "word": "晴れの日",
+        "readings": [
+          "はれのひ"
+        ],
+        "meaning": "a sunny day",
+        "children": []
+      },
+      {
+        "word": "晴れのち雨",
+        "readings": [
+          "はれのちあめ"
+        ],
+        "meaning": "sunny, later rain",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:18:29.896Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,114 @@
+{
+  "word": "涼しい",
+  "reading": "すずしい",
+  "english": "cool (pleasantly)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_涼しい.mp3",
+  "jmdict": {
+    "original": "涼しい",
+    "hiragana": "すずしい",
+    "englishTranslations": [
+      "cool (pleasantly)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "涼",
+      "meanings": [
+        "refreshing",
+        "nice and cool"
+      ],
+      "onReadings": [
+        "リョウ"
+      ],
+      "kunReadings": [
+        "すず.しい",
+        "すず.む",
+        "すず.やか",
+        "うす.い",
+        "ひや.す",
+        "まことに"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は涼しいので、公園でピクニックをしましょう。",
+      "romaji": "Kyou wa suzushii node, kouen de pikunikku o shimashou.",
+      "english": "It's cool today, so let's have a picnic in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "涼しい",
+    "meaning": "cool (pleasantly)",
+    "readings": [
+      "すずしい"
+    ],
+    "children": [
+      {
+        "word": "寒い",
+        "readings": [
+          "さむい"
+        ],
+        "meaning": "cold",
+        "usage": "Uncomfortably cold",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "涼しい",
+    "meaning": "cool (pleasantly)",
+    "readings": [
+      "すずしい"
+    ],
+    "children": [
+      {
+        "word": "暖かい",
+        "readings": [
+          "あたたかい"
+        ],
+        "meaning": "warm",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "涼しい",
+    "meaning": "cool (pleasantly)",
+    "readings": [
+      "すずしい"
+    ],
+    "children": [
+      {
+        "word": "涼しい風",
+        "readings": [
+          "すずしいかぜ"
+        ],
+        "meaning": "a cool breeze",
+        "children": []
+      },
+      {
+        "word": "涼しくなる",
+        "readings": [
+          "すずしくなる"
+        ],
+        "meaning": "to get cooler",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:13:46.307Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

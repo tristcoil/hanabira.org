@@ -1,0 +1,99 @@
+{
+  "word": "いつ",
+  "reading": "いつ",
+  "english": "when",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いつ.mp3",
+  "jmdict": {
+    "original": "いつ",
+    "hiragana": "いつ",
+    "englishTranslations": [
+      "when"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "誕生日はいつですか。",
+      "romaji": "Tanjoubi wa itsu desu ka.",
+      "english": "When is your birthday?"
+    }
+  ],
+  "synonyms": {
+    "word": "いつ",
+    "meaning": "when",
+    "readings": [
+      "いつ"
+    ],
+    "children": [
+      {
+        "word": "何時",
+        "readings": [
+          "なんじ"
+        ],
+        "meaning": "what time",
+        "usage": "Asks the clock time; いつ asks the day or occasion",
+        "children": []
+      },
+      {
+        "word": "いつか",
+        "readings": [
+          "いつか"
+        ],
+        "meaning": "someday",
+        "usage": "Not a question: some time or other",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いつ",
+    "meaning": "when",
+    "readings": [
+      "いつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "いつ",
+    "meaning": "when",
+    "readings": [
+      "いつ"
+    ],
+    "children": [
+      {
+        "word": "いつですか",
+        "readings": [
+          "いつですか"
+        ],
+        "meaning": "when is it?",
+        "children": []
+      },
+      {
+        "word": "いつから",
+        "readings": [
+          "いつから"
+        ],
+        "meaning": "since when",
+        "children": []
+      },
+      {
+        "word": "いつまで",
+        "readings": [
+          "いつまで"
+        ],
+        "meaning": "until when",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:17:27.019Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

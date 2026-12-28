@@ -1,0 +1,126 @@
+{
+  "word": "冷たい",
+  "reading": "つめたい",
+  "english": "cold (to the touch)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_冷たい.mp3",
+  "jmdict": {
+    "original": "冷たい",
+    "hiragana": "つめたい",
+    "englishTranslations": [
+      "cold (to the touch)",
+      "cold (unfriendly)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "冷",
+      "meanings": [
+        "cool",
+        "cold (beer, person)",
+        "chill"
+      ],
+      "onReadings": [
+        "レイ"
+      ],
+      "kunReadings": [
+        "つめ.たい",
+        "ひ.える",
+        "ひ.や",
+        "ひ.ややか",
+        "ひ.やす",
+        "ひ.やかす",
+        "さ.める",
+        "さ.ます"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "冬の朝は冷たい風が吹いています。",
+      "romaji": "Fuyu no asa wa tsumetai kaze ga fuiteimasu.",
+      "english": "A cold wind is blowing on winter mornings."
+    }
+  ],
+  "synonyms": {
+    "word": "冷たい",
+    "meaning": "cold (to the touch)",
+    "readings": [
+      "つめたい"
+    ],
+    "children": [
+      {
+        "word": "寒い",
+        "readings": [
+          "さむい"
+        ],
+        "meaning": "cold (weather)",
+        "usage": "Air temperature; 冷たい is something you touch or drink",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "冷たい",
+    "meaning": "cold (to the touch)",
+    "readings": [
+      "つめたい"
+    ],
+    "children": [
+      {
+        "word": "熱い",
+        "readings": [
+          "あつい"
+        ],
+        "meaning": "hot (to the touch)",
+        "children": []
+      },
+      {
+        "word": "温かい",
+        "readings": [
+          "あたたかい"
+        ],
+        "meaning": "warm",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "冷たい",
+    "meaning": "cold (to the touch)",
+    "readings": [
+      "つめたい"
+    ],
+    "children": [
+      {
+        "word": "冷たい水",
+        "readings": [
+          "つめたいみず"
+        ],
+        "meaning": "cold water",
+        "children": []
+      },
+      {
+        "word": "冷たい人",
+        "readings": [
+          "つめたいひと"
+        ],
+        "meaning": "a cold person",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:05:39.259Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

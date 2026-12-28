@@ -1,0 +1,109 @@
+{
+  "word": "水",
+  "reading": "みず",
+  "english": "water (cold)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_水.mp3",
+  "jmdict": {
+    "original": "水",
+    "hiragana": "みず",
+    "englishTranslations": [
+      "water (cold)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "水",
+      "meanings": [
+        "water"
+      ],
+      "onReadings": [
+        "スイ"
+      ],
+      "kunReadings": [
+        "みず",
+        "みず-"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、私は水を一杯飲みます。",
+      "romaji": "Maiasa, watashi wa mizu o ippai nomimasu.",
+      "english": "Every morning, I drink a glass of water."
+    }
+  ],
+  "synonyms": {
+    "word": "水",
+    "meaning": "water (cold)",
+    "readings": [
+      "みず"
+    ],
+    "children": [
+      {
+        "word": "お湯",
+        "readings": [
+          "おゆ"
+        ],
+        "meaning": "hot water",
+        "usage": "Japanese uses a separate word for hot water",
+        "children": []
+      },
+      {
+        "word": "水道",
+        "readings": [
+          "すいどう"
+        ],
+        "meaning": "water supply, tap water",
+        "usage": "Water from the tap system",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "水",
+    "meaning": "water (cold)",
+    "readings": [
+      "みず"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "水",
+    "meaning": "water (cold)",
+    "readings": [
+      "みず"
+    ],
+    "children": [
+      {
+        "word": "水を飲む",
+        "readings": [
+          "みずをのむ"
+        ],
+        "meaning": "to drink water",
+        "children": []
+      },
+      {
+        "word": "水をください",
+        "readings": [
+          "みずをください"
+        ],
+        "meaning": "water, please",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:11:10.773Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

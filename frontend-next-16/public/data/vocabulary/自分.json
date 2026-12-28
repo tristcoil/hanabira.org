@@ -1,0 +1,145 @@
+{
+  "word": "自分",
+  "reading": "じぶん",
+  "english": "oneself",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_自分.mp3",
+  "jmdict": {
+    "original": "自分",
+    "hiragana": "じぶん",
+    "englishTranslations": [
+      "oneself",
+      "I, me (in some speech)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "自",
+      "meanings": [
+        "oneself"
+      ],
+      "onReadings": [
+        "ジ",
+        "シ"
+      ],
+      "kunReadings": [
+        "みずか.ら",
+        "おの.ずから",
+        "おの.ずと"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "分",
+      "meanings": [
+        "part",
+        "minute of time",
+        "segment",
+        "share",
+        "degree",
+        "one's lot",
+        "duty",
+        "understand",
+        "know",
+        "rate",
+        "1%",
+        "chances",
+        "shaku/100"
+      ],
+      "onReadings": [
+        "ブン",
+        "フン",
+        "ブ"
+      ],
+      "kunReadings": [
+        "わ.ける",
+        "わ.け",
+        "わ.かれる",
+        "わ.かる",
+        "わ.かつ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "自分の夢を追いかけることが大切です。",
+      "romaji": "Jibun no yume o oikakeru koto ga taisetsu desu.",
+      "english": "It is important to chase your own dreams."
+    }
+  ],
+  "synonyms": {
+    "word": "自分",
+    "meaning": "oneself",
+    "readings": [
+      "じぶん"
+    ],
+    "children": [
+      {
+        "word": "自身",
+        "readings": [
+          "じしん"
+        ],
+        "meaning": "oneself",
+        "usage": "Formal: 自分自身",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "自分",
+    "meaning": "oneself",
+    "readings": [
+      "じぶん"
+    ],
+    "children": [
+      {
+        "word": "他人",
+        "readings": [
+          "たにん"
+        ],
+        "meaning": "other people",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "自分",
+    "meaning": "oneself",
+    "readings": [
+      "じぶん"
+    ],
+    "children": [
+      {
+        "word": "自分で",
+        "readings": [
+          "じぶんで"
+        ],
+        "meaning": "by oneself",
+        "children": []
+      },
+      {
+        "word": "自分の部屋",
+        "readings": [
+          "じぶんのへや"
+        ],
+        "meaning": "one's own room",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:54:13.364Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

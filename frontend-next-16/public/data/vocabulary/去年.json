@@ -1,0 +1,124 @@
+{
+  "word": "去年",
+  "reading": "きょねん",
+  "english": "last year",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_去年.mp3",
+  "jmdict": {
+    "original": "去年",
+    "hiragana": "きょねん",
+    "englishTranslations": [
+      "last year"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "去",
+      "meanings": [
+        "gone",
+        "past",
+        "quit",
+        "leave",
+        "elapse",
+        "eliminate",
+        "divorce"
+      ],
+      "onReadings": [
+        "キョ",
+        "コ"
+      ],
+      "kunReadings": [
+        "さ.る",
+        "-さ.る"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "去年の旅行は本当に楽しかったです。",
+      "romaji": "Kyonen no ryokou wa hontou ni Tanoshikatta desu.",
+      "english": "Last year's trip was really fun."
+    }
+  ],
+  "synonyms": {
+    "word": "去年",
+    "meaning": "last year",
+    "readings": [
+      "きょねん"
+    ],
+    "children": [
+      {
+        "word": "昨年",
+        "readings": [
+          "さくねん"
+        ],
+        "meaning": "last year",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "去年",
+    "meaning": "last year",
+    "readings": [
+      "きょねん"
+    ],
+    "children": [
+      {
+        "word": "来年",
+        "readings": [
+          "らいねん"
+        ],
+        "meaning": "next year",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "去年",
+    "meaning": "last year",
+    "readings": [
+      "きょねん"
+    ],
+    "children": [
+      {
+        "word": "去年の夏",
+        "readings": [
+          "きょねんのなつ"
+        ],
+        "meaning": "last summer",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:49:21.440Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

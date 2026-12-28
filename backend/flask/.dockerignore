@@ -1,0 +1,33 @@
+# Only runtime code goes into the image (Dockerfile does COPY . .).
+**/.venv/
+**/venv/
+.env/
+**/__pycache__/
+**/*.pyc
+.pytest_cache/
+tests/
+requirements-dev.txt
+*.md
+*.bak*
+
+# Runtime data - mounted as volumes by docker-compose, never baked in.
+logs/
+subtitles/
+user_uploads/
+
+# --- never send secrets or local runtime state into an image ---
+**/.env
+**/.env.*
+!.env.example
+!.env.production
+**/config.json
+**/config.json.*
+!config.json.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*secret*
+**/*password*
+**/*credential*
+**/callCount.json
+**/deeplCallCount.json

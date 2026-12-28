@@ -1,0 +1,83 @@
+{
+  "word": "どうぞ",
+  "reading": "どうぞ",
+  "english": "please (go ahead)",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どうぞ.mp3",
+  "jmdict": {
+    "original": "どうぞ",
+    "hiragana": "どうぞ",
+    "englishTranslations": [
+      "please (go ahead)",
+      "here you are"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "どうぞ、これを受け取ってください。",
+      "romaji": "Douzo, kore o uketotte kudasai.",
+      "english": "Please, take this."
+    }
+  ],
+  "synonyms": {
+    "word": "どうぞ",
+    "meaning": "please (go ahead)",
+    "readings": [
+      "どうぞ"
+    ],
+    "children": [
+      {
+        "word": "ください",
+        "readings": [
+          "ください"
+        ],
+        "meaning": "please give me",
+        "usage": "You ask for something; どうぞ offers",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どうぞ",
+    "meaning": "please (go ahead)",
+    "readings": [
+      "どうぞ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どうぞ",
+    "meaning": "please (go ahead)",
+    "readings": [
+      "どうぞ"
+    ],
+    "children": [
+      {
+        "word": "どうぞよろしく",
+        "readings": [
+          "どうぞよろしく"
+        ],
+        "meaning": "nice to meet you",
+        "children": []
+      },
+      {
+        "word": "どうぞお入りください",
+        "readings": [
+          "どうぞおはいりください"
+        ],
+        "meaning": "please come in",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:21:51.910Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,154 @@
+{
+  "word": "学生",
+  "reading": "がくせい",
+  "english": "student",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_学生.mp3",
+  "jmdict": {
+    "original": "学生",
+    "hiragana": "がくせい",
+    "englishTranslations": [
+      "student"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "学",
+      "meanings": [
+        "study",
+        "learning",
+        "science"
+      ],
+      "onReadings": [
+        "ガク"
+      ],
+      "kunReadings": [
+        "まな.ぶ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "生",
+      "meanings": [
+        "life",
+        "genuine",
+        "birth"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "い.きる",
+        "い.かす",
+        "い.ける",
+        "う.まれる",
+        "うま.れる",
+        "う.まれ",
+        "うまれ",
+        "う.む",
+        "お.う",
+        "は.える",
+        "は.やす",
+        "き",
+        "なま",
+        "なま-",
+        "な.る",
+        "な.す",
+        "む.す",
+        "-う"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "学生は毎日、学校で勉強しています。",
+      "romaji": "Gakusei wa mainichi, gakkou de benkyou shiteimasu.",
+      "english": "Students study at school every day."
+    }
+  ],
+  "synonyms": {
+    "word": "学生",
+    "meaning": "student",
+    "readings": [
+      "がくせい"
+    ],
+    "children": [
+      {
+        "word": "生徒",
+        "readings": [
+          "せいと"
+        ],
+        "meaning": "pupil",
+        "usage": "Used for junior high and high school",
+        "children": []
+      },
+      {
+        "word": "大学生",
+        "readings": [
+          "だいがくせい"
+        ],
+        "meaning": "university student",
+        "usage": "At university",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "学生",
+    "meaning": "student",
+    "readings": [
+      "がくせい"
+    ],
+    "children": [
+      {
+        "word": "先生",
+        "readings": [
+          "せんせい"
+        ],
+        "meaning": "teacher",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "学生",
+    "meaning": "student",
+    "readings": [
+      "がくせい"
+    ],
+    "children": [
+      {
+        "word": "学生時代",
+        "readings": [
+          "がくせいじだい"
+        ],
+        "meaning": "one's school days",
+        "children": []
+      },
+      {
+        "word": "留学生",
+        "readings": [
+          "りゅうがくせい"
+        ],
+        "meaning": "international student",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:19:42.075Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

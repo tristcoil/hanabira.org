@@ -1,0 +1,144 @@
+{
+  "word": "一緒",
+  "reading": "いっしょ",
+  "english": "together",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一緒.mp3",
+  "jmdict": {
+    "original": "一緒",
+    "hiragana": "いっしょ",
+    "englishTranslations": [
+      "together",
+      "the same"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "緒",
+      "meanings": [
+        "thong",
+        "beginning",
+        "inception",
+        "end",
+        "cord",
+        "strap",
+        "mental or emotional state"
+      ],
+      "onReadings": [
+        "ショ",
+        "チョ"
+      ],
+      "kunReadings": [
+        "お",
+        "いとぐち"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちは一緒に映画を見に行きました。",
+      "romaji": "Watashitachi wa issho ni eiga o mi ni ikimashita.",
+      "english": "We went to see a movie together."
+    }
+  ],
+  "synonyms": {
+    "word": "一緒",
+    "meaning": "together",
+    "readings": [
+      "いっしょ"
+    ],
+    "children": [
+      {
+        "word": "ともに",
+        "readings": [
+          "ともに"
+        ],
+        "meaning": "together",
+        "usage": "Formal and written",
+        "children": []
+      },
+      {
+        "word": "同じ",
+        "readings": [
+          "おなじ"
+        ],
+        "meaning": "the same",
+        "usage": "Only the 'same' sense",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一緒",
+    "meaning": "together",
+    "readings": [
+      "いっしょ"
+    ],
+    "children": [
+      {
+        "word": "別々",
+        "readings": [
+          "べつべつ"
+        ],
+        "meaning": "separately",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "一緒",
+    "meaning": "together",
+    "readings": [
+      "いっしょ"
+    ],
+    "children": [
+      {
+        "word": "一緒に行く",
+        "readings": [
+          "いっしょにいく"
+        ],
+        "meaning": "to go together",
+        "children": []
+      },
+      {
+        "word": "一緒に食べる",
+        "readings": [
+          "いっしょにたべる"
+        ],
+        "meaning": "to eat together",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:18:35.025Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

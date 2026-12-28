@@ -1,0 +1,129 @@
+{
+  "word": "中",
+  "reading": "なか",
+  "english": "inside, in",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_中.mp3",
+  "jmdict": {
+    "original": "中",
+    "hiragana": "なか",
+    "englishTranslations": [
+      "inside, in",
+      "middle, among"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "中",
+      "meanings": [
+        "in",
+        "inside",
+        "middle",
+        "mean",
+        "center"
+      ],
+      "onReadings": [
+        "チュウ"
+      ],
+      "kunReadings": [
+        "なか",
+        "うち",
+        "あた.る"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園の中で友達と遊びました。",
+      "romaji": "Kouen no naka de tomodachi to asobimashita.",
+      "english": "I played with my friends in the park."
+    },
+    {
+      "japanese": "本は机の中にありますか？",
+      "romaji": "Hon wa tsukue no naka ni arimasu ka?",
+      "english": "Is the book inside the desk?"
+    }
+  ],
+  "synonyms": {
+    "word": "中",
+    "meaning": "inside, in",
+    "readings": [
+      "なか"
+    ],
+    "children": [
+      {
+        "word": "内",
+        "readings": [
+          "うち"
+        ],
+        "meaning": "inside, within",
+        "usage": "Formal; also 'one's home'",
+        "children": []
+      },
+      {
+        "word": "真ん中",
+        "readings": [
+          "まんなか"
+        ],
+        "meaning": "the very middle",
+        "usage": "The exact center",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "中",
+    "meaning": "inside, in",
+    "readings": [
+      "なか"
+    ],
+    "children": [
+      {
+        "word": "外",
+        "readings": [
+          "そと"
+        ],
+        "meaning": "outside",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "中",
+    "meaning": "inside, in",
+    "readings": [
+      "なか"
+    ],
+    "children": [
+      {
+        "word": "箱の中",
+        "readings": [
+          "はこのなか"
+        ],
+        "meaning": "inside the box",
+        "children": []
+      },
+      {
+        "word": "中に入る",
+        "readings": [
+          "なかにはいる"
+        ],
+        "meaning": "to go inside",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:38:15.559Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

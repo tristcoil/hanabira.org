@@ -1,0 +1,133 @@
+{
+  "word": "午後",
+  "reading": "ごご",
+  "english": "afternoon, p.m.",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_午後.mp3",
+  "jmdict": {
+    "original": "午後",
+    "hiragana": "ごご",
+    "englishTranslations": [
+      "afternoon, p.m."
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "午",
+      "meanings": [
+        "noon",
+        "sign of the horse",
+        "11AM-1PM",
+        "seventh sign of Chinese zodiac"
+      ],
+      "onReadings": [
+        "ゴ"
+      ],
+      "kunReadings": [
+        "うま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "後",
+      "meanings": [
+        "behind",
+        "back",
+        "later"
+      ],
+      "onReadings": [
+        "ゴ",
+        "コウ"
+      ],
+      "kunReadings": [
+        "のち",
+        "うし.ろ",
+        "うしろ",
+        "あと",
+        "おく.れる"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "午後に友達と公園に行きます。",
+      "romaji": "Gogo ni tomodachi to kōen ni ikimasu.",
+      "english": "I will go to the park with my friend in the afternoon."
+    }
+  ],
+  "synonyms": {
+    "word": "午後",
+    "meaning": "afternoon, p.m.",
+    "readings": [
+      "ごご"
+    ],
+    "children": [
+      {
+        "word": "昼",
+        "readings": [
+          "ひる"
+        ],
+        "meaning": "noon, daytime",
+        "usage": "Around midday",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "午後",
+    "meaning": "afternoon, p.m.",
+    "readings": [
+      "ごご"
+    ],
+    "children": [
+      {
+        "word": "午前",
+        "readings": [
+          "ごぜん"
+        ],
+        "meaning": "morning, a.m.",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "午後",
+    "meaning": "afternoon, p.m.",
+    "readings": [
+      "ごご"
+    ],
+    "children": [
+      {
+        "word": "午後三時",
+        "readings": [
+          "ごごさんじ"
+        ],
+        "meaning": "3 p.m.",
+        "children": []
+      },
+      {
+        "word": "午後から",
+        "readings": [
+          "ごごから"
+        ],
+        "meaning": "from the afternoon",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:19:57.857Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

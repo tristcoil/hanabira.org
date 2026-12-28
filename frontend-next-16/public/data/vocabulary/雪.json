@@ -1,0 +1,99 @@
+{
+  "word": "雪",
+  "reading": "ゆき",
+  "english": "snow",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_雪.mp3",
+  "jmdict": {
+    "original": "雪",
+    "hiragana": "ゆき",
+    "englishTranslations": [
+      "snow"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "雪",
+      "meanings": [
+        "snow"
+      ],
+      "onReadings": [
+        "セツ"
+      ],
+      "kunReadings": [
+        "ゆき"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今年の冬はたくさん雪が降った。",
+      "romaji": "Kono nen no fuyu wa takusan yuki ga futta.",
+      "english": "This winter, a lot of snow has fallen."
+    }
+  ],
+  "synonyms": {
+    "word": "雪",
+    "meaning": "snow",
+    "readings": [
+      "ゆき"
+    ],
+    "children": [
+      {
+        "word": "雨",
+        "readings": [
+          "あめ"
+        ],
+        "meaning": "rain",
+        "usage": "Rain rather than snow",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "雪",
+    "meaning": "snow",
+    "readings": [
+      "ゆき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "雪",
+    "meaning": "snow",
+    "readings": [
+      "ゆき"
+    ],
+    "children": [
+      {
+        "word": "雪が降る",
+        "readings": [
+          "ゆきがふる"
+        ],
+        "meaning": "it snows",
+        "children": []
+      },
+      {
+        "word": "雪だるま",
+        "readings": [
+          "ゆきだるま"
+        ],
+        "meaning": "snowman",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:35:00.689Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

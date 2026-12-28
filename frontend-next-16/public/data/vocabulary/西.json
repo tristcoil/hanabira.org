@@ -1,0 +1,111 @@
+{
+  "word": "西",
+  "reading": "にし",
+  "english": "west",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_西.mp3",
+  "jmdict": {
+    "original": "西",
+    "hiragana": "にし",
+    "englishTranslations": [
+      "west"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "西",
+      "meanings": [
+        "west",
+        "Spain"
+      ],
+      "onReadings": [
+        "セイ",
+        "サイ",
+        "ス"
+      ],
+      "kunReadings": [
+        "にし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は西の方に行ったと言われています。",
+      "romaji": "Kare wa nishi no hou ni itta to iwareteimasu.",
+      "english": "He is said to have gone to the west."
+    }
+  ],
+  "synonyms": {
+    "word": "西",
+    "meaning": "west",
+    "readings": [
+      "にし"
+    ],
+    "children": [
+      {
+        "word": "西口",
+        "readings": [
+          "にしぐち"
+        ],
+        "meaning": "west exit",
+        "usage": "The west exit of a station",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "西",
+    "meaning": "west",
+    "readings": [
+      "にし"
+    ],
+    "children": [
+      {
+        "word": "西の空",
+        "readings": [
+          "にしのそら"
+        ],
+        "meaning": "the western sky",
+        "children": []
+      },
+      {
+        "word": "西日本",
+        "readings": [
+          "にしにほん"
+        ],
+        "meaning": "western Japan",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:06:44.222Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "antonyms": {
+    "word": "西",
+    "meaning": "west",
+    "readings": [
+      "にし"
+    ],
+    "children": [
+      {
+        "word": "東",
+        "readings": [
+          "ひがし"
+        ],
+        "meaning": "east",
+        "children": []
+      }
+    ]
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "word": "授業",
+  "reading": "じゅぎょう",
+  "english": "class, lesson",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_授業.mp3",
+  "jmdict": {
+    "original": "授業",
+    "hiragana": "じゅぎょう",
+    "englishTranslations": [
+      "class, lesson"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "授",
+      "meanings": [
+        "impart",
+        "instruct",
+        "grant",
+        "confer"
+      ],
+      "onReadings": [
+        "ジュ"
+      ],
+      "kunReadings": [
+        "さず.ける",
+        "さず.かる"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "5"
+    },
+    {
+      "character": "業",
+      "meanings": [
+        "business",
+        "vocation",
+        "arts",
+        "performance"
+      ],
+      "onReadings": [
+        "ギョウ",
+        "ゴウ"
+      ],
+      "kunReadings": [
+        "わざ"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日の授業はとても面白かったです。",
+      "romaji": "Kyou no jugyou wa totemo omoshirokatta desu.",
+      "english": "Today's class was very interesting."
+    }
+  ],
+  "synonyms": {
+    "word": "授業",
+    "meaning": "class, lesson",
+    "readings": [
+      "じゅぎょう"
+    ],
+    "children": [
+      {
+        "word": "講義",
+        "readings": [
+          "こうぎ"
+        ],
+        "meaning": "lecture",
+        "usage": "University lecture",
+        "children": []
+      },
+      {
+        "word": "クラス",
+        "readings": [
+          "クラス"
+        ],
+        "meaning": "class",
+        "usage": "The group of students, or a class",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "授業",
+    "meaning": "class, lesson",
+    "readings": [
+      "じゅぎょう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "授業",
+    "meaning": "class, lesson",
+    "readings": [
+      "じゅぎょう"
+    ],
+    "children": [
+      {
+        "word": "授業に出る",
+        "readings": [
+          "じゅぎょうにでる"
+        ],
+        "meaning": "to attend class",
+        "children": []
+      },
+      {
+        "word": "授業が始まる",
+        "readings": [
+          "じゅぎょうがはじまる"
+        ],
+        "meaning": "class starts",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:01:32.908Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

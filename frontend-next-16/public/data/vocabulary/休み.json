@@ -1,0 +1,132 @@
+{
+  "word": "休み",
+  "reading": "やすみ",
+  "english": "rest, break",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_休み.mp3",
+  "jmdict": {
+    "original": "休み",
+    "hiragana": "やすみ",
+    "englishTranslations": [
+      "rest, break",
+      "holiday, day off",
+      "absence"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "休",
+      "meanings": [
+        "rest",
+        "day off",
+        "retire",
+        "sleep"
+      ],
+      "onReadings": [
+        "キュウ"
+      ],
+      "kunReadings": [
+        "やす.む",
+        "やす.まる",
+        "やす.める"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日は休みなので、友達と遊びます。",
+      "romaji": "Ashita wa yasumi na node, tomodachi to asobimasu.",
+      "english": "Tomorrow is a day off, so I will hang out with friends."
+    }
+  ],
+  "synonyms": {
+    "word": "休み",
+    "meaning": "rest, break",
+    "readings": [
+      "やすみ"
+    ],
+    "children": [
+      {
+        "word": "休日",
+        "readings": [
+          "きゅうじつ"
+        ],
+        "meaning": "holiday, day off",
+        "usage": "Formal",
+        "children": []
+      },
+      {
+        "word": "休憩",
+        "readings": [
+          "きゅうけい"
+        ],
+        "meaning": "break",
+        "usage": "A short rest during work",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "休み",
+    "meaning": "rest, break",
+    "readings": [
+      "やすみ"
+    ],
+    "children": [
+      {
+        "word": "仕事",
+        "readings": [
+          "しごと"
+        ],
+        "meaning": "work",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "休み",
+    "meaning": "rest, break",
+    "readings": [
+      "やすみ"
+    ],
+    "children": [
+      {
+        "word": "夏休み",
+        "readings": [
+          "なつやすみ"
+        ],
+        "meaning": "summer vacation",
+        "children": []
+      },
+      {
+        "word": "休みの日",
+        "readings": [
+          "やすみのひ"
+        ],
+        "meaning": "a day off",
+        "children": []
+      },
+      {
+        "word": "休みを取る",
+        "readings": [
+          "やすみをとる"
+        ],
+        "meaning": "to take time off",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:29:18.409Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

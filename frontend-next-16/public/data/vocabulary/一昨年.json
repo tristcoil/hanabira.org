@@ -1,0 +1,133 @@
+{
+  "word": "一昨年",
+  "reading": "おととし",
+  "english": "the year before last",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一昨年.mp3",
+  "jmdict": {
+    "original": "一昨年",
+    "hiragana": "おととし",
+    "englishTranslations": [
+      "the year before last"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "昨",
+      "meanings": [
+        "yesterday",
+        "previous"
+      ],
+      "onReadings": [
+        "サク"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "一昨年、私たちは素晴らしい旅行に行きました。",
+      "romaji": "Issakunen, watashitachi wa subarashii ryokou ni ikimashita.",
+      "english": "The year before last, we went on a wonderful trip."
+    }
+  ],
+  "synonyms": {
+    "word": "一昨年",
+    "meaning": "the year before last",
+    "readings": [
+      "おととし"
+    ],
+    "children": [
+      {
+        "word": "去年",
+        "readings": [
+          "きょねん"
+        ],
+        "meaning": "last year",
+        "usage": "One year back",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一昨年",
+    "meaning": "the year before last",
+    "readings": [
+      "おととし"
+    ],
+    "children": [
+      {
+        "word": "さ来年",
+        "readings": [
+          "さらいねん"
+        ],
+        "meaning": "the year after next",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "一昨年",
+    "meaning": "the year before last",
+    "readings": [
+      "おととし"
+    ],
+    "children": [
+      {
+        "word": "一昨年の夏",
+        "readings": [
+          "おととしのなつ"
+        ],
+        "meaning": "the summer of the year before last",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:56:32.800Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

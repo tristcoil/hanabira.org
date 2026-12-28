@@ -1,0 +1,114 @@
+{
+  "word": "暇",
+  "reading": "ひま",
+  "english": "free, not busy",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_暇.mp3",
+  "jmdict": {
+    "original": "暇",
+    "hiragana": "ひま",
+    "englishTranslations": [
+      "free, not busy",
+      "free time"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "暇",
+      "meanings": [
+        "spare time",
+        "rest",
+        "leisure",
+        "time",
+        "leave of absence"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "ひま",
+        "いとま"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は特に暇なので映画を見たいです。",
+      "romaji": "Kyou wa toku ni hima na node eiga o mitai desu.",
+      "english": "I'm especially free today, so I want to watch a movie."
+    }
+  ],
+  "synonyms": {
+    "word": "暇",
+    "meaning": "free, not busy",
+    "readings": [
+      "ひま"
+    ],
+    "children": [
+      {
+        "word": "休み",
+        "readings": [
+          "やすみ"
+        ],
+        "meaning": "time off",
+        "usage": "A day off; 暇 is having nothing to do",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "暇",
+    "meaning": "free, not busy",
+    "readings": [
+      "ひま"
+    ],
+    "children": [
+      {
+        "word": "忙しい",
+        "readings": [
+          "いそがしい"
+        ],
+        "meaning": "busy",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "暇",
+    "meaning": "free, not busy",
+    "readings": [
+      "ひま"
+    ],
+    "children": [
+      {
+        "word": "暇な時",
+        "readings": [
+          "ひまなとき"
+        ],
+        "meaning": "when you are free",
+        "children": []
+      },
+      {
+        "word": "暇がない",
+        "readings": [
+          "ひまがない"
+        ],
+        "meaning": "to have no time",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:31:00.994Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

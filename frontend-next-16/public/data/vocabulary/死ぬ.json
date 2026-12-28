@@ -1,0 +1,211 @@
+{
+  "word": "死ぬ",
+  "reading": "しぬ",
+  "english": "to die",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_死ぬ.mp3",
+  "jmdict": {
+    "original": "死ぬ",
+    "hiragana": "しぬ",
+    "englishTranslations": [
+      "to die"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "死",
+      "meanings": [
+        "death",
+        "die"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "し.ぬ",
+        "し.に-"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の犬は去年死にました。",
+      "romaji": "Watashi no inu wa kyonen shinimashita.",
+      "english": "My dog died last year."
+    }
+  ],
+  "synonyms": {
+    "word": "死ぬ",
+    "meaning": "to die",
+    "readings": [
+      "しぬ"
+    ],
+    "children": [
+      {
+        "word": "亡くなる",
+        "readings": [
+          "なくなる"
+        ],
+        "meaning": "to pass away",
+        "usage": "Polite way to say someone died",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "死ぬ",
+    "meaning": "to die",
+    "readings": [
+      "しぬ"
+    ],
+    "children": [
+      {
+        "word": "生まれる",
+        "readings": [
+          "うまれる"
+        ],
+        "meaning": "to be born",
+        "children": []
+      },
+      {
+        "word": "生きる",
+        "readings": [
+          "いきる"
+        ],
+        "meaning": "to live",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "死ぬ",
+    "readings": [
+      "しぬ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "死にます",
+        "readings": [
+          "しにます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "死にました",
+            "readings": [
+              "しにました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "死にません",
+            "readings": [
+              "しにません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "死にませんでした",
+            "readings": [
+              "しにませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "死ぬ",
+        "readings": [
+          "しぬ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "死んだ",
+            "readings": [
+              "しんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "死なない",
+            "readings": [
+              "しなない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "死ななかった",
+            "readings": [
+              "しななかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "死んで",
+        "readings": [
+          "しんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "死んでいる",
+            "readings": [
+              "しんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "死ねば",
+        "readings": [
+          "しねば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "死ぬ",
+    "meaning": "to die",
+    "readings": [
+      "しぬ"
+    ],
+    "children": [
+      {
+        "word": "病気で死ぬ",
+        "readings": [
+          "びょうきでしぬ"
+        ],
+        "meaning": "to die of illness",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:52:44.889Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

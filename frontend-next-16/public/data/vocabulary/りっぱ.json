@@ -1,0 +1,92 @@
+{
+  "word": "りっぱ",
+  "reading": "りっぱ",
+  "english": "splendid, fine, impressive",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_りっぱ.mp3",
+  "jmdict": {
+    "original": "立派",
+    "hiragana": "りっぱ",
+    "englishTranslations": [
+      "splendid, fine, impressive",
+      "respectable"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼の家はとてもりっぱで素敵です。",
+      "romaji": "Kare no ie wa totemo rippa de suteki desu.",
+      "english": "His house is very splendid and nice."
+    }
+  ],
+  "synonyms": {
+    "word": "りっぱ",
+    "meaning": "splendid, fine, impressive",
+    "readings": [
+      "りっぱ"
+    ],
+    "children": [
+      {
+        "word": "すばらしい",
+        "readings": [
+          "すばらしい"
+        ],
+        "meaning": "wonderful",
+        "usage": "Praise for anything; りっぱ suggests size, dignity or merit",
+        "children": []
+      },
+      {
+        "word": "えらい",
+        "readings": [
+          "えらい"
+        ],
+        "meaning": "admirable, great",
+        "usage": "Praises a person's conduct",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "りっぱ",
+    "meaning": "splendid, fine, impressive",
+    "readings": [
+      "りっぱ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "りっぱ",
+    "meaning": "splendid, fine, impressive",
+    "readings": [
+      "りっぱ"
+    ],
+    "children": [
+      {
+        "word": "りっぱな家",
+        "readings": [
+          "りっぱないえ"
+        ],
+        "meaning": "a splendid house",
+        "children": []
+      },
+      {
+        "word": "りっぱな人",
+        "readings": [
+          "りっぱなひと"
+        ],
+        "meaning": "a fine, respectable person",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:44:53.917Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

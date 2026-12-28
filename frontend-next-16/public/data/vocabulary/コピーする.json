@@ -1,0 +1,208 @@
+{
+  "word": "コピーする",
+  "reading": "コピーする",
+  "english": "to copy, to photocopy",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_コピーする.mp3",
+  "jmdict": {
+    "original": "コピーする",
+    "hiragana": "コピーする",
+    "englishTranslations": [
+      "to copy, to photocopy"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この書類を五枚コピーしてください。",
+      "romaji": "Kono shorui o gomai kopii shite kudasai.",
+      "english": "Please make five copies of this document."
+    }
+  ],
+  "synonyms": {
+    "word": "コピーする",
+    "meaning": "to copy, to photocopy",
+    "readings": [
+      "コピーする"
+    ],
+    "children": [
+      {
+        "word": "写す",
+        "readings": [
+          "うつす"
+        ],
+        "meaning": "to copy (by hand), to transcribe",
+        "usage": "Copying by writing it out",
+        "children": []
+      },
+      {
+        "word": "印刷する",
+        "readings": [
+          "いんさつする"
+        ],
+        "meaning": "to print",
+        "usage": "Printing from a file, not copying a page",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "コピーする",
+    "meaning": "to copy, to photocopy",
+    "readings": [
+      "コピーする"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "コピーする",
+    "readings": [
+      "コピーする"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "コピーします",
+        "readings": [
+          "コピーします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "コピーしました",
+            "readings": [
+              "コピーしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "コピーしません",
+            "readings": [
+              "コピーしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "コピーしませんでした",
+            "readings": [
+              "コピーしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "コピーする",
+        "readings": [
+          "コピーする"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "コピーした",
+            "readings": [
+              "コピーした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "コピーしない",
+            "readings": [
+              "コピーしない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "コピーしなかった",
+            "readings": [
+              "コピーしなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "コピーして",
+        "readings": [
+          "コピーして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "コピーしている",
+            "readings": [
+              "コピーしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "コピーできる",
+        "readings": [
+          "コピーできる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "コピーしよう",
+        "readings": [
+          "コピーしよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "コピーすれば",
+        "readings": [
+          "コピーすれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "コピーする",
+    "meaning": "to copy, to photocopy",
+    "readings": [
+      "コピーする"
+    ],
+    "children": [
+      {
+        "word": "書類をコピーする",
+        "readings": [
+          "しょるいをコピーする"
+        ],
+        "meaning": "to copy a document",
+        "children": []
+      },
+      {
+        "word": "コピー機",
+        "readings": [
+          "コピーき"
+        ],
+        "meaning": "photocopier",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:29:05.111Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

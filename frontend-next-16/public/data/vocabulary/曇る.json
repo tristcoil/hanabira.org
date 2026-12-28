@@ -1,0 +1,211 @@
+{
+  "word": "曇る",
+  "reading": "くもる",
+  "english": "to cloud over",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_曇る.mp3",
+  "jmdict": {
+    "original": "曇る",
+    "hiragana": "くもる",
+    "englishTranslations": [
+      "to cloud over",
+      "to fog up"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "曇",
+      "meanings": [
+        "cloudy weather",
+        "cloud up"
+      ],
+      "onReadings": [
+        "ドン"
+      ],
+      "kunReadings": [
+        "くも.る"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は空が曇っているので、雨が降るかも。",
+      "romaji": "Kyou wa sora ga kumotte iru node, ame ga furu kamo.",
+      "english": "Today the sky is cloudy, so it might rain."
+    }
+  ],
+  "synonyms": {
+    "word": "曇る",
+    "meaning": "to cloud over",
+    "readings": [
+      "くもる"
+    ],
+    "children": [
+      {
+        "word": "暗くなる",
+        "readings": [
+          "くらくなる"
+        ],
+        "meaning": "to get dark",
+        "usage": "Getting dark, not necessarily cloudy",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "曇る",
+    "meaning": "to cloud over",
+    "readings": [
+      "くもる"
+    ],
+    "children": [
+      {
+        "word": "晴れる",
+        "readings": [
+          "はれる"
+        ],
+        "meaning": "to clear up",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "曇る",
+    "readings": [
+      "くもる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "曇ります",
+        "readings": [
+          "くもります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "曇りました",
+            "readings": [
+              "くもりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "曇りません",
+            "readings": [
+              "くもりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "曇りませんでした",
+            "readings": [
+              "くもりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "曇る",
+        "readings": [
+          "くもる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "曇った",
+            "readings": [
+              "くもった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "曇らない",
+            "readings": [
+              "くもらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "曇らなかった",
+            "readings": [
+              "くもらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "曇って",
+        "readings": [
+          "くもって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "曇っている",
+            "readings": [
+              "くもっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "曇れば",
+        "readings": [
+          "くもれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "曇る",
+    "meaning": "to cloud over",
+    "readings": [
+      "くもる"
+    ],
+    "children": [
+      {
+        "word": "空が曇る",
+        "readings": [
+          "そらがくもる"
+        ],
+        "meaning": "the sky clouds over",
+        "children": []
+      },
+      {
+        "word": "めがねが曇る",
+        "readings": [
+          "めがねがくもる"
+        ],
+        "meaning": "glasses fog up",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:02:51.016Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

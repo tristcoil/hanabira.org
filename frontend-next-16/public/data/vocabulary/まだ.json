@@ -1,0 +1,92 @@
+{
+  "word": "まだ",
+  "reading": "まだ",
+  "english": "still",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_まだ.mp3",
+  "jmdict": {
+    "original": "未だ",
+    "hiragana": "まだ",
+    "englishTranslations": [
+      "still",
+      "not yet (with a negative)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "宿題はまだ終わっていません。",
+      "romaji": "Shukudai wa mada owatte imasen.",
+      "english": "I haven't finished my homework yet."
+    }
+  ],
+  "synonyms": {
+    "word": "まだ",
+    "meaning": "still",
+    "readings": [
+      "まだ"
+    ],
+    "children": [
+      {
+        "word": "いまだに",
+        "readings": [
+          "いまだに"
+        ],
+        "meaning": "still (even now)",
+        "usage": "Formal, often with surprise",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "まだ",
+    "meaning": "still",
+    "readings": [
+      "まだ"
+    ],
+    "children": [
+      {
+        "word": "もう",
+        "readings": [
+          "もう"
+        ],
+        "meaning": "already",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "まだ",
+    "meaning": "still",
+    "readings": [
+      "まだ"
+    ],
+    "children": [
+      {
+        "word": "まだです",
+        "readings": [
+          "まだです"
+        ],
+        "meaning": "not yet",
+        "children": []
+      },
+      {
+        "word": "まだ～ていない",
+        "readings": [
+          "まだ～ていない"
+        ],
+        "meaning": "have not ~ yet",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:03:56.629Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "word": "はく",
+  "reading": "はく",
+  "english": "to put on, to wear (shoes, trousers, skirts, socks)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_はく.mp3",
+  "jmdict": {
+    "original": "履く",
+    "hiragana": "はく",
+    "englishTranslations": [
+      "to put on, to wear (shoes, trousers, skirts, socks)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は新しい靴をはいて公園に行きました。",
+      "romaji": "Kare wa atarashii kutsu o haite kouen ni ikimashita.",
+      "english": "He wore new shoes and went to the park."
+    }
+  ],
+  "synonyms": {
+    "word": "はく",
+    "meaning": "to put on, to wear (shoes, trousers, skirts, socks)",
+    "readings": [
+      "はく"
+    ],
+    "children": [
+      {
+        "word": "着る",
+        "readings": [
+          "きる"
+        ],
+        "meaning": "to wear (upper body)",
+        "usage": "Shirts and coats; はく is for the lower body and feet",
+        "children": []
+      },
+      {
+        "word": "かぶる",
+        "readings": [
+          "かぶる"
+        ],
+        "meaning": "to put on (a hat)",
+        "usage": "For the head",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "はく",
+    "meaning": "to put on, to wear (shoes, trousers, skirts, socks)",
+    "readings": [
+      "はく"
+    ],
+    "children": [
+      {
+        "word": "脱ぐ",
+        "readings": [
+          "ぬぐ"
+        ],
+        "meaning": "to take off",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "はく",
+    "readings": [
+      "はく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "はきます",
+        "readings": [
+          "はきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "はきました",
+            "readings": [
+              "はきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "はきません",
+            "readings": [
+              "はきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "はきませんでした",
+            "readings": [
+              "はきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "はく",
+        "readings": [
+          "はく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "はいた",
+            "readings": [
+              "はいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "はかない",
+            "readings": [
+              "はかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "はかなかった",
+            "readings": [
+              "はかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "はいて",
+        "readings": [
+          "はいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "はいている",
+            "readings": [
+              "はいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "はける",
+        "readings": [
+          "はける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "はこう",
+        "readings": [
+          "はこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "はけば",
+        "readings": [
+          "はけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "はく",
+    "meaning": "to put on, to wear (shoes, trousers, skirts, socks)",
+    "readings": [
+      "はく"
+    ],
+    "children": [
+      {
+        "word": "靴をはく",
+        "readings": [
+          "くつをはく"
+        ],
+        "meaning": "to put on shoes",
+        "children": []
+      },
+      {
+        "word": "ズボンをはく",
+        "readings": [
+          "ズボンをはく"
+        ],
+        "meaning": "to wear trousers",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:04:05.185Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

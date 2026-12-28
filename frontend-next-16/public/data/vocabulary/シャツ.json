@@ -1,0 +1,92 @@
+{
+  "word": "シャツ",
+  "reading": "シャツ",
+  "english": "shirt",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_シャツ.mp3",
+  "jmdict": {
+    "original": "シャツ",
+    "hiragana": "シャツ",
+    "englishTranslations": [
+      "shirt",
+      "undershirt"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "このシャツはとても色がきれいです。",
+      "romaji": "Kono shatsu wa totemo iro ga kirei desu.",
+      "english": "This shirt has a very beautiful color."
+    }
+  ],
+  "synonyms": {
+    "word": "シャツ",
+    "meaning": "shirt",
+    "readings": [
+      "シャツ"
+    ],
+    "children": [
+      {
+        "word": "Tシャツ",
+        "readings": [
+          "ティーシャツ"
+        ],
+        "meaning": "T-shirt",
+        "usage": "A casual cotton shirt",
+        "children": []
+      },
+      {
+        "word": "ワイシャツ",
+        "readings": [
+          "ワイシャツ"
+        ],
+        "meaning": "dress shirt",
+        "usage": "A white business shirt",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "シャツ",
+    "meaning": "shirt",
+    "readings": [
+      "シャツ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "シャツ",
+    "meaning": "shirt",
+    "readings": [
+      "シャツ"
+    ],
+    "children": [
+      {
+        "word": "シャツを着る",
+        "readings": [
+          "シャツをきる"
+        ],
+        "meaning": "to put on a shirt",
+        "children": []
+      },
+      {
+        "word": "白いシャツ",
+        "readings": [
+          "しろいシャツ"
+        ],
+        "meaning": "a white shirt",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:59:31.494Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

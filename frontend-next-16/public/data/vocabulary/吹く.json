@@ -1,0 +1,221 @@
+{
+  "word": "吹く",
+  "reading": "ふく",
+  "english": "to blow (wind)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_吹く.mp3",
+  "jmdict": {
+    "original": "吹く",
+    "hiragana": "ふく",
+    "englishTranslations": [
+      "to blow (wind)",
+      "to blow (with the mouth), to play (a wind instrument)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "吹",
+      "meanings": [
+        "blow",
+        "breathe",
+        "puff",
+        "emit",
+        "smoke"
+      ],
+      "onReadings": [
+        "スイ"
+      ],
+      "kunReadings": [
+        "ふ.く"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "春になると風が優しく吹くことが多い。",
+      "romaji": "Haru ni naru to kaze ga yasashiku fuku koto ga ooi.",
+      "english": "In spring, the wind often blows gently."
+    }
+  ],
+  "synonyms": {
+    "word": "吹く",
+    "meaning": "to blow (wind)",
+    "readings": [
+      "ふく"
+    ],
+    "children": [
+      {
+        "word": "流れる",
+        "readings": [
+          "ながれる"
+        ],
+        "meaning": "to flow",
+        "usage": "Water or air moving along",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "吹く",
+    "meaning": "to blow (wind)",
+    "readings": [
+      "ふく"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "吹く",
+    "readings": [
+      "ふく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "吹きます",
+        "readings": [
+          "ふきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "吹きました",
+            "readings": [
+              "ふきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "吹きません",
+            "readings": [
+              "ふきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "吹きませんでした",
+            "readings": [
+              "ふきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "吹く",
+        "readings": [
+          "ふく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "吹いた",
+            "readings": [
+              "ふいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "吹かない",
+            "readings": [
+              "ふかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "吹かなかった",
+            "readings": [
+              "ふかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "吹いて",
+        "readings": [
+          "ふいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "吹いている",
+            "readings": [
+              "ふいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "吹ける",
+        "readings": [
+          "ふける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "吹こう",
+        "readings": [
+          "ふこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "吹けば",
+        "readings": [
+          "ふけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "吹く",
+    "meaning": "to blow (wind)",
+    "readings": [
+      "ふく"
+    ],
+    "children": [
+      {
+        "word": "風が吹く",
+        "readings": [
+          "かぜがふく"
+        ],
+        "meaning": "the wind blows",
+        "children": []
+      },
+      {
+        "word": "笛を吹く",
+        "readings": [
+          "ふえをふく"
+        ],
+        "meaning": "to play a flute",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:37:50.730Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

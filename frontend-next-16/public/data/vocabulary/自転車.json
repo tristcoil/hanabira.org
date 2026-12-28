@@ -1,0 +1,141 @@
+{
+  "word": "自転車",
+  "reading": "じてんしゃ",
+  "english": "bicycle",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_自転車.mp3",
+  "jmdict": {
+    "original": "自転車",
+    "hiragana": "じてんしゃ",
+    "englishTranslations": [
+      "bicycle"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "自",
+      "meanings": [
+        "oneself"
+      ],
+      "onReadings": [
+        "ジ",
+        "シ"
+      ],
+      "kunReadings": [
+        "みずか.ら",
+        "おの.ずから",
+        "おの.ずと"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "転",
+      "meanings": [
+        "revolve",
+        "turn around",
+        "change"
+      ],
+      "onReadings": [
+        "テン"
+      ],
+      "kunReadings": [
+        "ころ.がる",
+        "ころ.げる",
+        "ころ.がす",
+        "ころ.ぶ",
+        "まろ.ぶ",
+        "うたた",
+        "うつ.る",
+        "くる.めく"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "車",
+      "meanings": [
+        "car"
+      ],
+      "onReadings": [
+        "シャ"
+      ],
+      "kunReadings": [
+        "くるま"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎朝自転車で学校に行きます。",
+      "romaji": "Watashi wa mai asa jitensha de gakkou ni ikimasu.",
+      "english": "I go to school by bicycle every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "自転車",
+    "meaning": "bicycle",
+    "readings": [
+      "じてんしゃ"
+    ],
+    "children": [
+      {
+        "word": "バイク",
+        "readings": [
+          "バイク"
+        ],
+        "meaning": "motorbike",
+        "usage": "Has an engine",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "自転車",
+    "meaning": "bicycle",
+    "readings": [
+      "じてんしゃ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "自転車",
+    "meaning": "bicycle",
+    "readings": [
+      "じてんしゃ"
+    ],
+    "children": [
+      {
+        "word": "自転車に乗る",
+        "readings": [
+          "じてんしゃにのる"
+        ],
+        "meaning": "to ride a bicycle",
+        "children": []
+      },
+      {
+        "word": "自転車で行く",
+        "readings": [
+          "じてんしゃでいく"
+        ],
+        "meaning": "to go by bicycle",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:51:14.863Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

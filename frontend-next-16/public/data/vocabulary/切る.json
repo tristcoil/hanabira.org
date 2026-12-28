@@ -1,0 +1,237 @@
+{
+  "word": "切る",
+  "reading": "きる",
+  "english": "to cut",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_切る.mp3",
+  "jmdict": {
+    "original": "切る",
+    "hiragana": "きる",
+    "englishTranslations": [
+      "to cut",
+      "to turn off, to hang up"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "切",
+      "meanings": [
+        "cut",
+        "cutoff",
+        "be sharp"
+      ],
+      "onReadings": [
+        "セツ",
+        "サイ"
+      ],
+      "kunReadings": [
+        "き.る",
+        "-き.る",
+        "き.り",
+        "-き.り",
+        "-ぎ.り",
+        "き.れる",
+        "-き.れる",
+        "き.れ",
+        "-き.れ",
+        "-ぎ.れ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は野菜を素早く切るのが得意です。",
+      "romaji": "Kare wa yasai o subayaku kiru no ga tokui desu.",
+      "english": "He is good at quickly cutting vegetables."
+    }
+  ],
+  "synonyms": {
+    "word": "切る",
+    "meaning": "to cut",
+    "readings": [
+      "きる"
+    ],
+    "children": [
+      {
+        "word": "消す",
+        "readings": [
+          "けす"
+        ],
+        "meaning": "to turn off",
+        "usage": "For lights and devices; 切る for switches and calls",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "切る",
+    "meaning": "to cut",
+    "readings": [
+      "きる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "切る",
+    "readings": [
+      "きる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "切ります",
+        "readings": [
+          "きります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "切りました",
+            "readings": [
+              "きりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "切りません",
+            "readings": [
+              "きりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "切りませんでした",
+            "readings": [
+              "きりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "切る",
+        "readings": [
+          "きる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "切った",
+            "readings": [
+              "きった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "切らない",
+            "readings": [
+              "きらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "切らなかった",
+            "readings": [
+              "きらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "切って",
+        "readings": [
+          "きって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "切っている",
+            "readings": [
+              "きっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "切れる",
+        "readings": [
+          "きれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "切ろう",
+        "readings": [
+          "きろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "切れば",
+        "readings": [
+          "きれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "切る",
+    "meaning": "to cut",
+    "readings": [
+      "きる"
+    ],
+    "children": [
+      {
+        "word": "野菜を切る",
+        "readings": [
+          "やさいをきる"
+        ],
+        "meaning": "to cut vegetables",
+        "children": []
+      },
+      {
+        "word": "電話を切る",
+        "readings": [
+          "でんわをきる"
+        ],
+        "meaning": "to hang up the phone",
+        "children": []
+      },
+      {
+        "word": "髪を切る",
+        "readings": [
+          "かみをきる"
+        ],
+        "meaning": "to get a haircut",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:51:19.179Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

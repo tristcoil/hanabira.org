@@ -1,0 +1,130 @@
+{
+  "word": "結構",
+  "reading": "けっこう",
+  "english": "quite, fairly",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_結構.mp3",
+  "jmdict": {
+    "original": "結構",
+    "hiragana": "けっこう",
+    "englishTranslations": [
+      "quite, fairly",
+      "fine, good enough",
+      "no, thank you (けっこうです)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "結",
+      "meanings": [
+        "tie",
+        "bind",
+        "contract",
+        "join",
+        "organize",
+        "do up hair",
+        "fasten"
+      ],
+      "onReadings": [
+        "ケツ",
+        "ケチ"
+      ],
+      "kunReadings": [
+        "むす.ぶ",
+        "ゆ.う",
+        "ゆ.わえる"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "構",
+      "meanings": [
+        "posture",
+        "stance",
+        "appearance",
+        "build",
+        "set up"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "かま.える",
+        "かま.う"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この料理は結構おいしいと思います。",
+      "romaji": "Kono ryouri wa kekkou oishii to omoimasu.",
+      "english": "I think this dish is quite delicious."
+    }
+  ],
+  "synonyms": {
+    "word": "結構",
+    "meaning": "quite, fairly",
+    "readings": [
+      "けっこう"
+    ],
+    "children": [
+      {
+        "word": "かなり",
+        "readings": [
+          "かなり"
+        ],
+        "meaning": "considerably",
+        "usage": "Stronger than 結構 in the 'quite' sense",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "結構",
+    "meaning": "quite, fairly",
+    "readings": [
+      "けっこう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "結構",
+    "meaning": "quite, fairly",
+    "readings": [
+      "けっこう"
+    ],
+    "children": [
+      {
+        "word": "結構です",
+        "readings": [
+          "けっこうです"
+        ],
+        "meaning": "no, thank you; that's fine",
+        "children": []
+      },
+      {
+        "word": "結構おいしい",
+        "readings": [
+          "けっこうおいしい"
+        ],
+        "meaning": "pretty tasty",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:10:42.499Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,99 @@
+{
+  "word": "紙",
+  "reading": "かみ",
+  "english": "paper",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_紙.mp3",
+  "jmdict": {
+    "original": "紙",
+    "hiragana": "かみ",
+    "englishTranslations": [
+      "paper"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "紙",
+      "meanings": [
+        "paper"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "かみ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この紙にあなたの名前を書いてください。",
+      "romaji": "Kono kami ni anata no namae o kaite kudasai.",
+      "english": "Please write your name on this paper."
+    }
+  ],
+  "synonyms": {
+    "word": "紙",
+    "meaning": "paper",
+    "readings": [
+      "かみ"
+    ],
+    "children": [
+      {
+        "word": "ノート",
+        "readings": [
+          "ノート"
+        ],
+        "meaning": "notebook",
+        "usage": "Bound paper",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "紙",
+    "meaning": "paper",
+    "readings": [
+      "かみ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "紙",
+    "meaning": "paper",
+    "readings": [
+      "かみ"
+    ],
+    "children": [
+      {
+        "word": "紙に書く",
+        "readings": [
+          "かみにかく"
+        ],
+        "meaning": "to write on paper",
+        "children": []
+      },
+      {
+        "word": "一枚の紙",
+        "readings": [
+          "いちまいのかみ"
+        ],
+        "meaning": "a sheet of paper",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:29:10.594Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

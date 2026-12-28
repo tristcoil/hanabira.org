@@ -1,0 +1,100 @@
+{
+  "word": "だんだん",
+  "reading": "だんだん",
+  "english": "gradually, little by little",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_だんだん.mp3",
+  "jmdict": {
+    "original": "段々",
+    "hiragana": "だんだん",
+    "englishTranslations": [
+      "gradually, little by little"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "だんだん寒くなってきましたね。",
+      "romaji": "Dandan samukunatte kimashita ne.",
+      "english": "It's gradually getting colder, isn't it?"
+    }
+  ],
+  "synonyms": {
+    "word": "だんだん",
+    "meaning": "gradually, little by little",
+    "readings": [
+      "だんだん"
+    ],
+    "children": [
+      {
+        "word": "少しずつ",
+        "readings": [
+          "すこしずつ"
+        ],
+        "meaning": "little by little",
+        "usage": "Stresses small steps",
+        "children": []
+      },
+      {
+        "word": "どんどん",
+        "readings": [
+          "どんどん"
+        ],
+        "meaning": "rapidly, more and more",
+        "usage": "Fast, steady change",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "だんだん",
+    "meaning": "gradually, little by little",
+    "readings": [
+      "だんだん"
+    ],
+    "children": [
+      {
+        "word": "だんだん寒くなる",
+        "readings": [
+          "だんだんさむくなる"
+        ],
+        "meaning": "to gradually get colder",
+        "children": []
+      },
+      {
+        "word": "だんだん分かる",
+        "readings": [
+          "だんだんわかる"
+        ],
+        "meaning": "to gradually understand",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:05:43.876Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "antonyms": {
+    "word": "だんだん",
+    "meaning": "gradually, little by little",
+    "readings": [
+      "だんだん"
+    ],
+    "children": [
+      {
+        "word": "急に",
+        "readings": [
+          "きゅうに"
+        ],
+        "meaning": "suddenly",
+        "children": []
+      }
+    ]
+  }
+}

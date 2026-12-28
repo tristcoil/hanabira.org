@@ -1,0 +1,254 @@
+[
+  {
+    "id": "fuji",
+    "text": "ふじさん"
+  },
+  {
+    "id": "yama",
+    "text": "やま"
+  },
+  {
+    "id": "pagoda",
+    "text": "ごじゅうのとう"
+  },
+  {
+    "id": "house",
+    "text": "いえ"
+  },
+  {
+    "id": "sugi",
+    "text": "すぎ"
+  },
+  {
+    "id": "river",
+    "text": "かわ"
+  },
+  {
+    "id": "bridge",
+    "text": "たいこばし"
+  },
+  {
+    "id": "sakura",
+    "text": "さくら"
+  },
+  {
+    "id": "matsu",
+    "text": "まつ"
+  },
+  {
+    "id": "torii",
+    "text": "とりい"
+  },
+  {
+    "id": "lantern",
+    "text": "とうろう"
+  },
+  {
+    "id": "fox",
+    "text": "きつね"
+  },
+  {
+    "id": "stones",
+    "text": "とびいし"
+  },
+  {
+    "id": "azalea",
+    "text": "つつじ"
+  },
+  {
+    "id": "petals",
+    "text": "はなびら"
+  },
+  {
+    "id": "bamboo",
+    "text": "たけ"
+  },
+  {
+    "id": "nanohana",
+    "text": "なのはな"
+  },
+  {
+    "id": "sun",
+    "text": "たいよう"
+  },
+  {
+    "id": "cloud",
+    "text": "くも"
+  },
+  {
+    "id": "crane",
+    "text": "おりづる"
+  },
+  {
+    "id": "moon",
+    "text": "つき"
+  },
+  {
+    "id": "star",
+    "text": "ほし"
+  },
+  {
+    "id": "chochin",
+    "text": "ちょうちん"
+  },
+  {
+    "id": "hanko",
+    "text": "はな"
+  },
+  {
+    "id": "story-01",
+    "text": "あめが ふって います。でも、はれて います。"
+  },
+  {
+    "id": "story-02",
+    "text": "しろい きつねが います。"
+  },
+  {
+    "id": "story-02-q",
+    "text": "きつねわ どこですか？"
+  },
+  {
+    "id": "story-03",
+    "text": "あかい とりいも あります。"
+  },
+  {
+    "id": "story-03-q",
+    "text": "とりいわ どれですか？"
+  },
+  {
+    "id": "story-04",
+    "text": "きつねわ とりいの まえに います。"
+  },
+  {
+    "id": "story-05",
+    "text": "きつねわ とうろうの よこに いきます。"
+  },
+  {
+    "id": "story-05-q",
+    "text": "きつねわ どこに いますか？"
+  },
+  {
+    "id": "story-05-a",
+    "text": "とうろうの よこ"
+  },
+  {
+    "id": "story-05-b",
+    "text": "とりいの うえ"
+  },
+  {
+    "id": "story-05-c",
+    "text": "はしの うえ"
+  },
+  {
+    "id": "story-06",
+    "text": "きつねわ つつじの うしろに かくれます。"
+  },
+  {
+    "id": "story-06-q",
+    "text": "きつねわ どこですか？"
+  },
+  {
+    "id": "story-07",
+    "text": "よるに なりました。つきが でて います。"
+  },
+  {
+    "id": "story-07-q",
+    "text": "つきわ どれですか？"
+  },
+  {
+    "id": "story-08",
+    "text": "やまの うえに あかりが ならんで います。"
+  },
+  {
+    "id": "story-08-q",
+    "text": "あかりわ どこに ありますか？"
+  },
+  {
+    "id": "story-08-a",
+    "text": "やまの うえ"
+  },
+  {
+    "id": "story-08-b",
+    "text": "かわの なか"
+  },
+  {
+    "id": "story-08-c",
+    "text": "はしの した"
+  },
+  {
+    "id": "story-09",
+    "text": "きつねが でて きました。しろい きつねわ およめさんです！"
+  },
+  {
+    "id": "story-10",
+    "text": "きつねわ やまえ かえります。おしまい。"
+  },
+  {
+    "id": "sw-ame",
+    "text": "あめ"
+  },
+  {
+    "id": "sw-hareru",
+    "text": "はれる"
+  },
+  {
+    "id": "sw-shiroi",
+    "text": "しろい"
+  },
+  {
+    "id": "sw-kitsune",
+    "text": "きつね"
+  },
+  {
+    "id": "sw-akai",
+    "text": "あかい"
+  },
+  {
+    "id": "sw-torii",
+    "text": "とりい"
+  },
+  {
+    "id": "sw-mae",
+    "text": "まえ"
+  },
+  {
+    "id": "sw-toro",
+    "text": "とうろう"
+  },
+  {
+    "id": "sw-yoko",
+    "text": "よこ"
+  },
+  {
+    "id": "sw-ushiro",
+    "text": "うしろ"
+  },
+  {
+    "id": "sw-kakureru",
+    "text": "かくれる"
+  },
+  {
+    "id": "sw-yoru",
+    "text": "よる"
+  },
+  {
+    "id": "sw-tsuki",
+    "text": "つき"
+  },
+  {
+    "id": "sw-akari",
+    "text": "あかり"
+  },
+  {
+    "id": "sw-narabu",
+    "text": "ならぶ"
+  },
+  {
+    "id": "sw-oyomesan",
+    "text": "およめさん"
+  },
+  {
+    "id": "sw-kaeru",
+    "text": "かえる"
+  }
+]

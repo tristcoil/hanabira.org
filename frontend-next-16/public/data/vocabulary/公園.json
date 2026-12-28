@@ -1,0 +1,130 @@
+{
+  "word": "公園",
+  "reading": "こうえん",
+  "english": "park",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_公園.mp3",
+  "jmdict": {
+    "original": "公園",
+    "hiragana": "こうえん",
+    "englishTranslations": [
+      "park"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "公",
+      "meanings": [
+        "public",
+        "prince",
+        "official",
+        "governmental"
+      ],
+      "onReadings": [
+        "コウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "おおやけ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "2",
+      "grade": "2"
+    },
+    {
+      "character": "園",
+      "meanings": [
+        "park",
+        "garden",
+        "yard",
+        "farm"
+      ],
+      "onReadings": [
+        "エン"
+      ],
+      "kunReadings": [
+        "その"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "子供たちは公園で遊ぶのが大好きです。",
+      "romaji": "Kodomotachi wa kōen de asobu no ga daisuki desu.",
+      "english": "The children love to play in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "公園",
+    "meaning": "park",
+    "readings": [
+      "こうえん"
+    ],
+    "children": [
+      {
+        "word": "庭",
+        "readings": [
+          "にわ"
+        ],
+        "meaning": "garden, yard",
+        "usage": "Private, belonging to a house",
+        "children": []
+      },
+      {
+        "word": "広場",
+        "readings": [
+          "ひろば"
+        ],
+        "meaning": "square, plaza",
+        "usage": "An open public space",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "公園",
+    "meaning": "park",
+    "readings": [
+      "こうえん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "公園",
+    "meaning": "park",
+    "readings": [
+      "こうえん"
+    ],
+    "children": [
+      {
+        "word": "公園で遊ぶ",
+        "readings": [
+          "こうえんであそぶ"
+        ],
+        "meaning": "to play in the park",
+        "children": []
+      },
+      {
+        "word": "公園を散歩する",
+        "readings": [
+          "こうえんをさんぽする"
+        ],
+        "meaning": "to walk in the park",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:14:33.652Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

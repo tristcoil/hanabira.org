@@ -1,0 +1,132 @@
+{
+  "word": "来年",
+  "reading": "らいねん",
+  "english": "next year",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_来年.mp3",
+  "jmdict": {
+    "original": "来年",
+    "hiragana": "らいねん",
+    "englishTranslations": [
+      "next year"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "来",
+      "meanings": [
+        "come",
+        "due",
+        "next",
+        "cause",
+        "become"
+      ],
+      "onReadings": [
+        "ライ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "く.る",
+        "きた.る",
+        "きた.す",
+        "き.たす",
+        "き.たる",
+        "き",
+        "こ"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "来年、友達と旅行に行く予定です。",
+      "romaji": "Rainen, tomodachi to ryokou ni iku yotei desu.",
+      "english": "Next year, I plan to travel with my friends."
+    },
+    {
+      "japanese": "来年、私は新しい仕事を始めます。",
+      "romaji": "Rainen, watashi wa atarashii shigoto o hajimemasu.",
+      "english": "Next year, I will start a new job."
+    }
+  ],
+  "synonyms": {
+    "word": "来年",
+    "meaning": "next year",
+    "readings": [
+      "らいねん"
+    ],
+    "children": [
+      {
+        "word": "さ来年",
+        "readings": [
+          "さらいねん"
+        ],
+        "meaning": "the year after next",
+        "usage": "Two years ahead",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "来年",
+    "meaning": "next year",
+    "readings": [
+      "らいねん"
+    ],
+    "children": [
+      {
+        "word": "去年",
+        "readings": [
+          "きょねん"
+        ],
+        "meaning": "last year",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "来年",
+    "meaning": "next year",
+    "readings": [
+      "らいねん"
+    ],
+    "children": [
+      {
+        "word": "来年の春",
+        "readings": [
+          "らいねんのはる"
+        ],
+        "meaning": "next spring",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:42:59.172Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

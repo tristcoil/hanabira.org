@@ -1,0 +1,108 @@
+{
+  "word": "猫",
+  "reading": "ねこ",
+  "english": "cat",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_猫.mp3",
+  "jmdict": {
+    "original": "猫",
+    "hiragana": "ねこ",
+    "englishTranslations": [
+      "cat"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "猫",
+      "meanings": [
+        "cat"
+      ],
+      "onReadings": [
+        "ビョウ"
+      ],
+      "kunReadings": [
+        "ねこ"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の猫は毎朝私を起こします。",
+      "romaji": "Watashi no neko wa mai asa watashi o okoshimasu.",
+      "english": "My cat wakes me up every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "猫",
+    "meaning": "cat",
+    "readings": [
+      "ねこ"
+    ],
+    "children": [
+      {
+        "word": "子猫",
+        "readings": [
+          "こねこ"
+        ],
+        "meaning": "kitten",
+        "usage": "A young cat",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "猫",
+    "meaning": "cat",
+    "readings": [
+      "ねこ"
+    ],
+    "children": [
+      {
+        "word": "犬",
+        "readings": [
+          "いぬ"
+        ],
+        "meaning": "dog",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "猫",
+    "meaning": "cat",
+    "readings": [
+      "ねこ"
+    ],
+    "children": [
+      {
+        "word": "猫を飼う",
+        "readings": [
+          "ねこをかう"
+        ],
+        "meaning": "to keep a cat",
+        "children": []
+      },
+      {
+        "word": "猫が好き",
+        "readings": [
+          "ねこがすき"
+        ],
+        "meaning": "to like cats",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:54:59.131Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

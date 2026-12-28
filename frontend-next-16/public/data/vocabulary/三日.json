@@ -1,0 +1,124 @@
+{
+  "word": "三日",
+  "reading": "みっか",
+  "english": "the third day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_三日.mp3",
+  "jmdict": {
+    "original": "三日",
+    "hiragana": "みっか",
+    "englishTranslations": [
+      "the third day of the month",
+      "three days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "三",
+      "meanings": [
+        "three"
+      ],
+      "onReadings": [
+        "サン",
+        "ゾウ"
+      ],
+      "kunReadings": [
+        "み",
+        "み.つ",
+        "みっ.つ"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "三日後に友達と会う予定です。",
+      "romaji": "Mikkagō ni tomodachi to au yotei desu.",
+      "english": "I plan to meet my friend in three days."
+    }
+  ],
+  "synonyms": {
+    "word": "三日",
+    "meaning": "the third day of the month",
+    "readings": [
+      "みっか"
+    ],
+    "children": [
+      {
+        "word": "三日間",
+        "readings": [
+          "みっかかん"
+        ],
+        "meaning": "for three days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "三日",
+    "meaning": "the third day of the month",
+    "readings": [
+      "みっか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "三日",
+    "meaning": "the third day of the month",
+    "readings": [
+      "みっか"
+    ],
+    "children": [
+      {
+        "word": "三日後",
+        "readings": [
+          "みっかご"
+        ],
+        "meaning": "three days later",
+        "children": []
+      },
+      {
+        "word": "五月三日",
+        "readings": [
+          "ごがつみっか"
+        ],
+        "meaning": "May 3rd",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:13:33.219Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

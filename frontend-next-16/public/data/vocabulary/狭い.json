@@ -1,0 +1,115 @@
+{
+  "word": "狭い",
+  "reading": "せまい",
+  "english": "narrow, small (space), cramped",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_狭い.mp3",
+  "jmdict": {
+    "original": "狭い",
+    "hiragana": "せまい",
+    "englishTranslations": [
+      "narrow, small (space), cramped"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "狭",
+      "meanings": [
+        "cramped",
+        "narrow",
+        "contract",
+        "tight"
+      ],
+      "onReadings": [
+        "キョウ",
+        "コウ"
+      ],
+      "kunReadings": [
+        "せま.い",
+        "せば.める",
+        "せば.まる",
+        "さ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の部屋はとても狭いです。",
+      "romaji": "Watashi no heya wa totemo semai desu.",
+      "english": "My room is very small."
+    }
+  ],
+  "synonyms": {
+    "word": "狭い",
+    "meaning": "narrow, small (space), cramped",
+    "readings": [
+      "せまい"
+    ],
+    "children": [
+      {
+        "word": "小さい",
+        "readings": [
+          "ちいさい"
+        ],
+        "meaning": "small",
+        "usage": "Overall size, not area",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "狭い",
+    "meaning": "narrow, small (space), cramped",
+    "readings": [
+      "せまい"
+    ],
+    "children": [
+      {
+        "word": "広い",
+        "readings": [
+          "ひろい"
+        ],
+        "meaning": "spacious, wide",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "狭い",
+    "meaning": "narrow, small (space), cramped",
+    "readings": [
+      "せまい"
+    ],
+    "children": [
+      {
+        "word": "狭い部屋",
+        "readings": [
+          "せまいへや"
+        ],
+        "meaning": "a small room",
+        "children": []
+      },
+      {
+        "word": "狭い道",
+        "readings": [
+          "せまいみち"
+        ],
+        "meaning": "a narrow road",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:23:17.028Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

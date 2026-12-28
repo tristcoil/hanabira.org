@@ -1,0 +1,101 @@
+{
+  "word": "たいへん",
+  "reading": "たいへん",
+  "english": "hard, tough, terrible",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_たいへん.mp3",
+  "jmdict": {
+    "original": "大変",
+    "hiragana": "たいへん",
+    "englishTranslations": [
+      "hard, tough, terrible",
+      "very, greatly"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "今日は仕事がたいへんでしたが、頑張りました。",
+      "romaji": "Kyou wa shigoto ga taihen deshita ga, ganbarimashita.",
+      "english": "Today was very tough at work, but I did my best."
+    }
+  ],
+  "synonyms": {
+    "word": "たいへん",
+    "meaning": "hard, tough, terrible",
+    "readings": [
+      "たいへん"
+    ],
+    "children": [
+      {
+        "word": "むずかしい",
+        "readings": [
+          "むずかしい"
+        ],
+        "meaning": "difficult",
+        "usage": "About difficulty; たいへん is about effort or trouble",
+        "children": []
+      },
+      {
+        "word": "とても",
+        "readings": [
+          "とても"
+        ],
+        "meaning": "very",
+        "usage": "The adverb sense, more casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "たいへん",
+    "meaning": "hard, tough, terrible",
+    "readings": [
+      "たいへん"
+    ],
+    "children": [
+      {
+        "word": "楽",
+        "readings": [
+          "らく"
+        ],
+        "meaning": "easy, comfortable",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "たいへん",
+    "meaning": "hard, tough, terrible",
+    "readings": [
+      "たいへん"
+    ],
+    "children": [
+      {
+        "word": "たいへんですね",
+        "readings": [
+          "たいへんですね"
+        ],
+        "meaning": "that must be hard",
+        "children": []
+      },
+      {
+        "word": "たいへんな仕事",
+        "readings": [
+          "たいへんなしごと"
+        ],
+        "meaning": "a tough job",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:40:06.219Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

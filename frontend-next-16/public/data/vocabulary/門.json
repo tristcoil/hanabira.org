@@ -1,0 +1,110 @@
+{
+  "word": "門",
+  "reading": "もん",
+  "english": "gate",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_門.mp3",
+  "jmdict": {
+    "original": "門",
+    "hiragana": "もん",
+    "englishTranslations": [
+      "gate"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "門",
+      "meanings": [
+        "gate",
+        "counter for cannons"
+      ],
+      "onReadings": [
+        "モン"
+      ],
+      "kunReadings": [
+        "かど",
+        "と"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は公園の門を通って入ってきた。",
+      "romaji": "Kare wa kōen no mon o tootte haitte kita.",
+      "english": "He came in through the park's gate."
+    }
+  ],
+  "synonyms": {
+    "word": "門",
+    "meaning": "gate",
+    "readings": [
+      "もん"
+    ],
+    "children": [
+      {
+        "word": "入口",
+        "readings": [
+          "いりぐち"
+        ],
+        "meaning": "entrance",
+        "usage": "The way in",
+        "children": []
+      },
+      {
+        "word": "ドア",
+        "readings": [
+          "ドア"
+        ],
+        "meaning": "door",
+        "usage": "A door rather than a gate",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "門",
+    "meaning": "gate",
+    "readings": [
+      "もん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "門",
+    "meaning": "gate",
+    "readings": [
+      "もん"
+    ],
+    "children": [
+      {
+        "word": "門を開ける",
+        "readings": [
+          "もんをあける"
+        ],
+        "meaning": "to open the gate",
+        "children": []
+      },
+      {
+        "word": "正門",
+        "readings": [
+          "せいもん"
+        ],
+        "meaning": "main gate",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:26:09.956Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

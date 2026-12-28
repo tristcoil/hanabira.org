@@ -1,0 +1,246 @@
+{
+  "word": "来る",
+  "reading": "くる",
+  "english": "to come",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_来る.mp3",
+  "jmdict": {
+    "original": "来る",
+    "hiragana": "くる",
+    "englishTranslations": [
+      "to come",
+      "to arrive"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "来",
+      "meanings": [
+        "come",
+        "due",
+        "next",
+        "cause",
+        "become"
+      ],
+      "onReadings": [
+        "ライ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "く.る",
+        "きた.る",
+        "きた.す",
+        "き.たす",
+        "き.たる",
+        "き",
+        "こ"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達が家に来ると聞きました。",
+      "romaji": "Tomodachi ga ie ni kuru to kikimashita.",
+      "english": "I heard that my friend is coming to my house."
+    }
+  ],
+  "synonyms": {
+    "word": "来る",
+    "meaning": "to come",
+    "readings": [
+      "くる"
+    ],
+    "children": [
+      {
+        "word": "いらっしゃる",
+        "readings": [
+          "いらっしゃる"
+        ],
+        "meaning": "to come (honorific)",
+        "usage": "Respectful form",
+        "children": []
+      },
+      {
+        "word": "着く",
+        "readings": [
+          "つく"
+        ],
+        "meaning": "to arrive",
+        "usage": "Reaching the destination",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "来る",
+    "meaning": "to come",
+    "readings": [
+      "くる"
+    ],
+    "children": [
+      {
+        "word": "行く",
+        "readings": [
+          "いく"
+        ],
+        "meaning": "to go",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "来る",
+    "readings": [
+      "くる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "来ます",
+        "readings": [
+          "きます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "来ました",
+            "readings": [
+              "きました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "来ません",
+            "readings": [
+              "きません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "来ませんでした",
+            "readings": [
+              "きませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "来る",
+        "readings": [
+          "くる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "来た",
+            "readings": [
+              "きた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "来ない",
+            "readings": [
+              "こない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "来なかった",
+            "readings": [
+              "こなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "来て",
+        "readings": [
+          "きて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "来ている",
+            "readings": [
+              "きている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "来られる",
+        "readings": [
+          "こられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "来よう",
+        "readings": [
+          "こよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "来れば",
+        "readings": [
+          "くれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "来る",
+    "meaning": "to come",
+    "readings": [
+      "くる"
+    ],
+    "children": [
+      {
+        "word": "日本に来る",
+        "readings": [
+          "にほんにくる"
+        ],
+        "meaning": "to come to Japan",
+        "children": []
+      },
+      {
+        "word": "春が来る",
+        "readings": [
+          "はるがくる"
+        ],
+        "meaning": "spring comes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:05:39.821Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

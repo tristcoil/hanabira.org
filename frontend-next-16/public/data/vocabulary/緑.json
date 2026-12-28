@@ -1,0 +1,101 @@
+{
+  "word": "緑",
+  "reading": "みどり",
+  "english": "green",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_緑.mp3",
+  "jmdict": {
+    "original": "緑",
+    "hiragana": "みどり",
+    "englishTranslations": [
+      "green",
+      "greenery"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "緑",
+      "meanings": [
+        "green"
+      ],
+      "onReadings": [
+        "リョク",
+        "ロク"
+      ],
+      "kunReadings": [
+        "みどり"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園の緑がとてもきれいです。",
+      "romaji": "Kouen no midori ga totemo kirei desu.",
+      "english": "The greenery in the park is very beautiful."
+    }
+  ],
+  "synonyms": {
+    "word": "緑",
+    "meaning": "green",
+    "readings": [
+      "みどり"
+    ],
+    "children": [
+      {
+        "word": "青",
+        "readings": [
+          "あお"
+        ],
+        "meaning": "blue (also traffic-light green)",
+        "usage": "Used for green lights and fresh vegetables",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "緑",
+    "meaning": "green",
+    "readings": [
+      "みどり"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "緑",
+    "meaning": "green",
+    "readings": [
+      "みどり"
+    ],
+    "children": [
+      {
+        "word": "緑色",
+        "readings": [
+          "みどりいろ"
+        ],
+        "meaning": "green (color)",
+        "children": []
+      },
+      {
+        "word": "緑が多い",
+        "readings": [
+          "みどりがおおい"
+        ],
+        "meaning": "lots of greenery",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:14:38.751Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

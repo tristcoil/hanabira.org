@@ -1,0 +1,169 @@
+{
+  "key": "jlpt_n4_reading_04",
+  "title": "My Part-time Job",
+  "titleRomaji": "Watashi no Arubaito",
+  "titleJp": "私のアルバイト",
+  "p_tag": "jlpt_n4",
+  "s_tag": "work",
+  "shortDescription": "An elementary story about a student's convenience-store job. Practices 〜なければなりません (must), 〜てもいい (may), 〜ようになる (change), and 〜方 (way of doing).",
+  "shortDescriptionRomaji": "Konbini de arubaito wo suru daigakusei no hanashi desu.",
+  "shortDescriptionJp": "コンビニでアルバイトをする大学生の話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_04/jlpt_n4_reading_04_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_04/jlpt_n4_reading_04_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_04/jlpt_n4_reading_04_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_04/jlpt_n4_reading_04_en_full.mp3",
+  "japaneseText": [
+    "私は大学生で、コンビニでアルバイトをしています。週に三回、夕方から夜まで働きます。仕事は少し大変ですが、おもしろいです。お客さんと話すのが好きです。",
+    "店では、いつも元気にあいさつをしなければなりません。仕事の前に、制服に着がえます。レジの使い方は、すぐに覚えました。困ったときは、店長に聞いてもいいです。",
+    "最初は、レジを打つのがおそかったです。でも、今は速くできるようになりました。お客さんに「ありがとう」と言われると、うれしいです。",
+    "アルバイトのお金は、貯金しています。来年、そのお金で旅行に行きたいです。アルバイトから、たくさんのことを学びました。"
+  ],
+  "romanizedText": [
+    "Watashi wa daigakusei de, konbini de arubaito wo shite imasu. Shuu ni sankai, yuugata kara yoru made hatarakimasu. Shigoto wa sukoshi taihen desu ga, omoshiroi desu. Okyakusan to hanasu no ga suki desu.",
+    "Mise de wa, itsumo genki ni aisatsu wo shinakereba narimasen. Shigoto no mae ni, seifuku ni kigaemasu. Reji no tsukaikata wa, sugu ni oboemashita. Komatta toki wa, tenchou ni kiite mo ii desu.",
+    "Saisho wa, reji wo utsu no ga osokatta desu. Demo, ima wa hayaku dekiru you ni narimashita. Okyakusan ni 'arigatou' to iwareru to, ureshii desu.",
+    "Arubaito no okane wa, chokin shite imasu. Rainen, sono okane de ryokou ni ikitai desu. Arubaito kara, takusan no koto wo manabimashita."
+  ],
+  "englishTranslation": [
+    "I am a university student and work part-time at a convenience store. Three times a week, I work from evening until night. The work is a little tough, but it is interesting. I like talking with customers.",
+    "At the store, I always have to greet people cheerfully. Before work, I change into my uniform. I learned how to use the register quickly. When I'm in trouble, I may ask the manager.",
+    "At first, I was slow at ringing up the register. But now I have become able to do it fast. When customers say 'thank you' to me, I am happy.",
+    "I am saving the money from my part-time job. Next year, I want to go on a trip with that money. I have learned many things from my part-time job."
+  ],
+  "readingVocabulary": [
+    "大学生 (だいがくせい) - Daigakusei - University student",
+    "アルバイト (あるばいと) - Arubaito - Part-time job",
+    "働きます (はたらきます) - Hatarakimasu - To work",
+    "大変 (たいへん) - Taihen - Tough, hard",
+    "お客さん (おきゃくさん) - Okyakusan - Customer",
+    "制服 (せいふく) - Seifuku - Uniform",
+    "覚えます (おぼえます) - Oboemasu - To learn, memorize",
+    "店長 (てんちょう) - Tenchou - Store manager",
+    "貯金 (ちょきん) - Chokin - Savings",
+    "学びます (まなびます) - Manabimasu - To learn"
+  ],
+  "readingVocabularyEn": [
+    "university student (大学生) - I am a university student. A person studying at a university.",
+    "part-time job (アルバイト) - I work part-time at a convenience store. Temporary paid work.",
+    "to work (働きます) - I work from evening until night. To do a job.",
+    "tough (大変) - The work is a little tough. Hard and demanding.",
+    "customer (お客さん) - I like talking with customers. A person who buys things.",
+    "uniform (制服) - Before work, I change into my uniform. Clothes worn for a job.",
+    "to learn (覚えます) - I learned the register quickly. To remember or master something.",
+    "store manager (店長) - I may ask the manager. The person in charge of a shop.",
+    "savings (貯金) - I am saving the money. Money kept for later use.",
+    "to learn (学びます) - I learned many things from my job. To gain knowledge or skill."
+  ],
+  "readingGrammar": [
+    "〜なければなりません - nakereba narimasen - Expresses obligation ('must'). Example: あいさつをしなければなりません (I must greet people).",
+    "〜てもいいです - te mo ii desu - Gives permission ('may'). Example: 店長に聞いてもいいです (You may ask the manager).",
+    "〜ようになりました - you ni narimashita - Indicates a change ('became able to'). Example: 速くできるようになりました (I became able to do it fast).",
+    "〜方 (かた) - kata - Means 'the way of doing'. Example: レジの使い方 (how to use the register).",
+    "〜のが好きです - no ga suki desu - Liking an activity (verb + の). Example: 話すのが好きです (I like talking)."
+  ],
+  "readingGrammarEn": [
+    "'I must greet people' - あいさつをしなければなりません - Using 〜なければなりません for obligation.",
+    "'You may ask the manager' - 店長に聞いてもいいです - Using 〜てもいい to give permission.",
+    "'I became able to do it fast' - 速くできるようになりました - Using 〜ようになる for a change in ability."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "私は大学生で、コンビニでアルバイトをしています。",
+      "romanization": "Watashi wa daigakusei de, konbini de arubaito wo shite imasu.",
+      "translation": "I am a university student and work part-time at a convenience store.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_01.mp3"
+    },
+    {
+      "japanese": "週に三回、夕方から夜まで働きます。",
+      "romanization": "Shuu ni sankai, yuugata kara yoru made hatarakimasu.",
+      "translation": "Three times a week, I work from evening until night.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_02.mp3"
+    },
+    {
+      "japanese": "仕事は少し大変ですが、おもしろいです。",
+      "romanization": "Shigoto wa sukoshi taihen desu ga, omoshiroi desu.",
+      "translation": "The work is a little tough, but it is interesting.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_03.mp3"
+    },
+    {
+      "japanese": "お客さんと話すのが好きです。",
+      "romanization": "Okyakusan to hanasu no ga suki desu.",
+      "translation": "I like talking with customers.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_04.mp3"
+    },
+    {
+      "japanese": "店では、いつも元気にあいさつをしなければなりません。",
+      "romanization": "Mise de wa, itsumo genki ni aisatsu wo shinakereba narimasen.",
+      "translation": "At the store, I always have to greet people cheerfully.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_05.mp3"
+    },
+    {
+      "japanese": "仕事の前に、制服に着がえます。",
+      "romanization": "Shigoto no mae ni, seifuku ni kigaemasu.",
+      "translation": "Before work, I change into my uniform.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_06.mp3"
+    },
+    {
+      "japanese": "レジの使い方は、すぐに覚えました。",
+      "romanization": "Reji no tsukaikata wa, sugu ni oboemashita.",
+      "translation": "I learned how to use the register quickly.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_07.mp3"
+    },
+    {
+      "japanese": "困ったときは、店長に聞いてもいいです。",
+      "romanization": "Komatta toki wa, tenchou ni kiite mo ii desu.",
+      "translation": "When I'm in trouble, I may ask the manager.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_08.mp3"
+    },
+    {
+      "japanese": "最初は、レジを打つのがおそかったです。",
+      "romanization": "Saisho wa, reji wo utsu no ga osokatta desu.",
+      "translation": "At first, I was slow at ringing up the register.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_09.mp3"
+    },
+    {
+      "japanese": "でも、今は速くできるようになりました。",
+      "romanization": "Demo, ima wa hayaku dekiru you ni narimashita.",
+      "translation": "But now I have become able to do it fast.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_10.mp3"
+    },
+    {
+      "japanese": "お客さんに「ありがとう」と言われると、うれしいです。",
+      "romanization": "Okyakusan ni 'arigatou' to iwareru to, ureshii desu.",
+      "translation": "When customers say 'thank you' to me, I am happy.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_11.mp3"
+    },
+    {
+      "japanese": "アルバイトのお金は、貯金しています。",
+      "romanization": "Arubaito no okane wa, chokin shite imasu.",
+      "translation": "I am saving the money from my part-time job.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_12.mp3"
+    },
+    {
+      "japanese": "来年、そのお金で旅行に行きたいです。",
+      "romanization": "Rainen, sono okane de ryokou ni ikitai desu.",
+      "translation": "Next year, I want to go on a trip with that money.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_13.mp3"
+    },
+    {
+      "japanese": "アルバイトから、たくさんのことを学びました。",
+      "romanization": "Arubaito kara, takusan no koto wo manabimashita.",
+      "translation": "I have learned many things from my part-time job.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_04/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_04/r_en_14.mp3"
+    }
+  ]
+}

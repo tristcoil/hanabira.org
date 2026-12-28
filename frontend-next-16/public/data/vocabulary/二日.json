@@ -1,0 +1,125 @@
+{
+  "word": "二日",
+  "reading": "ふつか",
+  "english": "the second day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_二日.mp3",
+  "jmdict": {
+    "original": "二日",
+    "hiragana": "ふつか",
+    "englishTranslations": [
+      "the second day of the month",
+      "two days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "二",
+      "meanings": [
+        "two",
+        "two radical (no. 7)"
+      ],
+      "onReadings": [
+        "ニ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "ふた",
+        "ふた.つ",
+        "ふたたび"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は二日間、旅行から帰ってこなかった。",
+      "romaji": "Kare wa futsuka kan, ryokou kara kaette konakatta.",
+      "english": "He didn't come back from the trip for two days."
+    }
+  ],
+  "synonyms": {
+    "word": "二日",
+    "meaning": "the second day of the month",
+    "readings": [
+      "ふつか"
+    ],
+    "children": [
+      {
+        "word": "二日間",
+        "readings": [
+          "ふつかかん"
+        ],
+        "meaning": "for two days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "二日",
+    "meaning": "the second day of the month",
+    "readings": [
+      "ふつか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "二日",
+    "meaning": "the second day of the month",
+    "readings": [
+      "ふつか"
+    ],
+    "children": [
+      {
+        "word": "二日後",
+        "readings": [
+          "ふつかご"
+        ],
+        "meaning": "two days later",
+        "children": []
+      },
+      {
+        "word": "二日酔い",
+        "readings": [
+          "ふつかよい"
+        ],
+        "meaning": "hangover",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:40:59.629Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

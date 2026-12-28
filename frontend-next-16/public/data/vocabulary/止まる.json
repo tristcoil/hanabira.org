@@ -1,0 +1,232 @@
+{
+  "word": "止まる",
+  "reading": "とまる",
+  "english": "to stop, to come to a halt",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_止まる.mp3",
+  "jmdict": {
+    "original": "止まる",
+    "hiragana": "とまる",
+    "englishTranslations": [
+      "to stop, to come to a halt"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "止",
+      "meanings": [
+        "stop",
+        "halt"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "と.まる",
+        "-ど.まり",
+        "と.める",
+        "-と.める",
+        "-ど.め",
+        "とど.める",
+        "とど.め",
+        "とど.まる",
+        "や.める",
+        "や.む",
+        "-や.む",
+        "よ.す",
+        "-さ.す",
+        "-さ.し"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "電車が駅に止まりました。",
+      "romaji": "Densha ga eki ni tomarimashita.",
+      "english": "The train stopped at the station."
+    }
+  ],
+  "synonyms": {
+    "word": "止まる",
+    "meaning": "to stop, to come to a halt",
+    "readings": [
+      "とまる"
+    ],
+    "children": [
+      {
+        "word": "止める",
+        "readings": [
+          "とめる"
+        ],
+        "meaning": "to stop (something)",
+        "usage": "Transitive: you stop something",
+        "children": []
+      },
+      {
+        "word": "泊まる",
+        "readings": [
+          "とまる"
+        ],
+        "meaning": "to stay overnight",
+        "usage": "Same sound, different kanji",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "止まる",
+    "meaning": "to stop, to come to a halt",
+    "readings": [
+      "とまる"
+    ],
+    "children": [
+      {
+        "word": "動く",
+        "readings": [
+          "うごく"
+        ],
+        "meaning": "to move",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "止まる",
+    "readings": [
+      "とまる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "止まります",
+        "readings": [
+          "とまります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "止まりました",
+            "readings": [
+              "とまりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "止まりません",
+            "readings": [
+              "とまりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "止まりませんでした",
+            "readings": [
+              "とまりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "止まる",
+        "readings": [
+          "とまる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "止まった",
+            "readings": [
+              "とまった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "止まらない",
+            "readings": [
+              "とまらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "止まらなかった",
+            "readings": [
+              "とまらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "止まって",
+        "readings": [
+          "とまって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "止まっている",
+            "readings": [
+              "とまっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "止まれば",
+        "readings": [
+          "とまれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "止まる",
+    "meaning": "to stop, to come to a halt",
+    "readings": [
+      "とまる"
+    ],
+    "children": [
+      {
+        "word": "車が止まる",
+        "readings": [
+          "くるまがとまる"
+        ],
+        "meaning": "a car stops",
+        "children": []
+      },
+      {
+        "word": "時計が止まる",
+        "readings": [
+          "とけいがとまる"
+        ],
+        "meaning": "the clock stops",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:32:28.451Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

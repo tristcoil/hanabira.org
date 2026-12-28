@@ -1,0 +1,83 @@
+{
+  "word": "ボタン",
+  "reading": "ボタン",
+  "english": "button (on clothes)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ボタン.mp3",
+  "jmdict": {
+    "original": "ボタン",
+    "hiragana": "ボタン",
+    "englishTranslations": [
+      "button (on clothes)",
+      "button (to press)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "シャツのボタンが一つ外れてしまいました。",
+      "romaji": "Shatsu no botan ga hitotsu hazurete shimaimashita.",
+      "english": "One of the buttons on my shirt has come off."
+    }
+  ],
+  "synonyms": {
+    "word": "ボタン",
+    "meaning": "button (on clothes)",
+    "readings": [
+      "ボタン"
+    ],
+    "children": [
+      {
+        "word": "スイッチ",
+        "readings": [
+          "スイッチ"
+        ],
+        "meaning": "switch",
+        "usage": "Turns something on or off",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ボタン",
+    "meaning": "button (on clothes)",
+    "readings": [
+      "ボタン"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ボタン",
+    "meaning": "button (on clothes)",
+    "readings": [
+      "ボタン"
+    ],
+    "children": [
+      {
+        "word": "ボタンを押す",
+        "readings": [
+          "ボタンをおす"
+        ],
+        "meaning": "to press a button",
+        "children": []
+      },
+      {
+        "word": "ボタンをかける",
+        "readings": [
+          "ボタンをかける"
+        ],
+        "meaning": "to do up buttons",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:08:00.315Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "word": "タクシー",
+  "reading": "タクシー",
+  "english": "taxi",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_タクシー.mp3",
+  "jmdict": {
+    "original": "タクシー",
+    "hiragana": "タクシー",
+    "englishTranslations": [
+      "taxi"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "タクシーを呼んで、空港に行きます。",
+      "romaji": "Takushī o yonde, kūkō ni ikimasu.",
+      "english": "I'm calling a taxi to go to the airport."
+    }
+  ],
+  "synonyms": {
+    "word": "タクシー",
+    "meaning": "taxi",
+    "readings": [
+      "タクシー"
+    ],
+    "children": [
+      {
+        "word": "バス",
+        "readings": [
+          "バス"
+        ],
+        "meaning": "bus",
+        "usage": "Public transport on a fixed route",
+        "children": []
+      },
+      {
+        "word": "電車",
+        "readings": [
+          "でんしゃ"
+        ],
+        "meaning": "train",
+        "usage": "Rail transport",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "タクシー",
+    "meaning": "taxi",
+    "readings": [
+      "タクシー"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "タクシー",
+    "meaning": "taxi",
+    "readings": [
+      "タクシー"
+    ],
+    "children": [
+      {
+        "word": "タクシーに乗る",
+        "readings": [
+          "タクシーにのる"
+        ],
+        "meaning": "to take a taxi",
+        "children": []
+      },
+      {
+        "word": "タクシーを呼ぶ",
+        "readings": [
+          "タクシーをよぶ"
+        ],
+        "meaning": "to call a taxi",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:41:44.356Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

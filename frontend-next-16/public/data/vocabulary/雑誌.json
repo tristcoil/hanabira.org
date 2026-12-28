@@ -1,0 +1,116 @@
+{
+  "word": "雑誌",
+  "reading": "ざっし",
+  "english": "magazine",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_雑誌.mp3",
+  "jmdict": {
+    "original": "雑誌",
+    "hiragana": "ざっし",
+    "englishTranslations": [
+      "magazine"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "雑",
+      "meanings": [
+        "miscellaneous"
+      ],
+      "onReadings": [
+        "ザツ",
+        "ゾウ"
+      ],
+      "kunReadings": [
+        "まじ.える",
+        "まじ.る"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "5"
+    },
+    {
+      "character": "誌",
+      "meanings": [
+        "document",
+        "records"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎月新しい雑誌を買っています。",
+      "romaji": "Kare wa mai getsu atarashii zasshi o katteimasu.",
+      "english": "He buys a new magazine every month."
+    }
+  ],
+  "synonyms": {
+    "word": "雑誌",
+    "meaning": "magazine",
+    "readings": [
+      "ざっし"
+    ],
+    "children": [
+      {
+        "word": "新聞",
+        "readings": [
+          "しんぶん"
+        ],
+        "meaning": "newspaper",
+        "usage": "Published daily",
+        "children": []
+      },
+      {
+        "word": "本",
+        "readings": [
+          "ほん"
+        ],
+        "meaning": "book",
+        "usage": "A book rather than a periodical",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "雑誌",
+    "meaning": "magazine",
+    "readings": [
+      "ざっし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "雑誌",
+    "meaning": "magazine",
+    "readings": [
+      "ざっし"
+    ],
+    "children": [
+      {
+        "word": "雑誌を読む",
+        "readings": [
+          "ざっしをよむ"
+        ],
+        "meaning": "to read a magazine",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:39:50.789Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "word": "果物",
+  "reading": "くだもの",
+  "english": "fruit",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_果物.mp3",
+  "jmdict": {
+    "original": "果物",
+    "hiragana": "くだもの",
+    "englishTranslations": [
+      "fruit"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "果",
+      "meanings": [
+        "fruit",
+        "reward",
+        "carry out",
+        "achieve",
+        "complete",
+        "end",
+        "finish",
+        "succeed"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "は.たす",
+        "はた.す",
+        "-は.たす",
+        "は.てる",
+        "-は.てる",
+        "は.て"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日、果物を食べることが大切です。",
+      "romaji": "Mainichi, kudamono o taberu koto ga taisetsu desu.",
+      "english": "It's important to eat fruit every day."
+    }
+  ],
+  "synonyms": {
+    "word": "果物",
+    "meaning": "fruit",
+    "readings": [
+      "くだもの"
+    ],
+    "children": [
+      {
+        "word": "野菜",
+        "readings": [
+          "やさい"
+        ],
+        "meaning": "vegetables",
+        "usage": "Another kind of produce",
+        "children": []
+      },
+      {
+        "word": "フルーツ",
+        "readings": [
+          "フルーツ"
+        ],
+        "meaning": "fruit",
+        "usage": "Loanword, used in names of desserts",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "果物",
+    "meaning": "fruit",
+    "readings": [
+      "くだもの"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "果物",
+    "meaning": "fruit",
+    "readings": [
+      "くだもの"
+    ],
+    "children": [
+      {
+        "word": "果物を食べる",
+        "readings": [
+          "くだものをたべる"
+        ],
+        "meaning": "to eat fruit",
+        "children": []
+      },
+      {
+        "word": "果物屋",
+        "readings": [
+          "くだものや"
+        ],
+        "meaning": "fruit shop",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:58:07.541Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

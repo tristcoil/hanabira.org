@@ -1,0 +1,82 @@
+{
+  "word": "こんな",
+  "reading": "こんな",
+  "english": "this kind of, such",
+  "wordType": "Pre-noun adjectival",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_こんな.mp3",
+  "jmdict": {
+    "original": "こんな",
+    "hiragana": "こんな",
+    "englishTranslations": [
+      "this kind of, such"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "こんな美味しい料理を食べたことがない。",
+      "romaji": "Konna oishii ryouri o tabeta koto ga nai.",
+      "english": "I've never eaten such delicious food."
+    }
+  ],
+  "synonyms": {
+    "word": "こんな",
+    "meaning": "this kind of, such",
+    "readings": [
+      "こんな"
+    ],
+    "children": [
+      {
+        "word": "このような",
+        "readings": [
+          "このような"
+        ],
+        "meaning": "this kind of",
+        "usage": "Formal and written",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "こんな",
+    "meaning": "this kind of, such",
+    "readings": [
+      "こんな"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "こんな",
+    "meaning": "this kind of, such",
+    "readings": [
+      "こんな"
+    ],
+    "children": [
+      {
+        "word": "こんなに",
+        "readings": [
+          "こんなに"
+        ],
+        "meaning": "this much, so",
+        "children": []
+      },
+      {
+        "word": "こんな時",
+        "readings": [
+          "こんなとき"
+        ],
+        "meaning": "at a time like this",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:32:57.416Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

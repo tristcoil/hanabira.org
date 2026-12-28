@@ -1,0 +1,125 @@
+{
+  "word": "今週",
+  "reading": "こんしゅう",
+  "english": "this week",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_今週.mp3",
+  "jmdict": {
+    "original": "今週",
+    "hiragana": "こんしゅう",
+    "englishTranslations": [
+      "this week"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "今",
+      "meanings": [
+        "now"
+      ],
+      "onReadings": [
+        "コン",
+        "キン"
+      ],
+      "kunReadings": [
+        "いま"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "週",
+      "meanings": [
+        "week"
+      ],
+      "onReadings": [
+        "シュウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": [
+        "11",
+        "10"
+      ],
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今週、友達と映画を見に行きます。",
+      "romaji": "Konshuu, tomodachi to eiga o mi ni ikimasu.",
+      "english": "This week, I will go to see a movie with a friend."
+    }
+  ],
+  "synonyms": {
+    "word": "今週",
+    "meaning": "this week",
+    "readings": [
+      "こんしゅう"
+    ],
+    "children": [
+      {
+        "word": "来週",
+        "readings": [
+          "らいしゅう"
+        ],
+        "meaning": "next week",
+        "usage": "One week ahead",
+        "children": []
+      },
+      {
+        "word": "先週",
+        "readings": [
+          "せんしゅう"
+        ],
+        "meaning": "last week",
+        "usage": "One week back",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "今週",
+    "meaning": "this week",
+    "readings": [
+      "こんしゅう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "今週",
+    "meaning": "this week",
+    "readings": [
+      "こんしゅう"
+    ],
+    "children": [
+      {
+        "word": "今週末",
+        "readings": [
+          "こんしゅうまつ"
+        ],
+        "meaning": "this weekend",
+        "children": []
+      },
+      {
+        "word": "今週中に",
+        "readings": [
+          "こんしゅうちゅうに"
+        ],
+        "meaning": "within this week",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:32:19.663Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

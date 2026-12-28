@@ -1,0 +1,133 @@
+{
+  "word": "葉書",
+  "reading": "はがき",
+  "english": "postcard",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_葉書.mp3",
+  "jmdict": {
+    "original": "葉書",
+    "hiragana": "はがき",
+    "englishTranslations": [
+      "postcard"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "葉",
+      "meanings": [
+        "leaf",
+        "plane",
+        "lobe",
+        "needle",
+        "blade",
+        "spear",
+        "counter for flat things",
+        "fragment",
+        "piece"
+      ],
+      "onReadings": [
+        "ヨウ"
+      ],
+      "kunReadings": [
+        "は"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "書",
+      "meanings": [
+        "write"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "か.く",
+        "-が.き",
+        "-がき"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達に葉書を送るのが楽しみです。",
+      "romaji": "Tomodachi nihagaki o okuru no ga tanoshimi desu.",
+      "english": "I am looking forward to sending a postcard to my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "葉書",
+    "meaning": "postcard",
+    "readings": [
+      "はがき"
+    ],
+    "children": [
+      {
+        "word": "手紙",
+        "readings": [
+          "てがみ"
+        ],
+        "meaning": "letter",
+        "usage": "A letter in an envelope",
+        "children": []
+      },
+      {
+        "word": "絵はがき",
+        "readings": [
+          "えはがき"
+        ],
+        "meaning": "picture postcard",
+        "usage": "A postcard with a picture",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "葉書",
+    "meaning": "postcard",
+    "readings": [
+      "はがき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "葉書",
+    "meaning": "postcard",
+    "readings": [
+      "はがき"
+    ],
+    "children": [
+      {
+        "word": "はがきを出す",
+        "readings": [
+          "はがきをだす"
+        ],
+        "meaning": "to send a postcard",
+        "children": []
+      },
+      {
+        "word": "年賀状",
+        "readings": [
+          "ねんがじょう"
+        ],
+        "meaning": "New Year's card",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:03:10.098Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

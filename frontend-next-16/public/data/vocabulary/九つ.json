@@ -1,0 +1,94 @@
+{
+  "word": "九つ",
+  "reading": "ここのつ",
+  "english": "nine (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_九つ.mp3",
+  "jmdict": {
+    "original": "九つ",
+    "hiragana": "ここのつ",
+    "englishTranslations": [
+      "nine (things)",
+      "nine years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "九",
+      "meanings": [
+        "nine"
+      ],
+      "onReadings": [
+        "キュウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "ここの",
+        "ここの.つ"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は九つの国を旅行しました。",
+      "romaji": "Kare wa kokonotsu no kuni o ryokou shimashita.",
+      "english": "He traveled to nine countries."
+    }
+  ],
+  "synonyms": {
+    "word": "九つ",
+    "meaning": "nine (things)",
+    "readings": [
+      "ここのつ"
+    ],
+    "children": [
+      {
+        "word": "九個",
+        "readings": [
+          "きゅうこ"
+        ],
+        "meaning": "nine (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "九つ",
+    "meaning": "nine (things)",
+    "readings": [
+      "ここのつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "九つ",
+    "meaning": "nine (things)",
+    "readings": [
+      "ここのつ"
+    ],
+    "children": [
+      {
+        "word": "九つ目",
+        "readings": [
+          "ここのつめ"
+        ],
+        "meaning": "the ninth",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:21:31.769Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

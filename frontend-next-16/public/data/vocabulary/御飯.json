@@ -1,0 +1,138 @@
+{
+  "word": "御飯",
+  "reading": "ごはん",
+  "english": "cooked rice",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_御飯.mp3",
+  "jmdict": {
+    "original": "ご飯",
+    "hiragana": "ごはん",
+    "englishTranslations": [
+      "cooked rice",
+      "meal"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "御",
+      "meanings": [
+        "honorable",
+        "manipulate",
+        "govern"
+      ],
+      "onReadings": [
+        "ギョ",
+        "ゴ"
+      ],
+      "kunReadings": [
+        "おん-",
+        "お-",
+        "み-"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "飯",
+      "meanings": [
+        "meal",
+        "boiled rice"
+      ],
+      "onReadings": [
+        "ハン"
+      ],
+      "kunReadings": [
+        "めし"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、御飯を食べながらニュースを見ます。",
+      "romaji": "Maiasa, gohan o tabenagara nyūsu o mimasu.",
+      "english": "Every morning, I eat rice while watching the news."
+    }
+  ],
+  "synonyms": {
+    "word": "御飯",
+    "meaning": "cooked rice",
+    "readings": [
+      "ごはん"
+    ],
+    "children": [
+      {
+        "word": "米",
+        "readings": [
+          "こめ"
+        ],
+        "meaning": "(uncooked) rice",
+        "usage": "Rice before cooking",
+        "children": []
+      },
+      {
+        "word": "食事",
+        "readings": [
+          "しょくじ"
+        ],
+        "meaning": "meal",
+        "usage": "Formal; only the 'meal' sense",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "御飯",
+    "meaning": "cooked rice",
+    "readings": [
+      "ごはん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "御飯",
+    "meaning": "cooked rice",
+    "readings": [
+      "ごはん"
+    ],
+    "children": [
+      {
+        "word": "ご飯を食べる",
+        "readings": [
+          "ごはんをたべる"
+        ],
+        "meaning": "to eat (a meal)",
+        "children": []
+      },
+      {
+        "word": "ご飯を炊く",
+        "readings": [
+          "ごはんをたく"
+        ],
+        "meaning": "to cook rice",
+        "children": []
+      },
+      {
+        "word": "朝ご飯",
+        "readings": [
+          "あさごはん"
+        ],
+        "meaning": "breakfast",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:28:17.470Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

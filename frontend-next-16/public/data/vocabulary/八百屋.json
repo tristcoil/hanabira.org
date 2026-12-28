@@ -1,0 +1,140 @@
+{
+  "word": "八百屋",
+  "reading": "やおや",
+  "english": "greengrocer, fruit and vegetable shop",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_八百屋.mp3",
+  "jmdict": {
+    "original": "八百屋",
+    "hiragana": "やおや",
+    "englishTranslations": [
+      "greengrocer, fruit and vegetable shop"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "八",
+      "meanings": [
+        "eight",
+        "eight radical (no. 12)"
+      ],
+      "onReadings": [
+        "ハチ",
+        "ハツ"
+      ],
+      "kunReadings": [
+        "や",
+        "や.つ",
+        "やっ.つ",
+        "よう"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "百",
+      "meanings": [
+        "hundred"
+      ],
+      "onReadings": [
+        "ヒャク",
+        "ビャク"
+      ],
+      "kunReadings": [
+        "もも"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "屋",
+      "meanings": [
+        "roof",
+        "house",
+        "shop",
+        "dealer",
+        "seller"
+      ],
+      "onReadings": [
+        "オク"
+      ],
+      "kunReadings": [
+        "や"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は八百屋で新鮮な野菜を買いました。",
+      "romaji": "Watashi wa yaoya de shinsen na yasai o kaimashita.",
+      "english": "I bought fresh vegetables at the green grocer."
+    }
+  ],
+  "synonyms": {
+    "word": "八百屋",
+    "meaning": "greengrocer, fruit and vegetable shop",
+    "readings": [
+      "やおや"
+    ],
+    "children": [
+      {
+        "word": "スーパー",
+        "readings": [
+          "スーパー"
+        ],
+        "meaning": "supermarket",
+        "usage": "Sells everything, not just produce",
+        "children": []
+      },
+      {
+        "word": "魚屋",
+        "readings": [
+          "さかなや"
+        ],
+        "meaning": "fishmonger",
+        "usage": "Another neighborhood shop",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "八百屋",
+    "meaning": "greengrocer, fruit and vegetable shop",
+    "readings": [
+      "やおや"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "八百屋",
+    "meaning": "greengrocer, fruit and vegetable shop",
+    "readings": [
+      "やおや"
+    ],
+    "children": [
+      {
+        "word": "八百屋で買う",
+        "readings": [
+          "やおやでかう"
+        ],
+        "meaning": "to buy at the greengrocer's",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:27:15.423Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

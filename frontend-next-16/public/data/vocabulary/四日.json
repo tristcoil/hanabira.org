@@ -1,0 +1,116 @@
+{
+  "word": "四日",
+  "reading": "よっか",
+  "english": "the fourth day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_四日.mp3",
+  "jmdict": {
+    "original": "四日",
+    "hiragana": "よっか",
+    "englishTranslations": [
+      "the fourth day of the month",
+      "four days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "四",
+      "meanings": [
+        "four"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "よ",
+        "よ.つ",
+        "よっ.つ",
+        "よん"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちは四日間、旅行に行きました。",
+      "romaji": "Watashitachi wa yokka-kan, ryokou ni ikimashita.",
+      "english": "We went on a trip for four days."
+    }
+  ],
+  "synonyms": {
+    "word": "四日",
+    "meaning": "the fourth day of the month",
+    "readings": [
+      "よっか"
+    ],
+    "children": [
+      {
+        "word": "四日間",
+        "readings": [
+          "よっかかん"
+        ],
+        "meaning": "for four days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "四日",
+    "meaning": "the fourth day of the month",
+    "readings": [
+      "よっか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "四日",
+    "meaning": "the fourth day of the month",
+    "readings": [
+      "よっか"
+    ],
+    "children": [
+      {
+        "word": "七月四日",
+        "readings": [
+          "しちがつよっか"
+        ],
+        "meaning": "July 4th",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:38:08.090Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

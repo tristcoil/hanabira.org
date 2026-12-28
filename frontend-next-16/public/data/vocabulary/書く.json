@@ -1,0 +1,235 @@
+{
+  "word": "書く",
+  "reading": "かく",
+  "english": "to write",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_書く.mp3",
+  "jmdict": {
+    "original": "書く",
+    "hiragana": "かく",
+    "englishTranslations": [
+      "to write"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "書",
+      "meanings": [
+        "write"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "か.く",
+        "-が.き",
+        "-がき"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日、日記を書くのが私の習慣です。",
+      "romaji": "Mainichi, nikki o kaku no ga watashi no shūkan desu.",
+      "english": "Writing in my diary every day is my habit."
+    }
+  ],
+  "synonyms": {
+    "word": "書く",
+    "meaning": "to write",
+    "readings": [
+      "かく"
+    ],
+    "children": [
+      {
+        "word": "描く",
+        "readings": [
+          "かく"
+        ],
+        "meaning": "to draw, to paint",
+        "usage": "Same sound: 描く for pictures",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "書く",
+    "meaning": "to write",
+    "readings": [
+      "かく"
+    ],
+    "children": [
+      {
+        "word": "読む",
+        "readings": [
+          "よむ"
+        ],
+        "meaning": "to read",
+        "children": []
+      },
+      {
+        "word": "消す",
+        "readings": [
+          "けす"
+        ],
+        "meaning": "to erase",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "書く",
+    "readings": [
+      "かく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "書きます",
+        "readings": [
+          "かきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "書きました",
+            "readings": [
+              "かきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "書きません",
+            "readings": [
+              "かきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "書きませんでした",
+            "readings": [
+              "かきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "書く",
+        "readings": [
+          "かく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "書いた",
+            "readings": [
+              "かいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "書かない",
+            "readings": [
+              "かかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "書かなかった",
+            "readings": [
+              "かかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "書いて",
+        "readings": [
+          "かいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "書いている",
+            "readings": [
+              "かいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "書ける",
+        "readings": [
+          "かける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "書こう",
+        "readings": [
+          "かこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "書けば",
+        "readings": [
+          "かけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "書く",
+    "meaning": "to write",
+    "readings": [
+      "かく"
+    ],
+    "children": [
+      {
+        "word": "手紙を書く",
+        "readings": [
+          "てがみをかく"
+        ],
+        "meaning": "to write a letter",
+        "children": []
+      },
+      {
+        "word": "名前を書く",
+        "readings": [
+          "なまえをかく"
+        ],
+        "meaning": "to write one's name",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:19:08.192Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

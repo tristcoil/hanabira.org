@@ -1,0 +1,121 @@
+{
+  "word": "先週",
+  "reading": "せんしゅう",
+  "english": "last week",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_先週.mp3",
+  "jmdict": {
+    "original": "先週",
+    "hiragana": "せんしゅう",
+    "englishTranslations": [
+      "last week"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "先",
+      "meanings": [
+        "before",
+        "ahead",
+        "previous",
+        "future",
+        "precedence"
+      ],
+      "onReadings": [
+        "セン"
+      ],
+      "kunReadings": [
+        "さき",
+        "ま.ず"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "週",
+      "meanings": [
+        "week"
+      ],
+      "onReadings": [
+        "シュウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": [
+        "11",
+        "10"
+      ],
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "先週、友達と映画を見に行きました。",
+      "romaji": "Senshuu, tomodachi to eiga o mi ni ikimashita.",
+      "english": "Last week, I went to see a movie with a friend."
+    }
+  ],
+  "synonyms": {
+    "word": "先週",
+    "meaning": "last week",
+    "readings": [
+      "せんしゅう"
+    ],
+    "children": [
+      {
+        "word": "今週",
+        "readings": [
+          "こんしゅう"
+        ],
+        "meaning": "this week",
+        "usage": "The current week",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "先週",
+    "meaning": "last week",
+    "readings": [
+      "せんしゅう"
+    ],
+    "children": [
+      {
+        "word": "来週",
+        "readings": [
+          "らいしゅう"
+        ],
+        "meaning": "next week",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "先週",
+    "meaning": "last week",
+    "readings": [
+      "せんしゅう"
+    ],
+    "children": [
+      {
+        "word": "先週の金曜日",
+        "readings": [
+          "せんしゅうのきんようび"
+        ],
+        "meaning": "last Friday",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:25:51.409Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

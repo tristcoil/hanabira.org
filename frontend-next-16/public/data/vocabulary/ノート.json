@@ -1,0 +1,92 @@
+{
+  "word": "ノート",
+  "reading": "ノート",
+  "english": "notebook",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ノート.mp3",
+  "jmdict": {
+    "original": "ノート",
+    "hiragana": "ノート",
+    "englishTranslations": [
+      "notebook",
+      "notes"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は毎日新しいノートにメモを取ります。",
+      "romaji": "Kare wa mainichi atarashii nooto ni memo o torimasu.",
+      "english": "He takes notes in a new notebook every day."
+    }
+  ],
+  "synonyms": {
+    "word": "ノート",
+    "meaning": "notebook",
+    "readings": [
+      "ノート"
+    ],
+    "children": [
+      {
+        "word": "手帳",
+        "readings": [
+          "てちょう"
+        ],
+        "meaning": "pocket diary, planner",
+        "usage": "For schedules, not study notes",
+        "children": []
+      },
+      {
+        "word": "メモ",
+        "readings": [
+          "メモ"
+        ],
+        "meaning": "memo, quick note",
+        "usage": "A short note on paper",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ノート",
+    "meaning": "notebook",
+    "readings": [
+      "ノート"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ノート",
+    "meaning": "notebook",
+    "readings": [
+      "ノート"
+    ],
+    "children": [
+      {
+        "word": "ノートに書く",
+        "readings": [
+          "ノートにかく"
+        ],
+        "meaning": "to write in a notebook",
+        "children": []
+      },
+      {
+        "word": "ノートを取る",
+        "readings": [
+          "ノートをとる"
+        ],
+        "meaning": "to take notes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:56:20.495Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

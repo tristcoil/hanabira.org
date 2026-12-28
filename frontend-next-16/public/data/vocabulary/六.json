@@ -1,0 +1,103 @@
+{
+  "word": "六",
+  "reading": "ろく",
+  "english": "six",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_六.mp3",
+  "jmdict": {
+    "original": "六",
+    "hiragana": "ろく",
+    "englishTranslations": [
+      "six"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "六",
+      "meanings": [
+        "six"
+      ],
+      "onReadings": [
+        "ロク",
+        "リク"
+      ],
+      "kunReadings": [
+        "む",
+        "む.つ",
+        "むっ.つ",
+        "むい"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "六時に友達と映画を見に行きます。",
+      "romaji": "Roku ji ni tomodachi to eiga o mi ni ikimasu.",
+      "english": "I will go to see a movie with my friends at six."
+    }
+  ],
+  "synonyms": {
+    "word": "六",
+    "meaning": "six",
+    "readings": [
+      "ろく"
+    ],
+    "children": [
+      {
+        "word": "六つ",
+        "readings": [
+          "むっつ"
+        ],
+        "meaning": "six (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "六",
+    "meaning": "six",
+    "readings": [
+      "ろく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "六",
+    "meaning": "six",
+    "readings": [
+      "ろく"
+    ],
+    "children": [
+      {
+        "word": "六時",
+        "readings": [
+          "ろくじ"
+        ],
+        "meaning": "six o'clock",
+        "children": []
+      },
+      {
+        "word": "六月",
+        "readings": [
+          "ろくがつ"
+        ],
+        "meaning": "June",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:50:53.846Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

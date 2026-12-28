@@ -1,0 +1,145 @@
+{
+  "word": "半分",
+  "reading": "はんぶん",
+  "english": "half",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_半分.mp3",
+  "jmdict": {
+    "original": "半分",
+    "hiragana": "はんぶん",
+    "englishTranslations": [
+      "half"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "半",
+      "meanings": [
+        "half",
+        "middle",
+        "odd number",
+        "semi-",
+        "part-"
+      ],
+      "onReadings": [
+        "ハン"
+      ],
+      "kunReadings": [
+        "なか.ば"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "分",
+      "meanings": [
+        "part",
+        "minute of time",
+        "segment",
+        "share",
+        "degree",
+        "one's lot",
+        "duty",
+        "understand",
+        "know",
+        "rate",
+        "1%",
+        "chances",
+        "shaku/100"
+      ],
+      "onReadings": [
+        "ブン",
+        "フン",
+        "ブ"
+      ],
+      "kunReadings": [
+        "わ.ける",
+        "わ.け",
+        "わ.かれる",
+        "わ.かる",
+        "わ.かつ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "ケーキを半分に切って皆で食べましょう。",
+      "romaji": "Kēki o hanbun ni kitte mina de tabemashou.",
+      "english": "Let's cut the cake in half and eat it together."
+    }
+  ],
+  "synonyms": {
+    "word": "半分",
+    "meaning": "half",
+    "readings": [
+      "はんぶん"
+    ],
+    "children": [
+      {
+        "word": "半",
+        "readings": [
+          "はん"
+        ],
+        "meaning": "half",
+        "usage": "Used with times and numbers: 三時半",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "半分",
+    "meaning": "half",
+    "readings": [
+      "はんぶん"
+    ],
+    "children": [
+      {
+        "word": "全部",
+        "readings": [
+          "ぜんぶ"
+        ],
+        "meaning": "all",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "半分",
+    "meaning": "half",
+    "readings": [
+      "はんぶん"
+    ],
+    "children": [
+      {
+        "word": "半分に切る",
+        "readings": [
+          "はんぶんにきる"
+        ],
+        "meaning": "to cut in half",
+        "children": []
+      },
+      {
+        "word": "半分ずつ",
+        "readings": [
+          "はんぶんずつ"
+        ],
+        "meaning": "half each",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:23:28.955Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

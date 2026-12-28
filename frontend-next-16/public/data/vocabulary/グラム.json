@@ -1,0 +1,82 @@
+{
+  "word": "グラム",
+  "reading": "グラム",
+  "english": "gram",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_グラム.mp3",
+  "jmdict": {
+    "original": "グラム",
+    "hiragana": "グラム",
+    "englishTranslations": [
+      "gram"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "このりんごの重さは約150グラムです。",
+      "romaji": "Kono ringo no omosa wa yaku hyaku goju guramu desu.",
+      "english": "The weight of this apple is about 150 grams."
+    }
+  ],
+  "synonyms": {
+    "word": "グラム",
+    "meaning": "gram",
+    "readings": [
+      "グラム"
+    ],
+    "children": [
+      {
+        "word": "キロ",
+        "readings": [
+          "キロ"
+        ],
+        "meaning": "kilogram, kilometer",
+        "usage": "Short for キログラム or キロメートル",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "グラム",
+    "meaning": "gram",
+    "readings": [
+      "グラム"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "グラム",
+    "meaning": "gram",
+    "readings": [
+      "グラム"
+    ],
+    "children": [
+      {
+        "word": "百グラム",
+        "readings": [
+          "ひゃくグラム"
+        ],
+        "meaning": "100 grams",
+        "children": []
+      },
+      {
+        "word": "何グラム",
+        "readings": [
+          "なんグラム"
+        ],
+        "meaning": "how many grams",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:04:51.171Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

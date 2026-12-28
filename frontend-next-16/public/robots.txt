@@ -1,0 +1,3 @@
+# A private, self-hosted instance: keep it out of search engines.
+User-agent: *
+Disallow: /

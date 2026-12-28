@@ -1,0 +1,114 @@
+{
+  "word": "忙しい",
+  "reading": "いそがしい",
+  "english": "busy",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_忙しい.mp3",
+  "jmdict": {
+    "original": "忙しい",
+    "hiragana": "いそがしい",
+    "englishTranslations": [
+      "busy"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "忙",
+      "meanings": [
+        "busy",
+        "occupied",
+        "restless"
+      ],
+      "onReadings": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunReadings": [
+        "いそが.しい",
+        "せわ.しい",
+        "おそ.れる",
+        "うれえるさま"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は仕事が忙しくて、時間がありません。",
+      "romaji": "Kyou wa shigoto ga isogashikute, jikan ga arimasen.",
+      "english": "I am busy with work today and have no time."
+    }
+  ],
+  "synonyms": {
+    "word": "忙しい",
+    "meaning": "busy",
+    "readings": [
+      "いそがしい"
+    ],
+    "children": [
+      {
+        "word": "大変",
+        "readings": [
+          "たいへん"
+        ],
+        "meaning": "hard, tough",
+        "usage": "Tough in general; 忙しい is having no time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "忙しい",
+    "meaning": "busy",
+    "readings": [
+      "いそがしい"
+    ],
+    "children": [
+      {
+        "word": "暇",
+        "readings": [
+          "ひま"
+        ],
+        "meaning": "free, not busy",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "忙しい",
+    "meaning": "busy",
+    "readings": [
+      "いそがしい"
+    ],
+    "children": [
+      {
+        "word": "仕事が忙しい",
+        "readings": [
+          "しごとがいそがしい"
+        ],
+        "meaning": "busy with work",
+        "children": []
+      },
+      {
+        "word": "忙しい毎日",
+        "readings": [
+          "いそがしいまいにち"
+        ],
+        "meaning": "busy days",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:14:07.645Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

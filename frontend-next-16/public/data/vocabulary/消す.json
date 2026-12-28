@@ -1,0 +1,240 @@
+{
+  "word": "消す",
+  "reading": "けす",
+  "english": "to turn off",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_消す.mp3",
+  "jmdict": {
+    "original": "消す",
+    "hiragana": "けす",
+    "englishTranslations": [
+      "to turn off",
+      "to erase",
+      "to put out (a fire)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "消",
+      "meanings": [
+        "extinguish",
+        "blow out",
+        "turn off",
+        "neutralize",
+        "cancel"
+      ],
+      "onReadings": [
+        "ショウ"
+      ],
+      "kunReadings": [
+        "き.える",
+        "け.す"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私はホワイトボードの文字を消しました。",
+      "romaji": "Watashi wa howaitobōdo no moji o keshimashita.",
+      "english": "I erased the writing on the whiteboard."
+    }
+  ],
+  "synonyms": {
+    "word": "消す",
+    "meaning": "to turn off",
+    "readings": [
+      "けす"
+    ],
+    "children": [
+      {
+        "word": "切る",
+        "readings": [
+          "きる"
+        ],
+        "meaning": "to switch off",
+        "usage": "For switches and calls",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "消す",
+    "meaning": "to turn off",
+    "readings": [
+      "けす"
+    ],
+    "children": [
+      {
+        "word": "つける",
+        "readings": [
+          "つける"
+        ],
+        "meaning": "to turn on",
+        "children": []
+      },
+      {
+        "word": "書く",
+        "readings": [
+          "かく"
+        ],
+        "meaning": "to write",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "消す",
+    "readings": [
+      "けす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "消します",
+        "readings": [
+          "けします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "消しました",
+            "readings": [
+              "けしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "消しません",
+            "readings": [
+              "けしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "消しませんでした",
+            "readings": [
+              "けしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "消す",
+        "readings": [
+          "けす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "消した",
+            "readings": [
+              "けした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "消さない",
+            "readings": [
+              "けさない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "消さなかった",
+            "readings": [
+              "けさなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "消して",
+        "readings": [
+          "けして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "消している",
+            "readings": [
+              "けしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "消せる",
+        "readings": [
+          "けせる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "消そう",
+        "readings": [
+          "けそう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "消せば",
+        "readings": [
+          "けせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "消す",
+    "meaning": "to turn off",
+    "readings": [
+      "けす"
+    ],
+    "children": [
+      {
+        "word": "電気を消す",
+        "readings": [
+          "でんきをけす"
+        ],
+        "meaning": "to turn off the light",
+        "children": []
+      },
+      {
+        "word": "字を消す",
+        "readings": [
+          "じをけす"
+        ],
+        "meaning": "to erase a letter",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:10:04.411Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

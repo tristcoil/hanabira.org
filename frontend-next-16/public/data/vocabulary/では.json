@@ -1,0 +1,84 @@
+{
+  "word": "では",
+  "reading": "では",
+  "english": "well then, so",
+  "wordType": "Conjunction",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_では.mp3",
+  "jmdict": {
+    "original": "では",
+    "hiragana": "では",
+    "englishTranslations": [
+      "well then, so",
+      "in that case"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "では、明日の会議は何時に始まりますか。",
+      "romaji": "dewa, ashita no kaigi wa nanji ni hajimarimasu ka.",
+      "english": "So, what time does tomorrow's meeting start?"
+    }
+  ],
+  "synonyms": {
+    "word": "では",
+    "meaning": "well then, so",
+    "readings": [
+      "では"
+    ],
+    "children": [
+      {
+        "word": "じゃあ",
+        "readings": [
+          "じゃあ"
+        ],
+        "meaning": "well then",
+        "usage": "Casual form",
+        "children": []
+      },
+      {
+        "word": "それでは",
+        "readings": [
+          "それでは"
+        ],
+        "meaning": "well then",
+        "usage": "Longer and more formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "では",
+    "meaning": "well then, so",
+    "readings": [
+      "では"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "では",
+    "meaning": "well then, so",
+    "readings": [
+      "では"
+    ],
+    "children": [
+      {
+        "word": "では、また",
+        "readings": [
+          "では、また"
+        ],
+        "meaning": "well then, see you",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:12:46.648Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

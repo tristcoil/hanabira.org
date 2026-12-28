@@ -1,0 +1,91 @@
+{
+  "word": "レストラン",
+  "reading": "レストラン",
+  "english": "restaurant",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_レストラン.mp3",
+  "jmdict": {
+    "original": "レストラン",
+    "hiragana": "レストラン",
+    "englishTranslations": [
+      "restaurant"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私たちは新しいレストランで夕食を食べました。",
+      "romaji": "Watashitachi wa atarashii resutoran de yūshoku o tabemashita.",
+      "english": "We had dinner at the new restaurant."
+    }
+  ],
+  "synonyms": {
+    "word": "レストラン",
+    "meaning": "restaurant",
+    "readings": [
+      "レストラン"
+    ],
+    "children": [
+      {
+        "word": "食堂",
+        "readings": [
+          "しょくどう"
+        ],
+        "meaning": "cafeteria, diner",
+        "usage": "Simple, cheap eatery",
+        "children": []
+      },
+      {
+        "word": "店",
+        "readings": [
+          "みせ"
+        ],
+        "meaning": "shop, place",
+        "usage": "Any shop, including restaurants",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "レストラン",
+    "meaning": "restaurant",
+    "readings": [
+      "レストラン"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "レストラン",
+    "meaning": "restaurant",
+    "readings": [
+      "レストラン"
+    ],
+    "children": [
+      {
+        "word": "レストランで食べる",
+        "readings": [
+          "レストランでたべる"
+        ],
+        "meaning": "to eat at a restaurant",
+        "children": []
+      },
+      {
+        "word": "レストランを予約する",
+        "readings": [
+          "レストランをよやくする"
+        ],
+        "meaning": "to book a restaurant",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:09:17.889Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

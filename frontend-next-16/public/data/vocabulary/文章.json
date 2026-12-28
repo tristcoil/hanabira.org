@@ -1,0 +1,134 @@
+{
+  "word": "文章",
+  "reading": "ぶんしょう",
+  "english": "writing, text, piece of prose",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_文章.mp3",
+  "jmdict": {
+    "original": "文章",
+    "hiragana": "ぶんしょう",
+    "englishTranslations": [
+      "writing, text, piece of prose"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "文",
+      "meanings": [
+        "sentence",
+        "literature",
+        "style",
+        "art",
+        "decoration",
+        "figures",
+        "plan",
+        "literary radical (no. 67)"
+      ],
+      "onReadings": [
+        "ブン",
+        "モン"
+      ],
+      "kunReadings": [
+        "ふみ",
+        "あや"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "1"
+    },
+    {
+      "character": "章",
+      "meanings": [
+        "badge",
+        "chapter",
+        "composition",
+        "poem",
+        "design"
+      ],
+      "onReadings": [
+        "ショウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は毎日文章を書くのが好きです。",
+      "romaji": "Kanojo wa mai nichijō bunshō o kaku no ga suki desu.",
+      "english": "She likes to write sentences every day."
+    }
+  ],
+  "synonyms": {
+    "word": "文章",
+    "meaning": "writing, text, piece of prose",
+    "readings": [
+      "ぶんしょう"
+    ],
+    "children": [
+      {
+        "word": "文",
+        "readings": [
+          "ぶん"
+        ],
+        "meaning": "sentence",
+        "usage": "A single sentence",
+        "children": []
+      },
+      {
+        "word": "作文",
+        "readings": [
+          "さくぶん"
+        ],
+        "meaning": "composition",
+        "usage": "A school essay",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "文章",
+    "meaning": "writing, text, piece of prose",
+    "readings": [
+      "ぶんしょう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "文章",
+    "meaning": "writing, text, piece of prose",
+    "readings": [
+      "ぶんしょう"
+    ],
+    "children": [
+      {
+        "word": "文章を書く",
+        "readings": [
+          "ぶんしょうをかく"
+        ],
+        "meaning": "to write (prose)",
+        "children": []
+      },
+      {
+        "word": "短い文章",
+        "readings": [
+          "みじかいぶんしょう"
+        ],
+        "meaning": "a short text",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:44:44.759Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

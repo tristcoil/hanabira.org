@@ -1,0 +1,82 @@
+{
+  "word": "どなた",
+  "reading": "どなた",
+  "english": "who (polite)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どなた.mp3",
+  "jmdict": {
+    "original": "何方",
+    "hiragana": "どなた",
+    "englishTranslations": [
+      "who (polite)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "失礼ですが、どなたですか。",
+      "romaji": "Shitsurei desu ga, donata desu ka.",
+      "english": "Excuse me, but who are you?"
+    }
+  ],
+  "synonyms": {
+    "word": "どなた",
+    "meaning": "who (polite)",
+    "readings": [
+      "どなた"
+    ],
+    "children": [
+      {
+        "word": "だれ",
+        "readings": [
+          "だれ"
+        ],
+        "meaning": "who",
+        "usage": "Plain form; どなた is polite",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どなた",
+    "meaning": "who (polite)",
+    "readings": [
+      "どなた"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どなた",
+    "meaning": "who (polite)",
+    "readings": [
+      "どなた"
+    ],
+    "children": [
+      {
+        "word": "どなたですか",
+        "readings": [
+          "どなたですか"
+        ],
+        "meaning": "who is it?",
+        "children": []
+      },
+      {
+        "word": "どなたでも",
+        "readings": [
+          "どなたでも"
+        ],
+        "meaning": "anyone",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:29:48.906Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

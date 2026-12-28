@@ -1,0 +1,100 @@
+{
+  "word": "いす",
+  "reading": "いす",
+  "english": "chair",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_いす.mp3",
+  "jmdict": {
+    "original": "椅子",
+    "hiragana": "いす",
+    "englishTranslations": [
+      "chair"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "公園のいすに座って、友達と話しました。",
+      "romaji": "Kōen no isu ni suwatte, tomodachi to hanashimashita.",
+      "english": "I sat on a bench in the park and talked with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "いす",
+    "meaning": "chair",
+    "readings": [
+      "いす"
+    ],
+    "children": [
+      {
+        "word": "ソファー",
+        "readings": [
+          "ソファー"
+        ],
+        "meaning": "sofa",
+        "usage": "A soft seat for several people",
+        "children": []
+      },
+      {
+        "word": "ベンチ",
+        "readings": [
+          "ベンチ"
+        ],
+        "meaning": "bench",
+        "usage": "A long seat, often outdoors",
+        "children": []
+      },
+      {
+        "word": "座席",
+        "readings": [
+          "ざせき"
+        ],
+        "meaning": "seat (in a vehicle or theater)",
+        "usage": "Formal; for assigned seats",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "いす",
+    "meaning": "chair",
+    "readings": [
+      "いす"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "いす",
+    "meaning": "chair",
+    "readings": [
+      "いす"
+    ],
+    "children": [
+      {
+        "word": "いすに座る",
+        "readings": [
+          "いすにすわる"
+        ],
+        "meaning": "to sit on a chair",
+        "children": []
+      },
+      {
+        "word": "いすから立つ",
+        "readings": [
+          "いすからたつ"
+        ],
+        "meaning": "to stand up from a chair",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:13:28.735Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

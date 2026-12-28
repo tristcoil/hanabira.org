@@ -1,0 +1,117 @@
+{
+  "word": "もう一度",
+  "reading": "もういちど",
+  "english": "once more, again",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_もう一度.mp3",
+  "jmdict": {
+    "original": "もう一度",
+    "hiragana": "もういちど",
+    "englishTranslations": [
+      "once more, again"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "度",
+      "meanings": [
+        "degrees",
+        "occurrence",
+        "time",
+        "counter for occurrences",
+        "consider",
+        "attitude"
+      ],
+      "onReadings": [
+        "ド",
+        "ト",
+        "タク"
+      ],
+      "kunReadings": [
+        "たび",
+        "-た.い"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はもう一度その映画を見たいと言った。",
+      "romaji": "Kare wa mou ichido sono eiga o mitai to itta.",
+      "english": "He said he wants to watch that movie again."
+    }
+  ],
+  "synonyms": {
+    "word": "もう一度",
+    "meaning": "once more, again",
+    "readings": [
+      "もういちど"
+    ],
+    "children": [
+      {
+        "word": "また",
+        "readings": [
+          "また"
+        ],
+        "meaning": "again",
+        "usage": "Not necessarily just one more time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "もう一度",
+    "meaning": "once more, again",
+    "readings": [
+      "もういちど"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "もう一度",
+    "meaning": "once more, again",
+    "readings": [
+      "もういちど"
+    ],
+    "children": [
+      {
+        "word": "もう一度言ってください",
+        "readings": [
+          "もういちどいってください"
+        ],
+        "meaning": "please say it again",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:23:24.682Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

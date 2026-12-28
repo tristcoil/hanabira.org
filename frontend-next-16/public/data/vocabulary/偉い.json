@@ -1,0 +1,124 @@
+{
+  "word": "偉い",
+  "reading": "えらい",
+  "english": "great, eminent",
+  "wordType": "Adjective",
+  "jlptLevel": "N3",
+  "subTag": "i-adjective",
+  "audioUrl": "/d-api/v1/audio/v_%E5%81%89%E3%81%84.mp3",
+  "jmdict": {
+    "original": "偉い",
+    "hiragana": "えらい",
+    "englishTranslations": [
+      "great, eminent",
+      "admirable, commendable"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "偉",
+      "meanings": [
+        "admirable",
+        "greatness",
+        "remarkable",
+        "conceited",
+        "famous",
+        "excellent"
+      ],
+      "onReadings": [
+        "イ"
+      ],
+      "kunReadings": [
+        "えら.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "偉い人になりたいと思っています。",
+      "romaji": "Erai hito ni naritai to omotte imasu.",
+      "english": "I want to become a great person."
+    },
+    {
+      "japanese": "彼は偉い科学者として知られています。",
+      "romaji": "Kare wa erai kagakusha to shite shirarete imasu.",
+      "english": "He is known as a great scientist."
+    },
+    {
+      "japanese": "毎日勉強するなんて、偉いね。",
+      "romaji": "Mainichi benkyou suru nante, erai ne.",
+      "english": "Studying every day, that's admirable."
+    }
+  ],
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:07:41.206Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "synonyms": {
+    "word": "偉い",
+    "meaning": "great, eminent",
+    "readings": [
+      "えらい"
+    ],
+    "children": [
+      {
+        "word": "立派",
+        "readings": [
+          "りっぱ"
+        ],
+        "meaning": "splendid, fine",
+        "usage": "Praises how something looks or is done",
+        "children": []
+      },
+      {
+        "word": "すごい",
+        "readings": [
+          "すごい"
+        ],
+        "meaning": "amazing",
+        "usage": "Casual praise",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "偉い",
+    "meaning": "great, eminent",
+    "readings": [
+      "えらい"
+    ],
+    "children": [
+      {
+        "word": "偉い人",
+        "readings": [
+          "えらいひと"
+        ],
+        "meaning": "an important person",
+        "children": []
+      },
+      {
+        "word": "よくやった、偉い",
+        "readings": [
+          "よくやった、えらい"
+        ],
+        "meaning": "well done, good job",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "偉い",
+    "meaning": "great, eminent",
+    "readings": [
+      "えらい"
+    ],
+    "children": []
+  }
+}

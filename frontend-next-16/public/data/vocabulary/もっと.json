@@ -1,0 +1,83 @@
+{
+  "word": "もっと",
+  "reading": "もっと",
+  "english": "more",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_もっと.mp3",
+  "jmdict": {
+    "original": "もっと",
+    "hiragana": "もっと",
+    "englishTranslations": [
+      "more",
+      "even more"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "もっと勉強すれば、テストの点が良くなるよ。",
+      "romaji": "Motto benkyou sureba, tesuto no ten ga yoku naru yo.",
+      "english": "If you study more, your test scores will improve."
+    }
+  ],
+  "synonyms": {
+    "word": "もっと",
+    "meaning": "more",
+    "readings": [
+      "もっと"
+    ],
+    "children": [
+      {
+        "word": "さらに",
+        "readings": [
+          "さらに"
+        ],
+        "meaning": "even more, further",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "もっと",
+    "meaning": "more",
+    "readings": [
+      "もっと"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "もっと",
+    "meaning": "more",
+    "readings": [
+      "もっと"
+    ],
+    "children": [
+      {
+        "word": "もっと食べる",
+        "readings": [
+          "もっとたべる"
+        ],
+        "meaning": "to eat more",
+        "children": []
+      },
+      {
+        "word": "もっとゆっくり",
+        "readings": [
+          "もっとゆっくり"
+        ],
+        "meaning": "more slowly",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:25:03.443Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

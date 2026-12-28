@@ -1,0 +1,135 @@
+{
+  "word": "言葉",
+  "reading": "ことば",
+  "english": "word",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_言葉.mp3",
+  "jmdict": {
+    "original": "言葉",
+    "hiragana": "ことば",
+    "englishTranslations": [
+      "word",
+      "language"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "言",
+      "meanings": [
+        "say",
+        "word"
+      ],
+      "onReadings": [
+        "ゲン",
+        "ゴン"
+      ],
+      "kunReadings": [
+        "い.う",
+        "こと"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "葉",
+      "meanings": [
+        "leaf",
+        "plane",
+        "lobe",
+        "needle",
+        "blade",
+        "spear",
+        "counter for flat things",
+        "fragment",
+        "piece"
+      ],
+      "onReadings": [
+        "ヨウ"
+      ],
+      "kunReadings": [
+        "は"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しい言葉を学ぶのが好きです。",
+      "romaji": "Kare wa atarashii kotoba o manabu no ga suki desu.",
+      "english": "He likes learning new words."
+    }
+  ],
+  "synonyms": {
+    "word": "言葉",
+    "meaning": "word",
+    "readings": [
+      "ことば"
+    ],
+    "children": [
+      {
+        "word": "単語",
+        "readings": [
+          "たんご"
+        ],
+        "meaning": "word, vocabulary item",
+        "usage": "A single word",
+        "children": []
+      },
+      {
+        "word": "言語",
+        "readings": [
+          "げんご"
+        ],
+        "meaning": "language",
+        "usage": "Formal, linguistic",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "言葉",
+    "meaning": "word",
+    "readings": [
+      "ことば"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "言葉",
+    "meaning": "word",
+    "readings": [
+      "ことば"
+    ],
+    "children": [
+      {
+        "word": "言葉を覚える",
+        "readings": [
+          "ことばをおぼえる"
+        ],
+        "meaning": "to learn words",
+        "children": []
+      },
+      {
+        "word": "日本の言葉",
+        "readings": [
+          "にほんのことば"
+        ],
+        "meaning": "the Japanese language",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:26:26.964Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

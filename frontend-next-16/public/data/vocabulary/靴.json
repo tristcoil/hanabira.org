@@ -1,0 +1,108 @@
+{
+  "word": "靴",
+  "reading": "くつ",
+  "english": "shoes",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_靴.mp3",
+  "jmdict": {
+    "original": "靴",
+    "hiragana": "くつ",
+    "englishTranslations": [
+      "shoes"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "靴",
+      "meanings": [
+        "shoes"
+      ],
+      "onReadings": [
+        "カ"
+      ],
+      "kunReadings": [
+        "くつ"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "新しい靴を買って、友達と公園に行きました。",
+      "romaji": "Atarashii kutsu o katte, tomodachi to kōen ni ikimashita.",
+      "english": "I bought new shoes and went to the park with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "靴",
+    "meaning": "shoes",
+    "readings": [
+      "くつ"
+    ],
+    "children": [
+      {
+        "word": "スニーカー",
+        "readings": [
+          "スニーカー"
+        ],
+        "meaning": "sneakers",
+        "usage": "Sports shoes",
+        "children": []
+      },
+      {
+        "word": "サンダル",
+        "readings": [
+          "サンダル"
+        ],
+        "meaning": "sandals",
+        "usage": "Open shoes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "靴",
+    "meaning": "shoes",
+    "readings": [
+      "くつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "靴",
+    "meaning": "shoes",
+    "readings": [
+      "くつ"
+    ],
+    "children": [
+      {
+        "word": "靴をはく",
+        "readings": [
+          "くつをはく"
+        ],
+        "meaning": "to put on shoes",
+        "children": []
+      },
+      {
+        "word": "靴を脱ぐ",
+        "readings": [
+          "くつをぬぐ"
+        ],
+        "meaning": "to take off shoes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:59:56.024Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

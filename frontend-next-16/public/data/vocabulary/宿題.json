@@ -1,0 +1,122 @@
+{
+  "word": "宿題",
+  "reading": "しゅくだい",
+  "english": "homework, assignment",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_宿題.mp3",
+  "jmdict": {
+    "original": "宿題",
+    "hiragana": "しゅくだい",
+    "englishTranslations": [
+      "homework, assignment"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "宿",
+      "meanings": [
+        "inn",
+        "lodging",
+        "relay station",
+        "dwell",
+        "lodge",
+        "be pregnant",
+        "home",
+        "dwelling"
+      ],
+      "onReadings": [
+        "シュク"
+      ],
+      "kunReadings": [
+        "やど",
+        "やど.る",
+        "やど.す"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "題",
+      "meanings": [
+        "topic",
+        "subject"
+      ],
+      "onReadings": [
+        "ダイ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "18",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日までに宿題を終わらせなければなりません。",
+      "romaji": "Ashita made ni shukudai o owarasana kereba narimasen.",
+      "english": "I have to finish my homework by tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "宿題",
+    "meaning": "homework, assignment",
+    "readings": [
+      "しゅくだい"
+    ],
+    "children": [
+      {
+        "word": "課題",
+        "readings": [
+          "かだい"
+        ],
+        "meaning": "assignment, task",
+        "usage": "Formal; university assignments",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "宿題",
+    "meaning": "homework, assignment",
+    "readings": [
+      "しゅくだい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "宿題",
+    "meaning": "homework, assignment",
+    "readings": [
+      "しゅくだい"
+    ],
+    "children": [
+      {
+        "word": "宿題をする",
+        "readings": [
+          "しゅくだいをする"
+        ],
+        "meaning": "to do homework",
+        "children": []
+      },
+      {
+        "word": "宿題を出す",
+        "readings": [
+          "しゅくだいをだす"
+        ],
+        "meaning": "to hand in homework; to assign homework",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:02:42.350Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,101 @@
+{
+  "word": "鳥",
+  "reading": "とり",
+  "english": "bird",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_鳥.mp3",
+  "jmdict": {
+    "original": "鳥",
+    "hiragana": "とり",
+    "englishTranslations": [
+      "bird",
+      "chicken (meat)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "鳥",
+      "meanings": [
+        "bird",
+        "chicken"
+      ],
+      "onReadings": [
+        "チョウ"
+      ],
+      "kunReadings": [
+        "とり"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園で色々な鳥を見ることができました。",
+      "romaji": "Kouen de iroirona tori o miru koto ga dekimashita.",
+      "english": "I was able to see various birds in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "鳥",
+    "meaning": "bird",
+    "readings": [
+      "とり"
+    ],
+    "children": [
+      {
+        "word": "鶏",
+        "readings": [
+          "にわとり"
+        ],
+        "meaning": "chicken (the bird)",
+        "usage": "The farm bird",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "鳥",
+    "meaning": "bird",
+    "readings": [
+      "とり"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "鳥",
+    "meaning": "bird",
+    "readings": [
+      "とり"
+    ],
+    "children": [
+      {
+        "word": "鳥が鳴く",
+        "readings": [
+          "とりがなく"
+        ],
+        "meaning": "birds sing",
+        "children": []
+      },
+      {
+        "word": "鳥が飛ぶ",
+        "readings": [
+          "とりがとぶ"
+        ],
+        "meaning": "birds fly",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:34:18.935Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

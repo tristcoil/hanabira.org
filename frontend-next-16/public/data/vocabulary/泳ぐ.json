@@ -1,0 +1,216 @@
+{
+  "word": "泳ぐ",
+  "reading": "およぐ",
+  "english": "to swim",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_泳ぐ.mp3",
+  "jmdict": {
+    "original": "泳ぐ",
+    "hiragana": "およぐ",
+    "englishTranslations": [
+      "to swim"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "泳",
+      "meanings": [
+        "swim"
+      ],
+      "onReadings": [
+        "エイ"
+      ],
+      "kunReadings": [
+        "およ.ぐ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎朝海で泳いでいます。",
+      "romaji": "Kare wa maiasa umi de oyoideimasu.",
+      "english": "He swims in the sea every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "泳ぐ",
+    "meaning": "to swim",
+    "readings": [
+      "およぐ"
+    ],
+    "children": [
+      {
+        "word": "水泳",
+        "readings": [
+          "すいえい"
+        ],
+        "meaning": "swimming",
+        "usage": "The sport, as a noun",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "泳ぐ",
+    "meaning": "to swim",
+    "readings": [
+      "およぐ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "泳ぐ",
+    "readings": [
+      "およぐ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "泳ぎます",
+        "readings": [
+          "およぎます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "泳ぎました",
+            "readings": [
+              "およぎました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "泳ぎません",
+            "readings": [
+              "およぎません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "泳ぎませんでした",
+            "readings": [
+              "およぎませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "泳ぐ",
+        "readings": [
+          "およぐ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "泳いだ",
+            "readings": [
+              "およいだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "泳がない",
+            "readings": [
+              "およがない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "泳がなかった",
+            "readings": [
+              "およがなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "泳いで",
+        "readings": [
+          "およいで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "泳いでいる",
+            "readings": [
+              "およいでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "泳げる",
+        "readings": [
+          "およげる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "泳ごう",
+        "readings": [
+          "およごう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "泳げば",
+        "readings": [
+          "およげば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "泳ぐ",
+    "meaning": "to swim",
+    "readings": [
+      "およぐ"
+    ],
+    "children": [
+      {
+        "word": "海で泳ぐ",
+        "readings": [
+          "うみでおよぐ"
+        ],
+        "meaning": "to swim in the sea",
+        "children": []
+      },
+      {
+        "word": "プールで泳ぐ",
+        "readings": [
+          "プールでおよぐ"
+        ],
+        "meaning": "to swim in a pool",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:06:44.594Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

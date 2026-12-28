@@ -1,0 +1,260 @@
+{
+  "word": "上げる",
+  "reading": "あげる",
+  "english": "to give",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_上げる.mp3",
+  "jmdict": {
+    "original": "上げる",
+    "hiragana": "あげる",
+    "englishTranslations": [
+      "to give",
+      "to raise, to lift"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "上",
+      "meanings": [
+        "above",
+        "up"
+      ],
+      "onReadings": [
+        "ジョウ",
+        "ショウ",
+        "シャン"
+      ],
+      "kunReadings": [
+        "うえ",
+        "-うえ",
+        "うわ-",
+        "かみ",
+        "あ.げる",
+        "-あ.げる",
+        "あ.がる",
+        "-あ.がる",
+        "あ.がり",
+        "-あ.がり",
+        "のぼ.る",
+        "のぼ.り",
+        "のぼ.せる",
+        "のぼ.す",
+        "たてまつ.る"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達に誕生日のプレゼントをあげました。",
+      "romaji": "Tomodachi ni tanjoubi no purezento o agemashita.",
+      "english": "I gave my friend a birthday present."
+    }
+  ],
+  "synonyms": {
+    "word": "上げる",
+    "meaning": "to give",
+    "readings": [
+      "あげる"
+    ],
+    "children": [
+      {
+        "word": "くれる",
+        "readings": [
+          "くれる"
+        ],
+        "meaning": "to give (to me or my group)",
+        "usage": "The giver gives to you; あげる gives to others",
+        "children": []
+      },
+      {
+        "word": "渡す",
+        "readings": [
+          "わたす"
+        ],
+        "meaning": "to hand over",
+        "usage": "Physically handing something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "上げる",
+    "meaning": "to give",
+    "readings": [
+      "あげる"
+    ],
+    "children": [
+      {
+        "word": "もらう",
+        "readings": [
+          "もらう"
+        ],
+        "meaning": "to receive",
+        "children": []
+      },
+      {
+        "word": "下げる",
+        "readings": [
+          "さげる"
+        ],
+        "meaning": "to lower",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "上げる",
+    "readings": [
+      "あげる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "上げます",
+        "readings": [
+          "あげます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "上げました",
+            "readings": [
+              "あげました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "上げません",
+            "readings": [
+              "あげません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "上げませんでした",
+            "readings": [
+              "あげませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "上げる",
+        "readings": [
+          "あげる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "上げた",
+            "readings": [
+              "あげた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "上げない",
+            "readings": [
+              "あげない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "上げなかった",
+            "readings": [
+              "あげなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "上げて",
+        "readings": [
+          "あげて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "上げている",
+            "readings": [
+              "あげている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "上げられる",
+        "readings": [
+          "あげられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "上げよう",
+        "readings": [
+          "あげよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "上げれば",
+        "readings": [
+          "あげれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "上げる",
+    "meaning": "to give",
+    "readings": [
+      "あげる"
+    ],
+    "children": [
+      {
+        "word": "プレゼントをあげる",
+        "readings": [
+          "プレゼントをあげる"
+        ],
+        "meaning": "to give a present",
+        "children": []
+      },
+      {
+        "word": "手を上げる",
+        "readings": [
+          "てをあげる"
+        ],
+        "meaning": "to raise your hand",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:48:52.378Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

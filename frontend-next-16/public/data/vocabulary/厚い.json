@@ -1,0 +1,115 @@
+{
+  "word": "厚い",
+  "reading": "あつい",
+  "english": "thick",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_厚い.mp3",
+  "jmdict": {
+    "original": "厚い",
+    "hiragana": "あつい",
+    "englishTranslations": [
+      "thick"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "厚",
+      "meanings": [
+        "thick",
+        "heavy",
+        "rich",
+        "kind",
+        "cordial",
+        "brazen",
+        "shameless"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "あつ.い",
+        "あか"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "このコートはとても厚いので暖かいです。",
+      "romaji": "Kono kooto wa totemo atsui node atatakai desu.",
+      "english": "This coat is very thick, so it is warm."
+    }
+  ],
+  "synonyms": {
+    "word": "厚い",
+    "meaning": "thick",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "太い",
+        "readings": [
+          "ふとい"
+        ],
+        "meaning": "thick (round things)",
+        "usage": "For ropes, arms, lines; 厚い is for flat things",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "厚い",
+    "meaning": "thick",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "薄い",
+        "readings": [
+          "うすい"
+        ],
+        "meaning": "thin",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "厚い",
+    "meaning": "thick",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "厚い本",
+        "readings": [
+          "あついほん"
+        ],
+        "meaning": "a thick book",
+        "children": []
+      },
+      {
+        "word": "厚いコート",
+        "readings": [
+          "あついコート"
+        ],
+        "meaning": "a thick coat",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:54:01.899Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,49 @@
+node_modules/
+
+**/config.json
+**/config.json.*
+**/.env
+radkfile/
+
+# we do not use jitendex for now, saves 600MB
+jitendex_json_data/
+
+# exclude heavy data to keep image small
+# legacy cache locations - content merged into data/vocab_json{,_o1} (the dirs the server reads)
+vocab_json/
+vocab_json_o1/
+# runtime caches are bind-mounted by compose - baking them in adds ~130MB of
+# image weight that the mounts immediately shadow
+data/vocab_json/
+data/vocab_json_o1/
+data/segments/
+data/checkpoints/
+logs/
+usage_logs/
+
+*.example
+*.log
+*.txt
+*.md
+*.env
+*.bak
+
+# --- never send secrets or local runtime state into an image ---
+**/.env
+**/.env.*
+!.env.example
+!.env.production
+**/config.json
+**/config.json.*
+!config.json.example
+**/*.pem
+**/*.key
+**/*.p12
+**/*secret*
+**/*password*
+**/*credential*
+**/callCount.json
+**/deeplCallCount.json
+
+# tests never belong in the image
+*.test.js

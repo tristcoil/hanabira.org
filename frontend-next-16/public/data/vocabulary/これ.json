@@ -1,0 +1,100 @@
+{
+  "word": "これ",
+  "reading": "これ",
+  "english": "this, this one",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_これ.mp3",
+  "jmdict": {
+    "original": "これ",
+    "hiragana": "これ",
+    "englishTranslations": [
+      "this, this one"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "これが私の好きな本です。",
+      "romaji": "Kore ga watashi no sukina hon desu.",
+      "english": "This is my favorite book."
+    }
+  ],
+  "synonyms": {
+    "word": "これ",
+    "meaning": "this, this one",
+    "readings": [
+      "これ"
+    ],
+    "children": [
+      {
+        "word": "この",
+        "readings": [
+          "この"
+        ],
+        "meaning": "this ~ (before a noun)",
+        "usage": "Must be followed by a noun",
+        "children": []
+      },
+      {
+        "word": "それ",
+        "readings": [
+          "それ"
+        ],
+        "meaning": "that (near the listener)",
+        "usage": "By the listener, not the speaker",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "これ",
+    "meaning": "this, this one",
+    "readings": [
+      "これ"
+    ],
+    "children": [
+      {
+        "word": "あれ",
+        "readings": [
+          "あれ"
+        ],
+        "meaning": "that over there",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "これ",
+    "meaning": "this, this one",
+    "readings": [
+      "これ"
+    ],
+    "children": [
+      {
+        "word": "これは何ですか",
+        "readings": [
+          "これはなんですか"
+        ],
+        "meaning": "what is this?",
+        "children": []
+      },
+      {
+        "word": "これから",
+        "readings": [
+          "これから"
+        ],
+        "meaning": "from now on",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:30:56.474Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

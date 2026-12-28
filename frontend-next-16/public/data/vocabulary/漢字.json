@@ -1,0 +1,127 @@
+{
+  "word": "漢字",
+  "reading": "かんじ",
+  "english": "kanji, Chinese characters",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_漢字.mp3",
+  "jmdict": {
+    "original": "漢字",
+    "hiragana": "かんじ",
+    "englishTranslations": [
+      "kanji, Chinese characters"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "漢",
+      "meanings": [
+        "Sino-",
+        "China"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "13",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "字",
+      "meanings": [
+        "character",
+        "letter",
+        "word",
+        "section of village"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "あざ",
+        "あざな",
+        "-な"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "漢字は日本語の重要な要素です。",
+      "romaji": "Kanji wa Nihongo no jūyō na yōso desu.",
+      "english": "Kanji is an important element of the Japanese language."
+    }
+  ],
+  "synonyms": {
+    "word": "漢字",
+    "meaning": "kanji, Chinese characters",
+    "readings": [
+      "かんじ"
+    ],
+    "children": [
+      {
+        "word": "ひらがな",
+        "readings": [
+          "ひらがな"
+        ],
+        "meaning": "hiragana",
+        "usage": "The cursive kana script",
+        "children": []
+      },
+      {
+        "word": "カタカナ",
+        "readings": [
+          "カタカナ"
+        ],
+        "meaning": "katakana",
+        "usage": "The angular kana script",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "漢字",
+    "meaning": "kanji, Chinese characters",
+    "readings": [
+      "かんじ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "漢字",
+    "meaning": "kanji, Chinese characters",
+    "readings": [
+      "かんじ"
+    ],
+    "children": [
+      {
+        "word": "漢字を書く",
+        "readings": [
+          "かんじをかく"
+        ],
+        "meaning": "to write kanji",
+        "children": []
+      },
+      {
+        "word": "漢字を覚える",
+        "readings": [
+          "かんじをおぼえる"
+        ],
+        "meaning": "to memorize kanji",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:36:33.257Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

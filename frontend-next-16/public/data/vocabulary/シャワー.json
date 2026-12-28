@@ -1,0 +1,82 @@
+{
+  "word": "シャワー",
+  "reading": "シャワー",
+  "english": "shower",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_シャワー.mp3",
+  "jmdict": {
+    "original": "シャワー",
+    "hiragana": "シャワー",
+    "englishTranslations": [
+      "shower"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝、シャワーを浴びるのが習慣です。",
+      "romaji": "Maiasa, shawā o abiru no ga shūkan desu.",
+      "english": "It is a habit to take a shower every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "シャワー",
+    "meaning": "shower",
+    "readings": [
+      "シャワー"
+    ],
+    "children": [
+      {
+        "word": "お風呂",
+        "readings": [
+          "おふろ"
+        ],
+        "meaning": "bath",
+        "usage": "Soaking in a tub rather than a shower",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "シャワー",
+    "meaning": "shower",
+    "readings": [
+      "シャワー"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "シャワー",
+    "meaning": "shower",
+    "readings": [
+      "シャワー"
+    ],
+    "children": [
+      {
+        "word": "シャワーを浴びる",
+        "readings": [
+          "シャワーをあびる"
+        ],
+        "meaning": "to take a shower",
+        "children": []
+      },
+      {
+        "word": "シャワーを使う",
+        "readings": [
+          "シャワーをつかう"
+        ],
+        "meaning": "to use the shower",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:00:17.522Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

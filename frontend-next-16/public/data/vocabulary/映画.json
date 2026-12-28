@@ -1,0 +1,136 @@
+{
+  "word": "映画",
+  "reading": "えいが",
+  "english": "movie, film",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_映画.mp3",
+  "jmdict": {
+    "original": "映画",
+    "hiragana": "えいが",
+    "englishTranslations": [
+      "movie, film"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "映",
+      "meanings": [
+        "reflect",
+        "reflection",
+        "projection"
+      ],
+      "onReadings": [
+        "エイ"
+      ],
+      "kunReadings": [
+        "うつ.る",
+        "うつ.す",
+        "は.える",
+        "-ば.え"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "6"
+    },
+    {
+      "character": "画",
+      "meanings": [
+        "brush-stroke",
+        "picture"
+      ],
+      "onReadings": [
+        "ガ",
+        "カク",
+        "エ",
+        "カイ"
+      ],
+      "kunReadings": [
+        "えが.く",
+        "かく.する",
+        "かぎ.る",
+        "はかりごと",
+        "はか.る"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今週末に新しい映画を見に行きます。",
+      "romaji": "Konshūmatsu ni atarashii eiga o mi ni ikimasu.",
+      "english": "I'm going to see a new movie this weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "映画",
+    "meaning": "movie, film",
+    "readings": [
+      "えいが"
+    ],
+    "children": [
+      {
+        "word": "ドラマ",
+        "readings": [
+          "ドラマ"
+        ],
+        "meaning": "TV drama",
+        "usage": "A TV series",
+        "children": []
+      },
+      {
+        "word": "アニメ",
+        "readings": [
+          "アニメ"
+        ],
+        "meaning": "anime",
+        "usage": "Animated film or series",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "映画",
+    "meaning": "movie, film",
+    "readings": [
+      "えいが"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "映画",
+    "meaning": "movie, film",
+    "readings": [
+      "えいが"
+    ],
+    "children": [
+      {
+        "word": "映画を見る",
+        "readings": [
+          "えいがをみる"
+        ],
+        "meaning": "to watch a movie",
+        "children": []
+      },
+      {
+        "word": "映画館",
+        "readings": [
+          "えいがかん"
+        ],
+        "meaning": "movie theater",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:36:08.883Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

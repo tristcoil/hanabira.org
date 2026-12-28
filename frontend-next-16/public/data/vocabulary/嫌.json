@@ -1,0 +1,114 @@
+{
+  "word": "嫌",
+  "reading": "いや",
+  "english": "unpleasant, disagreeable",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_嫌.mp3",
+  "jmdict": {
+    "original": "嫌",
+    "hiragana": "いや",
+    "englishTranslations": [
+      "unpleasant, disagreeable",
+      "no way, I don't want to"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "嫌",
+      "meanings": [
+        "dislike",
+        "detest",
+        "hate"
+      ],
+      "onReadings": [
+        "ケン",
+        "ゲン"
+      ],
+      "kunReadings": [
+        "きら.う",
+        "きら.い",
+        "いや"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は嫌なことを言われて、とても怒った。",
+      "romaji": "Kare wa iya na koto o iwarete, totemo okotta.",
+      "english": "He got very angry when he was told something unpleasant."
+    }
+  ],
+  "synonyms": {
+    "word": "嫌",
+    "meaning": "unpleasant, disagreeable",
+    "readings": [
+      "いや"
+    ],
+    "children": [
+      {
+        "word": "嫌い",
+        "readings": [
+          "きらい"
+        ],
+        "meaning": "disliked",
+        "usage": "A steady dislike; 嫌 is 'I don't want this'",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "嫌",
+    "meaning": "unpleasant, disagreeable",
+    "readings": [
+      "いや"
+    ],
+    "children": [
+      {
+        "word": "好き",
+        "readings": [
+          "すき"
+        ],
+        "meaning": "liked",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "嫌",
+    "meaning": "unpleasant, disagreeable",
+    "readings": [
+      "いや"
+    ],
+    "children": [
+      {
+        "word": "嫌な天気",
+        "readings": [
+          "いやなてんき"
+        ],
+        "meaning": "nasty weather",
+        "children": []
+      },
+      {
+        "word": "嫌だ",
+        "readings": [
+          "いやだ"
+        ],
+        "meaning": "no way, I don't want to",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:23:05.703Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

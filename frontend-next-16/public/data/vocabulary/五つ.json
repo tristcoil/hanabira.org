@@ -1,0 +1,93 @@
+{
+  "word": "五つ",
+  "reading": "いつつ",
+  "english": "five (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_五つ.mp3",
+  "jmdict": {
+    "original": "五つ",
+    "hiragana": "いつつ",
+    "englishTranslations": [
+      "five (things)",
+      "five years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "五",
+      "meanings": [
+        "five"
+      ],
+      "onReadings": [
+        "ゴ"
+      ],
+      "kunReadings": [
+        "いつ",
+        "いつ.つ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は五つのリンゴを買いました。",
+      "romaji": "Watashi wa itsutsu no ringo o kaimashita.",
+      "english": "I bought five apples."
+    }
+  ],
+  "synonyms": {
+    "word": "五つ",
+    "meaning": "five (things)",
+    "readings": [
+      "いつつ"
+    ],
+    "children": [
+      {
+        "word": "五個",
+        "readings": [
+          "ごこ"
+        ],
+        "meaning": "five (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "五つ",
+    "meaning": "five (things)",
+    "readings": [
+      "いつつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "五つ",
+    "meaning": "five (things)",
+    "readings": [
+      "いつつ"
+    ],
+    "children": [
+      {
+        "word": "五つ目",
+        "readings": [
+          "いつつめ"
+        ],
+        "meaning": "the fifth",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:19:16.084Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

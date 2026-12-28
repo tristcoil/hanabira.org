@@ -1,0 +1,97 @@
+{
+  "word": "駅",
+  "reading": "えき",
+  "english": "station",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_駅.mp3",
+  "jmdict": {
+    "original": "駅",
+    "hiragana": "えき",
+    "englishTranslations": [
+      "station"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "駅",
+      "meanings": [
+        "station"
+      ],
+      "onReadings": [
+        "エキ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "14",
+      "jlptLevel": "4",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、駅で友達と会います。",
+      "romaji": "Maiasa, eki de tomodachi to aimasu.",
+      "english": "Every morning, I meet my friend at the station."
+    }
+  ],
+  "synonyms": {
+    "word": "駅",
+    "meaning": "station",
+    "readings": [
+      "えき"
+    ],
+    "children": [
+      {
+        "word": "バス停",
+        "readings": [
+          "バスてい"
+        ],
+        "meaning": "bus stop",
+        "usage": "Where buses stop",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "駅",
+    "meaning": "station",
+    "readings": [
+      "えき"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "駅",
+    "meaning": "station",
+    "readings": [
+      "えき"
+    ],
+    "children": [
+      {
+        "word": "駅に着く",
+        "readings": [
+          "えきにつく"
+        ],
+        "meaning": "to arrive at the station",
+        "children": []
+      },
+      {
+        "word": "駅前",
+        "readings": [
+          "えきまえ"
+        ],
+        "meaning": "in front of the station",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:38:56.850Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

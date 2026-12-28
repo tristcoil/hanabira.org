@@ -1,0 +1,88 @@
+{
+  "word": "より、ほう",
+  "reading": "より、ほう",
+  "english": "A より B のほうが: B is more ~ than A",
+  "wordType": "Expression",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_より、ほう.mp3",
+  "jmdict": {
+    "original": "より、ほう",
+    "hiragana": "より、ほう",
+    "englishTranslations": [
+      "A より B のほうが: B is more ~ than A",
+      "より: than; ほう: the side, the one"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は友達よりも早く走ります。",
+      "romaji": "Kare wa tomodachi yori mo hayaku hashirimasu.",
+      "english": "He runs faster than his friends."
+    },
+    {
+      "japanese": "彼は私より、テニスが上手です。",
+      "romaji": "Kare wa watashi yori, tenisu ga jōzu desu.",
+      "english": "He is better at tennis than I am."
+    }
+  ],
+  "synonyms": {
+    "word": "より、ほう",
+    "meaning": "A より B のほうが: B is more ~ than A",
+    "readings": [
+      "より、ほう"
+    ],
+    "children": [
+      {
+        "word": "ほど～ない",
+        "readings": [
+          "ほど～ない"
+        ],
+        "meaning": "not as ~ as",
+        "usage": "The negative comparison: AはBほど高くない",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "より、ほう",
+    "meaning": "A より B のほうが: B is more ~ than A",
+    "readings": [
+      "より、ほう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "より、ほう",
+    "meaning": "A より B のほうが: B is more ~ than A",
+    "readings": [
+      "より、ほう"
+    ],
+    "children": [
+      {
+        "word": "AよりBのほうが",
+        "readings": [
+          "AよりBのほうが"
+        ],
+        "meaning": "B is more ~ than A",
+        "children": []
+      },
+      {
+        "word": "～ほうがいい",
+        "readings": [
+          "～ほうがいい"
+        ],
+        "meaning": "it's better to ~",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:56:38.007Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

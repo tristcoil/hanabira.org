@@ -1,0 +1,128 @@
+{
+  "word": "交番",
+  "reading": "こうばん",
+  "english": "police box",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_交番.mp3",
+  "jmdict": {
+    "original": "交番",
+    "hiragana": "こうばん",
+    "englishTranslations": [
+      "police box"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "交",
+      "meanings": [
+        "mingle",
+        "mixing",
+        "association",
+        "coming & going"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "まじ.わる",
+        "まじ.える",
+        "ま.じる",
+        "まじ.る",
+        "ま.ざる",
+        "ま.ぜる",
+        "-か.う",
+        "か.わす",
+        "かわ.す",
+        "こもごも"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "2"
+    },
+    {
+      "character": "番",
+      "meanings": [
+        "turn",
+        "number in a series"
+      ],
+      "onReadings": [
+        "バン"
+      ],
+      "kunReadings": [
+        "つが.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "道の角にある交番で道を尋ねました。",
+      "romaji": "Michi no kado ni aru kouban de michi o tazunemashita.",
+      "english": "I asked for directions at the police box on the corner."
+    }
+  ],
+  "synonyms": {
+    "word": "交番",
+    "meaning": "police box",
+    "readings": [
+      "こうばん"
+    ],
+    "children": [
+      {
+        "word": "警察",
+        "readings": [
+          "けいさつ"
+        ],
+        "meaning": "police",
+        "usage": "The police in general",
+        "children": []
+      },
+      {
+        "word": "警察署",
+        "readings": [
+          "けいさつしょ"
+        ],
+        "meaning": "police station",
+        "usage": "A full station, bigger than a 交番",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "交番",
+    "meaning": "police box",
+    "readings": [
+      "こうばん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "交番",
+    "meaning": "police box",
+    "readings": [
+      "こうばん"
+    ],
+    "children": [
+      {
+        "word": "交番で聞く",
+        "readings": [
+          "こうばんできく"
+        ],
+        "meaning": "to ask at the police box",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:16:46.042Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,103 @@
+{
+  "word": "白",
+  "reading": "しろ",
+  "english": "white (the color)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_白.mp3",
+  "jmdict": {
+    "original": "白",
+    "hiragana": "しろ",
+    "englishTranslations": [
+      "white (the color)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "白",
+      "meanings": [
+        "white"
+      ],
+      "onReadings": [
+        "ハク",
+        "ビャク"
+      ],
+      "kunReadings": [
+        "しろ",
+        "しら-",
+        "しろ.い"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "白は私の好きな色です。",
+      "romaji": "Shiro wa watashi no suki na iro desu.",
+      "english": "White is my favorite color."
+    }
+  ],
+  "synonyms": {
+    "word": "白",
+    "meaning": "white (the color)",
+    "readings": [
+      "しろ"
+    ],
+    "children": [
+      {
+        "word": "白い",
+        "readings": [
+          "しろい"
+        ],
+        "meaning": "white",
+        "usage": "The adjective form, before nouns",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "白",
+    "meaning": "white (the color)",
+    "readings": [
+      "しろ"
+    ],
+    "children": [
+      {
+        "word": "黒",
+        "readings": [
+          "くろ"
+        ],
+        "meaning": "black",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "白",
+    "meaning": "white (the color)",
+    "readings": [
+      "しろ"
+    ],
+    "children": [
+      {
+        "word": "白と黒",
+        "readings": [
+          "しろとくろ"
+        ],
+        "meaning": "black and white",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:06:59.768Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,109 @@
+{
+  "word": "国",
+  "reading": "くに",
+  "english": "country, nation",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_国.mp3",
+  "jmdict": {
+    "original": "国",
+    "hiragana": "くに",
+    "englishTranslations": [
+      "country, nation",
+      "home country"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "国",
+      "meanings": [
+        "country"
+      ],
+      "onReadings": [
+        "コク"
+      ],
+      "kunReadings": [
+        "くに"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は日本という国に住んでいます。",
+      "romaji": "Watashi wa Nihon to iu kuni ni sunde imasu.",
+      "english": "I live in a country called Japan."
+    }
+  ],
+  "synonyms": {
+    "word": "国",
+    "meaning": "country, nation",
+    "readings": [
+      "くに"
+    ],
+    "children": [
+      {
+        "word": "国家",
+        "readings": [
+          "こっか"
+        ],
+        "meaning": "nation, state",
+        "usage": "Formal; the political state",
+        "children": []
+      },
+      {
+        "word": "ふるさと",
+        "readings": [
+          "ふるさと"
+        ],
+        "meaning": "hometown",
+        "usage": "Where you grew up",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "国",
+    "meaning": "country, nation",
+    "readings": [
+      "くに"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "国",
+    "meaning": "country, nation",
+    "readings": [
+      "くに"
+    ],
+    "children": [
+      {
+        "word": "国に帰る",
+        "readings": [
+          "くににかえる"
+        ],
+        "meaning": "to go back to one's home country",
+        "children": []
+      },
+      {
+        "word": "どこの国",
+        "readings": [
+          "どこのくに"
+        ],
+        "meaning": "which country",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:01:25.336Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

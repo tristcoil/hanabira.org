@@ -1,0 +1,112 @@
+{
+  "word": "新しい",
+  "reading": "あたらしい",
+  "english": "new",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_新しい.mp3",
+  "jmdict": {
+    "original": "新しい",
+    "hiragana": "あたらしい",
+    "englishTranslations": [
+      "new",
+      "fresh"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "新",
+      "meanings": [
+        "new"
+      ],
+      "onReadings": [
+        "シン"
+      ],
+      "kunReadings": [
+        "あたら.しい",
+        "あら.た",
+        "あら-",
+        "にい-"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しい車を買ったばかりです。",
+      "romaji": "Kare wa atarashii kuruma o katta bakari desu.",
+      "english": "He just bought a new car."
+    }
+  ],
+  "synonyms": {
+    "word": "新しい",
+    "meaning": "new",
+    "readings": [
+      "あたらしい"
+    ],
+    "children": [
+      {
+        "word": "新鮮",
+        "readings": [
+          "しんせん"
+        ],
+        "meaning": "fresh",
+        "usage": "For food; 新しい also means new",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "新しい",
+    "meaning": "new",
+    "readings": [
+      "あたらしい"
+    ],
+    "children": [
+      {
+        "word": "古い",
+        "readings": [
+          "ふるい"
+        ],
+        "meaning": "old",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "新しい",
+    "meaning": "new",
+    "readings": [
+      "あたらしい"
+    ],
+    "children": [
+      {
+        "word": "新しい車",
+        "readings": [
+          "あたらしいくるま"
+        ],
+        "meaning": "a new car",
+        "children": []
+      },
+      {
+        "word": "新しい友達",
+        "readings": [
+          "あたらしいともだち"
+        ],
+        "meaning": "a new friend",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:51:30.984Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

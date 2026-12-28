@@ -1,0 +1,122 @@
+{
+  "word": "嫌い",
+  "reading": "きらい",
+  "english": "to dislike, disliked",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_嫌い.mp3",
+  "jmdict": {
+    "original": "嫌い",
+    "hiragana": "きらい",
+    "englishTranslations": [
+      "to dislike, disliked"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "嫌",
+      "meanings": [
+        "dislike",
+        "detest",
+        "hate"
+      ],
+      "onReadings": [
+        "ケン",
+        "ゲン"
+      ],
+      "kunReadings": [
+        "きら.う",
+        "きら.い",
+        "いや"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は野菜が嫌いだから、いつも食べません。",
+      "romaji": "Kare wa yasai ga kirai dakara, itsumo tabemasen.",
+      "english": "He dislikes vegetables, so he never eats them."
+    }
+  ],
+  "synonyms": {
+    "word": "嫌い",
+    "meaning": "to dislike, disliked",
+    "readings": [
+      "きらい"
+    ],
+    "children": [
+      {
+        "word": "苦手",
+        "readings": [
+          "にがて"
+        ],
+        "meaning": "not good with, dislike",
+        "usage": "Softer; also 'not good at'",
+        "children": []
+      },
+      {
+        "word": "大嫌い",
+        "readings": [
+          "だいきらい"
+        ],
+        "meaning": "to hate",
+        "usage": "Much stronger",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "嫌い",
+    "meaning": "to dislike, disliked",
+    "readings": [
+      "きらい"
+    ],
+    "children": [
+      {
+        "word": "好き",
+        "readings": [
+          "すき"
+        ],
+        "meaning": "to like",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "嫌い",
+    "meaning": "to dislike, disliked",
+    "readings": [
+      "きらい"
+    ],
+    "children": [
+      {
+        "word": "～が嫌い",
+        "readings": [
+          "～がきらい"
+        ],
+        "meaning": "to dislike ~",
+        "children": []
+      },
+      {
+        "word": "嫌いな食べ物",
+        "readings": [
+          "きらいなたべもの"
+        ],
+        "meaning": "a food you dislike",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:50:25.451Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,193 @@
+{
+  "word": "かかる",
+  "reading": "かかる",
+  "english": "to take (time)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_かかる.mp3",
+  "jmdict": {
+    "original": "掛かる",
+    "hiragana": "かかる",
+    "englishTranslations": [
+      "to take (time)",
+      "to cost (money)",
+      "to hang (on)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "映画を見るのに三時間かかると聞きました。",
+      "romaji": "Eiga o miru noni sanjikan kakaru to kikimashita.",
+      "english": "I heard it takes three hours to watch the movie."
+    }
+  ],
+  "synonyms": {
+    "word": "かかる",
+    "meaning": "to take (time)",
+    "readings": [
+      "かかる"
+    ],
+    "children": [
+      {
+        "word": "要る",
+        "readings": [
+          "いる"
+        ],
+        "meaning": "to need",
+        "usage": "What you need; かかる is time or money spent",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "かかる",
+    "meaning": "to take (time)",
+    "readings": [
+      "かかる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "かかる",
+    "readings": [
+      "かかる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "かかります",
+        "readings": [
+          "かかります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "かかりました",
+            "readings": [
+              "かかりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "かかりません",
+            "readings": [
+              "かかりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "かかりませんでした",
+            "readings": [
+              "かかりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "かかる",
+        "readings": [
+          "かかる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "かかった",
+            "readings": [
+              "かかった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "かからない",
+            "readings": [
+              "かからない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "かからなかった",
+            "readings": [
+              "かからなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "かかって",
+        "readings": [
+          "かかって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "かかっている",
+            "readings": [
+              "かかっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "かかれば",
+        "readings": [
+          "かかれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "かかる",
+    "meaning": "to take (time)",
+    "readings": [
+      "かかる"
+    ],
+    "children": [
+      {
+        "word": "時間がかかる",
+        "readings": [
+          "じかんがかかる"
+        ],
+        "meaning": "to take time",
+        "children": []
+      },
+      {
+        "word": "お金がかかる",
+        "readings": [
+          "おかねがかかる"
+        ],
+        "meaning": "to cost money",
+        "children": []
+      },
+      {
+        "word": "電話がかかる",
+        "readings": [
+          "でんわがかかる"
+        ],
+        "meaning": "to get a phone call",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:17:39.187Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

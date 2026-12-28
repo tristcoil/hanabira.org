@@ -1,0 +1,236 @@
+{
+  "word": "習う",
+  "reading": "ならう",
+  "english": "to learn (from a teacher), to take lessons",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_習う.mp3",
+  "jmdict": {
+    "original": "習う",
+    "hiragana": "ならう",
+    "englishTranslations": [
+      "to learn (from a teacher), to take lessons"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "習",
+      "meanings": [
+        "learn"
+      ],
+      "onReadings": [
+        "シュウ",
+        "ジュ"
+      ],
+      "kunReadings": [
+        "なら.う",
+        "なら.い"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は毎週ピアノを習っています。",
+      "romaji": "Kare wa maishū piano o naratteimasu.",
+      "english": "He is learning piano every week."
+    }
+  ],
+  "synonyms": {
+    "word": "習う",
+    "meaning": "to learn (from a teacher), to take lessons",
+    "readings": [
+      "ならう"
+    ],
+    "children": [
+      {
+        "word": "学ぶ",
+        "readings": [
+          "まなぶ"
+        ],
+        "meaning": "to learn, to study",
+        "usage": "Broader, more formal",
+        "children": []
+      },
+      {
+        "word": "勉強する",
+        "readings": [
+          "べんきょうする"
+        ],
+        "meaning": "to study",
+        "usage": "Studying on your own",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "習う",
+    "meaning": "to learn (from a teacher), to take lessons",
+    "readings": [
+      "ならう"
+    ],
+    "children": [
+      {
+        "word": "教える",
+        "readings": [
+          "おしえる"
+        ],
+        "meaning": "to teach",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "習う",
+    "readings": [
+      "ならう"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "習います",
+        "readings": [
+          "ならいます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "習いました",
+            "readings": [
+              "ならいました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "習いません",
+            "readings": [
+              "ならいません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "習いませんでした",
+            "readings": [
+              "ならいませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "習う",
+        "readings": [
+          "ならう"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "習った",
+            "readings": [
+              "ならった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "習わない",
+            "readings": [
+              "ならわない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "習わなかった",
+            "readings": [
+              "ならわなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "習って",
+        "readings": [
+          "ならって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "習っている",
+            "readings": [
+              "ならっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "習える",
+        "readings": [
+          "ならえる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "習おう",
+        "readings": [
+          "ならおう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "習えば",
+        "readings": [
+          "ならえば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "習う",
+    "meaning": "to learn (from a teacher), to take lessons",
+    "readings": [
+      "ならう"
+    ],
+    "children": [
+      {
+        "word": "ピアノを習う",
+        "readings": [
+          "ピアノをならう"
+        ],
+        "meaning": "to take piano lessons",
+        "children": []
+      },
+      {
+        "word": "先生に習う",
+        "readings": [
+          "せんせいにならう"
+        ],
+        "meaning": "to learn from a teacher",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:45:05.296Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

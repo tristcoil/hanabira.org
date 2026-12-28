@@ -1,0 +1,137 @@
+{
+  "word": "昼御飯",
+  "reading": "ひるごはん",
+  "english": "lunch",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_昼御飯.mp3",
+  "jmdict": {
+    "original": "昼ご飯",
+    "hiragana": "ひるごはん",
+    "englishTranslations": [
+      "lunch"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "昼",
+      "meanings": [
+        "daytime",
+        "noon"
+      ],
+      "onReadings": [
+        "チュウ"
+      ],
+      "kunReadings": [
+        "ひる"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "御",
+      "meanings": [
+        "honorable",
+        "manipulate",
+        "govern"
+      ],
+      "onReadings": [
+        "ギョ",
+        "ゴ"
+      ],
+      "kunReadings": [
+        "おん-",
+        "お-",
+        "み-"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "飯",
+      "meanings": [
+        "meal",
+        "boiled rice"
+      ],
+      "onReadings": [
+        "ハン"
+      ],
+      "kunReadings": [
+        "めし"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日の昼御飯は寿司を食べました。",
+      "romaji": "Kyou no hirugohan wa sushi o tabemashita.",
+      "english": "I ate sushi for today's lunch."
+    }
+  ],
+  "synonyms": {
+    "word": "昼御飯",
+    "meaning": "lunch",
+    "readings": [
+      "ひるごはん"
+    ],
+    "children": [
+      {
+        "word": "昼食",
+        "readings": [
+          "ちゅうしょく"
+        ],
+        "meaning": "lunch",
+        "usage": "Formal",
+        "children": []
+      },
+      {
+        "word": "ランチ",
+        "readings": [
+          "ランチ"
+        ],
+        "meaning": "lunch",
+        "usage": "Loanword, often at restaurants",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "昼御飯",
+    "meaning": "lunch",
+    "readings": [
+      "ひるごはん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "昼御飯",
+    "meaning": "lunch",
+    "readings": [
+      "ひるごはん"
+    ],
+    "children": [
+      {
+        "word": "昼ご飯を食べる",
+        "readings": [
+          "ひるごはんをたべる"
+        ],
+        "meaning": "to eat lunch",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:33:55.023Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

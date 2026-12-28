@@ -1,0 +1,122 @@
+{
+  "word": "好き",
+  "reading": "すき",
+  "english": "to like, liked",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_好き.mp3",
+  "jmdict": {
+    "original": "好き",
+    "hiragana": "すき",
+    "englishTranslations": [
+      "to like, liked"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "好",
+      "meanings": [
+        "fond",
+        "pleasing",
+        "like something"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "この.む",
+        "す.く",
+        "よ.い",
+        "い.い"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は日本の文化が好きです。",
+      "romaji": "Watashi wa Nihon no bunka ga suki desu.",
+      "english": "I like Japanese culture."
+    }
+  ],
+  "synonyms": {
+    "word": "好き",
+    "meaning": "to like, liked",
+    "readings": [
+      "すき"
+    ],
+    "children": [
+      {
+        "word": "大好き",
+        "readings": [
+          "だいすき"
+        ],
+        "meaning": "to love",
+        "usage": "Stronger",
+        "children": []
+      },
+      {
+        "word": "気に入る",
+        "readings": [
+          "きにいる"
+        ],
+        "meaning": "to take a liking to",
+        "usage": "Being pleased with something new",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "好き",
+    "meaning": "to like, liked",
+    "readings": [
+      "すき"
+    ],
+    "children": [
+      {
+        "word": "嫌い",
+        "readings": [
+          "きらい"
+        ],
+        "meaning": "to dislike",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "好き",
+    "meaning": "to like, liked",
+    "readings": [
+      "すき"
+    ],
+    "children": [
+      {
+        "word": "～が好き",
+        "readings": [
+          "～がすき"
+        ],
+        "meaning": "to like ~",
+        "children": []
+      },
+      {
+        "word": "好きな食べ物",
+        "readings": [
+          "すきなたべもの"
+        ],
+        "meaning": "favorite food",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:11:15.902Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

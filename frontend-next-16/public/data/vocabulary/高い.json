@@ -1,0 +1,123 @@
+{
+  "word": "高い",
+  "reading": "たかい",
+  "english": "tall, high",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_高い.mp3",
+  "jmdict": {
+    "original": "高い",
+    "hiragana": "たかい",
+    "englishTranslations": [
+      "tall, high",
+      "expensive"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "高",
+      "meanings": [
+        "tall",
+        "high",
+        "expensive"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "たか.い",
+        "たか",
+        "-だか",
+        "たか.まる",
+        "たか.める"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この靴は少し高いですが、とても良いです。",
+      "romaji": "Kono kutsu wa sukoshi takai desu ga, totemo yoi desu.",
+      "english": "These shoes are a little expensive, but very good."
+    }
+  ],
+  "synonyms": {
+    "word": "高い",
+    "meaning": "tall, high",
+    "readings": [
+      "たかい"
+    ],
+    "children": [
+      {
+        "word": "大きい",
+        "readings": [
+          "おおきい"
+        ],
+        "meaning": "big",
+        "usage": "Overall size",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "高い",
+    "meaning": "tall, high",
+    "readings": [
+      "たかい"
+    ],
+    "children": [
+      {
+        "word": "低い",
+        "readings": [
+          "ひくい"
+        ],
+        "meaning": "low",
+        "children": []
+      },
+      {
+        "word": "安い",
+        "readings": [
+          "やすい"
+        ],
+        "meaning": "cheap",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "高い",
+    "meaning": "tall, high",
+    "readings": [
+      "たかい"
+    ],
+    "children": [
+      {
+        "word": "背が高い",
+        "readings": [
+          "せがたかい"
+        ],
+        "meaning": "tall (person)",
+        "children": []
+      },
+      {
+        "word": "値段が高い",
+        "readings": [
+          "ねだんがたかい"
+        ],
+        "meaning": "expensive",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:40:37.264Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

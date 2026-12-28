@@ -1,0 +1,111 @@
+{
+  "word": "お酒",
+  "reading": "おさけ",
+  "english": "alcohol, alcoholic drinks",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お酒.mp3",
+  "jmdict": {
+    "original": "お酒",
+    "hiragana": "おさけ",
+    "englishTranslations": [
+      "alcohol, alcoholic drinks",
+      "sake (rice wine)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "酒",
+      "meanings": [
+        "sake",
+        "alcohol"
+      ],
+      "onReadings": [
+        "シュ"
+      ],
+      "kunReadings": [
+        "さけ",
+        "さか-"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達とお酒を飲みながら楽しい時間を過ごしました。",
+      "romaji": "Tomodachi to osake o nominagara tanoshii jikan o sugoshimashita.",
+      "english": "I had a good time drinking sake with my friends."
+    }
+  ],
+  "synonyms": {
+    "word": "お酒",
+    "meaning": "alcohol, alcoholic drinks",
+    "readings": [
+      "おさけ"
+    ],
+    "children": [
+      {
+        "word": "日本酒",
+        "readings": [
+          "にほんしゅ"
+        ],
+        "meaning": "sake",
+        "usage": "Japanese rice wine only",
+        "children": []
+      },
+      {
+        "word": "ビール",
+        "readings": [
+          "ビール"
+        ],
+        "meaning": "beer",
+        "usage": "One specific drink",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お酒",
+    "meaning": "alcohol, alcoholic drinks",
+    "readings": [
+      "おさけ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "お酒",
+    "meaning": "alcohol, alcoholic drinks",
+    "readings": [
+      "おさけ"
+    ],
+    "children": [
+      {
+        "word": "お酒を飲む",
+        "readings": [
+          "おさけをのむ"
+        ],
+        "meaning": "to drink alcohol",
+        "children": []
+      },
+      {
+        "word": "お酒に弱い",
+        "readings": [
+          "おさけによわい"
+        ],
+        "meaning": "to get drunk easily",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:48:13.964Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

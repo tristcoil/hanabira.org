@@ -1,0 +1,82 @@
+{
+  "word": "ネクタイ",
+  "reading": "ネクタイ",
+  "english": "tie, necktie",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ネクタイ.mp3",
+  "jmdict": {
+    "original": "ネクタイ",
+    "hiragana": "ネクタイ",
+    "englishTranslations": [
+      "tie, necktie"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は新しいネクタイを買って、面接に行きました。",
+      "romaji": "Kare wa atarashii nekutai o katte, mensetsu ni ikimashita.",
+      "english": "He bought a new tie and went to the interview."
+    }
+  ],
+  "synonyms": {
+    "word": "ネクタイ",
+    "meaning": "tie, necktie",
+    "readings": [
+      "ネクタイ"
+    ],
+    "children": [
+      {
+        "word": "スーツ",
+        "readings": [
+          "スーツ"
+        ],
+        "meaning": "suit",
+        "usage": "Worn with a tie",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ネクタイ",
+    "meaning": "tie, necktie",
+    "readings": [
+      "ネクタイ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ネクタイ",
+    "meaning": "tie, necktie",
+    "readings": [
+      "ネクタイ"
+    ],
+    "children": [
+      {
+        "word": "ネクタイをする",
+        "readings": [
+          "ネクタイをする"
+        ],
+        "meaning": "to wear a tie",
+        "children": []
+      },
+      {
+        "word": "ネクタイを締める",
+        "readings": [
+          "ネクタイをしめる"
+        ],
+        "meaning": "to put on (tie) a tie",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:54:27.260Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

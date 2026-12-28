@@ -1,0 +1,119 @@
+{
+  "word": "道",
+  "reading": "みち",
+  "english": "road, street, way",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_道.mp3",
+  "jmdict": {
+    "original": "道",
+    "hiragana": "みち",
+    "englishTranslations": [
+      "road, street, way"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "道",
+      "meanings": [
+        "road-way",
+        "street",
+        "district",
+        "journey",
+        "course",
+        "moral",
+        "teachings"
+      ],
+      "onReadings": [
+        "ドウ",
+        "トウ"
+      ],
+      "kunReadings": [
+        "みち",
+        "いう"
+      ],
+      "strokeCount": [
+        "12",
+        "11"
+      ],
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園への道はとてもきれいです。",
+      "romaji": "Kouen e no michi wa totemo kirei desu.",
+      "english": "The road to the park is very beautiful."
+    }
+  ],
+  "synonyms": {
+    "word": "道",
+    "meaning": "road, street, way",
+    "readings": [
+      "みち"
+    ],
+    "children": [
+      {
+        "word": "道路",
+        "readings": [
+          "どうろ"
+        ],
+        "meaning": "road",
+        "usage": "Formal, a road for cars",
+        "children": []
+      },
+      {
+        "word": "通り",
+        "readings": [
+          "とおり"
+        ],
+        "meaning": "street, avenue",
+        "usage": "A named street",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "道",
+    "meaning": "road, street, way",
+    "readings": [
+      "みち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "道",
+    "meaning": "road, street, way",
+    "readings": [
+      "みち"
+    ],
+    "children": [
+      {
+        "word": "道を渡る",
+        "readings": [
+          "みちをわたる"
+        ],
+        "meaning": "to cross the road",
+        "children": []
+      },
+      {
+        "word": "道に迷う",
+        "readings": [
+          "みちにまよう"
+        ],
+        "meaning": "to get lost",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:13:00.961Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

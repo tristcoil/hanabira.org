@@ -1,0 +1,83 @@
+{
+  "word": "パン",
+  "reading": "パン",
+  "english": "bread",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_パン.mp3",
+  "jmdict": {
+    "original": "パン",
+    "hiragana": "パン",
+    "englishTranslations": [
+      "bread",
+      "(sweet) pastry"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "朝ごはんにパンを食べました。",
+      "romaji": "Asa gohan ni pan o tabemashita.",
+      "english": "I ate bread for breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "パン",
+    "meaning": "bread",
+    "readings": [
+      "パン"
+    ],
+    "children": [
+      {
+        "word": "ご飯",
+        "readings": [
+          "ごはん"
+        ],
+        "meaning": "cooked rice; meal",
+        "usage": "The Japanese staple, rather than bread",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "パン",
+    "meaning": "bread",
+    "readings": [
+      "パン"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "パン",
+    "meaning": "bread",
+    "readings": [
+      "パン"
+    ],
+    "children": [
+      {
+        "word": "パンを焼く",
+        "readings": [
+          "パンをやく"
+        ],
+        "meaning": "to toast or bake bread",
+        "children": []
+      },
+      {
+        "word": "パン屋",
+        "readings": [
+          "パンや"
+        ],
+        "meaning": "bakery",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:21:09.022Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

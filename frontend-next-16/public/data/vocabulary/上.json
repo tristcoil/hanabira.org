@@ -1,0 +1,126 @@
+{
+  "word": "上",
+  "reading": "うえ",
+  "english": "on, on top of, above",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_上.mp3",
+  "jmdict": {
+    "original": "上",
+    "hiragana": "うえ",
+    "englishTranslations": [
+      "on, on top of, above",
+      "up, upper"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "上",
+      "meanings": [
+        "above",
+        "up"
+      ],
+      "onReadings": [
+        "ジョウ",
+        "ショウ",
+        "シャン"
+      ],
+      "kunReadings": [
+        "うえ",
+        "-うえ",
+        "うわ-",
+        "かみ",
+        "あ.げる",
+        "-あ.げる",
+        "あ.がる",
+        "-あ.がる",
+        "あ.がり",
+        "-あ.がり",
+        "のぼ.る",
+        "のぼ.り",
+        "のぼ.せる",
+        "のぼ.す",
+        "たてまつ.る"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "本は机の上にあります。",
+      "romaji": "Hon wa tsukue no ue ni arimasu.",
+      "english": "The book is on the desk."
+    }
+  ],
+  "synonyms": {
+    "word": "上",
+    "meaning": "on, on top of, above",
+    "readings": [
+      "うえ"
+    ],
+    "children": [
+      {
+        "word": "上の方",
+        "readings": [
+          "うえのほう"
+        ],
+        "meaning": "upper part, up there",
+        "usage": "A general upward area",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "上",
+    "meaning": "on, on top of, above",
+    "readings": [
+      "うえ"
+    ],
+    "children": [
+      {
+        "word": "下",
+        "readings": [
+          "した"
+        ],
+        "meaning": "under, below",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "上",
+    "meaning": "on, on top of, above",
+    "readings": [
+      "うえ"
+    ],
+    "children": [
+      {
+        "word": "机の上",
+        "readings": [
+          "つくえのうえ"
+        ],
+        "meaning": "on the desk",
+        "children": []
+      },
+      {
+        "word": "上に置く",
+        "readings": [
+          "うえにおく"
+        ],
+        "meaning": "to put on top",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:28:02.563Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

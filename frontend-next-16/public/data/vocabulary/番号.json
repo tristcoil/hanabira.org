@@ -1,0 +1,122 @@
+{
+  "word": "番号",
+  "reading": "ばんごう",
+  "english": "number (in a series)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_番号.mp3",
+  "jmdict": {
+    "original": "番号",
+    "hiragana": "ばんごう",
+    "englishTranslations": [
+      "number (in a series)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "番",
+      "meanings": [
+        "turn",
+        "number in a series"
+      ],
+      "onReadings": [
+        "バン"
+      ],
+      "kunReadings": [
+        "つが.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "2"
+    },
+    {
+      "character": "号",
+      "meanings": [
+        "nickname",
+        "number",
+        "item",
+        "title",
+        "pseudonym",
+        "name",
+        "call"
+      ],
+      "onReadings": [
+        "ゴウ"
+      ],
+      "kunReadings": [
+        "さけ.ぶ",
+        "よびな"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "電話番号を教えてください。",
+      "romaji": "Denwa bangou o oshiete kudasai.",
+      "english": "Please tell me your phone number."
+    }
+  ],
+  "synonyms": {
+    "word": "番号",
+    "meaning": "number (in a series)",
+    "readings": [
+      "ばんごう"
+    ],
+    "children": [
+      {
+        "word": "数字",
+        "readings": [
+          "すうじ"
+        ],
+        "meaning": "numeral, digit",
+        "usage": "A written number",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "番号",
+    "meaning": "number (in a series)",
+    "readings": [
+      "ばんごう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "番号",
+    "meaning": "number (in a series)",
+    "readings": [
+      "ばんごう"
+    ],
+    "children": [
+      {
+        "word": "電話番号",
+        "readings": [
+          "でんわばんごう"
+        ],
+        "meaning": "phone number",
+        "children": []
+      },
+      {
+        "word": "番号を押す",
+        "readings": [
+          "ばんごうをおす"
+        ],
+        "meaning": "to dial a number",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:22:22.185Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

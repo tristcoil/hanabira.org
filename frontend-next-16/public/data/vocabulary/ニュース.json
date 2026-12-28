@@ -1,0 +1,91 @@
+{
+  "word": "ニュース",
+  "reading": "ニュース",
+  "english": "news",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ニュース.mp3",
+  "jmdict": {
+    "original": "ニュース",
+    "hiragana": "ニュース",
+    "englishTranslations": [
+      "news"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝、ニュースを見てから学校に行きます。",
+      "romaji": "Maiasa, nyūsu o mite kara gakkou ni ikimasu.",
+      "english": "I watch the news every morning before going to school."
+    }
+  ],
+  "synonyms": {
+    "word": "ニュース",
+    "meaning": "news",
+    "readings": [
+      "ニュース"
+    ],
+    "children": [
+      {
+        "word": "新聞",
+        "readings": [
+          "しんぶん"
+        ],
+        "meaning": "newspaper",
+        "usage": "News in print",
+        "children": []
+      },
+      {
+        "word": "知らせ",
+        "readings": [
+          "しらせ"
+        ],
+        "meaning": "news, notice",
+        "usage": "News you receive personally",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ニュース",
+    "meaning": "news",
+    "readings": [
+      "ニュース"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ニュース",
+    "meaning": "news",
+    "readings": [
+      "ニュース"
+    ],
+    "children": [
+      {
+        "word": "ニュースを見る",
+        "readings": [
+          "ニュースをみる"
+        ],
+        "meaning": "to watch the news",
+        "children": []
+      },
+      {
+        "word": "いいニュース",
+        "readings": [
+          "いいニュース"
+        ],
+        "meaning": "good news",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:51:54.877Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

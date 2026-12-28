@@ -1,0 +1,127 @@
+{
+  "word": "さ来年",
+  "reading": "さらいねん",
+  "english": "the year after next",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_さ来年.mp3",
+  "jmdict": {
+    "original": "再来年",
+    "hiragana": "さらいねん",
+    "englishTranslations": [
+      "the year after next"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "来",
+      "meanings": [
+        "come",
+        "due",
+        "next",
+        "cause",
+        "become"
+      ],
+      "onReadings": [
+        "ライ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "く.る",
+        "きた.る",
+        "きた.す",
+        "き.たす",
+        "き.たる",
+        "き",
+        "こ"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "さ来年、私たちは旅行に行く予定です。",
+      "romaji": "sairinen, watashitachi wa ryokou ni iku yotei desu.",
+      "english": "The year after next, we plan to go on a trip."
+    }
+  ],
+  "synonyms": {
+    "word": "さ来年",
+    "meaning": "the year after next",
+    "readings": [
+      "さらいねん"
+    ],
+    "children": [
+      {
+        "word": "来年",
+        "readings": [
+          "らいねん"
+        ],
+        "meaning": "next year",
+        "usage": "One year ahead",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "さ来年",
+    "meaning": "the year after next",
+    "readings": [
+      "さらいねん"
+    ],
+    "children": [
+      {
+        "word": "おととし",
+        "readings": [
+          "おととし"
+        ],
+        "meaning": "the year before last",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "さ来年",
+    "meaning": "the year after next",
+    "readings": [
+      "さらいねん"
+    ],
+    "children": [
+      {
+        "word": "さ来年の春",
+        "readings": [
+          "さらいねんのはる"
+        ],
+        "meaning": "spring of the year after next",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:42:06.368Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

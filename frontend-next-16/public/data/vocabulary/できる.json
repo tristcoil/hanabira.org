@@ -1,0 +1,185 @@
+{
+  "word": "できる",
+  "reading": "できる",
+  "english": "can, to be able to",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_できる.mp3",
+  "jmdict": {
+    "original": "出来る",
+    "hiragana": "できる",
+    "englishTranslations": [
+      "can, to be able to",
+      "to be finished, to be ready",
+      "to be made"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私は日本語を話すことができる。",
+      "romaji": "Watashi wa nihongo o hanasu koto ga dekiru.",
+      "english": "I can speak Japanese."
+    }
+  ],
+  "synonyms": {
+    "word": "できる",
+    "meaning": "can, to be able to",
+    "readings": [
+      "できる"
+    ],
+    "children": [
+      {
+        "word": "分かる",
+        "readings": [
+          "わかる"
+        ],
+        "meaning": "to understand",
+        "usage": "Understanding; できる is ability",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "できる",
+    "meaning": "can, to be able to",
+    "readings": [
+      "できる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "できる",
+    "readings": [
+      "できる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "できます",
+        "readings": [
+          "できます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "できました",
+            "readings": [
+              "できました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "できません",
+            "readings": [
+              "できません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "できませんでした",
+            "readings": [
+              "できませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "できる",
+        "readings": [
+          "できる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "できた",
+            "readings": [
+              "できた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "できない",
+            "readings": [
+              "できない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "できなかった",
+            "readings": [
+              "できなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "できて",
+        "readings": [
+          "できて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "できている",
+            "readings": [
+              "できている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "できれば",
+        "readings": [
+          "できれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "できる",
+    "meaning": "can, to be able to",
+    "readings": [
+      "できる"
+    ],
+    "children": [
+      {
+        "word": "日本語ができる",
+        "readings": [
+          "にほんごができる"
+        ],
+        "meaning": "can speak Japanese",
+        "children": []
+      },
+      {
+        "word": "ご飯ができる",
+        "readings": [
+          "ごはんができる"
+        ],
+        "meaning": "the meal is ready",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:10:59.934Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

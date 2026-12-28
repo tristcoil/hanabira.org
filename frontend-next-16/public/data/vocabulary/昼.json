@@ -1,0 +1,120 @@
+{
+  "word": "昼",
+  "reading": "ひる",
+  "english": "noon, midday",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_昼.mp3",
+  "jmdict": {
+    "original": "昼",
+    "hiragana": "ひる",
+    "englishTranslations": [
+      "noon, midday",
+      "daytime",
+      "lunch"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "昼",
+      "meanings": [
+        "daytime",
+        "noon"
+      ],
+      "onReadings": [
+        "チュウ"
+      ],
+      "kunReadings": [
+        "ひる"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "昼には友達と公園で遊びます。",
+      "romaji": "Hiru ni wa tomodachi to kouen de asobimasu.",
+      "english": "I play in the park with my friends during the day."
+    }
+  ],
+  "synonyms": {
+    "word": "昼",
+    "meaning": "noon, midday",
+    "readings": [
+      "ひる"
+    ],
+    "children": [
+      {
+        "word": "昼間",
+        "readings": [
+          "ひるま"
+        ],
+        "meaning": "daytime",
+        "usage": "The hours of daylight",
+        "children": []
+      },
+      {
+        "word": "正午",
+        "readings": [
+          "しょうご"
+        ],
+        "meaning": "noon",
+        "usage": "Formal: exactly 12 o'clock",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "昼",
+    "meaning": "noon, midday",
+    "readings": [
+      "ひる"
+    ],
+    "children": [
+      {
+        "word": "夜",
+        "readings": [
+          "よる"
+        ],
+        "meaning": "night",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "昼",
+    "meaning": "noon, midday",
+    "readings": [
+      "ひる"
+    ],
+    "children": [
+      {
+        "word": "昼ご飯",
+        "readings": [
+          "ひるごはん"
+        ],
+        "meaning": "lunch",
+        "children": []
+      },
+      {
+        "word": "昼休み",
+        "readings": [
+          "ひるやすみ"
+        ],
+        "meaning": "lunch break",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:33:16.508Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

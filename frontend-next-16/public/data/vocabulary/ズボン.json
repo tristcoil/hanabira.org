@@ -1,0 +1,91 @@
+{
+  "word": "ズボン",
+  "reading": "ズボン",
+  "english": "trousers, pants",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ズボン.mp3",
+  "jmdict": {
+    "original": "ズボン",
+    "hiragana": "ズボン",
+    "englishTranslations": [
+      "trousers, pants"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "新しいズボンを買ったので、とても嬉しいです。",
+      "romaji": "Atarashii zubon o katta node, totemo ureshii desu.",
+      "english": "I bought new pants, so I'm very happy."
+    }
+  ],
+  "synonyms": {
+    "word": "ズボン",
+    "meaning": "trousers, pants",
+    "readings": [
+      "ズボン"
+    ],
+    "children": [
+      {
+        "word": "パンツ",
+        "readings": [
+          "パンツ"
+        ],
+        "meaning": "pants; underpants",
+        "usage": "Can also mean underwear, so ズボン is safer",
+        "children": []
+      },
+      {
+        "word": "ジーンズ",
+        "readings": [
+          "ジーンズ"
+        ],
+        "meaning": "jeans",
+        "usage": "Denim trousers",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ズボン",
+    "meaning": "trousers, pants",
+    "readings": [
+      "ズボン"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ズボン",
+    "meaning": "trousers, pants",
+    "readings": [
+      "ズボン"
+    ],
+    "children": [
+      {
+        "word": "ズボンをはく",
+        "readings": [
+          "ズボンをはく"
+        ],
+        "meaning": "to put on trousers",
+        "children": []
+      },
+      {
+        "word": "ズボンを脱ぐ",
+        "readings": [
+          "ズボンをぬぐ"
+        ],
+        "meaning": "to take off trousers",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:16:38.499Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

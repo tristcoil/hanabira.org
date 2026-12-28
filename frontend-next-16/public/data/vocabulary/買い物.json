@@ -1,0 +1,119 @@
+{
+  "word": "買い物",
+  "reading": "かいもの",
+  "english": "shopping",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_買い物.mp3",
+  "jmdict": {
+    "original": "買い物",
+    "hiragana": "かいもの",
+    "englishTranslations": [
+      "shopping",
+      "purchases"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "買",
+      "meanings": [
+        "buy"
+      ],
+      "onReadings": [
+        "バイ"
+      ],
+      "kunReadings": [
+        "か.う"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "週末に友達と一緒に買い物に行きます。",
+      "romaji": "Shuumatsu ni tomodachi to issho ni kaimono ni ikimasu.",
+      "english": "I will go shopping with my friends this weekend."
+    }
+  ],
+  "synonyms": {
+    "word": "買い物",
+    "meaning": "shopping",
+    "readings": [
+      "かいもの"
+    ],
+    "children": [
+      {
+        "word": "ショッピング",
+        "readings": [
+          "ショッピング"
+        ],
+        "meaning": "shopping",
+        "usage": "Loanword, often for leisure shopping",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "買い物",
+    "meaning": "shopping",
+    "readings": [
+      "かいもの"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "買い物",
+    "meaning": "shopping",
+    "readings": [
+      "かいもの"
+    ],
+    "children": [
+      {
+        "word": "買い物に行く",
+        "readings": [
+          "かいものにいく"
+        ],
+        "meaning": "to go shopping",
+        "children": []
+      },
+      {
+        "word": "買い物をする",
+        "readings": [
+          "かいものをする"
+        ],
+        "meaning": "to shop",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:13:58.176Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

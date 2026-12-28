@@ -1,0 +1,130 @@
+{
+  "word": "毎日",
+  "reading": "まいにち",
+  "english": "every day",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_毎日.mp3",
+  "jmdict": {
+    "original": "毎日",
+    "hiragana": "まいにち",
+    "englishTranslations": [
+      "every day"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "毎",
+      "meanings": [
+        "every"
+      ],
+      "onReadings": [
+        "マイ"
+      ],
+      "kunReadings": [
+        "ごと",
+        "-ごと.に"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎日ジョギングをしています。",
+      "romaji": "Watashi wa mainichi jogingu o shiteimasu.",
+      "english": "I go jogging every day."
+    }
+  ],
+  "synonyms": {
+    "word": "毎日",
+    "meaning": "every day",
+    "readings": [
+      "まいにち"
+    ],
+    "children": [
+      {
+        "word": "いつも",
+        "readings": [
+          "いつも"
+        ],
+        "meaning": "always",
+        "usage": "Always or usually; 毎日 counts days",
+        "children": []
+      },
+      {
+        "word": "日々",
+        "readings": [
+          "ひび"
+        ],
+        "meaning": "days, daily life",
+        "usage": "Literary",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "毎日",
+    "meaning": "every day",
+    "readings": [
+      "まいにち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "毎日",
+    "meaning": "every day",
+    "readings": [
+      "まいにち"
+    ],
+    "children": [
+      {
+        "word": "毎日の生活",
+        "readings": [
+          "まいにちのせいかつ"
+        ],
+        "meaning": "daily life",
+        "children": []
+      },
+      {
+        "word": "毎日勉強する",
+        "readings": [
+          "まいにちべんきょうする"
+        ],
+        "meaning": "to study every day",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:59:54.049Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

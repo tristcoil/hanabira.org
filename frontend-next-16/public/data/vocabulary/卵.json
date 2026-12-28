@@ -1,0 +1,102 @@
+{
+  "word": "卵",
+  "reading": "たまご",
+  "english": "egg",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_卵.mp3",
+  "jmdict": {
+    "original": "卵",
+    "hiragana": "たまご",
+    "englishTranslations": [
+      "egg"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "卵",
+      "meanings": [
+        "egg",
+        "ovum",
+        "spawn",
+        "roe"
+      ],
+      "onReadings": [
+        "ラン"
+      ],
+      "kunReadings": [
+        "たまご"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "朝ごはんに卵を二つ焼きました。",
+      "romaji": "Asa gohan ni tamago o futatsu yakimashita.",
+      "english": "I fried two eggs for breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "卵",
+    "meaning": "egg",
+    "readings": [
+      "たまご"
+    ],
+    "children": [
+      {
+        "word": "たまご焼き",
+        "readings": [
+          "たまごやき"
+        ],
+        "meaning": "Japanese rolled omelet",
+        "usage": "A dish made from eggs",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "卵",
+    "meaning": "egg",
+    "readings": [
+      "たまご"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "卵",
+    "meaning": "egg",
+    "readings": [
+      "たまご"
+    ],
+    "children": [
+      {
+        "word": "卵を割る",
+        "readings": [
+          "たまごをわる"
+        ],
+        "meaning": "to crack an egg",
+        "children": []
+      },
+      {
+        "word": "ゆで卵",
+        "readings": [
+          "ゆでたまご"
+        ],
+        "meaning": "boiled egg",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:48:45.422Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

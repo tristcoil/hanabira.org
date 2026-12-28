@@ -1,0 +1,130 @@
+{
+  "word": "友達",
+  "reading": "ともだち",
+  "english": "friend",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_友達.mp3",
+  "jmdict": {
+    "original": "友達",
+    "hiragana": "ともだち",
+    "englishTranslations": [
+      "friend"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "友",
+      "meanings": [
+        "friend"
+      ],
+      "onReadings": [
+        "ユウ"
+      ],
+      "kunReadings": [
+        "とも"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "達",
+      "meanings": [
+        "accomplished",
+        "reach",
+        "arrive",
+        "attain"
+      ],
+      "onReadings": [
+        "タツ",
+        "ダ"
+      ],
+      "kunReadings": [
+        "-たち"
+      ],
+      "strokeCount": [
+        "12",
+        "11"
+      ],
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は私の一番の友達です。",
+      "romaji": "Kare wa watashi no ichiban no tomodachi desu.",
+      "english": "He is my best friend."
+    }
+  ],
+  "synonyms": {
+    "word": "友達",
+    "meaning": "friend",
+    "readings": [
+      "ともだち"
+    ],
+    "children": [
+      {
+        "word": "友人",
+        "readings": [
+          "ゆうじん"
+        ],
+        "meaning": "friend",
+        "usage": "Formal",
+        "children": []
+      },
+      {
+        "word": "親友",
+        "readings": [
+          "しんゆう"
+        ],
+        "meaning": "best friend",
+        "usage": "A very close friend",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "友達",
+    "meaning": "friend",
+    "readings": [
+      "ともだち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "友達",
+    "meaning": "friend",
+    "readings": [
+      "ともだち"
+    ],
+    "children": [
+      {
+        "word": "友達になる",
+        "readings": [
+          "ともだちになる"
+        ],
+        "meaning": "to become friends",
+        "children": []
+      },
+      {
+        "word": "友達と遊ぶ",
+        "readings": [
+          "ともだちとあそぶ"
+        ],
+        "meaning": "to hang out with friends",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:33:01.331Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

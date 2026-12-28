@@ -1,0 +1,229 @@
+{
+  "word": "飲む",
+  "reading": "のむ",
+  "english": "to drink",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_飲む.mp3",
+  "jmdict": {
+    "original": "飲む",
+    "hiragana": "のむ",
+    "englishTranslations": [
+      "to drink",
+      "to take (medicine)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "飲",
+      "meanings": [
+        "drink",
+        "smoke",
+        "take"
+      ],
+      "onReadings": [
+        "イン",
+        "オン"
+      ],
+      "kunReadings": [
+        "の.む",
+        "-の.み"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "4",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝コーヒーを飲むのが好きです。",
+      "romaji": "Maiasa koohii o nomu no ga suki desu.",
+      "english": "I like to drink coffee every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "飲む",
+    "meaning": "to drink",
+    "readings": [
+      "のむ"
+    ],
+    "children": [
+      {
+        "word": "召し上がる",
+        "readings": [
+          "めしあがる"
+        ],
+        "meaning": "to drink, to eat (honorific)",
+        "usage": "Respectful form",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "飲む",
+    "meaning": "to drink",
+    "readings": [
+      "のむ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "飲む",
+    "readings": [
+      "のむ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "飲みます",
+        "readings": [
+          "のみます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "飲みました",
+            "readings": [
+              "のみました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "飲みません",
+            "readings": [
+              "のみません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "飲みませんでした",
+            "readings": [
+              "のみませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飲む",
+        "readings": [
+          "のむ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "飲んだ",
+            "readings": [
+              "のんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "飲まない",
+            "readings": [
+              "のまない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "飲まなかった",
+            "readings": [
+              "のまなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飲んで",
+        "readings": [
+          "のんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "飲んでいる",
+            "readings": [
+              "のんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飲める",
+        "readings": [
+          "のめる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "飲もう",
+        "readings": [
+          "のもう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "飲めば",
+        "readings": [
+          "のめば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "飲む",
+    "meaning": "to drink",
+    "readings": [
+      "のむ"
+    ],
+    "children": [
+      {
+        "word": "水を飲む",
+        "readings": [
+          "みずをのむ"
+        ],
+        "meaning": "to drink water",
+        "children": []
+      },
+      {
+        "word": "薬を飲む",
+        "readings": [
+          "くすりをのむ"
+        ],
+        "meaning": "to take medicine",
+        "children": []
+      },
+      {
+        "word": "お酒を飲む",
+        "readings": [
+          "おさけをのむ"
+        ],
+        "meaning": "to drink alcohol",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:58:32.529Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

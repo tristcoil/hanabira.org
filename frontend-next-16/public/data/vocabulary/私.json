@@ -1,0 +1,120 @@
+{
+  "word": "私",
+  "reading": "わたし",
+  "english": "I, me",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_私.mp3",
+  "jmdict": {
+    "original": "私",
+    "hiragana": "わたし",
+    "englishTranslations": [
+      "I, me"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "私",
+      "meanings": [
+        "private",
+        "I",
+        "me"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "わたくし",
+        "わたし"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎日日本語を勉強しています。",
+      "romaji": "Watashi wa mainichi nihongo o benkyou shiteimasu.",
+      "english": "I study Japanese every day."
+    }
+  ],
+  "synonyms": {
+    "word": "私",
+    "meaning": "I, me",
+    "readings": [
+      "わたし"
+    ],
+    "children": [
+      {
+        "word": "僕",
+        "readings": [
+          "ぼく"
+        ],
+        "meaning": "I (boys and men, casual)",
+        "usage": "Used by boys and men",
+        "children": []
+      },
+      {
+        "word": "わたくし",
+        "readings": [
+          "わたくし"
+        ],
+        "meaning": "I (very formal)",
+        "usage": "Formal speech",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "私",
+    "meaning": "I, me",
+    "readings": [
+      "わたし"
+    ],
+    "children": [
+      {
+        "word": "あなた",
+        "readings": [
+          "あなた"
+        ],
+        "meaning": "you",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "私",
+    "meaning": "I, me",
+    "readings": [
+      "わたし"
+    ],
+    "children": [
+      {
+        "word": "私の",
+        "readings": [
+          "わたしの"
+        ],
+        "meaning": "my",
+        "children": []
+      },
+      {
+        "word": "私も",
+        "readings": [
+          "わたしも"
+        ],
+        "meaning": "me too",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:54:08.471Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

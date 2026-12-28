@@ -1,0 +1,205 @@
+{
+  "word": "要る",
+  "reading": "いる",
+  "english": "to need",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_要る.mp3",
+  "jmdict": {
+    "original": "要る",
+    "hiragana": "いる",
+    "englishTranslations": [
+      "to need"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "要",
+      "meanings": [
+        "need",
+        "main point",
+        "essence",
+        "pivot",
+        "key to"
+      ],
+      "onReadings": [
+        "ヨウ"
+      ],
+      "kunReadings": [
+        "い.る",
+        "かなめ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は新しいスニーカーが要ると思います。",
+      "romaji": "Watashi wa atarashii sunīkā ga iru to omoimasu.",
+      "english": "I think I need new sneakers."
+    }
+  ],
+  "synonyms": {
+    "word": "要る",
+    "meaning": "to need",
+    "readings": [
+      "いる"
+    ],
+    "children": [
+      {
+        "word": "必要",
+        "readings": [
+          "ひつよう"
+        ],
+        "meaning": "necessary",
+        "usage": "A noun or na-adjective: 必要です",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "要る",
+    "meaning": "to need",
+    "readings": [
+      "いる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "要る",
+    "readings": [
+      "いる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "要ります",
+        "readings": [
+          "いります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "要りました",
+            "readings": [
+              "いりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "要りません",
+            "readings": [
+              "いりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "要りませんでした",
+            "readings": [
+              "いりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "要る",
+        "readings": [
+          "いる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "要った",
+            "readings": [
+              "いった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "要らない",
+            "readings": [
+              "いらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "要らなかった",
+            "readings": [
+              "いらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "要って",
+        "readings": [
+          "いって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "要っている",
+            "readings": [
+              "いっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "要れば",
+        "readings": [
+          "いれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "要る",
+    "meaning": "to need",
+    "readings": [
+      "いる"
+    ],
+    "children": [
+      {
+        "word": "お金が要る",
+        "readings": [
+          "おかねがいる"
+        ],
+        "meaning": "to need money",
+        "children": []
+      },
+      {
+        "word": "何も要らない",
+        "readings": [
+          "なにもいらない"
+        ],
+        "meaning": "to need nothing",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:25:21.444Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

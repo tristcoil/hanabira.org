@@ -1,0 +1,97 @@
+{
+  "word": "八つ",
+  "reading": "やっつ",
+  "english": "eight (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_八つ.mp3",
+  "jmdict": {
+    "original": "八つ",
+    "hiragana": "やっつ",
+    "englishTranslations": [
+      "eight (things)",
+      "eight years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "八",
+      "meanings": [
+        "eight",
+        "eight radical (no. 12)"
+      ],
+      "onReadings": [
+        "ハチ",
+        "ハツ"
+      ],
+      "kunReadings": [
+        "や",
+        "や.つ",
+        "やっ.つ",
+        "よう"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は八つのりんごを買いました。",
+      "romaji": "Kare wa yattsu no ringo o kaimashita.",
+      "english": "He bought eight apples."
+    }
+  ],
+  "synonyms": {
+    "word": "八つ",
+    "meaning": "eight (things)",
+    "readings": [
+      "やっつ"
+    ],
+    "children": [
+      {
+        "word": "八個",
+        "readings": [
+          "はっこ"
+        ],
+        "meaning": "eight (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "八つ",
+    "meaning": "eight (things)",
+    "readings": [
+      "やっつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "八つ",
+    "meaning": "eight (things)",
+    "readings": [
+      "やっつ"
+    ],
+    "children": [
+      {
+        "word": "八つ目",
+        "readings": [
+          "やっつめ"
+        ],
+        "meaning": "the eighth",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:30:37.127Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

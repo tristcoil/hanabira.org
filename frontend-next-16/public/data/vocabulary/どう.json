@@ -1,0 +1,92 @@
+{
+  "word": "どう",
+  "reading": "どう",
+  "english": "how",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どう.mp3",
+  "jmdict": {
+    "original": "どう",
+    "hiragana": "どう",
+    "englishTranslations": [
+      "how",
+      "how about"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "日本の生活はどうですか。",
+      "romaji": "Nihon no seikatsu wa dou desu ka.",
+      "english": "How is life in Japan?"
+    }
+  ],
+  "synonyms": {
+    "word": "どう",
+    "meaning": "how",
+    "readings": [
+      "どう"
+    ],
+    "children": [
+      {
+        "word": "いかが",
+        "readings": [
+          "いかが"
+        ],
+        "meaning": "how (polite)",
+        "usage": "Polite form of どう",
+        "children": []
+      },
+      {
+        "word": "どうやって",
+        "readings": [
+          "どうやって"
+        ],
+        "meaning": "how, by what means",
+        "usage": "Asks the method",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どう",
+    "meaning": "how",
+    "readings": [
+      "どう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どう",
+    "meaning": "how",
+    "readings": [
+      "どう"
+    ],
+    "children": [
+      {
+        "word": "どうですか",
+        "readings": [
+          "どうですか"
+        ],
+        "meaning": "how is it?",
+        "children": []
+      },
+      {
+        "word": "どうしたの",
+        "readings": [
+          "どうしたの"
+        ],
+        "meaning": "what's wrong?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:20:38.179Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

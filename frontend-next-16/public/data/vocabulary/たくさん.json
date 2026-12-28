@@ -1,0 +1,101 @@
+{
+  "word": "たくさん",
+  "reading": "たくさん",
+  "english": "a lot, many, much",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_たくさん.mp3",
+  "jmdict": {
+    "original": "沢山",
+    "hiragana": "たくさん",
+    "englishTranslations": [
+      "a lot, many, much",
+      "enough (no more)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はたくさんの本を図書館から借りた。",
+      "romaji": "Kare wa takusan no hon o toshokan kara karita.",
+      "english": "He borrowed a lot of books from the library."
+    }
+  ],
+  "synonyms": {
+    "word": "たくさん",
+    "meaning": "a lot, many, much",
+    "readings": [
+      "たくさん"
+    ],
+    "children": [
+      {
+        "word": "いっぱい",
+        "readings": [
+          "いっぱい"
+        ],
+        "meaning": "a lot; full",
+        "usage": "Casual; also means 'full'",
+        "children": []
+      },
+      {
+        "word": "多い",
+        "readings": [
+          "おおい"
+        ],
+        "meaning": "many, numerous",
+        "usage": "An adjective; たくさん is an adverb or noun",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "たくさん",
+    "meaning": "a lot, many, much",
+    "readings": [
+      "たくさん"
+    ],
+    "children": [
+      {
+        "word": "少し",
+        "readings": [
+          "すこし"
+        ],
+        "meaning": "a little",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "たくさん",
+    "meaning": "a lot, many, much",
+    "readings": [
+      "たくさん"
+    ],
+    "children": [
+      {
+        "word": "たくさんの人",
+        "readings": [
+          "たくさんのひと"
+        ],
+        "meaning": "lots of people",
+        "children": []
+      },
+      {
+        "word": "たくさん食べる",
+        "readings": [
+          "たくさんたべる"
+        ],
+        "meaning": "to eat a lot",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:41:10.243Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,110 @@
+{
+  "word": "村",
+  "reading": "むら",
+  "english": "village",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_村.mp3",
+  "jmdict": {
+    "original": "村",
+    "hiragana": "むら",
+    "englishTranslations": [
+      "village"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "村",
+      "meanings": [
+        "village",
+        "town"
+      ],
+      "onReadings": [
+        "ソン"
+      ],
+      "kunReadings": [
+        "むら"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は小さな村で生まれ育ちました。",
+      "romaji": "Kare wa chīsana mura de umare sodachimashita.",
+      "english": "He was born and raised in a small village."
+    }
+  ],
+  "synonyms": {
+    "word": "村",
+    "meaning": "village",
+    "readings": [
+      "むら"
+    ],
+    "children": [
+      {
+        "word": "町",
+        "readings": [
+          "まち"
+        ],
+        "meaning": "town",
+        "usage": "Bigger than a village",
+        "children": []
+      },
+      {
+        "word": "田舎",
+        "readings": [
+          "いなか"
+        ],
+        "meaning": "the countryside",
+        "usage": "Rural areas in general",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "村",
+    "meaning": "village",
+    "readings": [
+      "むら"
+    ],
+    "children": [
+      {
+        "word": "都市",
+        "readings": [
+          "とし"
+        ],
+        "meaning": "city",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "村",
+    "meaning": "village",
+    "readings": [
+      "むら"
+    ],
+    "children": [
+      {
+        "word": "小さな村",
+        "readings": [
+          "ちいさなむら"
+        ],
+        "meaning": "a small village",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:20:43.178Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

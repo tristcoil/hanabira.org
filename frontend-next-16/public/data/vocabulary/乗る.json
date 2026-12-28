@@ -1,0 +1,236 @@
+{
+  "word": "乗る",
+  "reading": "のる",
+  "english": "to ride, to get on (a vehicle)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_乗る.mp3",
+  "jmdict": {
+    "original": "乗る",
+    "hiragana": "のる",
+    "englishTranslations": [
+      "to ride, to get on (a vehicle)",
+      "to get on top of"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "乗",
+      "meanings": [
+        "ride",
+        "power",
+        "multiplication",
+        "record",
+        "counter for vehicles",
+        "board",
+        "mount",
+        "join"
+      ],
+      "onReadings": [
+        "ジョウ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "の.る",
+        "-の.り",
+        "の.せる"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "バスに乗る前にチケットを買いましょう。",
+      "romaji": "Basu ni noru mae ni chiketto o kai mashou.",
+      "english": "Let's buy a ticket before getting on the bus."
+    }
+  ],
+  "synonyms": {
+    "word": "乗る",
+    "meaning": "to ride, to get on (a vehicle)",
+    "readings": [
+      "のる"
+    ],
+    "children": [
+      {
+        "word": "乗り換える",
+        "readings": [
+          "のりかえる"
+        ],
+        "meaning": "to change (trains)",
+        "usage": "Switching from one vehicle to another",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "乗る",
+    "meaning": "to ride, to get on (a vehicle)",
+    "readings": [
+      "のる"
+    ],
+    "children": [
+      {
+        "word": "降りる",
+        "readings": [
+          "おりる"
+        ],
+        "meaning": "to get off",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "乗る",
+    "readings": [
+      "のる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "乗ります",
+        "readings": [
+          "のります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "乗りました",
+            "readings": [
+              "のりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "乗りません",
+            "readings": [
+              "のりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "乗りませんでした",
+            "readings": [
+              "のりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "乗る",
+        "readings": [
+          "のる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "乗った",
+            "readings": [
+              "のった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "乗らない",
+            "readings": [
+              "のらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "乗らなかった",
+            "readings": [
+              "のらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "乗って",
+        "readings": [
+          "のって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "乗っている",
+            "readings": [
+              "のっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "乗れる",
+        "readings": [
+          "のれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "乗ろう",
+        "readings": [
+          "のろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "乗れば",
+        "readings": [
+          "のれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "乗る",
+    "meaning": "to ride, to get on (a vehicle)",
+    "readings": [
+      "のる"
+    ],
+    "children": [
+      {
+        "word": "電車に乗る",
+        "readings": [
+          "でんしゃにのる"
+        ],
+        "meaning": "to take the train",
+        "children": []
+      },
+      {
+        "word": "自転車に乗る",
+        "readings": [
+          "じてんしゃにのる"
+        ],
+        "meaning": "to ride a bicycle",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:59:19.817Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

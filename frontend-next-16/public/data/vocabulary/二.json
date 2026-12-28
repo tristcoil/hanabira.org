@@ -1,0 +1,103 @@
+{
+  "word": "二",
+  "reading": "に",
+  "english": "two",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_二.mp3",
+  "jmdict": {
+    "original": "二",
+    "hiragana": "に",
+    "englishTranslations": [
+      "two"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "二",
+      "meanings": [
+        "two",
+        "two radical (no. 7)"
+      ],
+      "onReadings": [
+        "ニ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "ふた",
+        "ふた.つ",
+        "ふたたび"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "二時に駅で会いましょう。",
+      "romaji": "Niji ni eki de aimashou.",
+      "english": "Let's meet at the station at two."
+    }
+  ],
+  "synonyms": {
+    "word": "二",
+    "meaning": "two",
+    "readings": [
+      "に"
+    ],
+    "children": [
+      {
+        "word": "二つ",
+        "readings": [
+          "ふたつ"
+        ],
+        "meaning": "two (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "二",
+    "meaning": "two",
+    "readings": [
+      "に"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "二",
+    "meaning": "two",
+    "readings": [
+      "に"
+    ],
+    "children": [
+      {
+        "word": "二時",
+        "readings": [
+          "にじ"
+        ],
+        "meaning": "two o'clock",
+        "children": []
+      },
+      {
+        "word": "二回",
+        "readings": [
+          "にかい"
+        ],
+        "meaning": "twice",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:48:24.058Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

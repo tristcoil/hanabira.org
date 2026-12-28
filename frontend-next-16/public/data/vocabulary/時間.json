@@ -1,0 +1,129 @@
+{
+  "word": "時間",
+  "reading": "じかん",
+  "english": "time",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_時間.mp3",
+  "jmdict": {
+    "original": "時間",
+    "hiragana": "じかん",
+    "englishTranslations": [
+      "time",
+      "hour(s)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "時",
+      "meanings": [
+        "time",
+        "hour"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "とき",
+        "-どき"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "間",
+      "meanings": [
+        "interval",
+        "space"
+      ],
+      "onReadings": [
+        "カン",
+        "ケン"
+      ],
+      "kunReadings": [
+        "あいだ",
+        "ま",
+        "あい"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は時間がありません。",
+      "romaji": "Kyou wa jikan ga arimasen.",
+      "english": "I don't have time today."
+    }
+  ],
+  "synonyms": {
+    "word": "時間",
+    "meaning": "time",
+    "readings": [
+      "じかん"
+    ],
+    "children": [
+      {
+        "word": "時",
+        "readings": [
+          "とき"
+        ],
+        "meaning": "time, moment",
+        "usage": "A point in time; 時間 is an amount of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "時間",
+    "meaning": "time",
+    "readings": [
+      "じかん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "時間",
+    "meaning": "time",
+    "readings": [
+      "じかん"
+    ],
+    "children": [
+      {
+        "word": "時間がある",
+        "readings": [
+          "じかんがある"
+        ],
+        "meaning": "to have time",
+        "children": []
+      },
+      {
+        "word": "二時間",
+        "readings": [
+          "にじかん"
+        ],
+        "meaning": "two hours",
+        "children": []
+      },
+      {
+        "word": "時間に遅れる",
+        "readings": [
+          "じかんにおくれる"
+        ],
+        "meaning": "to be late",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:46:04.268Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

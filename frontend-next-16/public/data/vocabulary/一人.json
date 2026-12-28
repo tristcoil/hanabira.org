@@ -1,0 +1,121 @@
+{
+  "word": "一人",
+  "reading": "ひとり",
+  "english": "one person",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一人.mp3",
+  "jmdict": {
+    "original": "一人",
+    "hiragana": "ひとり",
+    "englishTranslations": [
+      "one person",
+      "alone"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "人",
+      "meanings": [
+        "person"
+      ],
+      "onReadings": [
+        "ジン",
+        "ニン"
+      ],
+      "kunReadings": [
+        "ひと",
+        "-り",
+        "-と"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は一人で旅行するのが好きです。",
+      "romaji": "Kare wa hitori de ryokou suru no ga suki desu.",
+      "english": "He likes to travel alone."
+    }
+  ],
+  "synonyms": {
+    "word": "一人",
+    "meaning": "one person",
+    "readings": [
+      "ひとり"
+    ],
+    "children": [
+      {
+        "word": "一人で",
+        "readings": [
+          "ひとりで"
+        ],
+        "meaning": "by oneself, alone",
+        "usage": "Doing something alone",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一人",
+    "meaning": "one person",
+    "readings": [
+      "ひとり"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "一人",
+    "meaning": "one person",
+    "readings": [
+      "ひとり"
+    ],
+    "children": [
+      {
+        "word": "一人で行く",
+        "readings": [
+          "ひとりでいく"
+        ],
+        "meaning": "to go alone",
+        "children": []
+      },
+      {
+        "word": "一人暮らし",
+        "readings": [
+          "ひとりぐらし"
+        ],
+        "meaning": "living alone",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:30:32.495Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

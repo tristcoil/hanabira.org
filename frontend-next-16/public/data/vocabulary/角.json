@@ -1,0 +1,104 @@
+{
+  "word": "角",
+  "reading": "かど",
+  "english": "corner (of a street, room)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_角.mp3",
+  "jmdict": {
+    "original": "角",
+    "hiragana": "かど",
+    "englishTranslations": [
+      "corner (of a street, room)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "角",
+      "meanings": [
+        "angle",
+        "corner",
+        "square",
+        "horn",
+        "antlers"
+      ],
+      "onReadings": [
+        "カク"
+      ],
+      "kunReadings": [
+        "かど",
+        "つの"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "その建物の角に美しい花が咲いています。",
+      "romaji": "Sono tatemono no kado ni utsukushii hana ga saiteimasu.",
+      "english": "Beautiful flowers are blooming at the corner of that building."
+    }
+  ],
+  "synonyms": {
+    "word": "角",
+    "meaning": "corner (of a street, room)",
+    "readings": [
+      "かど"
+    ],
+    "children": [
+      {
+        "word": "隅",
+        "readings": [
+          "すみ"
+        ],
+        "meaning": "corner (inside a room)",
+        "usage": "The inner corner of a space",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "角",
+    "meaning": "corner (of a street, room)",
+    "readings": [
+      "かど"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "角",
+    "meaning": "corner (of a street, room)",
+    "readings": [
+      "かど"
+    ],
+    "children": [
+      {
+        "word": "角を曲がる",
+        "readings": [
+          "かどをまがる"
+        ],
+        "meaning": "to turn the corner",
+        "children": []
+      },
+      {
+        "word": "次の角",
+        "readings": [
+          "つぎのかど"
+        ],
+        "meaning": "the next corner",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:27:23.487Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

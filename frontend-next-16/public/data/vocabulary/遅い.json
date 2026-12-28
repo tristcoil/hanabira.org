@@ -1,0 +1,125 @@
+{
+  "word": "遅い",
+  "reading": "おそい",
+  "english": "slow",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_遅い.mp3",
+  "jmdict": {
+    "original": "遅い",
+    "hiragana": "おそい",
+    "englishTranslations": [
+      "slow",
+      "late"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "遅",
+      "meanings": [
+        "slow",
+        "late",
+        "back",
+        "later"
+      ],
+      "onReadings": [
+        "チ"
+      ],
+      "kunReadings": [
+        "おく.れる",
+        "おく.らす",
+        "おそ.い"
+      ],
+      "strokeCount": [
+        "12",
+        "11"
+      ],
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "昨日は遅く寝ました。",
+      "romaji": "Kinou wa osoku nemashita.",
+      "english": "I went to bed late yesterday."
+    }
+  ],
+  "synonyms": {
+    "word": "遅い",
+    "meaning": "slow",
+    "readings": [
+      "おそい"
+    ],
+    "children": [
+      {
+        "word": "遅れる",
+        "readings": [
+          "おくれる"
+        ],
+        "meaning": "to be late",
+        "usage": "The verb: to be late for something",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "遅い",
+    "meaning": "slow",
+    "readings": [
+      "おそい"
+    ],
+    "children": [
+      {
+        "word": "速い",
+        "readings": [
+          "はやい"
+        ],
+        "meaning": "fast",
+        "children": []
+      },
+      {
+        "word": "早い",
+        "readings": [
+          "はやい"
+        ],
+        "meaning": "early",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "遅い",
+    "meaning": "slow",
+    "readings": [
+      "おそい"
+    ],
+    "children": [
+      {
+        "word": "遅い時間",
+        "readings": [
+          "おそいじかん"
+        ],
+        "meaning": "a late hour",
+        "children": []
+      },
+      {
+        "word": "遅く寝る",
+        "readings": [
+          "おそくねる"
+        ],
+        "meaning": "to go to bed late",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:51:48.550Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

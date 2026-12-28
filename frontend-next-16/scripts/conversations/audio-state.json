@@ -1,0 +1,2362 @@
+{
+ "japanese/conversations/ic-card-shopping/natural/a1.mp3": {
+  "text": "いいですね。じゃあ、記名式でお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/a2.mp3": {
+  "text": "はい、それでお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n1.mp3": {
+  "text": "いらっしゃいませ。本日はどのようなご用件でしょうか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n1q.mp3": {
+  "text": "機能としてはほとんど同じですね。どれも全国の交通機関やコンビニでお使いいただけます。当社では パスモ のお取り扱いになります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n1x.mp3": {
+  "text": "…かしこまりました。パスモですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n2.mp3": {
+  "text": "パスモには記名式と無記名式がございますが、いかがなさいますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n2q.mp3": {
+  "text": "記名式はお客様のお名前が登録されるタイプでして、万が一紛失された場合でも再発行が可能なんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n3.mp3": {
+  "text": "では、こちらの申込用紙にお名前、生年月日、お電話番号のご記入をお願いいたします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n4.mp3": {
+  "text": "お客様、いかがなさいましたか。お電話番号もご記入いただけますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n4b.mp3": {
+  "text": "申し訳ございません、国内のご連絡先が必要になっておりまして…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n5.mp3": {
+  "text": "記名式はお電話番号が必須なんです。ただ、無記名式でしたら個人情報は一切不要ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n6.mp3": {
+  "text": "かしこまりました。デポジットとして500円頂戴いたします。1,500円のお支払いで、1,000円分ご利用いただけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n6b.mp3": {
+  "text": "こちらがパスモでございます。チャージは各駅の券売機でお願いいたします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n7.mp3": {
+  "text": "それでしたら、ジェイアール東日本の「ウェルカムスイカ」というカードもございますよ。デポジット不要で、28日間ご利用いただけます。ジェイアールの駅でお求めいただけます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/natural/n8.mp3": {
+  "text": "ジェイアールの改札でしたら、この通路をまっすぐ進んでいただければすぐですよ。良いご旅行を。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/a1.mp3": {
+  "text": "いいですね。じゃあ、記名式をお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/a2.mp3": {
+  "text": "はい、お願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n1.mp3": {
+  "text": "こんにちは。どうしましたか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n1q.mp3": {
+  "text": "だいたい同じですよ。全部、全国で使えます。ここは東京メトロですから、パスモを売っています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n1x.mp3": {
+  "text": "はい、はい。パスモですね〜。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n2.mp3": {
+  "text": "パスモは、記名式と無記名式があります。どちらにしますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n2q.mp3": {
+  "text": "記名式は、お名前が入ったカードです。なくしても、再発行できますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n3.mp3": {
+  "text": "はい。この用紙に、お名前と生年月日と電話番号を書いてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n4.mp3": {
+  "text": "お客様？電話番号もお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n4b.mp3": {
+  "text": "すみません、日本の電話番号が必要なんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n5.mp3": {
+  "text": "記名式は電話番号が必要です。でも、無記名式なら、何も要りませんよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n6.mp3": {
+  "text": "かしこまりました。デポジットが500円かかります。1,500円で、1,000円分使えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n6b.mp3": {
+  "text": "こちらがパスモです。チャージは券売機でできますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n7.mp3": {
+  "text": "それでしたら、ジェイアールの「ウェルカムスイカ」もありますよ。デポジットなしで、28日間使えます。ジェイアールの駅で買えます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/survival/n8.mp3": {
+  "text": "ジェイアールの改札は、この通路をまっすぐですよ。良い旅を！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ic-card-shopping/toolkit/tk0.mp3": {
+  "text": "なになにがないんですが、大丈夫ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/toolkit/tk1.mp3": {
+  "text": "何が違いますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/toolkit/tk2.mp3": {
+  "text": "他にいい方法がありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/toolkit/tk3.mp3": {
+  "text": "なになにでもいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ic-card-shopping/toolkit/tk4.mp3": {
+  "text": "もう一度お願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/a1s.mp3": {
+  "text": "ないです、大丈夫です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/a1x.mp3": {
+  "text": "あっ、すみません、勘違いでした。大丈夫です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/a2s.mp3": {
+  "text": "はい、お願いします。お箸もお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/a3.mp3": {
+  "text": "イコカでお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/a4.mp3": {
+  "text": "じゃあ、千円で。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n1.mp3": {
+  "text": "いらっしゃいませこんにちはー。ポイントカードのご利用はございますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n1s.mp3": {
+  "text": "失礼しました。ポイントカードは、お持ちですか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n1x.mp3": {
+  "text": "はい、お預かりします。…あれ？あの、ポンタカードお作りしましょうか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n2.mp3": {
+  "text": "お弁当のほう、あたためますか？お箸、おつけしてよろしかったでしょうか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n2s.mp3": {
+  "text": "失礼しました。まず、お弁当はあたためますか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n2x.mp3": {
+  "text": "かしこまりました〜。あたためとお箸、両方で承りますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n3.mp3": {
+  "text": "レジ袋はご利用でしょうか？3円頂戴しております。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n4.mp3": {
+  "text": "お会計、860円になりまーす。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n5.mp3": {
+  "text": "あっ、申し訳ございません。残高が不足しておりまして…。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n5x.mp3": {
+  "text": "現金でも大丈夫ですよ〜。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n6.mp3": {
+  "text": "できますよ〜。おいくらチャージいたしますか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/natural/n7.mp3": {
+  "text": "千円お預かりします。…チャージ完了です。もう一度タッチお願いしまーす。…はい、ありがとうございましたー！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/a1s.mp3": {
+  "text": "あ、ないです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/a1x.mp3": {
+  "text": "あ、いいえ！大丈夫です。すみません。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/a2s.mp3": {
+  "text": "はい、お願いします。お箸もお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/a3.mp3": {
+  "text": "イコカで。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/a4.mp3": {
+  "text": "千円お願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n1.mp3": {
+  "text": "いらっしゃいませ。ポイントカードはお持ちですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n1s.mp3": {
+  "text": "ポ・イ・ン・ト・カ・ー・ド、ありますか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n1x.mp3": {
+  "text": "…はい？カードをどうぞ。…あの、お作りしますか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n2.mp3": {
+  "text": "お弁当、あたためますか。お箸はおつけしますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n2s.mp3": {
+  "text": "はい。お弁当、あたためますか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n2x.mp3": {
+  "text": "はい…両方ですね？あたためて、お箸もおつけします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n3.mp3": {
+  "text": "袋はご利用ですか。3円です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n4.mp3": {
+  "text": "お会計、860円です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n5.mp3": {
+  "text": "あ…すみません、残高不足です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n5x.mp3": {
+  "text": "現金でも大丈夫ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n6.mp3": {
+  "text": "できますよ。いくらチャージしますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/survival/n7.mp3": {
+  "text": "はい、チャージしました。もう一度タッチしてください。…はい、ありがとうございました！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/toolkit/tk0.mp3": {
+  "text": "すみません、もう一度お願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/toolkit/tk1.mp3": {
+  "text": "ゆっくりお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/toolkit/tk2.mp3": {
+  "text": "チャージできますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/toolkit/tk3.mp3": {
+  "text": "じゃあ、現金で。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/konbini-rapid-fire/toolkit/tk4.mp3": {
+  "text": "袋は要りません。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/a13.mp3": {
+  "text": "よかった、パスポートなら持ってます。本当に助かりました！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/a2.mp3": {
+  "text": "山手線です。ついさっき、二、三分前に降りたばかりで。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/a6p.mp3": {
+  "text": "あ…渋谷です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/a8p.mp3": {
+  "text": "あ…ネイビーです。布のトートで、猫のキーホルダーが付いてます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/a8v.mp3": {
+  "text": "えっと…黒？いや、青っぽかったかな…。中身はいろいろです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n1.mp3": {
+  "text": "はい、どうされました？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n11.mp3": {
+  "text": "見つかりましたよ！池袋駅でお預かりしていますので、身分証明書をお持ちになって、受け取りに行ってください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n13c.mp3": {
+  "text": "あ…それはスイカですね。パスポートか在留カードはお持ちですか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n13r.mp3": {
+  "text": "はい、パスポートで大丈夫です。お名前が確認できるものでしたら。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n1p.mp3": {
+  "text": "落ち着いてください、大丈夫ですよ。お忘れ物ですね？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n1r.mp3": {
+  "text": "かしこまりました、ゆっくりお話ししますね。お忘れ物ですね、大丈夫ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n2.mp3": {
+  "text": "なにせんの、なんじごろの電車でしょうか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n3.mp3": {
+  "text": "三十八分発あたりですね。何両目に乗られてたか、わかりますか？前から数えて。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n4r.mp3": {
+  "text": "前寄りの、階段付近ですね。それだけわかれば十分です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n4v.mp3": {
+  "text": "そうですか…。承知しました。では、次なんですが。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n5.mp3": {
+  "text": "外回りと内回り、どちらでしたか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n6p.mp3": {
+  "text": "いやいや、諦めるのはまだ早いですよ。どちらから乗られました？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n6r.mp3": {
+  "text": "渋谷から新宿でしたら、外回りですね。池袋方面です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n6w.mp3": {
+  "text": "内回りですね、承知しました。では渋谷に連絡して、車内を確認してもらいます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n6w2.mp3": {
+  "text": "渋谷から…ですか？でしたら外回りですね…。逆でした。ひとまず遺失物の届け出をしておきましょう。見つかり次第、ご連絡します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n8.mp3": {
+  "text": "その電車、池袋には四十七分着なので、急ぎましょう。お荷物の特徴を教えていただけますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n8p.mp3": {
+  "text": "大事なお荷物ですよね、わかります。それで、お色は？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n8r.mp3": {
+  "text": "ネイビー…紺ですね。紺の布のトート、猫のキーホルダー付き。かしこまりました、池袋に連絡します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n8v.mp3": {
+  "text": "普通の…かばん、ですね。えーと、お色は？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/n8v2.mp3": {
+  "text": "申し訳ありません、見つかりませんでした。遺失物の届け出をしておきますので、こちらの受付番号でお問い合わせください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/natural/p1.mp3": {
+  "text": "池袋です、お疲れ様です。見つかりました、紺のトートです。猫のキーホルダー付きで、網棚にありました。こちらで保管しておきます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/a13.mp3": {
+  "text": "はい、パスポートがあります。本当にありがとうございました！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/a2.mp3": {
+  "text": "山手線です。二、三分前に降りました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/a6p.mp3": {
+  "text": "あ…渋谷です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/a8p.mp3": {
+  "text": "あ…濃い青です。布のトートバッグです。猫のキーホルダーが付いています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/a8v.mp3": {
+  "text": "えっと…黒…？いや、青…かな。中は…いろいろです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n1.mp3": {
+  "text": "どうしましたか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n11.mp3": {
+  "text": "見つかりました！池袋駅にあります。身分証明書を持って、取りに行ってください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n13c.mp3": {
+  "text": "…これはスイカですね。パスポートはありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n13r.mp3": {
+  "text": "パスポートや在留カードです。名前がわかるものです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n1p.mp3": {
+  "text": "落ち着いてください。電車に忘れ物ですね？大丈夫ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n1r.mp3": {
+  "text": "はい、ゆっくり話しますね。忘れ物ですね。大丈夫ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n2.mp3": {
+  "text": "なにせんの電車ですか。なんじごろ降りましたか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n3.mp3": {
+  "text": "六時三十八分ごろですね。何両目に乗っていましたか。前から何両目ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n4r.mp3": {
+  "text": "前の方の、階段の近くですね。わかりました。それで大丈夫です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n4v.mp3": {
+  "text": "そうですか…。わかりました。じゃあ、次の質問です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n5.mp3": {
+  "text": "外回りですか、内回りですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n6p.mp3": {
+  "text": "諦めないでください！どこから乗りましたか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n6r.mp3": {
+  "text": "渋谷から新宿ですね。じゃあ、外回りです。池袋の方に行く電車です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n6w.mp3": {
+  "text": "内回りですね。わかりました。渋谷駅に電話します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n6w2.mp3": {
+  "text": "渋谷から…？それなら外回りです。反対でした…。大丈夫、届け出をしましょう。見つかったら、連絡します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n8.mp3": {
+  "text": "その電車は、六時四十七分ごろ池袋に着きます。急ぎましょう。かばんの色や大きさを教えてください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n8p.mp3": {
+  "text": "大事なかばんですね。わかります。でも、何色ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n8r.mp3": {
+  "text": "濃い青…紺色ですね。紺色の布のトートバッグ、猫のキーホルダー。わかりました。池袋駅に電話します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n8v.mp3": {
+  "text": "普通の…かばんですね。色は何色ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/n8v2.mp3": {
+  "text": "すみません、見つかりませんでした。届け出を書きましょう。この受付番号で問い合わせてください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/survival/p1.mp3": {
+  "text": "池袋駅です。ありました！紺色のトートバッグです。猫のキーホルダーも付いています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/toolkit/tk0.mp3": {
+  "text": "電車に忘れ物をしました。ゆっくり話してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/toolkit/tk1.mp3": {
+  "text": "なになにはわかりません。でも、なになに。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/toolkit/tk2.mp3": {
+  "text": "なになにから乗ってきました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/toolkit/tk3.mp3": {
+  "text": "なになにが付いています。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/lost-bag-yamanote/toolkit/tk4.mp3": {
+  "text": "「なになに」は何ですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/a1.mp3": {
+  "text": "お疲れ様です。今日はよろしくお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/a13.mp3": {
+  "text": "お疲れ様でした！お先に失礼します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n1.mp3": {
+  "text": "あ、来た来た！お疲れ様ー！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n10.mp3": {
+  "text": "よーし、今日は無礼講だ！みんな、遠慮しないでどんどんいけよ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n11p.mp3": {
+  "text": "おう、楽しんでってくれ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n11r.mp3": {
+  "text": "お、悪いね。ありがとう。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n11x.mp3": {
+  "text": "…はは、元気だねえ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n11x2.mp3": {
+  "text": "ちょっと、けいご、けいご！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n12.mp3": {
+  "text": "よし、二次会はカラオケ行くぞ！主役はもちろん来るよな？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n12b.mp3": {
+  "text": "明日、九時から会議だよね。無理しなくていいからね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n13c.mp3": {
+  "text": "そう来なくっちゃ！よし、行くぞー！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n13r.mp3": {
+  "text": "そうか、明日は朝イチだもんな。今日はありがとな。気をつけて帰れよ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n13x.mp3": {
+  "text": "考えとく？よし、じゃあ歩きながら考えよう！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n2.mp3": {
+  "text": "あ、待って待って！そこじゃなくて、奥ね、奥！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n2p.mp3": {
+  "text": "今日は主役だからね。課長の隣、どうぞ！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n2r.mp3": {
+  "text": "今日は主役なんだから、奥の上座ね。入り口側は下座っていって、普段は一番下の人が座るの。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n2x.mp3": {
+  "text": "いやいや、主役が入り口にいたら乾杯もできないでしょ。はい、奥へどうぞ！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n4.mp3": {
+  "text": "おー、お疲れ！ようこそ、ようこそ。まあまあ、まずは一杯いこう。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n5a.mp3": {
+  "text": "お、いい持ち方だねえ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n5b.mp3": {
+  "text": "全然いいよ！すみませーん、ウーロン茶一つ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n5c.mp3": {
+  "text": "お、おう…そうか。はは、じゃあ乾杯といこうか！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n7.mp3": {
+  "text": "それじゃあ、新しい仲間を歓迎して…乾杯！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n8.mp3": {
+  "text": "じゃあここで、主役から一言、自己紹介お願いしまーす！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n9c.mp3": {
+  "text": "お、頼もしいねえ！じゃあ明日から、電話は全部任せようかな。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n9k.mp3": {
+  "text": "お、カラオケ好きか！じゃあ二次会はカラオケで決まりだな！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/natural/n9r.mp3": {
+  "text": "いやあ、しっかりしてるねえ。こちらこそ、よろしく頼むよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/a1.mp3": {
+  "text": "お疲れ様です。よろしくお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/a13.mp3": {
+  "text": "お先に失礼します。お疲れ様でした！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n1.mp3": {
+  "text": "あ、来ましたね！お疲れ様です！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n10.mp3": {
+  "text": "みんな、今日は無礼講だ！楽しく飲みましょう！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n11p.mp3": {
+  "text": "ええ、どうぞ楽しんでください！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n11r.mp3": {
+  "text": "あ、ありがとう。じゃあ、少しだけ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n11x.mp3": {
+  "text": "…はは、元気ですね！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n11x2.mp3": {
+  "text": "けいご、けいご！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n12.mp3": {
+  "text": "よし、二次会はカラオケです！みんな、行きましょう！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n12b.mp3": {
+  "text": "明日は九時から会議ですね。無理しないでくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n13c.mp3": {
+  "text": "いいですね！じゃあ、行きましょう！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n13r.mp3": {
+  "text": "そうですね、明日は会議ですね。気をつけて帰ってください！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n13x.mp3": {
+  "text": "考えますか。じゃあ、歩きながら考えましょう！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n2.mp3": {
+  "text": "あ、そこじゃないですよ！奥の席にどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n2p.mp3": {
+  "text": "今日は主役ですからね。課長の隣ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n2r.mp3": {
+  "text": "奥は上座、入り口の近くは下座です。今日は主役ですから、上座ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n2x.mp3": {
+  "text": "だめですよ。主役が入り口にいたら、みんな困ります。さあ、奥へどうぞ！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n4.mp3": {
+  "text": "お疲れ様。ようこそ！まず、一杯どうぞ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n5a.mp3": {
+  "text": "おお、いい持ち方ですね！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n5b.mp3": {
+  "text": "もちろん、大丈夫ですよ。すみません、ウーロン茶一つ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n5c.mp3": {
+  "text": "あ、そうですか…。はは、じゃあ乾杯しましょう！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n7.mp3": {
+  "text": "では、新しい仲間に、乾杯！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n8.mp3": {
+  "text": "では、自己紹介をお願いします！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n9c.mp3": {
+  "text": "おお、頼もしいですね！じゃあ、明日から電話をお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n9k.mp3": {
+  "text": "カラオケですか！いいですね。じゃあ、二次会はカラオケですね！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/survival/n9r.mp3": {
+  "text": "いいあいさつですね。こちらこそ、よろしくお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/toolkit/tk0.mp3": {
+  "text": "お疲れ様です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/toolkit/tk1.mp3": {
+  "text": "すみません、どうしたらいいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/toolkit/tk2.mp3": {
+  "text": "お注ぎします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/toolkit/tk3.mp3": {
+  "text": "ウーロン茶でもいいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/nomikai-first-pour/toolkit/tk4.mp3": {
+  "text": "明日は朝が早いので、お先に失礼します。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/a1.mp3": {
+  "text": "すみません、ロキソニンって置いてますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/a3v.mp3": {
+  "text": "昼過ぎからです。熱も鼻水もないです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/a5.mp3": {
+  "text": "全然大丈夫です。今夜はもう寝るだけなんで。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/a6.mp3": {
+  "text": "あ…そういえば晩ご飯、まだでした。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/a8.mp3": {
+  "text": "じゃあ、冷えピタも一緒にお願いします。本当に助かりました！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/as3.mp3": {
+  "text": "はい、大丈夫です！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/at3.mp3": {
+  "text": "はい、自分です。ほかに飲んでる薬はないです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n1.mp3": {
+  "text": "ロキソニンSですね。…あー、今の時間ですと…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n1i.mp3": {
+  "text": "お気持ちはわかるんですが、こればかりは法律で決まっておりまして…。明日の朝十時からでしたら、薬剤師がおりますので。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n2.mp3": {
+  "text": "申し訳ございません。ロキソニンSは第一類医薬品でして、薬剤師がいる時間しか販売できないんです。本日は、薬剤師が八時で上がってしまいまして…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n3.mp3": {
+  "text": "ございますよ。どういった症状でしょうか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n3v.mp3": {
+  "text": "頭痛ですね。いつ頃からですか？熱とか鼻水はありますか？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n4.mp3": {
+  "text": "でしたら、こちらのイブA錠はいかがでしょう。イブプロフェン配合の鎮痛剤で、頭痛にもよく使われてますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n4b.mp3": {
+  "text": "こちらは指定第二類医薬品なので、登録販売者の私でもご案内できます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n5.mp3": {
+  "text": "鎮静成分が入っているので、眠気が出ることがあります。服用後は、車の運転はお控えくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n5b.mp3": {
+  "text": "でしたら、むしろちょうどいいかもしれませんね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n5c.mp3": {
+  "text": "ありがとうございます。指定第二類医薬品ですので、用法・用量を守って、説明書をよくお読みになってからお飲みください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n6.mp3": {
+  "text": "十五歳以上の方は一回二錠で、一日三回までです。服用間隔は四時間以上あけてください。あと、なるべく空腹時は避けてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n6x.mp3": {
+  "text": "あ、いえ、ロキソニンSとは用量が違うんです。イブA錠は一回二錠で、一日三回まで。間隔は四時間以上あけて、なるべく空腹時は避けてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n7.mp3": {
+  "text": "でしたら、軽く何か召し上がってから飲んでくださいね。パンでしたら、レジ横にもございますので。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n8.mp3": {
+  "text": "あと、お水かぬるま湯で飲んでいただいて、服用の前後はお酒を控えてくださいね。冷えピタなんかも、おでこに貼ると気持ちいいですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/n9.mp3": {
+  "text": "どうぞお大事になさってください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/ns2.mp3": {
+  "text": "こちら、総合かぜ薬になりますが、よろしいですか？眠気の出やすい成分も入ってますので…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/nt2.mp3": {
+  "text": "ロキソニンSですね。第一類医薬品ですので、いくつか確認させてください。お使いになるのはご本人様ですか。ほかにお飲みのお薬はございますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/natural/nt4.mp3": {
+  "text": "では、こちらの文書に沿ってご説明しますね。一回一錠、服用間隔は四時間以上あけて、なるべく空腹時を避けてお飲みください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/a1.mp3": {
+  "text": "すみません、ロキソニンはありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/a3v.mp3": {
+  "text": "昼からです。熱はないです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/a5.mp3": {
+  "text": "大丈夫です。今夜は寝るだけです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/a6.mp3": {
+  "text": "あ…晩ご飯、まだです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/a8.mp3": {
+  "text": "じゃあ、冷えピタも一つください。ありがとうございます！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/as3.mp3": {
+  "text": "はい！大丈夫です！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/at3.mp3": {
+  "text": "はい、私です。ほかの薬は飲んでいません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n1.mp3": {
+  "text": "ロキソニンSですね。…あ、今は…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n1i.mp3": {
+  "text": "すみません、一つでもだめなんです。法律で決まっています。明日の朝十時から、薬剤師がいますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n2.mp3": {
+  "text": "すみません。ロキソニンSは第一類医薬品です。薬剤師がいないと、売ることができません。薬剤師は八時に帰りました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n3.mp3": {
+  "text": "はい、ありますよ。どこが痛いですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n3v.mp3": {
+  "text": "頭ですね。頭痛ですね。いつからですか。熱はありますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n4.mp3": {
+  "text": "それなら、イブA錠はどうですか。イブプロフェンの薬です。頭痛によく使いますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n4b.mp3": {
+  "text": "これは指定第二類医薬品です。私は登録販売者なので、これは売ることができますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n5.mp3": {
+  "text": "眠くなることがあります。飲んだあとは、車の運転をしないでください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n5b.mp3": {
+  "text": "それなら、ちょうどいいですね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n5c.mp3": {
+  "text": "ありがとうございます。飲む前に、箱の中の説明書をよく読んでくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n6.mp3": {
+  "text": "大人は一回二錠です。一日三回までです。四時間以上あけてください。それから、空腹時は避けてくださいね。何か食べてから飲んでください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n6x.mp3": {
+  "text": "いいえ、ロキソニンSとは違います。イブA錠は一回二錠です。一日三回まで、四時間以上あけてください。空腹時は避けてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n7.mp3": {
+  "text": "じゃあ、何か少し食べてから飲んでくださいね。レジの横に、パンもありますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n8.mp3": {
+  "text": "それから、お水で飲んでくださいね。今夜、お酒はだめですよ。冷えピタをおでこに貼ると、気持ちいいですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/n9.mp3": {
+  "text": "お大事に。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/ns2.mp3": {
+  "text": "これは風邪の薬ですよ。眠くなることがありますけど、いいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/nt2.mp3": {
+  "text": "ロキソニンSですね。いくつか質問をしますね。飲むのは、ご本人ですか。ほかに飲んでいる薬はありますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/survival/nt4.mp3": {
+  "text": "では、この紙を見てください。一回一錠です。四時間以上あけて、空腹時は避けてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/toolkit/tk0.mp3": {
+  "text": "代わりになる薬はありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/toolkit/tk1.mp3": {
+  "text": "頭痛がします。昼からです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/toolkit/tk2.mp3": {
+  "text": "これは眠くなりますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/toolkit/tk3.mp3": {
+  "text": "一回何錠ですか。一日何回ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/pharmacist-gone-home/toolkit/tk4.mp3": {
+  "text": "イブプロフェンの薬はありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/a2.mp3": {
+  "text": "イギリスです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/a4r.mp3": {
+  "text": "えっと、お菓子が三つ、Tシャツが二枚、扇子が三本…こんな感じで大丈夫ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/a5.mp3": {
+  "text": "お菓子が三つ、Tシャツが二枚、扇子が三本です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/a6h.mp3": {
+  "text": "あ、すみません！モバイルバッテリーが入ってます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/a9r.mp3": {
+  "text": "えっ、早いほうが安いんですか！じゃあ、EMSでお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n1.mp3": {
+  "text": "お待たせいたしました。次の方、こちらへどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n10.mp3": {
+  "text": "EMSで承ります。7,750円になります。…こちら、お客様控えです。こちらのお問い合わせ番号で、ネットから追跡できますので。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n10s.mp3": {
+  "text": "船便ですね。3,700円になります。お届けまで、早くても二か月ほど見ていただければと思います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n1r.mp3": {
+  "text": "もちろんです。一緒にやっていきましょうね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n2.mp3": {
+  "text": "では、先に重さを量らせていただきますね。…2.6キロです。お届け先はどちらの国になりますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n3.mp3": {
+  "text": "イギリスですね。物品が入っている場合は、送り状をデータで作成していただく必要がありまして。スマホでできますので、一緒に入力していきましょう。まず、内容品…中身ですね、何が入っていますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n4r.mp3": {
+  "text": "品物ごとに、品名と個数と金額をお願いします。英語で大丈夫ですので。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n4v.mp3": {
+  "text": "おみやげ…ですね。申し訳ないんですが、税関だと「おみやげ」だけでは通らないんです。何がいくつ入っているか、教えていただけますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n5.mp3": {
+  "text": "それぞれ、いくつずつ入っていますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n5r.mp3": {
+  "text": "完璧です！ここまでわかりやすく書いてくださる方、なかなかいらっしゃらないんですよ。あとは、だいたいの金額もお願いしますね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n6.mp3": {
+  "text": "あと、念のためお伺いしたいんですが、電池類とか、スプレー缶、香水なんかは入ってますか？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n6h.mp3": {
+  "text": "えっと…入っている、ということでしょうか？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n6x.mp3": {
+  "text": "そうですか。…申し訳ないんですが、念のため、中を確認させていただいてもよろしいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n6x2.mp3": {
+  "text": "あー、モバイルバッテリーですね…。こちら、国際郵便ではお送りできないんです。よくあることなので、気になさらないでくださいね。ただ、送り状も作り直しになりますし、窓口がもうすぐ閉まってしまうので…明日、改めてお越しいただけますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n7.mp3": {
+  "text": "モバイルバッテリーは、残念ながら国際郵便ではお送りできないんです。船便でもお引き受けできなくて。よろしければ、こちらで出しちゃってください。テープ、お貸ししますね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n8.mp3": {
+  "text": "はい、これで大丈夫です。バッテリーのほうは、どうされますか？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n8p.mp3": {
+  "text": "えっ、もったいないですよ！機内持ち込みでしたら、お持ちいただけますので。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n8r.mp3": {
+  "text": "はい、機内持ち込みなら大丈夫です。逆に、預け荷物には入れられないので、気をつけてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n8s.mp3": {
+  "text": "あ、スーツケースを預けるなら、そちらには入れられないんです。モバイルバッテリーは機内持ち込みだけなので、手荷物に入れてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n9.mp3": {
+  "text": "では、もう一度量り直しますね。…2.3キロです。発送方法は、EMS、航空便、船便とございまして、いちばん早いのがEMSです。船便はお安いんですが、二か月から四か月ほどかかってしまいます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/natural/n9r.mp3": {
+  "text": "それが、バッテリーを出して2.5キロを切ったので、実はEMSのほうがお安いんですよ。EMSが7,750円、航空便が8,150円です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/a2.mp3": {
+  "text": "イギリスです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/a4r.mp3": {
+  "text": "お菓子が三つ、Tシャツが二枚、扇子が三本です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/a5.mp3": {
+  "text": "お菓子が三つ、Tシャツが二枚、扇子が三本です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/a6h.mp3": {
+  "text": "あ、すみません！モバイルバッテリーが入っています。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/a9r.mp3": {
+  "text": "えっ、本当ですか。じゃあ、EMSでお願いします！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n1.mp3": {
+  "text": "次の方、どうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n10.mp3": {
+  "text": "EMSですね。7,750円です。…これがお問い合わせ番号です。ネットで追跡できますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n10s.mp3": {
+  "text": "船便ですね。3,700円です。届くまで、早くても二か月ぐらいかかります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n1r.mp3": {
+  "text": "大丈夫ですよ。一緒にやりましょう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n2.mp3": {
+  "text": "では、重さを量りますね。…2.6キロです。どこの国に送りますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n3.mp3": {
+  "text": "イギリスですね。ラベルはスマホで作れます。手伝いますね。中身は何ですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n4r.mp3": {
+  "text": "品物の名前と、数と、値段を書きます。英語で大丈夫ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n4v.mp3": {
+  "text": "すみません、「おみやげ」だけではだめなんです。何がいくつ入っていますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n5.mp3": {
+  "text": "それぞれ、いくつですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n5r.mp3": {
+  "text": "わあ、わかりやすいです！じゃあ、値段もここに入れてくださいね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n6.mp3": {
+  "text": "最後に、確認です。電池は入っていますか。スプレーや香水は？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n6h.mp3": {
+  "text": "はい…？入っているんですか？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n6x.mp3": {
+  "text": "そうですか。すみません、念のため、中を見てもいいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n6x2.mp3": {
+  "text": "あ…モバイルバッテリーですね。これは送れないんです。大丈夫ですよ、よくあることです。でも、ラベルも作り直しなので…もうすぐ五時ですし、明日また来てください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n7.mp3": {
+  "text": "モバイルバッテリーは、海外に送れないんです。船便でもだめです。ここで出してください。テープをどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n8.mp3": {
+  "text": "はい、これで大丈夫です。バッテリーはどうしますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n8p.mp3": {
+  "text": "えっ、もったいないですよ！手荷物なら、飛行機に持って乗れますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n8r.mp3": {
+  "text": "はい、手荷物なら大丈夫です。預ける荷物はだめですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n8s.mp3": {
+  "text": "あ、スーツケースを預けるなら、だめですよ。手荷物に入れてください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n9.mp3": {
+  "text": "もう一度量りますね。…2.3キロです。送り方は、EMS、航空便、船便があります。EMSがいちばん早いです。船便はいちばん安いですが、二か月から四か月ぐらいかかります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/survival/n9r.mp3": {
+  "text": "EMSは7,750円、航空便は8,150円です。バッテリーを出して軽くなったので、EMSのほうが安いんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/post-office-shipping/toolkit/tk0.mp3": {
+  "text": "なになにを海外に送りたいんですが。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/toolkit/tk1.mp3": {
+  "text": "何と書けばいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/toolkit/tk2.mp3": {
+  "text": "どうしたらいいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/toolkit/tk3.mp3": {
+  "text": "なになには飛行機に持って乗れますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/post-office-shipping/toolkit/tk4.mp3": {
+  "text": "なになにとなになには、いくらですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/a13.mp3": {
+  "text": "ごちそうさまでした！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/a5.mp3": {
+  "text": "助かります、ありがとうございます！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/a8x.mp3": {
+  "text": "は、はい！お米、好きなんで！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/a9r.mp3": {
+  "text": "じゃあ、麺硬めで、あとは普通でお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n1.mp3": {
+  "text": "らっしゃいませー！お水、セルフでお願いしまーす！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n10.mp3": {
+  "text": "ライスどうします？ランチタイムは無料っすよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n11.mp3": {
+  "text": "はーい、ライスどうぞ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n11c.mp3": {
+  "text": "いけますよ！はい、大盛りどうぞ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n11r.mp3": {
+  "text": "海苔をスープに浸して、ライス巻いて食べるんすよ。これ、最高っすよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n13.mp3": {
+  "text": "ありがとうございましたー！またお待ちしてます！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n2a.mp3": {
+  "text": "あ、すいません、うち食券制なんですよー。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n2b.mp3": {
+  "text": "メニューは券売機になってます！入口のとこです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n2c.mp3": {
+  "text": "あ、先に入口の券売機で食券買ってもらっていいですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n5.mp3": {
+  "text": "はい、千円札十枚です。確認お願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n5k.mp3": {
+  "text": "あ、両替ならうちでもできますけど…！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n5q.mp3": {
+  "text": "お客さん、それ一万円っすか？両替しますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n5r.mp3": {
+  "text": "全然いいですよ、ちょっと待ってくださいね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n7r.mp3": {
+  "text": "左上の「ラーメン」っすね。初めてだったら並で十分っすよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n8.mp3": {
+  "text": "お好みありますか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n8x.mp3": {
+  "text": "…え、ライスだけっすか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n9k.mp3": {
+  "text": "お、硬め濃いめ多め！わかってますね〜。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n9n.mp3": {
+  "text": "はーい、並、全部普通、入りまーす！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n9r.mp3": {
+  "text": "麺の硬さ、味の濃さ、油の量、それぞれ選べるんですよ。麺なら硬め・普通・柔らかめ、みたいな感じで。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/natural/n9r2.mp3": {
+  "text": "常連さんだと「硬め濃いめ多め」が多いっすね。初めてなら、麺だけ硬めとかもアリっすよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/a13.mp3": {
+  "text": "ごちそうさまでした！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/a5.mp3": {
+  "text": "ありがとうございます！助かります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/a8x.mp3": {
+  "text": "は、はい！ライス、好きです！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/a9r.mp3": {
+  "text": "じゃあ、麺は硬めで、あとは普通でお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n1.mp3": {
+  "text": "いらっしゃいませ！お水はセルフです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n10.mp3": {
+  "text": "ライスはいかがですか。お昼は無料です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n11.mp3": {
+  "text": "はい、ライス一つ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n11c.mp3": {
+  "text": "大盛りですね。はい、どうぞ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n11r.mp3": {
+  "text": "のりをスープにつけて、ライスに巻いて食べてください。うまいですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n13.mp3": {
+  "text": "ありがとうございました！またどうぞ！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n2a.mp3": {
+  "text": "あ、すみません。うちは食券なんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n2b.mp3": {
+  "text": "メニューは、あそこの券売機です！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n2c.mp3": {
+  "text": "入口の券売機で、食券を買ってください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n5.mp3": {
+  "text": "はい、千円札、十枚です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n5k.mp3": {
+  "text": "あ、両替なら、うちでも…！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n5q.mp3": {
+  "text": "お客さん、一万円ですか？両替しますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n5r.mp3": {
+  "text": "いいですよ。ちょっと待ってくださいね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n7r.mp3": {
+  "text": "左上の「ラーメン」です。初めてなら、並でいいですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n8.mp3": {
+  "text": "麺の硬さ、味の濃さ、油の量。お好みはありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n8x.mp3": {
+  "text": "…ライスだけ、ですか？",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n9k.mp3": {
+  "text": "お、硬め濃いめ多めですね！いいですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n9n.mp3": {
+  "text": "はい、全部普通ですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n9r.mp3": {
+  "text": "麺は、硬め、普通、柔らかめ。味は、濃いめ、普通、薄め。油は、多め、普通、少なめ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/survival/n9r2.mp3": {
+  "text": "常連さんは「硬め濃いめ多め」が多いですよ。初めてなら、麺だけ硬めもおすすめです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/toolkit/tk0.mp3": {
+  "text": "すみません、注文はどうすればいいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/toolkit/tk1.mp3": {
+  "text": "一万円札を崩してもらえますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/toolkit/tk2.mp3": {
+  "text": "初めてなんですが、どれがおすすめですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/toolkit/tk3.mp3": {
+  "text": "もう一度、ゆっくりお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ramen-ticket-machine/toolkit/tk4.mp3": {
+  "text": "全部普通でお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/a1r.mp3": {
+  "text": "いいですね、じゃあそれを一つ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/a2.mp3": {
+  "text": "すみません、とりの唐揚げ、一つお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/a3.mp3": {
+  "text": "ありがとうございます！じゃあ、アジフライお願いします！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n1.mp3": {
+  "text": "いらっしゃいませー！お飲み物、お伺いしましょうか！",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n1r.mp3": {
+  "text": "今日でしたら、地元の純米が入ってますよ。冷やがおすすめです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n1w.mp3": {
+  "text": "かしこまりました〜。…お料理のほう、お決まりですか？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n3.mp3": {
+  "text": "あー、申し訳ないです！唐揚げ、ちょうど切らしちゃってまして…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n4.mp3": {
+  "text": "代わりと言っちゃなんですけど、今日はアジがいいの入ってるんで、アジフライとかいかがですか？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n5.mp3": {
+  "text": "アジは青魚ですね。英語だと「ホースマッカレル」って言うらしいです。小ぶりでフライにすると最高なんですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n6.mp3": {
+  "text": "アジ自体は魚なんで大丈夫だと思うんですが、揚げ油のこともあるんで、念のため厨房に確認してきますね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n7.mp3": {
+  "text": "お待たせしました！大丈夫でした。エビフライとは油も鍋も分けてるそうなんで、安心してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/natural/n8.mp3": {
+  "text": "焼き鳥ですね！タレと塩、どっちにします？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/a1r.mp3": {
+  "text": "じゃあ、それを一つお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/a2.mp3": {
+  "text": "すみません、とりの唐揚げをお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/a3.mp3": {
+  "text": "よかった！じゃあ、アジフライをお願いします！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n1.mp3": {
+  "text": "いらっしゃいませ！お飲み物は何にしますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n1r.mp3": {
+  "text": "今日は地酒がおいしいですよ。冷やでどうぞ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n1w.mp3": {
+  "text": "はい、お水ですね。…お食べ物はどうしますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n3.mp3": {
+  "text": "申し訳ありません！唐揚げは売り切れです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n4.mp3": {
+  "text": "アジフライはどうですか。今日はアジがいいですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n5.mp3": {
+  "text": "アジは魚です。英語で…「ホースマッカレル」？小さい魚で、フライがおいしいですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n6.mp3": {
+  "text": "アジは魚ですから大丈夫だと思いますが、念のため、厨房に聞いてきますね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n7.mp3": {
+  "text": "お待たせしました。大丈夫でした！エビフライと油も分けているそうです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/survival/n8.mp3": {
+  "text": "はい、焼き鳥ですね。タレと塩、どちらにしますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/toolkit/tk0.mp3": {
+  "text": "おすすめは何ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/toolkit/tk1.mp3": {
+  "text": "なになには何ですか。。どんな料理ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/toolkit/tk2.mp3": {
+  "text": "なになにのアレルギーがあります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/toolkit/tk3.mp3": {
+  "text": "これは大丈夫ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/restaurant-sold-out/toolkit/tk4.mp3": {
+  "text": "じゃあ、それをお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/a1.mp3": {
+  "text": "予約しているミラーです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/a11.mp3": {
+  "text": "ぜひ、それでお願いします！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/a3c.mp3": {
+  "text": "あ、なるほど。じゃあ、7時半で。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/a3r.mp3": {
+  "text": "じゃあ、7時半でお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/a5r.mp3": {
+  "text": "えっ、それは絶対気をつけます…！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/a7l.mp3": {
+  "text": "…すみません。あります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/as.mp3": {
+  "text": "助かります！ありがとうございます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n1.mp3": {
+  "text": "いらっしゃいませ。ようこそお越しくださいました。お名前を頂戴してもよろしいでしょうか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n10.mp3": {
+  "text": "お一人様やご家族だけでお使いいただける、プライベートのお風呂でございます。他のお客様とご一緒になりませんので、タトゥーがあっても問題ございません。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n10c.mp3": {
+  "text": "かしこまりました。お一人でお使いいただけるお風呂ですので、タトゥーもお気になさらなくて大丈夫ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n11.mp3": {
+  "text": "45分ごとのご予約制で、フロントで承っております。本日ですと、21時からの露天が空いておりますが、いかがでしょう。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n12.mp3": {
+  "text": "かしこまりました。では、21時にフロントで鍵をお渡しいたしますね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n2.mp3": {
+  "text": "ミラー様でございますね。本日より一泊二食付き、お一人様でご予約いただいております。お待ちしておりました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n3.mp3": {
+  "text": "ご夕食はお食事処でご用意しておりまして、6時と7時半からお選びいただけますが、いかがなさいますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n3c.mp3": {
+  "text": "申し訳ございません。お料理を順番にお出ししておりますので、6時か7時半のどちらかでお願いしております。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n3r.mp3": {
+  "text": "失礼しました。晩ご飯は、6時か7時半のどちらかになります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n4.mp3": {
+  "text": "かしこまりました。ご朝食は、明朝8時に同じお食事処でご用意いたします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n5.mp3": {
+  "text": "浴衣はお部屋にご用意しておりますので、館内ではどうぞそのままお過ごしください。お食事の際も浴衣で大丈夫ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n5c.mp3": {
+  "text": "もちろん、お好きな格好で大丈夫ですよ。浴衣、意外と楽ですけどね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n5r.mp3": {
+  "text": "はい、ひとつだけ。左側を上に重ねてお召しください。逆ですと、亡くなった方の着方になってしまいますので…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n6.mp3": {
+  "text": "大浴場は1階の奥にございまして、夜は24時まで、朝は6時からご利用いただけます。露天風呂もございますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n7.mp3": {
+  "text": "それと、大変恐縮なのですが、皆様にお伺いしておりまして…。お客様、タトゥーや入れ墨はございますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n7c.mp3": {
+  "text": "お気持ちはよくわかるんですが…実は、当館の決まりがございまして…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n7h.mp3": {
+  "text": "正直にお答えいただいて、ありがとうございます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n7l.mp3": {
+  "text": "あの…お客様、大変失礼ですが、そちらの肩の…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n8.mp3": {
+  "text": "申し訳ございません。大浴場のほうは、タトゥーのあるお客様のご入浴をお断りしておりまして…。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/n9.mp3": {
+  "text": "それでしたら、貸切風呂はいかがでしょうか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/nd1.mp3": {
+  "text": "えっ、よろしいんですか…？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/ns1.mp3": {
+  "text": "あ、それでしたら、カバーシールで隠れる大きさであれば、大浴場もご利用いただけますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/natural/ns2.mp3": {
+  "text": "フロントに置いてございますので、足りなければいつでもお声がけください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/a1.mp3": {
+  "text": "ミラーです。予約しています。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/a11.mp3": {
+  "text": "じゃあ、9時でお願いします！",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/a3c.mp3": {
+  "text": "あ、そうですか。じゃあ、7時半で。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/a3r.mp3": {
+  "text": "じゃあ、7時半でお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/a5r.mp3": {
+  "text": "えっ！気をつけます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/a7l.mp3": {
+  "text": "…すみません。あります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/as.mp3": {
+  "text": "ありがとうございます！助かります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n1.mp3": {
+  "text": "いらっしゃいませ。ようこそ。お名前をお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n10.mp3": {
+  "text": "お一人やご家族だけで入る、小さいお風呂です。ですから、タトゥーも大丈夫ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n10c.mp3": {
+  "text": "かしこまりました。お一人で入るお風呂ですから、タトゥーも大丈夫ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n11.mp3": {
+  "text": "45分ずつ、フロントで予約できます。今夜は、9時の露天が空いていますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n12.mp3": {
+  "text": "かしこまりました。9時に、フロントで鍵をお渡ししますね。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n2.mp3": {
+  "text": "ミラー様、一泊二食付き、お一人様ですね。お待ちしておりました。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n3.mp3": {
+  "text": "ご夕食は、6時と7時半、どちらがいいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n3c.mp3": {
+  "text": "申し訳ありません。ご夕食は、6時か7時半だけなんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n3r.mp3": {
+  "text": "「ゆうしょく」は、晩ご飯のことです。6時か、7時半です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n4.mp3": {
+  "text": "かしこまりました。ご朝食は、朝8時です。お食事は、どちらも1階のお食事処です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n5.mp3": {
+  "text": "お部屋に浴衣があります。お食事のときも、浴衣で大丈夫ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n5c.mp3": {
+  "text": "もちろん大丈夫です。でも、浴衣は楽ですよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n5r.mp3": {
+  "text": "左を上にしてください。右が上だと、亡くなった方の着方になるんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n6.mp3": {
+  "text": "お風呂は、1階の大浴場です。夜は12時まで、朝は6時からです。露天風呂もありますよ。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n7.mp3": {
+  "text": "それから、皆様にお聞きしています。タトゥーはありますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n7c.mp3": {
+  "text": "そうですか…。でも、ルールがあるんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n7h.mp3": {
+  "text": "教えてくださって、ありがとうございます。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n7l.mp3": {
+  "text": "あの…お客様、肩のそれは…？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n8.mp3": {
+  "text": "申し訳ありません。タトゥーがある方は、大浴場に入れないんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/n9.mp3": {
+  "text": "それなら、貸切風呂はどうですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/nd1.mp3": {
+  "text": "えっ、いいんですか…？",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/ns1.mp3": {
+  "text": "はい！小さいタトゥーなら、シールで隠せば大丈夫です。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/survival/ns2.mp3": {
+  "text": "シールはフロントにあります。いつでも言ってください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/toolkit/tk0.mp3": {
+  "text": "他に方法はありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/toolkit/tk1.mp3": {
+  "text": "「なになに」は何ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/toolkit/tk2.mp3": {
+  "text": "肩に小さいタトゥーがあります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/toolkit/tk3.mp3": {
+  "text": "隠したら、大丈夫ですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ryokan-tattoo-onsen/toolkit/tk4.mp3": {
+  "text": "貸切風呂はありますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/a4.mp3": {
+  "text": "決めました、これをいただきます！四日後にチェコに帰るので、機内に…じゃなくて、預け荷物に入れて持って帰ろうと思います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n1.mp3": {
+  "text": "いらっしゃいませ。どうぞ、ごゆっくりご覧ください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n1c.mp3": {
+  "text": "あっ、申し訳ございません、刃には触れないでいただけますか。指の脂で錆びてしまうんです。私がお出ししますので。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n1r.mp3": {
+  "text": "もちろんです。では、まず時計と指輪を外していただけますか。刃には指で触れないでください。皮脂で錆が出てしまうので。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n1r2.mp3": {
+  "text": "つかを握って、刃をご自分のほうに向けてご覧ください。光にかざすと、ハモンが浮かんで見えますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n2.mp3": {
+  "text": "こちらは江戸時代中期、三百年ほど前の刀です。無銘ですが、登録証と鑑定書がそろっております。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n3.mp3": {
+  "text": "登録証のない刀は、日本では売買できません。鑑定書は日本美術刀剣保存協会のもので、特別保存刀剣の審査に合格しています。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n3r.mp3": {
+  "text": "登録証は、いわば刀のパスポートです。都道府県の教育委員会が発行していて、持ち主ではなく刀そのものに付いています。鑑定書は、専門の協会が真贋と出来を保証するものです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n3r2.mp3": {
+  "text": "こちらは特別保存刀剣で、四段階のうち、下から二番目ですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n3v.mp3": {
+  "text": "ええ、もちろんです。うちは偽物は扱っておりませんので。こちらが登録証と鑑定書です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n5.mp3": {
+  "text": "あ…申し訳ございません。日本刀は、お買い上げいただいても、その日にお持ち帰りいただくことはできないんです。海外へ持ち出すには文化庁の「古美術品輸出鑑査証明」が必要でして、通常、数週間から一か月ほどかかります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n5c.mp3": {
+  "text": "真剣は無理ですが、いあいとうでしたら今日お持ち帰りいただけますよ。刃のついていない合金の稽古用なので、登録も要りません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n5c2.mp3": {
+  "text": "必ず預け荷物に入れてくださいね。機内への持ち込みはできませんし、日本では袋から出して持ち歩くのもだめですから。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n5p.mp3": {
+  "text": "申し訳ございませんが、それはできかねます。証明書なしでは税関で止められてしまいますし、そういうお話を伺った以上、うちもお売りするわけにはまいりません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n6.mp3": {
+  "text": "はい、承ります。うちで文化庁に申請して、証明書が出てからお送りします。刀が日本を出ると登録証は無効になりますので、登録元の教育委員会に返納いたします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n7.mp3": {
+  "text": "発送はEMSか国際宅配便になります。国によって刀を受け付けない便もありますので、チェコ向けはこちらで確認いたします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n7c.mp3": {
+  "text": "三百年残ってきた刀ですから、送料よりも保険を優先されたほうがいいと思いますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n7r.mp3": {
+  "text": "もちろんです。ただ、保険は申告した金額が基準になりますので、正しい金額でおかけしますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n8.mp3": {
+  "text": "税関の申告書には、実際のお値段を記入します。輸出なので日本の消費税はかかりませんが、チェコに着いた時点で、付加価値税などがかかります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n8p.mp3": {
+  "text": "はい、カードでも銀行振込でも大丈夫です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n8r.mp3": {
+  "text": "お荷物がチェコに着いて通関するときに、お客様がお支払いになります。それから、二百年以上前のもので一万八千ユーロ以上だと、EUへの届け出が必要ですが、こちらはその金額より下ですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n8x.mp3": {
+  "text": "申し訳ございません、それはお引き受けできないんです。虚偽の申告になりますし、万が一のときの保険も、申告した金額が基準になりますから。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/natural/n9.mp3": {
+  "text": "では、本日中に申請いたします。証明書が出ましたら、発送前にメールでご連絡いたしますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/a4.mp3": {
+  "text": "これをください！四日後にチェコに帰るので、飛行機で持って帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n1.mp3": {
+  "text": "いらっしゃいませ。どうぞ、ゆっくり見てくださいね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n1c.mp3": {
+  "text": "あっ、すみません！刃には触らないでください。指のあぶらで、さびてしまうんです。私が出しますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n1r.mp3": {
+  "text": "いいですよ。まず、時計を外してください。刃には触らないでくださいね。指のあぶらで、さびますから。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n1r2.mp3": {
+  "text": "つかを持って、刃を自分のほうに向けて見ます。光に当てると、ハモンが見えますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n2.mp3": {
+  "text": "これは江戸時代の刀で、三百年ぐらい前のものです。銘はありませんが、登録証も鑑定書もありますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n3.mp3": {
+  "text": "日本では、登録証がない刀は売れません。鑑定書は、刀の協会が出したものです。この刀は「特別保存刀剣」です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n3r.mp3": {
+  "text": "登録証は、刀のパスポートです。人ではなくて、刀についています。鑑定書は、専門家が「本物です。いい刀です」と書いたものです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n3r2.mp3": {
+  "text": "この刀は「特別保存刀剣」です。四つのランクの、下から二番目です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n3v.mp3": {
+  "text": "はい、本物ですよ。こちらが登録証と鑑定書です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n5.mp3": {
+  "text": "あ…すみません。日本刀は、今日買っても、今日は持って帰れないんです。外国に持っていくには、文化庁の証明書が要ります。数週間から一か月ぐらいかかります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n5c.mp3": {
+  "text": "本物の刀はだめですが、いあいとうならありますよ。切れない、練習用の刀です。登録証は要りません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n5c2.mp3": {
+  "text": "預ける荷物に入れてくださいね。飛行機の中には持って入れませんから。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n5p.mp3": {
+  "text": "すみません、それはだめです。証明書がないと、税関を通れません。それでは、お売りできません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n6.mp3": {
+  "text": "はい、送れますよ。証明書が出たら、こちらから送ります。そのとき、登録証は教育委員会に返します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n7.mp3": {
+  "text": "送り方は、EMSか国際宅配便です。チェコに送れる方法は、こちらで調べますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n7c.mp3": {
+  "text": "刀は高いものですから、保険をつけたほうがいいですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n7r.mp3": {
+  "text": "はい、もちろん。保険は、本当の値段でつけますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n8.mp3": {
+  "text": "税関の書類には、本当の値段を書きます。日本の消費税はかかりませんが、チェコで税金がかかります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n8p.mp3": {
+  "text": "はい、カードも使えますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n8r.mp3": {
+  "text": "荷物がチェコに着いたとき、お客様が払います。この刀には、EUの特別な書類は要りません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n8x.mp3": {
+  "text": "すみません、それはできません。税関にうそを書くことになります。それに、安く書くと、保険も安くなりますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/survival/n9.mp3": {
+  "text": "では、今日、文化庁に申請します。証明書が出たら、メールで連絡しますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/sword-shop-export/toolkit/tk0.mp3": {
+  "text": "なになにを見せてもらえますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/sword-shop-export/toolkit/tk1.mp3": {
+  "text": "触ってもいいですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/sword-shop-export/toolkit/tk2.mp3": {
+  "text": "なになにとなになには、何が違いますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/sword-shop-export/toolkit/tk3.mp3": {
+  "text": "なになにに送ってもらえますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/sword-shop-export/toolkit/tk4.mp3": {
+  "text": "保険をつけられますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/a2.mp3": {
+  "text": "城崎温泉までお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/a3.mp3": {
+  "text": "これ、イコカで行けますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/a4.mp3": {
+  "text": "じゃあ、それでお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/a5.mp3": {
+  "text": "えっ、そうなんですか…。すみません、知りませんでした。じゃあ、ここで買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/a6.mp3": {
+  "text": "すみません、特急券ってどこで買えますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n1.mp3": {
+  "text": "いらっしゃいませ。本日はどちらまでですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n10.mp3": {
+  "text": "あちらのみどりの券売機でお買い求めいただけますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n1s.mp3": {
+  "text": "かしこまりました。ゆっくりご案内しますね。どちらまでですか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n1x.mp3": {
+  "text": "…はい。城崎温泉ですね。ご案内します。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n2.mp3": {
+  "text": "城崎温泉ですね。まず普通電車で三ノ宮まで出ていただいて、三ノ宮から新快速で大阪までお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n3.mp3": {
+  "text": "大阪からは特急『こうのとり』のご利用になります。だいたい2時間半ほどですね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n4.mp3": {
+  "text": "はい、改札はそのままイコカでお通りいただけますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n5.mp3": {
+  "text": "お客様、失礼いたします。特急券を拝見してもよろしいでしょうか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n6.mp3": {
+  "text": "特急にご乗車の場合は、乗車券とは別に特急券が必要になります。イコカは乗車券の代わりですので、特急料金が含まれていないんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n6b.mp3": {
+  "text": "車内でもお買い求めいただけますよ。城崎温泉までですと、2,400円になります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n7.mp3": {
+  "text": "ありがとうございます。次回からは、ご乗車前に駅でお買い求めくださいね。良いご旅行を。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n8.mp3": {
+  "text": "申し訳ございません。イコカでお支払いいただけるのは運賃のみでして、特急料金は別になるんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/natural/n9.mp3": {
+  "text": "とんでもございません。城崎温泉まで2,400円になります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/a2.mp3": {
+  "text": "城崎温泉までお願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/a3.mp3": {
+  "text": "イコカで行けますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/a4.mp3": {
+  "text": "じゃあ、お願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/a5.mp3": {
+  "text": "え…そうですか。すみません、知りませんでした。じゃあ、ここで買います。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/a6.mp3": {
+  "text": "すみません、特急券はどこで買えますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n1.mp3": {
+  "text": "こんにちは。どこまで行きますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n10.mp3": {
+  "text": "あそこの緑の券売機で買えますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n1s.mp3": {
+  "text": "はい、ゆっくり話しますね。ど・こ・ま・で、行きますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n1x.mp3": {
+  "text": "はい、はい。城崎温泉ね。オーケー。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n2.mp3": {
+  "text": "城崎温泉ですね。まず、普通電車で三ノ宮まで行ってください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n3.mp3": {
+  "text": "三ノ宮で新快速に乗り換えてください。大阪から特急『こうのとり』です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n4.mp3": {
+  "text": "はい、改札はイコカで大丈夫ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n5.mp3": {
+  "text": "お客様、特急券を見せてください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n6.mp3": {
+  "text": "特急券は、特急に乗るための切符です。イコカは普通の運賃だけです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n6b.mp3": {
+  "text": "ここで買えますよ。城崎温泉まで、2,400円です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n7.mp3": {
+  "text": "ありがとうございます。次からは、乗る前に駅で買ってくださいね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n8.mp3": {
+  "text": "すみませんが、イコカは乗車券だけです。特急料金は入っていません。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/survival/n9.mp3": {
+  "text": "大丈夫ですよ。城崎温泉まで2,400円です。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/toolkit/tk0.mp3": {
+  "text": "すみません、ゆっくり話してください。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/toolkit/tk1.mp3": {
+  "text": "なになにというのは何ですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/toolkit/tk2.mp3": {
+  "text": "もう一度お願いします。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/toolkit/tk3.mp3": {
+  "text": "なになにはどこで買えますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/train-ticket-transfer/toolkit/tk4.mp3": {
+  "text": "すみません、知りませんでした。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/a4.mp3": {
+  "text": "真ん中のをいただけますか。あさってチェコに帰るので、手荷物で持って帰りたいんです。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n1.mp3": {
+  "text": "いらっしゃいませ。どうぞ、ごゆっくりご覧ください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n1c.mp3": {
+  "text": "あっ、すみません、私がお出ししますね。江戸の紙は薄いので、少し曲げただけで折れ目がついてしまうんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n1r.mp3": {
+  "text": "もちろんです。紙の端を両手で、下から支えるように持ってください。絵の部分には触れないようにお願いします。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n1r2.mp3": {
+  "text": "裏もご覧になってください。色が紙の繊維まで染み込んでいるでしょう。てずりの木版画ならではです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n2.mp3": {
+  "text": "ウィンドウのは、広重の東海道五十三次、「三島・朝霧」です。実は、同じ図ずがらが三枚ございまして。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n3.mp3": {
+  "text": "いちばんお安いのは、現代のほりしとすりしが手で作った復刻版です。あとの二枚は江戸のすりで、お高いほうがしょずりになります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n3r.mp3": {
+  "text": "江戸のすりは二枚です。いちばんお高いのがしょずりで、版木がまだ新しいうちにすられたもの。線が鋭くて、霧のぼかしも丁寧でしょう。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n3r2.mp3": {
+  "text": "真ん中はあとずりといって、版木がすり減ってからすられたものです。左は現代の職人による復刻版。手彫り、てずりの、正直な複製ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n3v.mp3": {
+  "text": "同じに見えますよね。ところが、中身はずいぶん違うんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n5.mp3": {
+  "text": "ありがとうございます。ただ、先に正直に申し上げておきますね。こちらは裏打ちがしてありまして、余白も少し切り詰められています。色もいくらかあせておりますので、このお値段なんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n5c.mp3": {
+  "text": "いいご選択だと思いますよ。今の職人が手で彫ってすったものですから、色は江戸のすりたての頃に近いんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n5c2.mp3": {
+  "text": "余白に版元の印がありますので、復刻版だと誰が見てもわかります。がくに入れても映えますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n5p.mp3": {
+  "text": "申し訳ございません。お値段は状態を見て付けておりますので、これ以上は…。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n6.mp3": {
+  "text": "弱った紙の裏に和紙を貼って、補強することです。古い浮世絵にはよくありますし、修復の専門家なら剥がすこともできます。その分は、お値段に反映しております。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n7.mp3": {
+  "text": "では、こちらでよろしいですね。飛行機でお持ち帰りになるなら、丸めずに、平らなままお持ちください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n7c.mp3": {
+  "text": "いえいえ、丸めると紙に折れ目がついて、二度と元に戻らないんです。厚紙に挟んでお渡ししますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n7r.mp3": {
+  "text": "中性紙のフォルダーに入れて、厚紙で挟みます。機内では、上の棚に平らに置いてください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n8.mp3": {
+  "text": "それから、当店は免税店ですが、今は消費税をいったんお支払いいただいて、出国の際に返金される仕組みなんです。パスポートを拝見できますか。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n8p.mp3": {
+  "text": "ありがとうございます。返金は、出国の際に空港で手続きをしていただければ、受け取れます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n8r.mp3": {
+  "text": "免税枠を超えますので、税関で申告して、付加価値税をお支払いになる形です。領収書を一緒に入れておきますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n8x.mp3": {
+  "text": "いえ、それはお勧めしません。九万円ですと、EUの免税枠を超えると思いますので、申告なさったほうが安心ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/natural/n9.mp3": {
+  "text": "お待たせいたしました。中性紙で包んで、厚紙で挟んであります。どうぞ、よい旅を。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/a4.mp3": {
+  "text": "真ん中のをください！二日後にチェコに帰るので、自分で持って帰ります。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n1.mp3": {
+  "text": "いらっしゃいませ。どうぞ、ゆっくり見てください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n1c.mp3": {
+  "text": "あっ、すみません。私が出しますね。古い紙なので、すぐ折れてしまうんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n1r.mp3": {
+  "text": "いいですよ。紙の端を、両手で持ってください。絵には触らないでくださいね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n1r2.mp3": {
+  "text": "裏も見てください。色が紙の中まで入っていますね。木版画のしるしです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n2.mp3": {
+  "text": "窓の絵は、広重の「三島」です。実は、同じ絵が三枚あります。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n3.mp3": {
+  "text": "いちばん安いのは、今の職人が彫ってすった復刻版です。ほかの二枚は江戸時代のもので、高いほうがしょずりです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n3r.mp3": {
+  "text": "江戸時代のものは二枚です。高いほうはしょずりで、版木が新しいときにすったものです。線がきれいで、霧のぼかしもやわらかいでしょう。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n3r2.mp3": {
+  "text": "真ん中はあとずりで、版木が少しすり減ってからすりました。左は今の職人の復刻版です。手で彫ってすった、正直な複製ですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n3v.mp3": {
+  "text": "同じに見えますね。でも、ちょっと違うんですよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n5.mp3": {
+  "text": "ありがとうございます。でも、先に正直に言いますね。この絵は裏打ちがしてあって、余白も少し切ってあります。色も少しあせています。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n5c.mp3": {
+  "text": "いいと思いますよ。今の職人が手ですったものですから、色も江戸の頃のようにきれいです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n5c2.mp3": {
+  "text": "余白に版元の印があります。復刻版だと、すぐわかりますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n5p.mp3": {
+  "text": "申し訳ありません。値段は、もう状態に合わせてあるんです。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n6.mp3": {
+  "text": "裏打ちは、弱い紙の後ろに、新しい紙を貼ることです。古い浮世絵にはよくありますし、専門家ならはがせます。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n7.mp3": {
+  "text": "では、包みますね。飛行機で持って帰るなら、丸めないでください。平らなまま持ってくださいね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n7c.mp3": {
+  "text": "丸めると、紙に折れ目がついてしまいます。厚紙に挟みますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n7r.mp3": {
+  "text": "厚紙に挟んで、ファイルに入れます。飛行機では、上の棚に平らに置いてください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n8.mp3": {
+  "text": "うちは免税店です。今は消費税をここで払って、出国のときに空港で返してもらいます。パスポートを見せてください。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n8p.mp3": {
+  "text": "ありがとうございます。お金は、出国のときに空港で返ってきますよ。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n8r.mp3": {
+  "text": "金額が大きいので、税関で申告して、税金を払います。領収書を入れておきますね。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n8x.mp3": {
+  "text": "いいえ、ヨーロッパでも申告が必要だと思いますよ。九万円は、免税の範囲を超えますから。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/survival/n9.mp3": {
+  "text": "はい、できました。厚紙に挟んで、ファイルに入れました。よい旅を。",
+  "voice": "ja-JP-KeitaNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/toolkit/tk0.mp3": {
+  "text": "なになにはいつ頃のものですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/toolkit/tk1.mp3": {
+  "text": "状態はどうですか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/toolkit/tk2.mp3": {
+  "text": "裏も見せてもらえますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/toolkit/tk3.mp3": {
+  "text": "平らなまま包んでもらえますか。",
+  "voice": "ja-JP-NanamiNeural"
+ },
+ "japanese/conversations/ukiyoe-print-shop/toolkit/tk4.mp3": {
+  "text": "免税になりますか。",
+  "voice": "ja-JP-NanamiNeural"
+ }
+}

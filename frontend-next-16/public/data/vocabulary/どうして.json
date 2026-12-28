@@ -1,0 +1,84 @@
+{
+  "word": "どうして",
+  "reading": "どうして",
+  "english": "why",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どうして.mp3",
+  "jmdict": {
+    "original": "どうして",
+    "hiragana": "どうして",
+    "englishTranslations": [
+      "why",
+      "how"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "どうして遅れたの？みんな心配していたよ。",
+      "romaji": "Doushite okureta no? Minna shinpai shite ita yo.",
+      "english": "Why were you late? Everyone was worried."
+    }
+  ],
+  "synonyms": {
+    "word": "どうして",
+    "meaning": "why",
+    "readings": [
+      "どうして"
+    ],
+    "children": [
+      {
+        "word": "なぜ",
+        "readings": [
+          "なぜ"
+        ],
+        "meaning": "why",
+        "usage": "More formal and written",
+        "children": []
+      },
+      {
+        "word": "なんで",
+        "readings": [
+          "なんで"
+        ],
+        "meaning": "why",
+        "usage": "Casual spoken",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どうして",
+    "meaning": "why",
+    "readings": [
+      "どうして"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どうして",
+    "meaning": "why",
+    "readings": [
+      "どうして"
+    ],
+    "children": [
+      {
+        "word": "どうしてですか",
+        "readings": [
+          "どうしてですか"
+        ],
+        "meaning": "why is that?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:21:16.206Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

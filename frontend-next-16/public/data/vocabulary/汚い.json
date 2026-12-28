@@ -1,0 +1,119 @@
+{
+  "word": "汚い",
+  "reading": "きたない",
+  "english": "dirty",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_汚い.mp3",
+  "jmdict": {
+    "original": "汚い",
+    "hiragana": "きたない",
+    "englishTranslations": [
+      "dirty",
+      "messy",
+      "unfair, dirty (behavior)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "汚",
+      "meanings": [
+        "dirty",
+        "pollute",
+        "disgrace",
+        "rape",
+        "defile"
+      ],
+      "onReadings": [
+        "オ"
+      ],
+      "kunReadings": [
+        "けが.す",
+        "けが.れる",
+        "けが.らわしい",
+        "よご.す",
+        "よご.れる",
+        "きたな.い"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "あの部屋はとても汚いので掃除が必要です。",
+      "romaji": "Ano heya wa totemo kitanai node souji ga hitsuyou desu.",
+      "english": "That room is very dirty, so it needs cleaning."
+    }
+  ],
+  "synonyms": {
+    "word": "汚い",
+    "meaning": "dirty",
+    "readings": [
+      "きたない"
+    ],
+    "children": [
+      {
+        "word": "汚れた",
+        "readings": [
+          "よごれた"
+        ],
+        "meaning": "soiled",
+        "usage": "Got dirty",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "汚い",
+    "meaning": "dirty",
+    "readings": [
+      "きたない"
+    ],
+    "children": [
+      {
+        "word": "きれい",
+        "readings": [
+          "きれい"
+        ],
+        "meaning": "clean",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "汚い",
+    "meaning": "dirty",
+    "readings": [
+      "きたない"
+    ],
+    "children": [
+      {
+        "word": "汚い部屋",
+        "readings": [
+          "きたないへや"
+        ],
+        "meaning": "a messy room",
+        "children": []
+      },
+      {
+        "word": "字が汚い",
+        "readings": [
+          "じがきたない"
+        ],
+        "meaning": "messy handwriting",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:42:09.385Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

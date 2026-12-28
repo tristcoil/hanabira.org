@@ -1,0 +1,120 @@
+{
+  "word": "若い",
+  "reading": "わかい",
+  "english": "young",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_若い.mp3",
+  "jmdict": {
+    "original": "若い",
+    "hiragana": "わかい",
+    "englishTranslations": [
+      "young"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "若",
+      "meanings": [
+        "young",
+        "if",
+        "perhaps",
+        "possibly",
+        "low number",
+        "immature"
+      ],
+      "onReadings": [
+        "ジャク",
+        "ニャク",
+        "ニャ"
+      ],
+      "kunReadings": [
+        "わか.い",
+        "わか-",
+        "も.しくわ",
+        "も.し",
+        "も.しくは",
+        "ごと.し"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は若い友達と遊ぶのが好きです。",
+      "romaji": "Kare wa wakai tomodachi to asobu no ga suki desu.",
+      "english": "He enjoys playing with his young friends."
+    }
+  ],
+  "synonyms": {
+    "word": "若い",
+    "meaning": "young",
+    "readings": [
+      "わかい"
+    ],
+    "children": [
+      {
+        "word": "幼い",
+        "readings": [
+          "おさない"
+        ],
+        "meaning": "very young, childish",
+        "usage": "Little children",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "若い",
+    "meaning": "young",
+    "readings": [
+      "わかい"
+    ],
+    "children": [
+      {
+        "word": "年を取った",
+        "readings": [
+          "としをとった"
+        ],
+        "meaning": "old (people)",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "若い",
+    "meaning": "young",
+    "readings": [
+      "わかい"
+    ],
+    "children": [
+      {
+        "word": "若い人",
+        "readings": [
+          "わかいひと"
+        ],
+        "meaning": "young people",
+        "children": []
+      },
+      {
+        "word": "若いころ",
+        "readings": [
+          "わかいころ"
+        ],
+        "meaning": "in one's youth",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:52:00.376Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

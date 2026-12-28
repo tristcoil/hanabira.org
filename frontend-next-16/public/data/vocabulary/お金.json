@@ -1,0 +1,125 @@
+{
+  "word": "お金",
+  "reading": "おかね",
+  "english": "money",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お金.mp3",
+  "jmdict": {
+    "original": "お金",
+    "hiragana": "おかね",
+    "englishTranslations": [
+      "money"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "金",
+      "meanings": [
+        "gold"
+      ],
+      "onReadings": [
+        "キン",
+        "コン",
+        "ゴン"
+      ],
+      "kunReadings": [
+        "かね",
+        "かな-",
+        "-がね"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "お金が足りないので、アルバイトを始めました。",
+      "romaji": "Okane ga tarinai node, arubaito o hajimemashita.",
+      "english": "I started a part-time job because I don’t have enough money."
+    },
+    {
+      "japanese": "彼はお金を貯めるために働いています。",
+      "romaji": "Kare wa okane o tameru tame ni hataraiteimasu.",
+      "english": "He is working to save money."
+    }
+  ],
+  "synonyms": {
+    "word": "お金",
+    "meaning": "money",
+    "readings": [
+      "おかね"
+    ],
+    "children": [
+      {
+        "word": "現金",
+        "readings": [
+          "げんきん"
+        ],
+        "meaning": "cash",
+        "usage": "Physical money, not cards",
+        "children": []
+      },
+      {
+        "word": "料金",
+        "readings": [
+          "りょうきん"
+        ],
+        "meaning": "fee, charge",
+        "usage": "The price of a service",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お金",
+    "meaning": "money",
+    "readings": [
+      "おかね"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "お金",
+    "meaning": "money",
+    "readings": [
+      "おかね"
+    ],
+    "children": [
+      {
+        "word": "お金を払う",
+        "readings": [
+          "おかねをはらう"
+        ],
+        "meaning": "to pay",
+        "children": []
+      },
+      {
+        "word": "お金を貯める",
+        "readings": [
+          "おかねをためる"
+        ],
+        "meaning": "to save money",
+        "children": []
+      },
+      {
+        "word": "お金がかかる",
+        "readings": [
+          "おかねがかかる"
+        ],
+        "meaning": "to cost money",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:45:19.041Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

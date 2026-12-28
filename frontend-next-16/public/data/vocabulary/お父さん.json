@@ -1,0 +1,109 @@
+{
+  "word": "お父さん",
+  "reading": "おとうさん",
+  "english": "father, dad",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お父さん.mp3",
+  "jmdict": {
+    "original": "お父さん",
+    "hiragana": "おとうさん",
+    "englishTranslations": [
+      "father, dad"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "父",
+      "meanings": [
+        "father"
+      ],
+      "onReadings": [
+        "フ"
+      ],
+      "kunReadings": [
+        "ちち"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "お父さんは毎朝ジョギングをしています。",
+      "romaji": "Otousan wa mai asa jogingu o shiteimasu.",
+      "english": "My father goes jogging every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "お父さん",
+    "meaning": "father, dad",
+    "readings": [
+      "おとうさん"
+    ],
+    "children": [
+      {
+        "word": "父",
+        "readings": [
+          "ちち"
+        ],
+        "meaning": "(my) father",
+        "usage": "For your own father, when talking to others",
+        "children": []
+      },
+      {
+        "word": "パパ",
+        "readings": [
+          "パパ"
+        ],
+        "meaning": "dad",
+        "usage": "Childlike, casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お父さん",
+    "meaning": "father, dad",
+    "readings": [
+      "おとうさん"
+    ],
+    "children": [
+      {
+        "word": "お母さん",
+        "readings": [
+          "おかあさん"
+        ],
+        "meaning": "mother",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "お父さん",
+    "meaning": "father, dad",
+    "readings": [
+      "おとうさん"
+    ],
+    "children": [
+      {
+        "word": "お父さんの仕事",
+        "readings": [
+          "おとうさんのしごと"
+        ],
+        "meaning": "father's job",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:53:37.493Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,127 @@
+{
+  "word": "月曜日",
+  "reading": "げつようび",
+  "english": "Monday",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_月曜日.mp3",
+  "jmdict": {
+    "original": "月曜日",
+    "hiragana": "げつようび",
+    "englishTranslations": [
+      "Monday"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "月",
+      "meanings": [
+        "month",
+        "moon"
+      ],
+      "onReadings": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunReadings": [
+        "つき"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "曜",
+      "meanings": [
+        "weekday"
+      ],
+      "onReadings": [
+        "ヨウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "18",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "月曜日に友達と映画を見に行きます。",
+      "romaji": "Getsuyoubi ni tomodachi to eikawa o mi ni ikimasu.",
+      "english": "I will go to see a movie with my friends on Monday."
+    }
+  ],
+  "synonyms": {
+    "word": "月曜日",
+    "meaning": "Monday",
+    "readings": [
+      "げつようび"
+    ],
+    "children": [
+      {
+        "word": "平日",
+        "readings": [
+          "へいじつ"
+        ],
+        "meaning": "weekday",
+        "usage": "Monday to Friday",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "月曜日",
+    "meaning": "Monday",
+    "readings": [
+      "げつようび"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "月曜日",
+    "meaning": "Monday",
+    "readings": [
+      "げつようび"
+    ],
+    "children": [
+      {
+        "word": "月曜日の朝",
+        "readings": [
+          "げつようびのあさ"
+        ],
+        "meaning": "Monday morning",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:12:12.856Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

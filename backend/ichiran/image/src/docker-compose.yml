@@ -1,0 +1,21 @@
+
+services:
+  pg:
+    build:
+      dockerfile: ./docker/postgres-dockerfile
+      context: .
+      args:
+        ICHIRAN_DB_URL: "https://github.com/tshatrov/ichiran/releases/download/ichiran-250113/ichiran-250113.pgdump"
+    shm_size: "1gb"
+    environment:
+      POSTGRES_PASSWORD: "password"
+      PGDATA: "/var/lib/postgresql/data/pgdata"
+    volumes:
+      - ${PWD}/docker/pgdata:/var/lib/postgresql/data
+
+  main:
+    build:
+      dockerfile: ./docker/sbcl-dockerfile
+      context: .
+    ports:
+      - "5900:5900"

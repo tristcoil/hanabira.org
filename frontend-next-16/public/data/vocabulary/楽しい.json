@@ -1,0 +1,123 @@
+{
+  "word": "楽しい",
+  "reading": "たのしい",
+  "english": "fun, enjoyable",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_楽しい.mp3",
+  "jmdict": {
+    "original": "楽しい",
+    "hiragana": "たのしい",
+    "englishTranslations": [
+      "fun, enjoyable"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "楽",
+      "meanings": [
+        "music",
+        "comfort",
+        "ease"
+      ],
+      "onReadings": [
+        "ガク",
+        "ラク",
+        "ゴウ"
+      ],
+      "kunReadings": [
+        "たの.しい",
+        "たの.しむ",
+        "この.む"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "友達と遊ぶのはいつも楽しいです。",
+      "romaji": "Tomodachi to asobu no wa itsumo tanoshii desu.",
+      "english": "Playing with friends is always fun."
+    }
+  ],
+  "synonyms": {
+    "word": "楽しい",
+    "meaning": "fun, enjoyable",
+    "readings": [
+      "たのしい"
+    ],
+    "children": [
+      {
+        "word": "おもしろい",
+        "readings": [
+          "おもしろい"
+        ],
+        "meaning": "interesting, funny",
+        "usage": "About the thing; 楽しい is your own enjoyment",
+        "children": []
+      },
+      {
+        "word": "うれしい",
+        "readings": [
+          "うれしい"
+        ],
+        "meaning": "happy, glad",
+        "usage": "A feeling of joy at news or events",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "楽しい",
+    "meaning": "fun, enjoyable",
+    "readings": [
+      "たのしい"
+    ],
+    "children": [
+      {
+        "word": "つまらない",
+        "readings": [
+          "つまらない"
+        ],
+        "meaning": "boring",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "楽しい",
+    "meaning": "fun, enjoyable",
+    "readings": [
+      "たのしい"
+    ],
+    "children": [
+      {
+        "word": "楽しい時間",
+        "readings": [
+          "たのしいじかん"
+        ],
+        "meaning": "a fun time",
+        "children": []
+      },
+      {
+        "word": "楽しかった",
+        "readings": [
+          "たのしかった"
+        ],
+        "meaning": "it was fun",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:44:54.374Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

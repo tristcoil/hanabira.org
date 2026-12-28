@@ -1,0 +1,131 @@
+{
+  "word": "お風呂",
+  "reading": "おふろ",
+  "english": "bath",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お風呂.mp3",
+  "jmdict": {
+    "original": "お風呂",
+    "hiragana": "おふろ",
+    "englishTranslations": [
+      "bath",
+      "bathroom (with a tub)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "風",
+      "meanings": [
+        "wind",
+        "air",
+        "style",
+        "manner"
+      ],
+      "onReadings": [
+        "フウ",
+        "フ"
+      ],
+      "kunReadings": [
+        "かぜ",
+        "かざ-"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "呂",
+      "meanings": [
+        "spine",
+        "backbone"
+      ],
+      "onReadings": [
+        "ロ",
+        "リョ"
+      ],
+      "kunReadings": [
+        "せぼね"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎晩お風呂に入ってリラックスします。",
+      "romaji": "Maiban ofuro ni haitte rirakkusu shimasu.",
+      "english": "I relax by taking a bath every evening."
+    }
+  ],
+  "synonyms": {
+    "word": "お風呂",
+    "meaning": "bath",
+    "readings": [
+      "おふろ"
+    ],
+    "children": [
+      {
+        "word": "シャワー",
+        "readings": [
+          "シャワー"
+        ],
+        "meaning": "shower",
+        "usage": "A shower rather than soaking in a tub",
+        "children": []
+      },
+      {
+        "word": "温泉",
+        "readings": [
+          "おんせん"
+        ],
+        "meaning": "hot spring",
+        "usage": "A natural hot-spring bath",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "お風呂",
+    "meaning": "bath",
+    "readings": [
+      "おふろ"
+    ],
+    "children": [
+      {
+        "word": "お風呂に入る",
+        "readings": [
+          "おふろにはいる"
+        ],
+        "meaning": "to take a bath",
+        "children": []
+      },
+      {
+        "word": "お風呂がわく",
+        "readings": [
+          "おふろがわく"
+        ],
+        "meaning": "the bath is ready (heated)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:00:20.250Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "antonyms": {
+    "word": "お風呂",
+    "meaning": "bath",
+    "readings": [
+      "おふろ"
+    ],
+    "children": []
+  }
+}

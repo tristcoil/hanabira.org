@@ -1,0 +1,120 @@
+{
+  "word": "煩い",
+  "reading": "うるさい",
+  "english": "noisy, loud",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_煩い.mp3",
+  "jmdict": {
+    "original": "煩い",
+    "hiragana": "うるさい",
+    "englishTranslations": [
+      "noisy, loud",
+      "annoying"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "煩",
+      "meanings": [
+        "anxiety",
+        "trouble",
+        "worry",
+        "pain",
+        "ill",
+        "annoy",
+        "nuisance",
+        "irksome"
+      ],
+      "onReadings": [
+        "ハン",
+        "ボン"
+      ],
+      "kunReadings": [
+        "わずら.う",
+        "わずら.わす",
+        "うるさ.がる",
+        "うるさ.い"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "隣の部屋がうるさくて眠れません。",
+      "romaji": "Tonari no heya ga urusakute nemuremasen.",
+      "english": "The next room is so noisy I can't sleep."
+    }
+  ],
+  "synonyms": {
+    "word": "煩い",
+    "meaning": "noisy, loud",
+    "readings": [
+      "うるさい"
+    ],
+    "children": [
+      {
+        "word": "にぎやか",
+        "readings": [
+          "にぎやか"
+        ],
+        "meaning": "lively, bustling",
+        "usage": "Positive: a lively place",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "煩い",
+    "meaning": "noisy, loud",
+    "readings": [
+      "うるさい"
+    ],
+    "children": [
+      {
+        "word": "静か",
+        "readings": [
+          "しずか"
+        ],
+        "meaning": "quiet",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "煩い",
+    "meaning": "noisy, loud",
+    "readings": [
+      "うるさい"
+    ],
+    "children": [
+      {
+        "word": "うるさい音",
+        "readings": [
+          "うるさいおと"
+        ],
+        "meaning": "an annoying noise",
+        "children": []
+      },
+      {
+        "word": "うるさい!",
+        "readings": [
+          "うるさい!"
+        ],
+        "meaning": "be quiet!",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:34:03.742Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

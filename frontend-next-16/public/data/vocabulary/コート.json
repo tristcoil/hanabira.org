@@ -1,0 +1,100 @@
+{
+  "word": "コート",
+  "reading": "コート",
+  "english": "coat",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_コート.mp3",
+  "jmdict": {
+    "original": "コート",
+    "hiragana": "コート",
+    "englishTranslations": [
+      "coat",
+      "court (tennis, etc.)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "寒いので、コートを着て出かけます。",
+      "romaji": "Samui node, kōto o kite dekakemasu.",
+      "english": "It's cold, so I will wear a coat and go out."
+    }
+  ],
+  "synonyms": {
+    "word": "コート",
+    "meaning": "coat",
+    "readings": [
+      "コート"
+    ],
+    "children": [
+      {
+        "word": "上着",
+        "readings": [
+          "うわぎ"
+        ],
+        "meaning": "jacket, outer garment",
+        "usage": "Any outer layer",
+        "children": []
+      },
+      {
+        "word": "ジャケット",
+        "readings": [
+          "ジャケット"
+        ],
+        "meaning": "jacket",
+        "usage": "Shorter and lighter than a コート",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "コート",
+    "meaning": "coat",
+    "readings": [
+      "コート"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "コート",
+    "meaning": "coat",
+    "readings": [
+      "コート"
+    ],
+    "children": [
+      {
+        "word": "コートを着る",
+        "readings": [
+          "コートをきる"
+        ],
+        "meaning": "to put on a coat",
+        "children": []
+      },
+      {
+        "word": "コートを脱ぐ",
+        "readings": [
+          "コートをぬぐ"
+        ],
+        "meaning": "to take off a coat",
+        "children": []
+      },
+      {
+        "word": "テニスコート",
+        "readings": [
+          "テニスコート"
+        ],
+        "meaning": "tennis court",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:18:14.102Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,126 @@
+{
+  "word": "料理",
+  "reading": "りょうり",
+  "english": "cooking",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_料理.mp3",
+  "jmdict": {
+    "original": "料理",
+    "hiragana": "りょうり",
+    "englishTranslations": [
+      "cooking",
+      "dish, cuisine"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "料",
+      "meanings": [
+        "fee",
+        "materials"
+      ],
+      "onReadings": [
+        "リョウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "4"
+    },
+    {
+      "character": "理",
+      "meanings": [
+        "logic",
+        "arrangement",
+        "reason",
+        "justice",
+        "truth"
+      ],
+      "onReadings": [
+        "リ"
+      ],
+      "kunReadings": [
+        "ことわり"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎晩、新しい料理を作るのが楽しみです。",
+      "romaji": "Maiban, atarashii ryouri o tsukuru no ga tanoshimi desu.",
+      "english": "I look forward to making a new dish every evening."
+    }
+  ],
+  "synonyms": {
+    "word": "料理",
+    "meaning": "cooking",
+    "readings": [
+      "りょうり"
+    ],
+    "children": [
+      {
+        "word": "食べ物",
+        "readings": [
+          "たべもの"
+        ],
+        "meaning": "food",
+        "usage": "Any food",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "料理",
+    "meaning": "cooking",
+    "readings": [
+      "りょうり"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "料理",
+    "meaning": "cooking",
+    "readings": [
+      "りょうり"
+    ],
+    "children": [
+      {
+        "word": "料理する",
+        "readings": [
+          "りょうりする"
+        ],
+        "meaning": "to cook",
+        "children": []
+      },
+      {
+        "word": "日本料理",
+        "readings": [
+          "にほんりょうり"
+        ],
+        "meaning": "Japanese food",
+        "children": []
+      },
+      {
+        "word": "料理が上手",
+        "readings": [
+          "りょうりがじょうず"
+        ],
+        "meaning": "good at cooking",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:46:31.611Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

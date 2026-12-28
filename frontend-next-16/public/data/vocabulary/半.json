@@ -1,0 +1,104 @@
+{
+  "word": "半",
+  "reading": "はん",
+  "english": "half",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_半.mp3",
+  "jmdict": {
+    "original": "半",
+    "hiragana": "はん",
+    "englishTranslations": [
+      "half",
+      "half past (the hour)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "半",
+      "meanings": [
+        "half",
+        "middle",
+        "odd number",
+        "semi-",
+        "part-"
+      ],
+      "onReadings": [
+        "ハン"
+      ],
+      "kunReadings": [
+        "なか.ば"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今、三時半です。",
+      "romaji": "Ima, sanji han desu.",
+      "english": "It's half past three now."
+    }
+  ],
+  "synonyms": {
+    "word": "半",
+    "meaning": "half",
+    "readings": [
+      "はん"
+    ],
+    "children": [
+      {
+        "word": "半分",
+        "readings": [
+          "はんぶん"
+        ],
+        "meaning": "half",
+        "usage": "Half of a thing; 半 is used with times and numbers",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "半",
+    "meaning": "half",
+    "readings": [
+      "はん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "半",
+    "meaning": "half",
+    "readings": [
+      "はん"
+    ],
+    "children": [
+      {
+        "word": "三時半",
+        "readings": [
+          "さんじはん"
+        ],
+        "meaning": "half past three",
+        "children": []
+      },
+      {
+        "word": "一年半",
+        "readings": [
+          "いちねんはん"
+        ],
+        "meaning": "a year and a half",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:19:55.750Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,256 +1,28 @@
 [
   {
-    "kanji": "駐",
-    "reading": "チュウ",
-    "k_audio": "/audio/japanese/kanji/k_駐.mp3",
-    "exampleWord": "駐車",
-    "exampleReading": "ちゅうしゃ",
-    "translation": "parking",
-    "audio": "/audio/japanese/kanji/v_駐車.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "満",
-    "reading": "マン",
-    "k_audio": "/audio/japanese/kanji/k_満.mp3",
-    "exampleWord": "満車",
-    "exampleReading": "まんしゃ",
-    "translation": "full of cars",
-    "audio": "/audio/japanese/kanji/v_満車.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "禁",
-    "reading": "キン",
-    "k_audio": "/audio/japanese/kanji/k_禁.mp3",
-    "exampleWord": "禁止",
-    "exampleReading": "きんし",
-    "translation": "prohibition",
-    "audio": "/audio/japanese/kanji/v_禁止.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "関",
-    "reading": "カン",
-    "k_audio": "/audio/japanese/kanji/k_関.mp3",
-    "exampleWord": "関心",
-    "exampleReading": "カンシン",
-    "translation": "interest",
-    "audio": "/audio/japanese/kanji/v_関心.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "式",
-    "reading": "シキ",
-    "k_audio": "/audio/japanese/kanji/k_式.mp3",
-    "exampleWord": "数式",
-    "exampleReading": "すうしき",
-    "translation": "numerical formula",
-    "audio": "/audio/japanese/kanji/v_数式.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "信",
-    "reading": "シン",
-    "k_audio": "/audio/japanese/kanji/k_信.mp3",
-    "exampleWord": "信用",
-    "exampleReading": "しんよう",
-    "translation": "trust",
-    "audio": "/audio/japanese/kanji/v_信用.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "号",
-    "reading": "ゴウ",
-    "k_audio": "/audio/japanese/kanji/k_号.mp3",
-    "exampleWord": "信号",
-    "exampleReading": "シンゴウ",
-    "translation": "a signal, a traffic light",
-    "audio": "/audio/japanese/kanji/v_信号.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "非",
-    "reading": "ヒ",
-    "k_audio": "/audio/japanese/kanji/k_非.mp3",
-    "exampleWord": "非常に",
-    "exampleReading": "ひじょうに",
-    "translation": "extremely",
-    "audio": "/audio/japanese/kanji/v_非常に.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "常",
-    "reading": "ジョウ",
-    "k_audio": "/audio/japanese/kanji/k_常.mp3",
-    "exampleWord": "正常",
-    "exampleReading": "せいじょうな",
-    "translation": "normal",
-    "audio": "/audio/japanese/kanji/v_正常.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "階",
-    "reading": "カイ",
-    "k_audio": "/audio/japanese/kanji/k_階.mp3",
-    "exampleWord": "～階",
-    "exampleReading": "かい",
-    "translation": "floor",
-    "audio": "/audio/japanese/kanji/v_～階.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "段",
-    "reading": "(ダン)",
-    "k_audio": "/audio/japanese/kanji/k_段.mp3",
-    "exampleWord": "階段",
-    "exampleReading": "かいだん",
-    "translation": "stairs",
-    "audio": "/audio/japanese/kanji/v_階段.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "箱",
-    "reading": "はこ",
-    "k_audio": "/audio/japanese/kanji/k_箱.mp3",
-    "exampleWord": "箱",
-    "exampleReading": "はこ",
-    "translation": "a box",
-    "audio": "/audio/japanese/kanji/v_箱.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "険",
-    "reading": "ケン",
-    "k_audio": "/audio/japanese/kanji/k_険.mp3",
-    "exampleWord": "危険",
-    "exampleReading": "きけんな",
-    "translation": "danger",
-    "audio": "/audio/japanese/kanji/v_危険.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "捨てる",
-    "reading": "すてる",
-    "k_audio": "/audio/japanese/kanji/k_捨てる.mp3",
-    "exampleWord": "捨てる",
-    "exampleReading": "すてる",
-    "translation": "to throw away",
-    "audio": "/audio/japanese/kanji/v_捨てる.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "線",
-    "reading": "セン",
-    "k_audio": "/audio/japanese/kanji/k_線.mp3",
-    "exampleWord": "～番線",
-    "exampleReading": "ばんせん",
-    "translation": "line (platform) number ...",
-    "audio": "/audio/japanese/kanji/v_～番線.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "面",
-    "reading": "メン",
-    "k_audio": "/audio/japanese/kanji/k_面.mp3",
-    "exampleWord": "画面",
-    "exampleReading": "がめん",
-    "translation": "a screen",
-    "audio": "/audio/japanese/kanji/v_画面.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "普",
-    "reading": "フ",
-    "k_audio": "/audio/japanese/kanji/k_普.mp3",
-    "exampleWord": "普通",
-    "exampleReading": "ふつうの",
-    "translation": "ordinary",
-    "audio": "/audio/japanese/kanji/v_普通.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "各",
-    "reading": "カク",
-    "k_audio": "/audio/japanese/kanji/k_各.mp3",
-    "exampleWord": "各駅",
-    "exampleReading": "かくえき",
-    "translation": "every station",
-    "audio": "/audio/japanese/kanji/v_各駅.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "快",
-    "reading": "カイ",
-    "k_audio": "/audio/japanese/kanji/k_快.mp3",
-    "exampleWord": "快速",
-    "exampleReading": "かいそく",
-    "translation": "high speed",
-    "audio": "/audio/japanese/kanji/v_快速.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "鉄",
-    "reading": "テツ",
-    "k_audio": "/audio/japanese/kanji/k_鉄.mp3",
-    "exampleWord": "鉄道",
-    "exampleReading": "てつどう",
-    "translation": "a railway",
-    "audio": "/audio/japanese/kanji/v_鉄道.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "定",
-    "reading": "テイ",
-    "k_audio": "/audio/japanese/kanji/k_定.mp3",
-    "exampleWord": "安定",
-    "exampleReading": "あんてい",
-    "translation": "stability",
-    "audio": "/audio/japanese/kanji/v_安定.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "席",
+    "kanji": "石",
     "reading": "セキ",
-    "k_audio": "/audio/japanese/kanji/k_席.mp3",
-    "exampleWord": "出席",
-    "exampleReading": "しゅっせき",
-    "translation": "attendance",
-    "audio": "/audio/japanese/kanji/v_出席.mp3",
+    "k_audio": "/audio/japanese/kanji/k_石.mp3",
+    "exampleWord": "石",
+    "exampleReading": "いし",
+    "translation": "stone",
+    "audio": "/audio/tanos/JLPT_N4/v_石.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "由",
-    "reading": "ユウ",
-    "k_audio": "/audio/japanese/kanji/k_由.mp3",
-    "exampleWord": "理由",
-    "exampleReading": "りゆう",
-    "translation": "a reason",
-    "audio": "/audio/japanese/kanji/v_理由.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "stone"
+    ],
+    "on_readings": [
+      "セキ",
+      "シャク",
+      "コク"
+    ],
+    "kun_readings": [
+      "いし"
+    ],
+    "mnemonic_meaning": "At the cliff's foot lies a lump that is exactly what it seems - stone.",
+    "mnemonic_reading": "You hide the seat key (セキ) under a smooth gray stone by the gate.",
+    "parts": []
   },
   {
     "kanji": "番",
@@ -261,18 +33,1514 @@
     "translation": "a number",
     "audio": "/audio/japanese/kanji/v_番号.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "turn",
+      "number in a series"
+    ],
+    "on_readings": [
+      "バン"
+    ],
+    "kun_readings": [
+      "つが.い"
+    ],
+    "mnemonic_meaning": "You divide the field into numbered plots, and each farmer waits for a turn.",
+    "mnemonic_reading": "The delivery van (バン) idles in line, waiting for its turn.",
+    "parts": [
+      {
+        "c": "釆",
+        "n": "divide"
+      },
+      {
+        "c": "田",
+        "n": "field"
+      }
+    ]
   },
   {
-    "kanji": "窓",
-    "reading": "まど",
-    "k_audio": "/audio/japanese/kanji/k_窓.mp3",
-    "exampleWord": "窓",
-    "exampleReading": "まど",
-    "translation": "a window",
-    "audio": "/audio/japanese/kanji/v_窓.mp3",
+    "kanji": "竹",
+    "reading": "チク",
+    "k_audio": "/audio/japanese/kanji/k_竹.mp3",
+    "exampleWord": "竹",
+    "exampleReading": "たけ",
+    "translation": "bamboo",
+    "audio": "/audio/tanos/JLPT_N2/v_竹.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "bamboo"
+    ],
+    "on_readings": [
+      "チク"
+    ],
+    "kun_readings": [
+      "たけ"
+    ],
+    "mnemonic_meaning": "Two slender stalks bow with drooping leaves - a grove of bamboo.",
+    "mnemonic_reading": "A chick (チク) pecks hopefully at a fresh bamboo shoot.",
+    "parts": []
+  },
+  {
+    "kanji": "号",
+    "reading": "ゴウ",
+    "k_audio": "/audio/japanese/kanji/k_号.mp3",
+    "exampleWord": "信号",
+    "exampleReading": "シンゴウ",
+    "translation": "a signal, a traffic light",
+    "audio": "/audio/japanese/kanji/v_信号.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "nickname",
+      "number",
+      "item",
+      "title"
+    ],
+    "on_readings": [
+      "ゴウ"
+    ],
+    "kun_readings": [
+      "さけ.ぶ",
+      "よびな"
+    ],
+    "mnemonic_meaning": "One mouth calls out your nickname and you embrace it for life.",
+    "mnemonic_reading": "The crowd chants your nickname as the goal (ゴウ) goes in.",
+    "parts": [
+      {
+        "c": "勹",
+        "n": "embrace"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      }
+    ]
+  },
+  {
+    "kanji": "鉄",
+    "reading": "テツ",
+    "k_audio": "/audio/japanese/kanji/k_鉄.mp3",
+    "exampleWord": "鉄道",
+    "exampleReading": "てつどう",
+    "translation": "a railway",
+    "audio": "/audio/japanese/kanji/v_鉄道.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "iron"
+    ],
+    "on_readings": [
+      "テツ"
+    ],
+    "kun_readings": [
+      "くろがね"
+    ],
+    "mnemonic_meaning": "The smith melts metal and hammers out two arrow heads - both ring like true iron.",
+    "mnemonic_reading": "Iron beams drop into place like Tetris (テツ) blocks.",
+    "parts": [
+      {
+        "c": "矢",
+        "n": "arrow"
+      },
+      {
+        "c": "金",
+        "n": "metal"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      }
+    ]
+  },
+  {
+    "kanji": "晩",
+    "reading": "バン",
+    "k_audio": "/audio/japanese/kanji/k_晩.mp3",
+    "exampleWord": "毎晩",
+    "exampleReading": "まいばん",
+    "translation": "every night",
+    "audio": "/audio/japanese/kanji/v_毎晩.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "nightfall",
+      "night"
+    ],
+    "on_readings": [
+      "バン"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "The sun mumbles an excuse and slips below the hills - nightfall.",
+    "mnemonic_reading": "The last delivery van (バン) rolls home at nightfall.",
+    "parts": [
+      {
+        "c": "免",
+        "n": "excuse"
+      },
+      {
+        "c": "日",
+        "n": "sun"
+      }
+    ]
+  },
+  {
+    "kanji": "政",
+    "reading": "セイ",
+    "k_audio": "/audio/japanese/kanji/k_政.mp3",
+    "exampleWord": "政治",
+    "exampleReading": "せいじ",
+    "translation": "politics; government",
+    "audio": "/audio/tanos/JLPT_N4/v_政治.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "politics",
+      "government"
+    ],
+    "on_readings": [
+      "セイ",
+      "ショウ"
+    ],
+    "kun_readings": [
+      "まつりごと",
+      "まん"
+    ],
+    "mnemonic_meaning": "One leader can stop a strike with a single speech - that balancing act is politics.",
+    "mnemonic_reading": "Politicians sail (セイ) wherever the winds of politics blow.",
+    "parts": [
+      {
+        "c": "攵",
+        "n": "strike"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "止",
+        "n": "stop"
+      }
+    ]
+  },
+  {
+    "kanji": "連",
+    "reading": "レン",
+    "k_audio": "/audio/japanese/kanji/k_連.mp3",
+    "exampleWord": "関連",
+    "exampleReading": "かんれん",
+    "translation": "relation; connection",
+    "audio": "/audio/tanos/JLPT_N3/v_関連.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "take along",
+      "lead",
+      "join",
+      "connect"
+    ],
+    "on_readings": [
+      "レン"
+    ],
+    "kun_readings": [
+      "つら.なる",
+      "つら.ねる",
+      "つ.れる",
+      "-づ.れ"
+    ],
+    "mnemonic_meaning": "You walk ahead pulling a cart of kids - you take along the whole chain of them.",
+    "mnemonic_reading": "One wide lens (レン) captures everyone you take along.",
+    "parts": [
+      {
+        "c": "辶",
+        "n": "walk"
+      },
+      {
+        "c": "車",
+        "n": "cart"
+      }
+    ]
+  },
+  {
+    "kanji": "対",
+    "reading": "タイ",
+    "k_audio": "/audio/japanese/kanji/k_対.mp3",
+    "exampleWord": "対する",
+    "exampleReading": "たいする",
+    "translation": "to face; to confront",
+    "audio": "/audio/tanos/JLPT_N3/v_対する.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "vis-a-vis",
+      "opposite",
+      "even",
+      "equal"
+    ],
+    "on_readings": [
+      "タイ",
+      "ツイ"
+    ],
+    "kun_readings": [
+      "あいて",
+      "こた.える",
+      "そろ.い",
+      "つれあ.い",
+      "なら.ぶ",
+      "むか.う"
+    ],
+    "mnemonic_meaning": "A script scroll faces a sun (unit of measurement) ruler across the table - two rivals sitting vis-a-vis.",
+    "mnemonic_reading": "Both rivals wear the same tie (タイ) as they sit vis-a-vis.",
+    "parts": [
+      {
+        "c": "寸",
+        "n": "sun (unit of measurement)"
+      },
+      {
+        "c": "文",
+        "n": "script"
+      }
+    ]
+  },
+  {
+    "kanji": "党",
+    "reading": "トウ",
+    "k_audio": "/audio/japanese/kanji/k_党.mp3",
+    "exampleWord": "党",
+    "exampleReading": "とう",
+    "translation": "party (political)",
+    "audio": "/audio/tanos/JLPT_N3/v_党.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "party",
+      "faction",
+      "clique"
+    ],
+    "on_readings": [
+      "トウ"
+    ],
+    "kun_readings": [
+      "なかま",
+      "むら"
+    ],
+    "mnemonic_meaning": "Under one cover a mouth chants, legs stomp, and a little crown is passed around - a political party.",
+    "mnemonic_reading": "The party clinks a toast (トウ) to its new leader.",
+    "parts": [
+      {
+        "c": "⺌",
+        "n": "little crown"
+      },
+      {
+        "c": "儿",
+        "n": "legs"
+      },
+      {
+        "c": "冖",
+        "n": "cover"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      }
+    ]
+  },
+  {
+    "kanji": "内",
+    "reading": "ナイ",
+    "k_audio": "/audio/japanese/kanji/k_内.mp3",
+    "exampleWord": "以内",
+    "exampleReading": "いない",
+    "translation": "within",
+    "audio": "/audio/tanos/JLPT_N4/v_以内.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "inside",
+      "within",
+      "between",
+      "among"
+    ],
+    "on_readings": [
+      "ナイ",
+      "ダイ"
+    ],
+    "kun_readings": [
+      "うち"
+    ],
+    "mnemonic_meaning": "A human shelters under an inverted box, safe and warm inside.",
+    "mnemonic_reading": "The knife (ナイ) stays locked inside the drawer.",
+    "parts": [
+      {
+        "c": "冂",
+        "n": "inverted box"
+      },
+      {
+        "c": "人",
+        "n": "human"
+      }
+    ]
+  },
+  {
+    "kanji": "相",
+    "reading": "ソウ",
+    "k_audio": "/audio/japanese/kanji/k_相.mp3",
+    "exampleWord": "相手",
+    "exampleReading": "あいて",
+    "translation": "companion; partner",
+    "audio": "/audio/tanos/JLPT_N3/v_相手.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "inter-",
+      "mutual",
+      "together",
+      "each other"
+    ],
+    "on_readings": [
+      "ソウ",
+      "ショウ"
+    ],
+    "kun_readings": [
+      "あい-"
+    ],
+    "mnemonic_meaning": "An eye and a tree watch each other all day - inter-, mutual, each seeing the other.",
+    "mnemonic_reading": "Friends share soap (ソウ) at the bathhouse, scrubbing each other's backs.",
+    "parts": [
+      {
+        "c": "木",
+        "n": "tree"
+      },
+      {
+        "c": "目",
+        "n": "eye"
+      }
+    ]
+  },
+  {
+    "kanji": "定",
+    "reading": "テイ",
+    "k_audio": "/audio/japanese/kanji/k_定.mp3",
+    "exampleWord": "安定",
+    "exampleReading": "あんてい",
+    "translation": "stability",
+    "audio": "/audio/japanese/kanji/v_安定.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "determine",
+      "fix",
+      "establish",
+      "decide"
+    ],
+    "on_readings": [
+      "テイ",
+      "ジョウ"
+    ],
+    "kun_readings": [
+      "さだ.める",
+      "さだ.まる",
+      "さだ.か"
+    ],
+    "mnemonic_meaning": "Under the roof you unroll a bolt of cloth and mark where it must stay - determine it, fix it.",
+    "mnemonic_reading": "You tape (テイ) the plan to the wall - decided and fixed.",
+    "parts": [
+      {
+        "c": "疋",
+        "n": "bolt of cloth"
+      },
+      {
+        "c": "宀",
+        "n": "roof"
+      }
+    ]
+  },
+  {
+    "kanji": "選",
+    "reading": "セン",
+    "k_audio": "/audio/japanese/kanji/k_選.mp3",
+    "exampleWord": "選ぶ",
+    "exampleReading": "えらぶ",
+    "translation": "to choose",
+    "audio": "/audio/tanos/JLPT_N4/v_選ぶ.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "elect",
+      "select",
+      "choose",
+      "prefer"
+    ],
+    "on_readings": [
+      "セン"
+    ],
+    "kun_readings": [
+      "えら.ぶ",
+      "え.る",
+      "よ.る"
+    ],
+    "mnemonic_meaning": "Two voters with fins on their backs walk the line, each judging for oneself whom to elect.",
+    "mnemonic_reading": "A ballot costs one cent (セン) - spend it and elect with care.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "辶",
+        "n": "walk"
+      },
+      {
+        "c": "ハ",
+        "n": "fins"
+      },
+      {
+        "c": "已",
+        "n": "oneself"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      }
+    ]
+  },
+  {
+    "kanji": "関",
+    "reading": "カン",
+    "k_audio": "/audio/japanese/kanji/k_関.mp3",
+    "exampleWord": "関心",
+    "exampleReading": "カンシン",
+    "translation": "interest",
+    "audio": "/audio/japanese/kanji/v_関心.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "connection",
+      "barrier",
+      "gateway",
+      "involve"
+    ],
+    "on_readings": [
+      "カン"
+    ],
+    "kun_readings": [
+      "せき",
+      "-ぜき",
+      "かか.わる",
+      "からくり",
+      "かんぬき"
+    ],
+    "mnemonic_meaning": "One big human wearing horns and fins drags two friends through the gate - the barrier guarding every connection.",
+    "mnemonic_reading": "A tin can (カン) props the barrier gate open.",
+    "parts": [
+      {
+        "c": "ハ",
+        "n": "fins"
+      },
+      {
+        "c": "丷",
+        "n": "horns"
+      },
+      {
+        "c": "人",
+        "n": "human"
+      },
+      {
+        "c": "大",
+        "n": "big"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      },
+      {
+        "c": "門",
+        "n": "gate"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      }
+    ]
+  },
+  {
+    "kanji": "決",
+    "reading": "ケツ",
+    "k_audio": "/audio/japanese/kanji/k_決.mp3",
+    "exampleWord": "決心",
+    "exampleReading": "けっしん",
+    "translation": "determination; resolution",
+    "audio": "/audio/tanos/JLPT_N3/v_決心.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "decide",
+      "fix",
+      "agree upon",
+      "appoint"
+    ],
+    "on_readings": [
+      "ケツ"
+    ],
+    "kun_readings": [
+      "き.める",
+      "-ぎ.め",
+      "き.まる",
+      "さ.く"
+    ],
+    "mnemonic_meaning": "At the water's edge a human faces two big paths forking in a yu shape - breathe, then decide.",
+    "mnemonic_reading": "Fries or salad? You grab the ketchup (ケツ) and decide.",
+    "parts": [
+      {
+        "c": "氵",
+        "n": "water"
+      },
+      {
+        "c": "ユ",
+        "n": "yu shape"
+      },
+      {
+        "c": "人",
+        "n": "human"
+      },
+      {
+        "c": "大",
+        "n": "big"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      }
+    ]
+  },
+  {
+    "kanji": "表",
+    "reading": "ヒョウ",
+    "k_audio": "/audio/japanese/kanji/k_表.mp3",
+    "exampleWord": "表す",
+    "exampleReading": "あらわす",
+    "translation": "to express; to show",
+    "audio": "/audio/tanos/JLPT_N3/v_表す.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "surface",
+      "table",
+      "chart",
+      "diagram"
+    ],
+    "on_readings": [
+      "ヒョウ"
+    ],
+    "kun_readings": [
+      "おもて",
+      "-おもて",
+      "あらわ.す",
+      "あらわ.れる",
+      "あら.わす"
+    ],
+    "mnemonic_meaning": "A scholar lays two clothes flat on the earth and charts every fold on the surface.",
+    "mnemonic_reading": "With a heave-ho (ヒョウ) you flip the chart so its surface shows.",
+    "parts": [
+      {
+        "c": "士",
+        "n": "scholar"
+      },
+      {
+        "c": "衣",
+        "n": "clothes"
+      },
+      {
+        "c": "土",
+        "n": "earth"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      }
+    ]
+  },
+  {
+    "kanji": "戦",
+    "reading": "セン",
+    "k_audio": "/audio/japanese/kanji/k_戦.mp3",
+    "exampleWord": "大戦",
+    "exampleReading": "たいせん",
+    "translation": "great war; great battle",
+    "audio": "/audio/tanos/JLPT_N3/v_大戦.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "war",
+      "battle",
+      "match"
+    ],
+    "on_readings": [
+      "セン"
+    ],
+    "kun_readings": [
+      "いくさ",
+      "たたか.う",
+      "おのの.く",
+      "そよ.ぐ",
+      "わなな.く"
+    ],
+    "mnemonic_meaning": "Ten spear tips flash across the field as a little crown rolls into the mud - war.",
+    "mnemonic_reading": "Not one cent (セン) remains after the war.",
+    "parts": [
+      {
+        "c": "⺌",
+        "n": "little crown"
+      },
+      {
+        "c": "戈",
+        "n": "spear"
+      },
+      {
+        "c": "十",
+        "n": "ten"
+      },
+      {
+        "c": "田",
+        "n": "field"
+      }
+    ]
+  },
+  {
+    "kanji": "最",
+    "reading": "サイ",
+    "k_audio": "/audio/japanese/kanji/k_最.mp3",
+    "exampleWord": "最近",
+    "exampleReading": "さいきん",
+    "translation": "latest; nowadays",
+    "audio": "/audio/tanos/JLPT_N4/v_最近.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "utmost",
+      "most",
+      "extreme"
+    ],
+    "on_readings": [
+      "サイ",
+      "シュ"
+    ],
+    "kun_readings": [
+      "もっと.も",
+      "つま"
+    ],
+    "mnemonic_meaning": "One ear tilts toward the sun and strains again - an utmost effort to hear.",
+    "mnemonic_reading": "You sigh (サイ) at the utmost peak - nothing stands higher.",
+    "parts": [
+      {
+        "c": "又",
+        "n": "again"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "耳",
+        "n": "ear"
+      },
+      {
+        "c": "日",
+        "n": "sun"
+      }
+    ]
+  },
+  {
+    "kanji": "現",
+    "reading": "ゲン",
+    "k_audio": "/audio/japanese/kanji/k_現.mp3",
+    "exampleWord": "現す",
+    "exampleReading": "あらわす",
+    "translation": "to show; to indicate",
+    "audio": "/audio/tanos/JLPT_N3/v_現す.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "present",
+      "existing",
+      "actual"
+    ],
+    "on_readings": [
+      "ゲン"
+    ],
+    "kun_readings": [
+      "あらわ.れる",
+      "あらわ.す",
+      "うつつ",
+      "うつ.つ"
+    ],
+    "mnemonic_meaning": "The king steps out where all can see him - present in the flesh, actual.",
+    "mnemonic_reading": "A humming generator (ゲン) keeps the present moment lit.",
+    "parts": [
+      {
+        "c": "王",
+        "n": "king"
+      },
+      {
+        "c": "見",
+        "n": "see"
+      }
+    ]
+  },
+  {
+    "kanji": "調",
+    "reading": "チョウ",
+    "k_audio": "/audio/japanese/kanji/k_調.mp3",
+    "exampleWord": "強調",
+    "exampleReading": "きょうちょう",
+    "translation": "emphasis; stress",
+    "audio": "/audio/tanos/JLPT_N3/v_強調.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "tune",
+      "tone",
+      "meter",
+      "key (music)"
+    ],
+    "on_readings": [
+      "チョウ"
+    ],
+    "kun_readings": [
+      "しら.べる",
+      "しら.べ",
+      "ととの.う",
+      "ととの.える"
+    ],
+    "mnemonic_meaning": "In an inverted box studio, speech flows and a mouth hums to the earth floor, finding the tune.",
+    "mnemonic_reading": "Your chauffeur (チョウ) hums the same tune at every red light.",
+    "parts": [
+      {
+        "c": "冂",
+        "n": "inverted box"
+      },
+      {
+        "c": "言",
+        "n": "speech"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      },
+      {
+        "c": "土",
+        "n": "earth"
+      }
+    ]
+  },
+  {
+    "kanji": "化",
+    "reading": "カ",
+    "k_audio": "/audio/japanese/kanji/k_化.mp3",
+    "exampleWord": "文化",
+    "exampleReading": "ぶんか",
+    "translation": "culture",
+    "audio": "/audio/tanos/JLPT_N4/v_文化.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "change",
+      "take the form of",
+      "influence",
+      "enchant"
+    ],
+    "on_readings": [
+      "カ",
+      "ケ"
+    ],
+    "kun_readings": [
+      "ば.ける",
+      "ば.かす",
+      "ふ.ける",
+      "け.する"
+    ],
+    "mnemonic_meaning": "A human lifts a spoon into the air - one tap and they change shape.",
+    "mnemonic_reading": "A magic car (カ) can change into anything overnight.",
+    "parts": [
+      {
+        "c": "亻",
+        "n": "human"
+      },
+      {
+        "c": "匕",
+        "n": "spoon"
+      }
+    ]
+  },
+  {
+    "kanji": "当",
+    "reading": "トウ",
+    "k_audio": "/audio/japanese/kanji/k_当.mp3",
+    "exampleWord": "見当",
+    "exampleReading": "けんとう",
+    "translation": "be found; aim",
+    "audio": "/audio/tanos/JLPT_N3/v_見当.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "hit",
+      "right",
+      "appropriate",
+      "himself"
+    ],
+    "on_readings": [
+      "トウ"
+    ],
+    "kun_readings": [
+      "あ.たる",
+      "あ.たり",
+      "あ.てる",
+      "あ.て",
+      "まさ.に",
+      "まさ.にべし"
+    ],
+    "mnemonic_meaning": "You swing the broom head at a pinata and hit the little crown clean off.",
+    "mnemonic_reading": "You raise a toast (トウ) when the dart hits dead center.",
+    "parts": [
+      {
+        "c": "ヨ",
+        "n": "broom head"
+      },
+      {
+        "c": "⺌",
+        "n": "little crown"
+      }
+    ]
+  },
+  {
+    "kanji": "要",
+    "reading": "ヨウ",
+    "k_audio": "/audio/japanese/kanji/k_要.mp3",
+    "exampleWord": "要る",
+    "exampleReading": "いる",
+    "translation": "to need",
+    "audio": "/audio/tanos/JLPT_N5/v_要る.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "need",
+      "main point",
+      "essence",
+      "pivot"
+    ],
+    "on_readings": [
+      "ヨウ"
+    ],
+    "kun_readings": [
+      "い.る",
+      "かなめ"
+    ],
+    "mnemonic_meaning": "A woman heading west packs only what she will need - the bare essence.",
+    "mnemonic_reading": "At dawn you need just one thing - yogurt (ヨウ).",
+    "parts": [
+      {
+        "c": "女",
+        "n": "woman"
+      },
+      {
+        "c": "西",
+        "n": "west"
+      }
+    ]
+  },
+  {
+    "kanji": "制",
+    "reading": "セイ",
+    "k_audio": "/audio/japanese/kanji/k_制.mp3",
+    "exampleWord": "制度",
+    "exampleReading": "せいど",
+    "translation": "system; institution",
+    "audio": "/audio/tanos/JLPT_N3/v_制度.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "system",
+      "law",
+      "rule"
+    ],
+    "on_readings": [
+      "セイ"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "Two guards slide a sword past a cloth to brand the cow - each step follows the system.",
+    "mnemonic_reading": "Every ship must sail (セイ) under the same system of signals.",
+    "parts": [
+      {
+        "c": "ノ",
+        "n": "slide"
+      },
+      {
+        "c": "刂",
+        "n": "sword"
+      },
+      {
+        "c": "巾",
+        "n": "cloth"
+      },
+      {
+        "c": "牛",
+        "n": "cow"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      }
+    ]
+  },
+  {
+    "kanji": "治",
+    "reading": "ジ",
+    "k_audio": "/audio/japanese/kanji/k_治.mp3",
+    "exampleWord": "政治",
+    "exampleReading": "せいじ",
+    "translation": "politics; government",
+    "audio": "/audio/tanos/JLPT_N4/v_政治.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "reign",
+      "be at peace",
+      "calm down",
+      "subdue"
+    ],
+    "on_readings": [
+      "ジ",
+      "チ"
+    ],
+    "kun_readings": [
+      "おさ.める",
+      "おさ.まる",
+      "なお.る",
+      "なお.す"
+    ],
+    "mnemonic_meaning": "The ruler's mouth stays soft and the water stays private and still - a peaceful reign.",
+    "mnemonic_reading": "The ruler patrols a calm reign by jeep (ジ).",
+    "parts": [
+      {
+        "c": "氵",
+        "n": "water"
+      },
+      {
+        "c": "厶",
+        "n": "private"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      }
+    ]
+  },
+  {
+    "kanji": "務",
+    "reading": "ム",
+    "k_audio": "/audio/japanese/kanji/k_務.mp3",
+    "exampleWord": "公務員",
+    "exampleReading": "こうむいん",
+    "translation": "government worker",
+    "audio": "/audio/tanos/JLPT_N4/v_公務員.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "task",
+      "duties"
+    ],
+    "on_readings": [
+      "ム"
+    ],
+    "kun_readings": [
+      "つと.める"
+    ],
+    "mnemonic_meaning": "Spear in hand, you strike the gong with all your power - the day's task begins.",
+    "mnemonic_reading": "The cows moo (ム) until your milking task is done.",
+    "parts": [
+      {
+        "c": "矛",
+        "n": "spear"
+      },
+      {
+        "c": "攵",
+        "n": "strike"
+      },
+      {
+        "c": "力",
+        "n": "power"
+      }
+    ]
+  },
+  {
+    "kanji": "期",
+    "reading": "キ",
+    "k_audio": "/audio/japanese/kanji/k_期.mp3",
+    "exampleWord": "学期",
+    "exampleReading": "がっき",
+    "translation": "term (school)",
+    "audio": "/audio/tanos/JLPT_N3/v_学期.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "period",
+      "time",
+      "date",
+      "term"
+    ],
+    "on_readings": [
+      "キ",
+      "ゴ"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "For one sweet period the moon glides over the sea on silver fins.",
+    "mnemonic_reading": "You turn the key (キ) at the same hour every period.",
+    "parts": [
+      {
+        "c": "甘",
+        "n": "sweet"
+      },
+      {
+        "c": "ハ",
+        "n": "fins"
+      },
+      {
+        "c": "月",
+        "n": "moon"
+      }
+    ]
+  },
+  {
+    "kanji": "平",
+    "reading": "ヘイ",
+    "k_audio": "/audio/japanese/kanji/k_平.mp3",
+    "exampleWord": "公平",
+    "exampleReading": "こうへい",
+    "translation": "fairness; impartial",
+    "audio": "/audio/tanos/JLPT_N3/v_公平.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "even",
+      "flat",
+      "peace"
+    ],
+    "on_readings": [
+      "ヘイ",
+      "ビョウ",
+      "ヒョウ"
+    ],
+    "kun_readings": [
+      "たい.ら",
+      "たい.らげる",
+      "ひら"
+    ],
+    "mnemonic_meaning": "Horns are filed down and left to dry on a board that sits perfectly even.",
+    "mnemonic_reading": "You rake the hay (ヘイ) until the stack lies perfectly even.",
+    "parts": [
+      {
+        "c": "干",
+        "n": "dry"
+      },
+      {
+        "c": "丷",
+        "n": "horns"
+      }
+    ]
+  },
+  {
+    "kanji": "総",
+    "reading": "ソウ",
+    "k_audio": "/audio/japanese/kanji/k_総.mp3",
+    "exampleWord": "総理大臣",
+    "exampleReading": "そうりだいじん",
+    "translation": "Prime Minister",
+    "audio": "/audio/tanos/JLPT_N2/v_総理大臣.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "general",
+      "whole",
+      "all",
+      "full"
+    ],
+    "on_readings": [
+      "ソウ"
+    ],
+    "kun_readings": [
+      "す.べて",
+      "すべ.て",
+      "ふさ"
+    ],
+    "mnemonic_meaning": "One thread ties your private heart and even a pair of fins into a single bundle - the whole lot, the general total.",
+    "mnemonic_reading": "You scrub the whole bundle with soap (ソウ) until every corner is totally clean.",
+    "parts": [
+      {
+        "c": "糸",
+        "n": "thread"
+      },
+      {
+        "c": "ハ",
+        "n": "fins"
+      },
+      {
+        "c": "厶",
+        "n": "private"
+      },
+      {
+        "c": "心",
+        "n": "heart"
+      }
+    ]
+  },
+  {
+    "kanji": "加",
+    "reading": "カ",
+    "k_audio": "/audio/japanese/kanji/k_加.mp3",
+    "exampleWord": "加える",
+    "exampleReading": "くわえる",
+    "translation": "to append; to sum up",
+    "audio": "/audio/tanos/JLPT_N3/v_加える.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "add",
+      "addition",
+      "increase",
+      "join"
+    ],
+    "on_readings": [
+      "カ"
+    ],
+    "kun_readings": [
+      "くわ.える",
+      "くわ.わる"
+    ],
+    "mnemonic_meaning": "Your mouth shouts and your power surges as you add one more plate to the bar.",
+    "mnemonic_reading": "You add a roof rack to the car (カ) so one more bag can join the trip.",
+    "parts": [
+      {
+        "c": "口",
+        "n": "mouth"
+      },
+      {
+        "c": "力",
+        "n": "power"
+      }
+    ]
+  },
+  {
+    "kanji": "受",
+    "reading": "ジュ",
+    "k_audio": "/audio/japanese/kanji/k_受.mp3",
+    "exampleWord": "受ける",
+    "exampleReading": "うける",
+    "translation": "to take a lesson or test",
+    "audio": "/audio/tanos/JLPT_N4/v_受ける.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "accept",
+      "undergo",
+      "answer (phone)",
+      "take"
+    ],
+    "on_readings": [
+      "ジュ"
+    ],
+    "kun_readings": [
+      "う.ける",
+      "-う.け",
+      "う.かる"
+    ],
+    "mnemonic_meaning": "A claw lowers a parcel through the cover, and again your open hands accept it.",
+    "mnemonic_reading": "You cup both palms to accept the jewel (ジュ) passed down to you.",
+    "parts": [
+      {
+        "c": "爪",
+        "n": "claw"
+      },
+      {
+        "c": "又",
+        "n": "again"
+      },
+      {
+        "c": "冖",
+        "n": "cover"
+      }
+    ]
+  },
+  {
+    "kanji": "領",
+    "reading": "リョウ",
+    "k_audio": "/audio/japanese/kanji/k_領.mp3",
+    "exampleWord": "大統領",
+    "exampleReading": "だいとうりょう",
+    "translation": "president, chief executive",
+    "audio": "/audio/tanos/JLPT_N3/v_大統領.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "jurisdiction",
+      "dominion",
+      "territory",
+      "fief"
+    ],
+    "on_readings": [
+      "リョウ"
+    ],
+    "kun_readings": [
+      "えり"
+    ],
+    "mnemonic_meaning": "A human presses one wax seal onto a big shell to mark where the territory begins.",
+    "mnemonic_reading": "Your whole territory is one hot-spring ryokan (リョウ), and you rule it proudly.",
+    "parts": [
+      {
+        "c": "頁",
+        "n": "big shell"
+      },
+      {
+        "c": "𠆢",
+        "n": "human"
+      },
+      {
+        "c": "卩",
+        "n": "seal"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      }
+    ]
+  },
+  {
+    "kanji": "続",
+    "reading": "ゾク",
+    "k_audio": "/audio/japanese/kanji/k_続.mp3",
+    "exampleWord": "続く",
+    "exampleReading": "つづく",
+    "translation": "to be continued",
+    "audio": "/audio/tanos/JLPT_N4/v_続く.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "continue",
+      "series",
+      "sequel"
+    ],
+    "on_readings": [
+      "ゾク",
+      "ショク",
+      "コウ",
+      "キョウ"
+    ],
+    "kun_readings": [
+      "つづ.く",
+      "つづ.ける",
+      "つぐ.ない"
+    ],
+    "mnemonic_meaning": "A scholar under a cover ties fresh thread to his legs so the journey can continue.",
+    "mnemonic_reading": "A zombie flock (ゾク) shuffles on and on - the march simply continues.",
+    "parts": [
+      {
+        "c": "士",
+        "n": "scholar"
+      },
+      {
+        "c": "糸",
+        "n": "thread"
+      },
+      {
+        "c": "儿",
+        "n": "legs"
+      },
+      {
+        "c": "冖",
+        "n": "cover"
+      }
+    ]
+  },
+  {
+    "kanji": "改",
+    "reading": "カイ",
+    "k_audio": "/audio/japanese/kanji/k_改.mp3",
+    "exampleWord": "改善",
+    "exampleReading": "かいぜん",
+    "translation": "betterment, improvement",
+    "audio": "/audio/tanos/JLPT_N3/v_改善.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "reformation",
+      "change",
+      "modify",
+      "mend"
+    ],
+    "on_readings": [
+      "カイ"
+    ],
+    "kun_readings": [
+      "あらた.める",
+      "あらた.まる"
+    ],
+    "mnemonic_meaning": "To change, you strike out the worst habits of oneself and mend what remains.",
+    "mnemonic_reading": "You change course, spinning the kayak (カイ) around mid-river.",
+    "parts": [
+      {
+        "c": "已",
+        "n": "oneself"
+      },
+      {
+        "c": "攵",
+        "n": "strike"
+      }
+    ]
+  },
+  {
+    "kanji": "数",
+    "reading": "スウ",
+    "k_audio": "/audio/japanese/kanji/k_数.mp3",
+    "exampleWord": "数学",
+    "exampleReading": "すうがく",
+    "translation": "mathematics; arithmetic",
+    "audio": "/audio/tanos/JLPT_N4/v_数学.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "number",
+      "strength",
+      "fate",
+      "law"
+    ],
+    "on_readings": [
+      "スウ",
+      "ス",
+      "サク",
+      "ソク",
+      "シュ"
+    ],
+    "kun_readings": [
+      "かず",
+      "かぞ.える",
+      "しばしば",
+      "せ.める",
+      "わずらわ.しい"
+    ],
+    "mnemonic_meaning": "Through the winter a woman counts every grain of rice - each number etched in frost.",
+    "mnemonic_reading": "You number every bean floating in your soup (スウ), one by one.",
+    "parts": [
+      {
+        "c": "夂",
+        "n": "winter"
+      },
+      {
+        "c": "女",
+        "n": "woman"
+      },
+      {
+        "c": "米",
+        "n": "rice"
+      }
+    ]
+  },
+  {
+    "kanji": "記",
+    "reading": "キ",
+    "k_audio": "/audio/japanese/kanji/k_記.mp3",
+    "exampleWord": "日記",
+    "exampleReading": "にっき",
+    "translation": "journal",
+    "audio": "/audio/tanos/JLPT_N4/v_日記.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "scribe",
+      "account",
+      "narrative"
+    ],
+    "on_readings": [
+      "キ"
+    ],
+    "kun_readings": [
+      "しる.す"
+    ],
+    "mnemonic_meaning": "A scribe turns every speech into ink, keeping an account of oneself for the ages.",
+    "mnemonic_reading": "The scribe locks his account away and wears the key (キ) around his neck.",
+    "parts": [
+      {
+        "c": "已",
+        "n": "oneself"
+      },
+      {
+        "c": "言",
+        "n": "speech"
+      }
+    ]
+  },
+  {
+    "kanji": "面",
+    "reading": "メン",
+    "k_audio": "/audio/japanese/kanji/k_面.mp3",
+    "exampleWord": "画面",
+    "exampleReading": "がめん",
+    "translation": "a screen",
+    "audio": "/audio/japanese/kanji/v_画面.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "mask",
+      "face",
+      "features",
+      "surface"
+    ],
+    "on_readings": [
+      "メン",
+      "ベン"
+    ],
+    "kun_readings": [
+      "おも",
+      "おもて",
+      "つら"
+    ],
+    "mnemonic_meaning": "A painted face hangs on the wall - a mask copying your features.",
+    "mnemonic_reading": "Steam from ramen (メン) fogs the mask on your face.",
+    "parts": []
+  },
+  {
+    "kanji": "信",
+    "reading": "シン",
+    "k_audio": "/audio/japanese/kanji/k_信.mp3",
+    "exampleWord": "信用",
+    "exampleReading": "しんよう",
+    "translation": "trust",
+    "audio": "/audio/japanese/kanji/v_信用.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "faith",
+      "truth",
+      "fidelity",
+      "trust"
+    ],
+    "on_readings": [
+      "シン"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "When a human's speech always matches their deeds, you give them your faith.",
+    "mnemonic_reading": "You trust them enough to swear on your shin (シン).",
+    "parts": [
+      {
+        "c": "亻",
+        "n": "human"
+      },
+      {
+        "c": "言",
+        "n": "speech"
+      }
+    ]
   },
   {
     "kanji": "側",
@@ -283,29 +1551,388 @@
     "translation": "the window side",
     "audio": "/audio/japanese/kanji/v_窓側.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "side",
+      "lean",
+      "oppose",
+      "regret"
+    ],
+    "on_readings": [
+      "ソク"
+    ],
+    "kun_readings": [
+      "かわ",
+      "がわ",
+      "そば"
+    ],
+    "mnemonic_meaning": "Shell shield up and sword drawn, a human guard never leaves your side.",
+    "mnemonic_reading": "Crows caw 'wah!' (かわ) from the other side of the fence.",
+    "parts": [
+      {
+        "c": "亻",
+        "n": "human"
+      },
+      {
+        "c": "貝",
+        "n": "shell"
+      },
+      {
+        "c": "刂",
+        "n": "sword"
+      }
+    ]
   },
   {
-    "kanji": "路",
-    "reading": "ロ",
-    "k_audio": "/audio/japanese/kanji/k_路.mp3",
-    "exampleWord": "道路",
-    "exampleReading": "どうろ",
-    "translation": "a road",
-    "audio": "/audio/japanese/kanji/v_道路.mp3",
+    "kanji": "各",
+    "reading": "カク",
+    "k_audio": "/audio/japanese/kanji/k_各.mp3",
+    "exampleWord": "各駅",
+    "exampleReading": "かくえき",
+    "translation": "every station",
+    "audio": "/audio/japanese/kanji/v_各駅.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "each",
+      "every",
+      "either"
+    ],
+    "on_readings": [
+      "カク"
+    ],
+    "kun_readings": [
+      "おのおの"
+    ],
+    "mnemonic_meaning": "In deep winter every mouth gets its own warm bowl - each guest served.",
+    "mnemonic_reading": "One cactus (カク) waits at each place setting.",
+    "parts": [
+      {
+        "c": "夂",
+        "n": "winter"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      }
+    ]
   },
   {
-    "kanji": "停",
-    "reading": "テイ",
-    "k_audio": "/audio/japanese/kanji/k_停.mp3",
-    "exampleWord": "停車",
-    "exampleReading": "ていしゃ",
-    "translation": "stopping of a vehicle",
-    "audio": "/audio/japanese/kanji/v_停車.mp3",
+    "kanji": "両",
+    "reading": "リョウ",
+    "k_audio": "/audio/japanese/kanji/k_両.mp3",
+    "exampleWord": "両親",
+    "exampleReading": "りょうしん",
+    "translation": "parents",
+    "audio": "/audio/japanese/kanji/v_両親.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "both",
+      "old Japanese coin",
+      "counter for carriages (e.g., in a train)",
+      "two"
+    ],
+    "on_readings": [
+      "リョウ"
+    ],
+    "kun_readings": [
+      "てる",
+      "ふたつ"
+    ],
+    "mnemonic_meaning": "Inside an inverted box, one line splits the mountain into twin peaks - both halves match exactly.",
+    "mnemonic_reading": "The ryokan (リョウ) sets out slippers for both of you.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "冂",
+        "n": "inverted box"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "山",
+        "n": "mountain"
+      }
+    ]
+  },
+  {
+    "kanji": "式",
+    "reading": "シキ",
+    "k_audio": "/audio/japanese/kanji/k_式.mp3",
+    "exampleWord": "数式",
+    "exampleReading": "すうしき",
+    "translation": "numerical formula",
+    "audio": "/audio/japanese/kanji/v_数式.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "style",
+      "ceremony",
+      "rite",
+      "function"
+    ],
+    "on_readings": [
+      "シキ"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "Weeks of work culminate in one ceremony, staged in perfect style.",
+    "mnemonic_reading": "A sheik (シキ) conducts the ceremony in flawless style.",
+    "parts": [
+      {
+        "c": "弋",
+        "n": "ceremony"
+      },
+      {
+        "c": "工",
+        "n": "work"
+      }
+    ]
+  },
+  {
+    "kanji": "常",
+    "reading": "ジョウ",
+    "k_audio": "/audio/japanese/kanji/k_常.mp3",
+    "exampleWord": "正常",
+    "exampleReading": "せいじょうな",
+    "translation": "normal",
+    "audio": "/audio/japanese/kanji/v_正常.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "usual",
+      "ordinary",
+      "normal",
+      "common"
+    ],
+    "on_readings": [
+      "ジョウ"
+    ],
+    "kun_readings": [
+      "つね",
+      "とこ-"
+    ],
+    "mnemonic_meaning": "Little crown on, cover drawn, cloth folded, mouth humming - your usual morning.",
+    "mnemonic_reading": "Average Joe (ジョウ) never skips his usual coffee.",
+    "parts": [
+      {
+        "c": "巾",
+        "n": "cloth"
+      },
+      {
+        "c": "⺌",
+        "n": "little crown"
+      },
+      {
+        "c": "冖",
+        "n": "cover"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      }
+    ]
+  },
+  {
+    "kanji": "由",
+    "reading": "ユウ",
+    "k_audio": "/audio/japanese/kanji/k_由.mp3",
+    "exampleWord": "理由",
+    "exampleReading": "りゆう",
+    "translation": "a reason",
+    "audio": "/audio/japanese/kanji/v_理由.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "wherefore",
+      "a reason"
+    ],
+    "on_readings": [
+      "ユ",
+      "ユウ",
+      "ユイ"
+    ],
+    "kun_readings": [
+      "よし",
+      "よ.る"
+    ],
+    "mnemonic_meaning": "A single line pushes up from the field toward the sun - the wherefore behind every sprout.",
+    "mnemonic_reading": "A UFO (ユウ) hovers low, demanding the wherefore of everything.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "日",
+        "n": "sun"
+      },
+      {
+        "c": "田",
+        "n": "field"
+      }
+    ]
+  },
+  {
+    "kanji": "席",
+    "reading": "セキ",
+    "k_audio": "/audio/japanese/kanji/k_席.mp3",
+    "exampleWord": "出席",
+    "exampleReading": "しゅっせき",
+    "translation": "attendance",
+    "audio": "/audio/japanese/kanji/v_出席.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "seat",
+      "mat",
+      "occasion",
+      "place"
+    ],
+    "on_readings": [
+      "セキ"
+    ],
+    "kun_readings": [
+      "むしろ"
+    ],
+    "mnemonic_meaning": "Beneath the dotted cliff you drape one cloth over a container - your seat for the picnic.",
+    "mnemonic_reading": "Your seat key (セキ) unlocks the reserved seat.",
+    "parts": [
+      {
+        "c": "巾",
+        "n": "cloth"
+      },
+      {
+        "c": "广",
+        "n": "dotted cliff"
+      },
+      {
+        "c": "凵",
+        "n": "container"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      }
+    ]
+  },
+  {
+    "kanji": "線",
+    "reading": "セン",
+    "k_audio": "/audio/japanese/kanji/k_線.mp3",
+    "exampleWord": "～番線",
+    "exampleReading": "ばんせん",
+    "translation": "line (platform) number ...",
+    "audio": "/audio/japanese/kanji/v_～番線.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "line",
+      "track"
+    ],
+    "on_readings": [
+      "セン"
+    ],
+    "kun_readings": [
+      "すじ"
+    ],
+    "mnemonic_meaning": "A white thread drifts along the water, tracing one endless line.",
+    "mnemonic_reading": "A cent (セン) rolls the whole length of the painted line.",
+    "parts": [
+      {
+        "c": "糸",
+        "n": "thread"
+      },
+      {
+        "c": "水",
+        "n": "water"
+      },
+      {
+        "c": "白",
+        "n": "white"
+      }
+    ]
+  },
+  {
+    "kanji": "末",
+    "reading": "マツ",
+    "k_audio": "/audio/japanese/kanji/k_末.mp3",
+    "exampleWord": "週末",
+    "exampleReading": "しゅうまつ",
+    "translation": "the weekend",
+    "audio": "/audio/japanese/kanji/v_週末.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "end",
+      "close",
+      "tip",
+      "powder"
+    ],
+    "on_readings": [
+      "マツ",
+      "バツ"
+    ],
+    "kun_readings": [
+      "すえ",
+      "うら",
+      "うれ"
+    ],
+    "mnemonic_meaning": "The tree's one long line stretches wide, fins drooping, pot empty - you have reached the end.",
+    "mnemonic_reading": "At the end of practice you stack the mats (マツ) by the wall.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "ハ",
+        "n": "fins"
+      },
+      {
+        "c": "亠",
+        "n": "pot"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "木",
+        "n": "tree"
+      }
+    ]
+  },
+  {
+    "kanji": "非",
+    "reading": "ヒ",
+    "k_audio": "/audio/japanese/kanji/k_非.mp3",
+    "exampleWord": "非常に",
+    "exampleReading": "ひじょうに",
+    "translation": "extremely",
+    "audio": "/audio/japanese/kanji/v_非常に.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "un-",
+      "mistake",
+      "negative",
+      "injustice"
+    ],
+    "on_readings": [
+      "ヒ"
+    ],
+    "kun_readings": [
+      "あら.ず"
+    ],
+    "mnemonic_meaning": "Mirrored wings pull in opposite directions, both wrong - the mark of un-, a flat negative.",
+    "mnemonic_reading": "A heel (ヒ) grinds the un- stamp onto every mistake.",
+    "parts": []
   },
   {
     "kanji": "整",
@@ -316,7 +1943,222 @@
     "translation": "arrangement",
     "audio": "/audio/japanese/kanji/v_整理.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "organize",
+      "arranging",
+      "tune",
+      "tone"
+    ],
+    "on_readings": [
+      "セイ"
+    ],
+    "kun_readings": [
+      "ととの.える",
+      "ととの.う"
+    ],
+    "mnemonic_meaning": "One strike of the gong and every mouth falls silent - you stop the chatter and organize the line beneath the tree.",
+    "mnemonic_reading": "With every rope organized, the crew can finally sail (セイ).",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "攵",
+        "n": "strike"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      },
+      {
+        "c": "止",
+        "n": "stop"
+      },
+      {
+        "c": "木",
+        "n": "tree"
+      }
+    ]
+  },
+  {
+    "kanji": "段",
+    "reading": "(ダン)",
+    "k_audio": "/audio/japanese/kanji/k_段.mp3",
+    "exampleWord": "階段",
+    "exampleReading": "かいだん",
+    "translation": "stairs",
+    "audio": "/audio/japanese/kanji/v_階段.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "grade",
+      "steps",
+      "stairs"
+    ],
+    "on_readings": [
+      "ダン",
+      "タン"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "With a weapon you chip one line into rock, then slide down to cut the next grade of steps.",
+    "mnemonic_reading": "A dandelion (ダン) blooms on every step of the stairs.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "殳",
+        "n": "weapon"
+      },
+      {
+        "c": "ノ",
+        "n": "slide"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      }
+    ]
+  },
+  {
+    "kanji": "階",
+    "reading": "カイ",
+    "k_audio": "/audio/japanese/kanji/k_階.mp3",
+    "exampleWord": "～階",
+    "exampleReading": "かい",
+    "translation": "floor",
+    "audio": "/audio/japanese/kanji/v_～階.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "storey",
+      "stair",
+      "counter for storeys of a building"
+    ],
+    "on_readings": [
+      "カイ"
+    ],
+    "kun_readings": [
+      "きざはし"
+    ],
+    "mnemonic_meaning": "On the hill (left) you compare white steps stacked storey upon storey.",
+    "mnemonic_reading": "You lug a kayak (カイ) up storey after storey of stairs.",
+    "parts": [
+      {
+        "c": "⻖",
+        "n": "hill (left)"
+      },
+      {
+        "c": "白",
+        "n": "white"
+      },
+      {
+        "c": "比",
+        "n": "compare"
+      }
+    ]
+  },
+  {
+    "kanji": "満",
+    "reading": "マン",
+    "k_audio": "/audio/japanese/kanji/k_満.mp3",
+    "exampleWord": "満車",
+    "exampleReading": "まんしゃ",
+    "translation": "full of cars",
+    "audio": "/audio/japanese/kanji/v_満車.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "full",
+      "fullness",
+      "enough",
+      "satisfy"
+    ],
+    "on_readings": [
+      "マン",
+      "バン"
+    ],
+    "kun_readings": [
+      "み.ちる",
+      "み.つ",
+      "み.たす"
+    ],
+    "mnemonic_meaning": "One line of water, then two, pours into the inverted box until grass and mountain vanish - full.",
+    "mnemonic_reading": "A man (マン) tops up every glass until all are full.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "氵",
+        "n": "water"
+      },
+      {
+        "c": "冂",
+        "n": "inverted box"
+      },
+      {
+        "c": "艹",
+        "n": "grass"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      },
+      {
+        "c": "山",
+        "n": "mountain"
+      }
+    ]
+  },
+  {
+    "kanji": "路",
+    "reading": "ロ",
+    "k_audio": "/audio/japanese/kanji/k_路.mp3",
+    "exampleWord": "道路",
+    "exampleReading": "どうろ",
+    "translation": "a road",
+    "audio": "/audio/japanese/kanji/v_道路.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "path",
+      "route",
+      "road",
+      "distance"
+    ],
+    "on_readings": [
+      "ロ",
+      "ル"
+    ],
+    "kun_readings": [
+      "-じ",
+      "みち"
+    ],
+    "mnemonic_meaning": "Your foot crunches through winter snow, tracing the only path home.",
+    "mnemonic_reading": "A robot (ロ) patrols the path all night, beeping at strangers.",
+    "parts": [
+      {
+        "c": "夂",
+        "n": "winter"
+      },
+      {
+        "c": "足",
+        "n": "foot"
+      }
+    ]
   },
   {
     "kanji": "券",
@@ -327,16 +2169,461 @@
     "translation": "a (boarding) ticket",
     "audio": "/audio/japanese/kanji/v_乗車券.mp3",
     "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
+    "s_tag": "part_1",
+    "meanings": [
+      "ticket"
+    ],
+    "on_readings": [
+      "ケン"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "Guarding the gate, a human wearing horns swings a big sword - one strip cut into two, and out drops your ticket.",
+    "mnemonic_reading": "Ken (ケン) tears your ticket at the turnstile.",
+    "parts": [
+      {
+        "c": "刀",
+        "n": "sword"
+      },
+      {
+        "c": "丷",
+        "n": "horns"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "人",
+        "n": "human"
+      },
+      {
+        "c": "大",
+        "n": "big"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      }
+    ]
   },
   {
-    "kanji": "両",
-    "reading": "リョウ",
-    "k_audio": "/audio/japanese/kanji/k_両.mp3",
-    "exampleWord": "両親",
-    "exampleReading": "りょうしん",
-    "translation": "parents",
-    "audio": "/audio/japanese/kanji/v_両親.mp3",
+    "kanji": "未",
+    "reading": "ミ",
+    "k_audio": "/audio/japanese/kanji/k_未.mp3",
+    "exampleWord": "未定",
+    "exampleReading": "みてい",
+    "translation": "undecided",
+    "audio": "/audio/japanese/kanji/v_未定.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "un-",
+      "not yet",
+      "hitherto",
+      "still"
+    ],
+    "on_readings": [
+      "ミ",
+      "ビ"
+    ],
+    "kun_readings": [
+      "いま.だ",
+      "ま.だ",
+      "ひつじ"
+    ],
+    "mnemonic_meaning": "A tree in a pot lifts its line of trunk past two fins - the fruit is un-ripe, not yet sweet.",
+    "mnemonic_reading": "Your mitt (ミ) is not yet broken in - keep catching.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "ハ",
+        "n": "fins"
+      },
+      {
+        "c": "亠",
+        "n": "pot"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      },
+      {
+        "c": "木",
+        "n": "tree"
+      }
+    ]
+  },
+  {
+    "kanji": "禁",
+    "reading": "キン",
+    "k_audio": "/audio/japanese/kanji/k_禁.mp3",
+    "exampleWord": "禁止",
+    "exampleReading": "きんし",
+    "translation": "prohibition",
+    "audio": "/audio/japanese/kanji/v_禁止.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "prohibition",
+      "ban",
+      "forbid"
+    ],
+    "on_readings": [
+      "キン"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "A tree sprouting through the altar is sacred - priests forbid touching it, total prohibition.",
+    "mnemonic_reading": "The king (キン) signs the prohibition order himself.",
+    "parts": [
+      {
+        "c": "示",
+        "n": "altar"
+      },
+      {
+        "c": "木",
+        "n": "tree"
+      }
+    ]
+  },
+  {
+    "kanji": "険",
+    "reading": "ケン",
+    "k_audio": "/audio/japanese/kanji/k_険.mp3",
+    "exampleWord": "危険",
+    "exampleReading": "きけんな",
+    "translation": "danger",
+    "audio": "/audio/japanese/kanji/v_危険.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "precipitous",
+      "inaccessible place",
+      "impregnable position",
+      "steep place"
+    ],
+    "on_readings": [
+      "ケン"
+    ],
+    "kun_readings": [
+      "けわ.しい"
+    ],
+    "mnemonic_meaning": "Two human climbers freeze on the hill (left), each mouth agape at the precipitous drop.",
+    "mnemonic_reading": "Ken (ケン) inches along the precipitous cliff ledge.",
+    "parts": [
+      {
+        "c": "𠆢",
+        "n": "human"
+      },
+      {
+        "c": "⻖",
+        "n": "hill (left)"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      },
+      {
+        "c": "人",
+        "n": "human"
+      }
+    ]
+  },
+  {
+    "kanji": "停",
+    "reading": "テイ",
+    "k_audio": "/audio/japanese/kanji/k_停.mp3",
+    "exampleWord": "停車",
+    "exampleReading": "ていしゃ",
+    "translation": "stopping of a vehicle",
+    "audio": "/audio/japanese/kanji/v_停車.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "halt",
+      "stopping"
+    ],
+    "on_readings": [
+      "テイ"
+    ],
+    "kun_readings": [
+      "と.める",
+      "と.まる"
+    ],
+    "mnemonic_meaning": "A human stands under a cover, mouth closed, hanging one pot on a hook - the sign says halt.",
+    "mnemonic_reading": "A strip of tape (テイ) across the road brings every car to a halt.",
+    "parts": [
+      {
+        "c": "亻",
+        "n": "human"
+      },
+      {
+        "c": "亅",
+        "n": "hook"
+      },
+      {
+        "c": "亠",
+        "n": "pot"
+      },
+      {
+        "c": "冖",
+        "n": "cover"
+      },
+      {
+        "c": "口",
+        "n": "mouth"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      }
+    ]
+  },
+  {
+    "kanji": "普",
+    "reading": "フ",
+    "k_audio": "/audio/japanese/kanji/k_普.mp3",
+    "exampleWord": "普通",
+    "exampleReading": "ふつうの",
+    "translation": "ordinary",
+    "audio": "/audio/japanese/kanji/v_普通.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "universal",
+      "wide(ly)",
+      "generally",
+      "Prussia"
+    ],
+    "on_readings": [
+      "フ"
+    ],
+    "kun_readings": [
+      "あまね.く",
+      "あまねし"
+    ],
+    "mnemonic_meaning": "One line, then two, then a pair of horns - the sun lights each alike, universal light.",
+    "mnemonic_reading": "Blocks of tofu (フ) sit in every shop on earth - universal.",
+    "parts": [
+      {
+        "c": "｜",
+        "n": "line"
+      },
+      {
+        "c": "丷",
+        "n": "horns"
+      },
+      {
+        "c": "一",
+        "n": "one"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      },
+      {
+        "c": "日",
+        "n": "sun"
+      }
+    ]
+  },
+  {
+    "kanji": "駐",
+    "reading": "チュウ",
+    "k_audio": "/audio/japanese/kanji/k_駐.mp3",
+    "exampleWord": "駐車",
+    "exampleReading": "ちゅうしゃ",
+    "translation": "parking",
+    "audio": "/audio/japanese/kanji/v_駐車.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "stop-over",
+      "reside in",
+      "resident"
+    ],
+    "on_readings": [
+      "チュウ"
+    ],
+    "kun_readings": [],
+    "mnemonic_meaning": "The king reins his horse at a chalk dot - a stop-over spot to reside a while.",
+    "mnemonic_reading": "The horse pauses to chew (チュウ) hay at its stop-over.",
+    "parts": [
+      {
+        "c": "王",
+        "n": "king"
+      },
+      {
+        "c": "馬",
+        "n": "horse"
+      },
+      {
+        "c": "丶",
+        "n": "dot"
+      }
+    ]
+  },
+  {
+    "kanji": "快",
+    "reading": "カイ",
+    "k_audio": "/audio/japanese/kanji/k_快.mp3",
+    "exampleWord": "快速",
+    "exampleReading": "かいそく",
+    "translation": "high speed",
+    "audio": "/audio/japanese/kanji/v_快速.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "cheerful",
+      "pleasant",
+      "agreeable",
+      "comfortable"
+    ],
+    "on_readings": [
+      "カイ"
+    ],
+    "kun_readings": [
+      "こころよ.い"
+    ],
+    "mnemonic_meaning": "A human doodles a yu shape and two big balloons, and their heart turns cheerful.",
+    "mnemonic_reading": "One spin in a kayak (カイ) leaves you thoroughly cheerful.",
+    "parts": [
+      {
+        "c": "忄",
+        "n": "heart"
+      },
+      {
+        "c": "ユ",
+        "n": "yu shape"
+      },
+      {
+        "c": "人",
+        "n": "human"
+      },
+      {
+        "c": "大",
+        "n": "big"
+      },
+      {
+        "c": "二",
+        "n": "two"
+      }
+    ]
+  },
+  {
+    "kanji": "窓",
+    "reading": "まど",
+    "k_audio": "/audio/japanese/kanji/k_窓.mp3",
+    "exampleWord": "窓",
+    "exampleReading": "まど",
+    "translation": "a window",
+    "audio": "/audio/japanese/kanji/v_窓.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "window",
+      "pane"
+    ],
+    "on_readings": [
+      "ソウ",
+      "ス"
+    ],
+    "kun_readings": [
+      "まど",
+      "てんまど",
+      "けむだし"
+    ],
+    "mnemonic_meaning": "In your private cave your heart aches for daylight, so you cut open a window.",
+    "mnemonic_reading": "Ma dozes (まど) beside the bright window.",
+    "parts": [
+      {
+        "c": "穴",
+        "n": "cave"
+      },
+      {
+        "c": "厶",
+        "n": "private"
+      },
+      {
+        "c": "心",
+        "n": "heart"
+      }
+    ]
+  },
+  {
+    "kanji": "箱",
+    "reading": "はこ",
+    "k_audio": "/audio/japanese/kanji/k_箱.mp3",
+    "exampleWord": "箱",
+    "exampleReading": "はこ",
+    "translation": "a box",
+    "audio": "/audio/japanese/kanji/v_箱.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "box",
+      "chest",
+      "case",
+      "bin"
+    ],
+    "on_readings": [
+      "ソウ"
+    ],
+    "kun_readings": [
+      "はこ"
+    ],
+    "mnemonic_meaning": "Your eye lands on a chest of woven bamboo and tree boards - a sturdy box.",
+    "mnemonic_reading": "You hack open (はこ) the crate - box after box inside.",
+    "parts": [
+      {
+        "c": "竹",
+        "n": "bamboo"
+      },
+      {
+        "c": "木",
+        "n": "tree"
+      },
+      {
+        "c": "目",
+        "n": "eye"
+      }
+    ]
+  },
+  {
+    "kanji": "皿",
+    "reading": "さら",
+    "k_audio": "/audio/japanese/kanji/k_皿.mp3",
+    "exampleWord": "灰皿",
+    "exampleReading": "はいざら",
+    "translation": "an ashtray",
+    "audio": "/audio/japanese/kanji/v_灰皿.mp3",
+    "p_tag": "JLPT_N3",
+    "s_tag": "part_1",
+    "meanings": [
+      "dish",
+      "a helping",
+      "plate"
+    ],
+    "on_readings": [
+      "ベイ"
+    ],
+    "kun_readings": [
+      "さら"
+    ],
+    "mnemonic_meaning": "A wide dish on sturdy little legs waits at the center of the table for a helping.",
+    "mnemonic_reading": "Sara (さら) dries each dish until it shines.",
+    "parts": []
+  },
+  {
+    "kanji": "捨てる",
+    "reading": "すてる",
+    "k_audio": "/audio/japanese/kanji/k_捨てる.mp3",
+    "exampleWord": "捨てる",
+    "exampleReading": "すてる",
+    "translation": "to throw away",
+    "audio": "/audio/japanese/kanji/v_捨てる.mp3",
     "p_tag": "JLPT_N3",
     "s_tag": "part_1"
   },
@@ -352,28 +2639,6 @@
     "s_tag": "part_1"
   },
   {
-    "kanji": "未",
-    "reading": "ミ",
-    "k_audio": "/audio/japanese/kanji/k_未.mp3",
-    "exampleWord": "未定",
-    "exampleReading": "みてい",
-    "translation": "undecided",
-    "audio": "/audio/japanese/kanji/v_未定.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "末",
-    "reading": "マツ",
-    "k_audio": "/audio/japanese/kanji/k_末.mp3",
-    "exampleWord": "週末",
-    "exampleReading": "しゅうまつ",
-    "translation": "the weekend",
-    "audio": "/audio/japanese/kanji/v_週末.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
     "kanji": "若い",
     "reading": "わかい",
     "k_audio": "/audio/japanese/kanji/k_若い.mp3",
@@ -381,28 +2646,6 @@
     "exampleReading": "わかい",
     "translation": "young",
     "audio": "/audio/japanese/kanji/v_若い.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "晩",
-    "reading": "バン",
-    "k_audio": "/audio/japanese/kanji/k_晩.mp3",
-    "exampleWord": "毎晩",
-    "exampleReading": "まいばん",
-    "translation": "every night",
-    "audio": "/audio/japanese/kanji/v_毎晩.mp3",
-    "p_tag": "JLPT_N3",
-    "s_tag": "part_1"
-  },
-  {
-    "kanji": "皿",
-    "reading": "さら",
-    "k_audio": "/audio/japanese/kanji/k_皿.mp3",
-    "exampleWord": "灰皿",
-    "exampleReading": "はいざら",
-    "translation": "an ashtray",
-    "audio": "/audio/japanese/kanji/v_灰皿.mp3",
     "p_tag": "JLPT_N3",
     "s_tag": "part_1"
   }

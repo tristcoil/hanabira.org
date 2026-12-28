@@ -1,0 +1,169 @@
+{
+  "key": "jlpt_n4_reading_03",
+  "title": "A Trip to Kyoto",
+  "titleRomaji": "Kyouto Ryokou",
+  "titleJp": "京都旅行",
+  "p_tag": "jlpt_n4",
+  "s_tag": "travel",
+  "shortDescription": "An elementary story about a family trip to Kyoto. Practices 〜たり〜たり, 〜ことができる (ability), 〜ので (reason), and 〜つもり (intention).",
+  "shortDescriptionRomaji": "Kazoku to Kyouto e ryokou ni iku hanashi desu.",
+  "shortDescriptionJp": "家族と京都へ旅行に行く話です。",
+  "textAudio": "/audio/japanese/reading/jlpt_n4_reading_03/jlpt_n4_reading_03_jp_full.mp3",
+  "textAudio_1": "/audio/japanese/reading/jlpt_n4_reading_03/jlpt_n4_reading_03_jp_full.mp3",
+  "textAudioEn": "/audio/english/reading/jlpt_n4_reading_03/jlpt_n4_reading_03_en_full.mp3",
+  "textAudioEn_1": "/audio/english/reading/jlpt_n4_reading_03/jlpt_n4_reading_03_en_full.mp3",
+  "japaneseText": [
+    "去年の夏、家族と京都へ旅行に行きました。東京から新幹線で二時間半かかりました。京都は古いお寺がたくさんある町です。私は前から一度行ってみたかったです。",
+    "一日目は、有名なお寺やお店を見て回りました。写真をとったり、おみやげを買ったりしました。お昼に食べた抹茶のアイスはとてもおいしかったです。たくさん歩いたので、足が少し痛くなりました。",
+    "二日目は、着物を着ることができました。着物を着て、町を散歩しました。外国人の観光客もたくさんいました。",
+    "京都はとても美しい町でした。また家族と行きたいと思います。今度は秋に、紅葉を見に行くつもりです。"
+  ],
+  "romanizedText": [
+    "Kyonen no natsu, kazoku to Kyouto e ryokou ni ikimashita. Toukyou kara shinkansen de nijikan han kakarimashita. Kyouto wa furui otera ga takusan aru machi desu. Watashi wa mae kara ichido itte mitakatta desu.",
+    "Ichinichime wa, yuumei na otera ya omise wo mite mawarimashita. Shashin wo tottari, omiyage wo kattari shimashita. Ohiru ni tabeta matcha no aisu wa totemo oishikatta desu. Takusan aruita node, ashi ga sukoshi itaku narimashita.",
+    "Futsukame wa, kimono wo kiru koto ga dekimashita. Kimono wo kite, machi wo sanpo shimashita. Gaikokujin no kankoukyaku mo takusan imashita.",
+    "Kyouto wa totemo utsukushii machi deshita. Mata kazoku to ikitai to omoimasu. Kondo wa aki ni, kouyou wo mi ni iku tsumori desu."
+  ],
+  "englishTranslation": [
+    "Last summer, I went on a trip to Kyoto with my family. It took two and a half hours by bullet train from Tokyo. Kyoto is a town with many old temples. I had wanted to go there once for a long time.",
+    "On the first day, we went around looking at famous temples and shops. We took photos and bought souvenirs. The matcha ice cream we ate at noon was very delicious. Because we walked a lot, my legs became a little sore.",
+    "On the second day, I was able to wear a kimono. Wearing the kimono, I strolled around the town. There were also many foreign tourists.",
+    "Kyoto was a very beautiful town. I think I want to go again with my family. Next time, I plan to go in autumn to see the fall leaves."
+  ],
+  "readingVocabulary": [
+    "旅行 (りょこう) - Ryokou - Trip, travel",
+    "新幹線 (しんかんせん) - Shinkansen - Bullet train",
+    "寺 (てら) - Tera - Temple",
+    "有名 (ゆうめい) - Yuumei - Famous",
+    "おみやげ (おみやげ) - Omiyage - Souvenir",
+    "着物 (きもの) - Kimono - Kimono",
+    "観光客 (かんこうきゃく) - Kankoukyaku - Tourist",
+    "美しい (うつくしい) - Utsukushii - Beautiful",
+    "紅葉 (こうよう) - Kouyou - Autumn leaves",
+    "今度 (こんど) - Kondo - Next time"
+  ],
+  "readingVocabularyEn": [
+    "trip (旅行) - I went on a trip to Kyoto. A journey to a place.",
+    "bullet train (新幹線) - We took the bullet train from Tokyo. A very fast Japanese train.",
+    "temple (寺) - Kyoto has many old temples. A Buddhist place of worship.",
+    "famous (有名) - We saw famous temples. Known by many people.",
+    "souvenir (おみやげ) - We bought souvenirs. A gift bought while traveling.",
+    "kimono (着物) - I was able to wear a kimono. Traditional Japanese clothing.",
+    "tourist (観光客) - There were many tourists. A person traveling for sightseeing.",
+    "beautiful (美しい) - Kyoto was a beautiful town. Very pleasant to look at.",
+    "autumn leaves (紅葉) - I want to see the autumn leaves. Red and yellow leaves in fall.",
+    "next time (今度) - Next time, I plan to go in autumn. The coming occasion."
+  ],
+  "readingGrammar": [
+    "〜たり〜たりします - tari tari shimasu - Lists representative actions. Example: 写真をとったり、おみやげを買ったりしました (We took photos, bought souvenirs, etc.).",
+    "〜ことができます - koto ga dekimasu - Expresses ability or possibility. Example: 着物を着ることができました (I was able to wear a kimono).",
+    "〜ので - node - Gives a reason ('because'). Example: たくさん歩いたので、足が痛くなりました (Because I walked a lot, my legs hurt).",
+    "〜と思います - to omoimasu - Expresses a thought or opinion. Example: また行きたいと思います (I think I want to go again).",
+    "〜つもりです - tsumori desu - Expresses intention or a plan. Example: 見に行くつもりです (I plan to go and see it)."
+  ],
+  "readingGrammarEn": [
+    "'We took photos and bought souvenirs' - 写真をとったり、おみやげを買ったりしました - Using 〜たり〜たり to list example actions.",
+    "'I was able to wear a kimono' - 着物を着ることができました - Using 〜ことができる to express ability.",
+    "'I plan to see the autumn leaves' - 紅葉を見に行くつもりです - Using 〜つもり to state an intention."
+  ],
+  "sentencePayload": [
+    {
+      "japanese": "去年の夏、家族と京都へ旅行に行きました。",
+      "romanization": "Kyonen no natsu, kazoku to Kyouto e ryokou ni ikimashita.",
+      "translation": "Last summer, I went on a trip to Kyoto with my family.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_01.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_01.mp3"
+    },
+    {
+      "japanese": "東京から新幹線で二時間半かかりました。",
+      "romanization": "Toukyou kara shinkansen de nijikan han kakarimashita.",
+      "translation": "It took two and a half hours by bullet train from Tokyo.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_02.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_02.mp3"
+    },
+    {
+      "japanese": "京都は古いお寺がたくさんある町です。",
+      "romanization": "Kyouto wa furui otera ga takusan aru machi desu.",
+      "translation": "Kyoto is a town with many old temples.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_03.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_03.mp3"
+    },
+    {
+      "japanese": "私は前から一度行ってみたかったです。",
+      "romanization": "Watashi wa mae kara ichido itte mitakatta desu.",
+      "translation": "I had wanted to go there once for a long time.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_04.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_04.mp3"
+    },
+    {
+      "japanese": "一日目は、有名なお寺やお店を見て回りました。",
+      "romanization": "Ichinichime wa, yuumei na otera ya omise wo mite mawarimashita.",
+      "translation": "On the first day, we went around looking at famous temples and shops.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_05.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_05.mp3"
+    },
+    {
+      "japanese": "写真をとったり、おみやげを買ったりしました。",
+      "romanization": "Shashin wo tottari, omiyage wo kattari shimashita.",
+      "translation": "We took photos and bought souvenirs.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_06.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_06.mp3"
+    },
+    {
+      "japanese": "お昼に食べた抹茶のアイスはとてもおいしかったです。",
+      "romanization": "Ohiru ni tabeta matcha no aisu wa totemo oishikatta desu.",
+      "translation": "The matcha ice cream we ate at noon was very delicious.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_07.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_07.mp3"
+    },
+    {
+      "japanese": "たくさん歩いたので、足が少し痛くなりました。",
+      "romanization": "Takusan aruita node, ashi ga sukoshi itaku narimashita.",
+      "translation": "Because we walked a lot, my legs became a little sore.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_08.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_08.mp3"
+    },
+    {
+      "japanese": "二日目は、着物を着ることができました。",
+      "romanization": "Futsukame wa, kimono wo kiru koto ga dekimashita.",
+      "translation": "On the second day, I was able to wear a kimono.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_09.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_09.mp3"
+    },
+    {
+      "japanese": "着物を着て、町を散歩しました。",
+      "romanization": "Kimono wo kite, machi wo sanpo shimashita.",
+      "translation": "Wearing the kimono, I strolled around the town.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_10.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_10.mp3"
+    },
+    {
+      "japanese": "外国人の観光客もたくさんいました。",
+      "romanization": "Gaikokujin no kankoukyaku mo takusan imashita.",
+      "translation": "There were also many foreign tourists.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_11.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_11.mp3"
+    },
+    {
+      "japanese": "京都はとても美しい町でした。",
+      "romanization": "Kyouto wa totemo utsukushii machi deshita.",
+      "translation": "Kyoto was a very beautiful town.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_12.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_12.mp3"
+    },
+    {
+      "japanese": "また家族と行きたいと思います。",
+      "romanization": "Mata kazoku to ikitai to omoimasu.",
+      "translation": "I think I want to go again with my family.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_13.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_13.mp3"
+    },
+    {
+      "japanese": "今度は秋に、紅葉を見に行くつもりです。",
+      "romanization": "Kondo wa aki ni, kouyou wo mi ni iku tsumori desu.",
+      "translation": "Next time, I plan to go in autumn to see the fall leaves.",
+      "audioPath": "/audio/japanese/reading/jlpt_n4_reading_03/r_jp_14.mp3",
+      "audioPathEn": "/audio/english/reading/jlpt_n4_reading_03/r_en_14.mp3"
+    }
+  ]
+}

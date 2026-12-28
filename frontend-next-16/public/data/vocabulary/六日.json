@@ -1,0 +1,117 @@
+{
+  "word": "六日",
+  "reading": "むいか",
+  "english": "the sixth day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_六日.mp3",
+  "jmdict": {
+    "original": "六日",
+    "hiragana": "むいか",
+    "englishTranslations": [
+      "the sixth day of the month",
+      "six days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "六",
+      "meanings": [
+        "six"
+      ],
+      "onReadings": [
+        "ロク",
+        "リク"
+      ],
+      "kunReadings": [
+        "む",
+        "む.つ",
+        "むっ.つ",
+        "むい"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "六日後に友達と会う予定です。",
+      "romaji": "Muika-go ni tomodachi to au yotei desu.",
+      "english": "I plan to meet my friend in six days."
+    }
+  ],
+  "synonyms": {
+    "word": "六日",
+    "meaning": "the sixth day of the month",
+    "readings": [
+      "むいか"
+    ],
+    "children": [
+      {
+        "word": "六日間",
+        "readings": [
+          "むいかかん"
+        ],
+        "meaning": "for six days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "六日",
+    "meaning": "the sixth day of the month",
+    "readings": [
+      "むいか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "六日",
+    "meaning": "the sixth day of the month",
+    "readings": [
+      "むいか"
+    ],
+    "children": [
+      {
+        "word": "六日後",
+        "readings": [
+          "むいかご"
+        ],
+        "meaning": "six days later",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:18:15.416Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

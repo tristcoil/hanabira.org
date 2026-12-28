@@ -1,0 +1,117 @@
+{
+  "word": "安い",
+  "reading": "やすい",
+  "english": "cheap, inexpensive",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_安い.mp3",
+  "jmdict": {
+    "original": "安い",
+    "hiragana": "やすい",
+    "englishTranslations": [
+      "cheap, inexpensive"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "安",
+      "meanings": [
+        "relax",
+        "cheap",
+        "low",
+        "quiet",
+        "rested",
+        "contented",
+        "peaceful"
+      ],
+      "onReadings": [
+        "アン"
+      ],
+      "kunReadings": [
+        "やす.い",
+        "やす.まる",
+        "やす",
+        "やす.らか"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この店の服はとても安いです。",
+      "romaji": "Kono mise no fuku wa totemo yasui desu.",
+      "english": "The clothes in this store are very cheap."
+    }
+  ],
+  "synonyms": {
+    "word": "安い",
+    "meaning": "cheap, inexpensive",
+    "readings": [
+      "やすい"
+    ],
+    "children": [
+      {
+        "word": "お得",
+        "readings": [
+          "おとく"
+        ],
+        "meaning": "good value",
+        "usage": "A bargain, worth the money",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "安い",
+    "meaning": "cheap, inexpensive",
+    "readings": [
+      "やすい"
+    ],
+    "children": [
+      {
+        "word": "高い",
+        "readings": [
+          "たかい"
+        ],
+        "meaning": "expensive",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "安い",
+    "meaning": "cheap, inexpensive",
+    "readings": [
+      "やすい"
+    ],
+    "children": [
+      {
+        "word": "安い店",
+        "readings": [
+          "やすいみせ"
+        ],
+        "meaning": "a cheap shop",
+        "children": []
+      },
+      {
+        "word": "値段が安い",
+        "readings": [
+          "ねだんがやすい"
+        ],
+        "meaning": "the price is low",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:28:44.797Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

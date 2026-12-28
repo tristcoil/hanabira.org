@@ -1,0 +1,133 @@
+{
+  "word": "写真",
+  "reading": "しゃしん",
+  "english": "photograph, photo",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_写真.mp3",
+  "jmdict": {
+    "original": "写真",
+    "hiragana": "しゃしん",
+    "englishTranslations": [
+      "photograph, photo"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "写",
+      "meanings": [
+        "copy",
+        "be photographed",
+        "describe"
+      ],
+      "onReadings": [
+        "シャ",
+        "ジャ"
+      ],
+      "kunReadings": [
+        "うつ.す",
+        "うつ.る",
+        "うつ-",
+        "うつ.し"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "真",
+      "meanings": [
+        "true",
+        "reality",
+        "Buddhist sect"
+      ],
+      "onReadings": [
+        "シン"
+      ],
+      "kunReadings": [
+        "ま",
+        "ま-",
+        "まこと"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この写真は私の旅行の思い出です。",
+      "romaji": "Kono shashin wa watashi no ryokou no omoide desu.",
+      "english": "This photo is a memory from my trip."
+    }
+  ],
+  "synonyms": {
+    "word": "写真",
+    "meaning": "photograph, photo",
+    "readings": [
+      "しゃしん"
+    ],
+    "children": [
+      {
+        "word": "絵",
+        "readings": [
+          "え"
+        ],
+        "meaning": "picture, painting",
+        "usage": "Drawn or painted, not photographed",
+        "children": []
+      },
+      {
+        "word": "画像",
+        "readings": [
+          "がぞう"
+        ],
+        "meaning": "image",
+        "usage": "A digital image",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "写真",
+    "meaning": "photograph, photo",
+    "readings": [
+      "しゃしん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "写真",
+    "meaning": "photograph, photo",
+    "readings": [
+      "しゃしん"
+    ],
+    "children": [
+      {
+        "word": "写真を撮る",
+        "readings": [
+          "しゃしんをとる"
+        ],
+        "meaning": "to take a photo",
+        "children": []
+      },
+      {
+        "word": "写真を見る",
+        "readings": [
+          "しゃしんをみる"
+        ],
+        "meaning": "to look at photos",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:59:18.964Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

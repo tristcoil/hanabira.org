@@ -1,0 +1,141 @@
+{
+  "word": "図書館",
+  "reading": "としょかん",
+  "english": "library",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_図書館.mp3",
+  "jmdict": {
+    "original": "図書館",
+    "hiragana": "としょかん",
+    "englishTranslations": [
+      "library"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "図",
+      "meanings": [
+        "map",
+        "drawing",
+        "plan",
+        "extraordinary",
+        "audacious"
+      ],
+      "onReadings": [
+        "ズ",
+        "ト"
+      ],
+      "kunReadings": [
+        "え",
+        "はか.る"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "書",
+      "meanings": [
+        "write"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "か.く",
+        "-が.き",
+        "-がき"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "館",
+      "meanings": [
+        "building",
+        "mansion",
+        "large building",
+        "palace"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [
+        "やかた",
+        "たて"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎週図書館で本を借ります。",
+      "romaji": "Watashi wa maishuu toshokan de hon o karimasu.",
+      "english": "I borrow books at the library every week."
+    }
+  ],
+  "synonyms": {
+    "word": "図書館",
+    "meaning": "library",
+    "readings": [
+      "としょかん"
+    ],
+    "children": [
+      {
+        "word": "本屋",
+        "readings": [
+          "ほんや"
+        ],
+        "meaning": "bookstore",
+        "usage": "Sells books rather than lending them",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "図書館",
+    "meaning": "library",
+    "readings": [
+      "としょかん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "図書館",
+    "meaning": "library",
+    "readings": [
+      "としょかん"
+    ],
+    "children": [
+      {
+        "word": "図書館で借りる",
+        "readings": [
+          "としょかんでかりる"
+        ],
+        "meaning": "to borrow from the library",
+        "children": []
+      },
+      {
+        "word": "図書館で勉強する",
+        "readings": [
+          "としょかんでべんきょうする"
+        ],
+        "meaning": "to study at the library",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:27:42.491Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

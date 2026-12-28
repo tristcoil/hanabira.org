@@ -1,0 +1,226 @@
+{
+  "word": "売る",
+  "reading": "うる",
+  "english": "to sell",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_売る.mp3",
+  "jmdict": {
+    "original": "売る",
+    "hiragana": "うる",
+    "englishTranslations": [
+      "to sell"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "売",
+      "meanings": [
+        "sell"
+      ],
+      "onReadings": [
+        "バイ"
+      ],
+      "kunReadings": [
+        "う.る",
+        "う.れる"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は古い家具を売るために店を開いた。",
+      "romaji": "Kare wa furui kagu o uru tame ni mise o hiraita.",
+      "english": "He opened a shop to sell old furniture."
+    }
+  ],
+  "synonyms": {
+    "word": "売る",
+    "meaning": "to sell",
+    "readings": [
+      "うる"
+    ],
+    "children": [
+      {
+        "word": "販売する",
+        "readings": [
+          "はんばいする"
+        ],
+        "meaning": "to sell",
+        "usage": "Formal, business",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "売る",
+    "meaning": "to sell",
+    "readings": [
+      "うる"
+    ],
+    "children": [
+      {
+        "word": "買う",
+        "readings": [
+          "かう"
+        ],
+        "meaning": "to buy",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "売る",
+    "readings": [
+      "うる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "売ります",
+        "readings": [
+          "うります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "売りました",
+            "readings": [
+              "うりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "売りません",
+            "readings": [
+              "うりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "売りませんでした",
+            "readings": [
+              "うりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "売る",
+        "readings": [
+          "うる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "売った",
+            "readings": [
+              "うった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "売らない",
+            "readings": [
+              "うらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "売らなかった",
+            "readings": [
+              "うらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "売って",
+        "readings": [
+          "うって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "売っている",
+            "readings": [
+              "うっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "売れる",
+        "readings": [
+          "うれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "売ろう",
+        "readings": [
+          "うろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "売れば",
+        "readings": [
+          "うれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "売る",
+    "meaning": "to sell",
+    "readings": [
+      "うる"
+    ],
+    "children": [
+      {
+        "word": "車を売る",
+        "readings": [
+          "くるまをうる"
+        ],
+        "meaning": "to sell a car",
+        "children": []
+      },
+      {
+        "word": "売り切れ",
+        "readings": [
+          "うりきれ"
+        ],
+        "meaning": "sold out",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:33:24.646Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,131 @@
+{
+  "word": "便利",
+  "reading": "べんり",
+  "english": "convenient, handy, useful",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_便利.mp3",
+  "jmdict": {
+    "original": "便利",
+    "hiragana": "べんり",
+    "englishTranslations": [
+      "convenient, handy, useful"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "便",
+      "meanings": [
+        "convenience",
+        "facility",
+        "excrement",
+        "feces",
+        "letter",
+        "chance"
+      ],
+      "onReadings": [
+        "ベン",
+        "ビン"
+      ],
+      "kunReadings": [
+        "たよ.り"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "4"
+    },
+    {
+      "character": "利",
+      "meanings": [
+        "profit",
+        "advantage",
+        "benefit"
+      ],
+      "onReadings": [
+        "リ"
+      ],
+      "kunReadings": [
+        "き.く"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "このアプリはとても便利で、毎日使っています。",
+      "romaji": "kono apuri wa totemo benri de, mainichi tsukatteimasu.",
+      "english": "This app is very convenient, and I use it every day."
+    }
+  ],
+  "synonyms": {
+    "word": "便利",
+    "meaning": "convenient, handy, useful",
+    "readings": [
+      "べんり"
+    ],
+    "children": [
+      {
+        "word": "役に立つ",
+        "readings": [
+          "やくにたつ"
+        ],
+        "meaning": "useful",
+        "usage": "Helpful for a purpose",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "便利",
+    "meaning": "convenient, handy, useful",
+    "readings": [
+      "べんり"
+    ],
+    "children": [
+      {
+        "word": "不便",
+        "readings": [
+          "ふべん"
+        ],
+        "meaning": "inconvenient",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "便利",
+    "meaning": "convenient, handy, useful",
+    "readings": [
+      "べんり"
+    ],
+    "children": [
+      {
+        "word": "便利な店",
+        "readings": [
+          "べんりなみせ"
+        ],
+        "meaning": "a convenient shop",
+        "children": []
+      },
+      {
+        "word": "便利になる",
+        "readings": [
+          "べんりになる"
+        ],
+        "meaning": "to become convenient",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:50:31.098Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

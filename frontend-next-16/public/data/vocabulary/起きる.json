@@ -1,0 +1,232 @@
+{
+  "word": "起きる",
+  "reading": "おきる",
+  "english": "to get up, to wake up",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_起きる.mp3",
+  "jmdict": {
+    "original": "起きる",
+    "hiragana": "おきる",
+    "englishTranslations": [
+      "to get up, to wake up",
+      "to happen"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "起",
+      "meanings": [
+        "rouse",
+        "wake up",
+        "get up"
+      ],
+      "onReadings": [
+        "キ"
+      ],
+      "kunReadings": [
+        "お.きる",
+        "お.こる",
+        "お.こす",
+        "おこ.す",
+        "た.つ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝六時に起きるのが私の日課です。",
+      "romaji": "Maiasa rokuji ni okiru no ga watashi no nikka desu.",
+      "english": "Getting up at six every morning is my routine."
+    }
+  ],
+  "synonyms": {
+    "word": "起きる",
+    "meaning": "to get up, to wake up",
+    "readings": [
+      "おきる"
+    ],
+    "children": [
+      {
+        "word": "目が覚める",
+        "readings": [
+          "めがさめる"
+        ],
+        "meaning": "to wake up",
+        "usage": "Opening your eyes; 起きる is also getting out of bed",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "起きる",
+    "meaning": "to get up, to wake up",
+    "readings": [
+      "おきる"
+    ],
+    "children": [
+      {
+        "word": "寝る",
+        "readings": [
+          "ねる"
+        ],
+        "meaning": "to go to bed",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "起きる",
+    "readings": [
+      "おきる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "起きます",
+        "readings": [
+          "おきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "起きました",
+            "readings": [
+              "おきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "起きません",
+            "readings": [
+              "おきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "起きませんでした",
+            "readings": [
+              "おきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "起きる",
+        "readings": [
+          "おきる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "起きた",
+            "readings": [
+              "おきた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "起きない",
+            "readings": [
+              "おきない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "起きなかった",
+            "readings": [
+              "おきなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "起きて",
+        "readings": [
+          "おきて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "起きている",
+            "readings": [
+              "おきている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "起きられる",
+        "readings": [
+          "おきられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "起きよう",
+        "readings": [
+          "おきよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "起きれば",
+        "readings": [
+          "おきれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "起きる",
+    "meaning": "to get up, to wake up",
+    "readings": [
+      "おきる"
+    ],
+    "children": [
+      {
+        "word": "早く起きる",
+        "readings": [
+          "はやくおきる"
+        ],
+        "meaning": "to get up early",
+        "children": []
+      },
+      {
+        "word": "事故が起きる",
+        "readings": [
+          "じこがおきる"
+        ],
+        "meaning": "an accident happens",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:46:09.348Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "word": "プール",
+  "reading": "プール",
+  "english": "swimming pool",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_プール.mp3",
+  "jmdict": {
+    "original": "プール",
+    "hiragana": "プール",
+    "englishTranslations": [
+      "swimming pool"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "夏には毎日プールで泳ぎます。",
+      "romaji": "Natsu ni wa mainichi puuru de oyogimasu.",
+      "english": "In summer, I swim in the pool every day."
+    }
+  ],
+  "synonyms": {
+    "word": "プール",
+    "meaning": "swimming pool",
+    "readings": [
+      "プール"
+    ],
+    "children": [
+      {
+        "word": "海",
+        "readings": [
+          "うみ"
+        ],
+        "meaning": "sea",
+        "usage": "Swimming outdoors in the sea",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "プール",
+    "meaning": "swimming pool",
+    "readings": [
+      "プール"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "プール",
+    "meaning": "swimming pool",
+    "readings": [
+      "プール"
+    ],
+    "children": [
+      {
+        "word": "プールで泳ぐ",
+        "readings": [
+          "プールでおよぐ"
+        ],
+        "meaning": "to swim in a pool",
+        "children": []
+      },
+      {
+        "word": "プールに行く",
+        "readings": [
+          "プールにいく"
+        ],
+        "meaning": "to go to the pool",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:36:27.547Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

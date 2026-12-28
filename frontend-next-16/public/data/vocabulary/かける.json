@@ -1,0 +1,228 @@
+{
+  "word": "かける",
+  "reading": "かける",
+  "english": "to make (a phone call)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_かける.mp3",
+  "jmdict": {
+    "original": "掛ける",
+    "hiragana": "かける",
+    "englishTranslations": [
+      "to make (a phone call)",
+      "to hang",
+      "to put on (glasses)",
+      "to spend (time, money)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "夜、母に電話をかけました。",
+      "romaji": "Yoru, haha ni denwa o kakemashita.",
+      "english": "I called my mother in the evening."
+    }
+  ],
+  "synonyms": {
+    "word": "かける",
+    "meaning": "to make (a phone call)",
+    "readings": [
+      "かける"
+    ],
+    "children": [
+      {
+        "word": "電話する",
+        "readings": [
+          "でんわする"
+        ],
+        "meaning": "to phone",
+        "usage": "Only for calls",
+        "children": []
+      },
+      {
+        "word": "つるす",
+        "readings": [
+          "つるす"
+        ],
+        "meaning": "to hang (so it dangles)",
+        "usage": "Hangs something so it dangles",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "かける",
+    "meaning": "to make (a phone call)",
+    "readings": [
+      "かける"
+    ],
+    "children": [
+      {
+        "word": "外す",
+        "readings": [
+          "はずす"
+        ],
+        "meaning": "to take off (glasses), to unhook",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "かける",
+    "readings": [
+      "かける"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "かけます",
+        "readings": [
+          "かけます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "かけました",
+            "readings": [
+              "かけました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "かけません",
+            "readings": [
+              "かけません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "かけませんでした",
+            "readings": [
+              "かけませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "かける",
+        "readings": [
+          "かける"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "かけた",
+            "readings": [
+              "かけた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "かけない",
+            "readings": [
+              "かけない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "かけなかった",
+            "readings": [
+              "かけなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "かけて",
+        "readings": [
+          "かけて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "かけている",
+            "readings": [
+              "かけている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "かけられる",
+        "readings": [
+          "かけられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "かけよう",
+        "readings": [
+          "かけよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "かければ",
+        "readings": [
+          "かければ"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "かける",
+    "meaning": "to make (a phone call)",
+    "readings": [
+      "かける"
+    ],
+    "children": [
+      {
+        "word": "電話をかける",
+        "readings": [
+          "でんわをかける"
+        ],
+        "meaning": "to make a phone call",
+        "children": []
+      },
+      {
+        "word": "眼鏡をかける",
+        "readings": [
+          "めがねをかける"
+        ],
+        "meaning": "to put on glasses",
+        "children": []
+      },
+      {
+        "word": "時間をかける",
+        "readings": [
+          "じかんをかける"
+        ],
+        "meaning": "to take one's time",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:20:41.973Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

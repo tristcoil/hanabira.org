@@ -1,0 +1,135 @@
+{
+  "word": "女の子",
+  "reading": "おんなのこ",
+  "english": "girl",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_女の子.mp3",
+  "jmdict": {
+    "original": "女の子",
+    "hiragana": "おんなのこ",
+    "englishTranslations": [
+      "girl"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "女",
+      "meanings": [
+        "woman",
+        "female"
+      ],
+      "onReadings": [
+        "ジョ",
+        "ニョ",
+        "ニョウ"
+      ],
+      "kunReadings": [
+        "おんな",
+        "め"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "子",
+      "meanings": [
+        "child",
+        "sign of the rat",
+        "11PM-1AM",
+        "first sign of Chinese zodiac"
+      ],
+      "onReadings": [
+        "シ",
+        "ス",
+        "ツ"
+      ],
+      "kunReadings": [
+        "こ",
+        "-こ",
+        "ね"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園で遊んでいる女の子たちが楽しそうです。",
+      "romaji": "Kouen de asonde iru onnanoko-tachi ga tanoshisou desu.",
+      "english": "The girls playing in the park look like they're having fun."
+    }
+  ],
+  "synonyms": {
+    "word": "女の子",
+    "meaning": "girl",
+    "readings": [
+      "おんなのこ"
+    ],
+    "children": [
+      {
+        "word": "少女",
+        "readings": [
+          "しょうじょ"
+        ],
+        "meaning": "girl",
+        "usage": "Written, literary",
+        "children": []
+      },
+      {
+        "word": "娘",
+        "readings": [
+          "むすめ"
+        ],
+        "meaning": "daughter",
+        "usage": "One's daughter",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "女の子",
+    "meaning": "girl",
+    "readings": [
+      "おんなのこ"
+    ],
+    "children": [
+      {
+        "word": "男の子",
+        "readings": [
+          "おとこのこ"
+        ],
+        "meaning": "boy",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "女の子",
+    "meaning": "girl",
+    "readings": [
+      "おんなのこ"
+    ],
+    "children": [
+      {
+        "word": "かわいい女の子",
+        "readings": [
+          "かわいいおんなのこ"
+        ],
+        "meaning": "a cute girl",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:10:57.466Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,200 @@
+{
+  "word": "やる",
+  "reading": "やる",
+  "english": "to do (casual)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_やる.mp3",
+  "jmdict": {
+    "original": "やる",
+    "hiragana": "やる",
+    "englishTranslations": [
+      "to do (casual)",
+      "to give (to someone lower)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "明日、宿題をやるつもりです。",
+      "romaji": "Ashita, shukudai o yaru tsumori desu.",
+      "english": "I plan to do my homework tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "やる",
+    "meaning": "to do (casual)",
+    "readings": [
+      "やる"
+    ],
+    "children": [
+      {
+        "word": "する",
+        "readings": [
+          "する"
+        ],
+        "meaning": "to do",
+        "usage": "Neutral; やる is casual and hands-on",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "やる",
+    "meaning": "to do (casual)",
+    "readings": [
+      "やる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "やる",
+    "readings": [
+      "やる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "やります",
+        "readings": [
+          "やります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "やりました",
+            "readings": [
+              "やりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "やりません",
+            "readings": [
+              "やりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "やりませんでした",
+            "readings": [
+              "やりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "やる",
+        "readings": [
+          "やる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "やった",
+            "readings": [
+              "やった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "やらない",
+            "readings": [
+              "やらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "やらなかった",
+            "readings": [
+              "やらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "やって",
+        "readings": [
+          "やって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "やっている",
+            "readings": [
+              "やっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "やれる",
+        "readings": [
+          "やれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "やろう",
+        "readings": [
+          "やろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "やれば",
+        "readings": [
+          "やれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "やる",
+    "meaning": "to do (casual)",
+    "readings": [
+      "やる"
+    ],
+    "children": [
+      {
+        "word": "宿題をやる",
+        "readings": [
+          "しゅくだいをやる"
+        ],
+        "meaning": "to do homework",
+        "children": []
+      },
+      {
+        "word": "やってみる",
+        "readings": [
+          "やってみる"
+        ],
+        "meaning": "to give it a try",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:31:50.451Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

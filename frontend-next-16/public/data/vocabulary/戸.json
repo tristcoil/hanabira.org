@@ -1,0 +1,110 @@
+{
+  "word": "戸",
+  "reading": "と",
+  "english": "door (Japanese-style, often sliding)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_戸.mp3",
+  "jmdict": {
+    "original": "戸",
+    "hiragana": "と",
+    "englishTranslations": [
+      "door (Japanese-style, often sliding)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "戸",
+      "meanings": [
+        "door",
+        "counter for houses",
+        "door radical (no. 63)"
+      ],
+      "onReadings": [
+        "コ"
+      ],
+      "kunReadings": [
+        "と"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は戸を閉め忘れて、寒い風が入った。",
+      "romaji": "Kare wa to o shimewasurete, samui kaze ga haitta.",
+      "english": "He forgot to close the door, and cold wind came in."
+    }
+  ],
+  "synonyms": {
+    "word": "戸",
+    "meaning": "door (Japanese-style, often sliding)",
+    "readings": [
+      "と"
+    ],
+    "children": [
+      {
+        "word": "ドア",
+        "readings": [
+          "ドア"
+        ],
+        "meaning": "door",
+        "usage": "Western-style, hinged door",
+        "children": []
+      },
+      {
+        "word": "窓",
+        "readings": [
+          "まど"
+        ],
+        "meaning": "window",
+        "usage": "A window, not a door",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "戸",
+    "meaning": "door (Japanese-style, often sliding)",
+    "readings": [
+      "と"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "戸",
+    "meaning": "door (Japanese-style, often sliding)",
+    "readings": [
+      "と"
+    ],
+    "children": [
+      {
+        "word": "戸を開ける",
+        "readings": [
+          "とをあける"
+        ],
+        "meaning": "to open the door",
+        "children": []
+      },
+      {
+        "word": "戸を閉める",
+        "readings": [
+          "とをしめる"
+        ],
+        "meaning": "to close the door",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:18:37.672Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

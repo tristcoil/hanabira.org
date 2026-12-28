@@ -1,0 +1,110 @@
+{
+  "word": "暑い",
+  "reading": "あつい",
+  "english": "hot (weather)",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_暑い.mp3",
+  "jmdict": {
+    "original": "暑い",
+    "hiragana": "あつい",
+    "englishTranslations": [
+      "hot (weather)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "暑",
+      "meanings": [
+        "sultry",
+        "hot",
+        "summer heat"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "あつ.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日はとても暑いので、アイスクリームを食べます。",
+      "romaji": "Kyou wa totemo atsui node, aisukuriimu o tabemasu.",
+      "english": "It's very hot today, so I will eat ice cream."
+    }
+  ],
+  "synonyms": {
+    "word": "暑い",
+    "meaning": "hot (weather)",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "熱い",
+        "readings": [
+          "あつい"
+        ],
+        "meaning": "hot (to the touch)",
+        "usage": "Same sound: 熱い for things you touch; 暑い for weather",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "暑い",
+    "meaning": "hot (weather)",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "寒い",
+        "readings": [
+          "さむい"
+        ],
+        "meaning": "cold",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "暑い",
+    "meaning": "hot (weather)",
+    "readings": [
+      "あつい"
+    ],
+    "children": [
+      {
+        "word": "暑い夏",
+        "readings": [
+          "あついなつ"
+        ],
+        "meaning": "a hot summer",
+        "children": []
+      },
+      {
+        "word": "今日は暑い",
+        "readings": [
+          "きょうはあつい"
+        ],
+        "meaning": "it's hot today",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:52:47.373Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

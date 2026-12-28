@@ -1,0 +1,231 @@
+{
+  "word": "勤める",
+  "reading": "つとめる",
+  "english": "to work for, to be employed at",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_勤める.mp3",
+  "jmdict": {
+    "original": "勤める",
+    "hiragana": "つとめる",
+    "englishTranslations": [
+      "to work for, to be employed at"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "勤",
+      "meanings": [
+        "diligence",
+        "become employed",
+        "serve"
+      ],
+      "onReadings": [
+        "キン",
+        "ゴン"
+      ],
+      "kunReadings": [
+        "つと.める",
+        "-づと.め",
+        "つと.まる",
+        "いそ.しむ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は東京の会社に勤めています。",
+      "romaji": "Kare wa Tōkyō no kaisha ni tsutometeimasu.",
+      "english": "He works at a company in Tokyo."
+    }
+  ],
+  "synonyms": {
+    "word": "勤める",
+    "meaning": "to work for, to be employed at",
+    "readings": [
+      "つとめる"
+    ],
+    "children": [
+      {
+        "word": "働く",
+        "readings": [
+          "はたらく"
+        ],
+        "meaning": "to work",
+        "usage": "Working in general; 勤める is being employed somewhere",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "勤める",
+    "meaning": "to work for, to be employed at",
+    "readings": [
+      "つとめる"
+    ],
+    "children": [
+      {
+        "word": "辞める",
+        "readings": [
+          "やめる"
+        ],
+        "meaning": "to quit",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "勤める",
+    "readings": [
+      "つとめる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "勤めます",
+        "readings": [
+          "つとめます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "勤めました",
+            "readings": [
+              "つとめました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "勤めません",
+            "readings": [
+              "つとめません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "勤めませんでした",
+            "readings": [
+              "つとめませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "勤める",
+        "readings": [
+          "つとめる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "勤めた",
+            "readings": [
+              "つとめた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "勤めない",
+            "readings": [
+              "つとめない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "勤めなかった",
+            "readings": [
+              "つとめなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "勤めて",
+        "readings": [
+          "つとめて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "勤めている",
+            "readings": [
+              "つとめている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "勤められる",
+        "readings": [
+          "つとめられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "勤めよう",
+        "readings": [
+          "つとめよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "勤めれば",
+        "readings": [
+          "つとめれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "勤める",
+    "meaning": "to work for, to be employed at",
+    "readings": [
+      "つとめる"
+    ],
+    "children": [
+      {
+        "word": "会社に勤める",
+        "readings": [
+          "かいしゃにつとめる"
+        ],
+        "meaning": "to work for a company",
+        "children": []
+      },
+      {
+        "word": "銀行に勤めている",
+        "readings": [
+          "ぎんこうにつとめている"
+        ],
+        "meaning": "to work at a bank",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:04:18.204Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

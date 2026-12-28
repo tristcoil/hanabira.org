@@ -1,0 +1,203 @@
+{
+  "word": "知る",
+  "reading": "しる",
+  "english": "to know",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_知る.mp3",
+  "jmdict": {
+    "original": "知る",
+    "hiragana": "しる",
+    "englishTranslations": [
+      "to know",
+      "to get to know, to find out"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "知",
+      "meanings": [
+        "know",
+        "wisdom"
+      ],
+      "onReadings": [
+        "チ"
+      ],
+      "kunReadings": [
+        "し.る",
+        "し.らせる"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は日本の文化を知ることが好きです。",
+      "romaji": "Watashi wa Nihon no bunka o shiru koto ga suki desu.",
+      "english": "I enjoy learning about Japanese culture."
+    }
+  ],
+  "synonyms": {
+    "word": "知る",
+    "meaning": "to know",
+    "readings": [
+      "しる"
+    ],
+    "children": [
+      {
+        "word": "分かる",
+        "readings": [
+          "わかる"
+        ],
+        "meaning": "to understand",
+        "usage": "Understanding; 知る is knowing a fact",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "知る",
+    "meaning": "to know",
+    "readings": [
+      "しる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "知る",
+    "readings": [
+      "しる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "知ります",
+        "readings": [
+          "しります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "知りました",
+            "readings": [
+              "しりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "知りません",
+            "readings": [
+              "しりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "知りませんでした",
+            "readings": [
+              "しりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "知る",
+        "readings": [
+          "しる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "知った",
+            "readings": [
+              "しった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "知らない",
+            "readings": [
+              "しらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "知らなかった",
+            "readings": [
+              "しらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "知って",
+        "readings": [
+          "しって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "知っている",
+            "readings": [
+              "しっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "知れば",
+        "readings": [
+          "しれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "知る",
+    "meaning": "to know",
+    "readings": [
+      "しる"
+    ],
+    "children": [
+      {
+        "word": "知っている",
+        "readings": [
+          "しっている"
+        ],
+        "meaning": "to know",
+        "children": []
+      },
+      {
+        "word": "知らない",
+        "readings": [
+          "しらない"
+        ],
+        "meaning": "to not know",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:06:17.167Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

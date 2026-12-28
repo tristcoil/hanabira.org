@@ -1,0 +1,110 @@
+{
+  "word": "夏",
+  "reading": "なつ",
+  "english": "summer",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_夏.mp3",
+  "jmdict": {
+    "original": "夏",
+    "hiragana": "なつ",
+    "englishTranslations": [
+      "summer"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "夏",
+      "meanings": [
+        "summer"
+      ],
+      "onReadings": [
+        "カ",
+        "ガ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "なつ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夏は海で泳ぐのが大好きです。",
+      "romaji": "Natsu wa umi de oyogu no ga daisuki desu.",
+      "english": "I love swimming in the ocean during summer."
+    }
+  ],
+  "synonyms": {
+    "word": "夏",
+    "meaning": "summer",
+    "readings": [
+      "なつ"
+    ],
+    "children": [
+      {
+        "word": "夏休み",
+        "readings": [
+          "なつやすみ"
+        ],
+        "meaning": "summer vacation",
+        "usage": "The school holiday in summer",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "夏",
+    "meaning": "summer",
+    "readings": [
+      "なつ"
+    ],
+    "children": [
+      {
+        "word": "冬",
+        "readings": [
+          "ふゆ"
+        ],
+        "meaning": "winter",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "夏",
+    "meaning": "summer",
+    "readings": [
+      "なつ"
+    ],
+    "children": [
+      {
+        "word": "夏になる",
+        "readings": [
+          "なつになる"
+        ],
+        "meaning": "summer comes",
+        "children": []
+      },
+      {
+        "word": "暑い夏",
+        "readings": [
+          "あついなつ"
+        ],
+        "meaning": "a hot summer",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:41:34.250Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

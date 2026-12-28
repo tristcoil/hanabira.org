@@ -1,0 +1,82 @@
+{
+  "word": "ページ",
+  "reading": "ページ",
+  "english": "page",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ページ.mp3",
+  "jmdict": {
+    "original": "ページ",
+    "hiragana": "ページ",
+    "englishTranslations": [
+      "page"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "このページはとても興味深い情報が載っています。",
+      "romaji": "Kono pēji wa totemo kyōmi-bukai jōhō ga noっています。",
+      "english": "This page contains very interesting information."
+    }
+  ],
+  "synonyms": {
+    "word": "ページ",
+    "meaning": "page",
+    "readings": [
+      "ページ"
+    ],
+    "children": [
+      {
+        "word": "紙",
+        "readings": [
+          "かみ"
+        ],
+        "meaning": "paper, sheet",
+        "usage": "The sheet itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ページ",
+    "meaning": "page",
+    "readings": [
+      "ページ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ページ",
+    "meaning": "page",
+    "readings": [
+      "ページ"
+    ],
+    "children": [
+      {
+        "word": "ページをめくる",
+        "readings": [
+          "ページをめくる"
+        ],
+        "meaning": "to turn the page",
+        "children": []
+      },
+      {
+        "word": "十ページ",
+        "readings": [
+          "じゅっページ"
+        ],
+        "meaning": "ten pages; page ten",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:45:28.645Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

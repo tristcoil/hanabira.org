@@ -1,0 +1,93 @@
+{
+  "word": "どちら",
+  "reading": "どちら",
+  "english": "which (of two)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どちら.mp3",
+  "jmdict": {
+    "original": "どちら",
+    "hiragana": "どちら",
+    "englishTranslations": [
+      "which (of two)",
+      "where, which way (polite)",
+      "who (polite)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "あなたはどちらの料理が好きですか？",
+      "romaji": "Anata wa dochira no ryouri ga suki desu ka?",
+      "english": "Which dish do you like more?"
+    }
+  ],
+  "synonyms": {
+    "word": "どちら",
+    "meaning": "which (of two)",
+    "readings": [
+      "どちら"
+    ],
+    "children": [
+      {
+        "word": "どっち",
+        "readings": [
+          "どっち"
+        ],
+        "meaning": "which",
+        "usage": "Casual form",
+        "children": []
+      },
+      {
+        "word": "どれ",
+        "readings": [
+          "どれ"
+        ],
+        "meaning": "which (of three or more)",
+        "usage": "For three or more choices",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どちら",
+    "meaning": "which (of two)",
+    "readings": [
+      "どちら"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どちら",
+    "meaning": "which (of two)",
+    "readings": [
+      "どちら"
+    ],
+    "children": [
+      {
+        "word": "どちらが好き",
+        "readings": [
+          "どちらがすき"
+        ],
+        "meaning": "which do you prefer?",
+        "children": []
+      },
+      {
+        "word": "どちらでも",
+        "readings": [
+          "どちらでも"
+        ],
+        "meaning": "either one",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:28:13.826Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

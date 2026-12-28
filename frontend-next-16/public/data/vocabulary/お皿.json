@@ -1,0 +1,110 @@
+{
+  "word": "お皿",
+  "reading": "おさら",
+  "english": "plate, dish",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お皿.mp3",
+  "jmdict": {
+    "original": "お皿",
+    "hiragana": "おさら",
+    "englishTranslations": [
+      "plate, dish"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "皿",
+      "meanings": [
+        "dish",
+        "a helping",
+        "plate"
+      ],
+      "onReadings": [
+        "ベイ"
+      ],
+      "kunReadings": [
+        "さら"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "食べたあとでお皿を洗いました。",
+      "romaji": "Tabeta ato de osara o araimashita.",
+      "english": "I washed the dishes after eating."
+    }
+  ],
+  "synonyms": {
+    "word": "お皿",
+    "meaning": "plate, dish",
+    "readings": [
+      "おさら"
+    ],
+    "children": [
+      {
+        "word": "皿",
+        "readings": [
+          "さら"
+        ],
+        "meaning": "plate",
+        "usage": "Plain form without お",
+        "children": []
+      },
+      {
+        "word": "茶わん",
+        "readings": [
+          "ちゃわん"
+        ],
+        "meaning": "rice bowl",
+        "usage": "A bowl, not a flat plate",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お皿",
+    "meaning": "plate, dish",
+    "readings": [
+      "おさら"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "お皿",
+    "meaning": "plate, dish",
+    "readings": [
+      "おさら"
+    ],
+    "children": [
+      {
+        "word": "お皿を洗う",
+        "readings": [
+          "おさらをあらう"
+        ],
+        "meaning": "to wash the dishes",
+        "children": []
+      },
+      {
+        "word": "お皿に盛る",
+        "readings": [
+          "おさらにもる"
+        ],
+        "meaning": "to put food on a plate",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:48:50.929Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

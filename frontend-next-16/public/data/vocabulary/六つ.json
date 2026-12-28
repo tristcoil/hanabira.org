@@ -1,0 +1,96 @@
+{
+  "word": "六つ",
+  "reading": "むっつ",
+  "english": "six (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_六つ.mp3",
+  "jmdict": {
+    "original": "六つ",
+    "hiragana": "むっつ",
+    "englishTranslations": [
+      "six (things)",
+      "six years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "六",
+      "meanings": [
+        "six"
+      ],
+      "onReadings": [
+        "ロク",
+        "リク"
+      ],
+      "kunReadings": [
+        "む",
+        "む.つ",
+        "むっ.つ",
+        "むい"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は六つのリンゴを買いました。",
+      "romaji": "Kare wa muttsu no ringo o kaimashita.",
+      "english": "He bought six apples."
+    }
+  ],
+  "synonyms": {
+    "word": "六つ",
+    "meaning": "six (things)",
+    "readings": [
+      "むっつ"
+    ],
+    "children": [
+      {
+        "word": "六個",
+        "readings": [
+          "ろっこ"
+        ],
+        "meaning": "six (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "六つ",
+    "meaning": "six (things)",
+    "readings": [
+      "むっつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "六つ",
+    "meaning": "six (things)",
+    "readings": [
+      "むっつ"
+    ],
+    "children": [
+      {
+        "word": "六つ目",
+        "readings": [
+          "むっつめ"
+        ],
+        "meaning": "the sixth",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:20:09.702Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

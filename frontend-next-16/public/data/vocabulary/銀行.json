@@ -1,0 +1,130 @@
+{
+  "word": "銀行",
+  "reading": "ぎんこう",
+  "english": "bank",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_銀行.mp3",
+  "jmdict": {
+    "original": "銀行",
+    "hiragana": "ぎんこう",
+    "englishTranslations": [
+      "bank"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "銀",
+      "meanings": [
+        "silver"
+      ],
+      "onReadings": [
+        "ギン"
+      ],
+      "kunReadings": [
+        "しろがね"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "行",
+      "meanings": [
+        "going",
+        "journey",
+        "carry out",
+        "conduct",
+        "act",
+        "line",
+        "row",
+        "bank"
+      ],
+      "onReadings": [
+        "コウ",
+        "ギョウ",
+        "アン"
+      ],
+      "kunReadings": [
+        "い.く",
+        "ゆ.く",
+        "-ゆ.き",
+        "-ゆき",
+        "-い.き",
+        "-いき",
+        "おこな.う",
+        "おこ.なう"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は今朝、銀行でお金を引き出しました。",
+      "romaji": "Watashi wa kesa, ginko de okane o hikidashimashita.",
+      "english": "I withdrew money at the bank this morning."
+    }
+  ],
+  "synonyms": {
+    "word": "銀行",
+    "meaning": "bank",
+    "readings": [
+      "ぎんこう"
+    ],
+    "children": [
+      {
+        "word": "ATM",
+        "readings": [
+          "エーティーエム"
+        ],
+        "meaning": "ATM",
+        "usage": "A cash machine",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "銀行",
+    "meaning": "bank",
+    "readings": [
+      "ぎんこう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "銀行",
+    "meaning": "bank",
+    "readings": [
+      "ぎんこう"
+    ],
+    "children": [
+      {
+        "word": "銀行に行く",
+        "readings": [
+          "ぎんこうにいく"
+        ],
+        "meaning": "to go to the bank",
+        "children": []
+      },
+      {
+        "word": "銀行員",
+        "readings": [
+          "ぎんこういん"
+        ],
+        "meaning": "bank employee",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:55:20.634Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

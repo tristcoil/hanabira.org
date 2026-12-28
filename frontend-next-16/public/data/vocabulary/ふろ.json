@@ -1,0 +1,92 @@
+{
+  "word": "ふろ",
+  "reading": "ふろ",
+  "english": "bath",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ふろ.mp3",
+  "jmdict": {
+    "original": "風呂",
+    "hiragana": "ふろ",
+    "englishTranslations": [
+      "bath",
+      "bathroom (with a tub)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎晩、ふろに入るのが楽しみです。",
+      "romaji": "Maiban, furo ni hairu no ga tanoshimi desu.",
+      "english": "I look forward to taking a bath every night."
+    }
+  ],
+  "synonyms": {
+    "word": "ふろ",
+    "meaning": "bath",
+    "readings": [
+      "ふろ"
+    ],
+    "children": [
+      {
+        "word": "お風呂",
+        "readings": [
+          "おふろ"
+        ],
+        "meaning": "bath",
+        "usage": "Polite form, more common in speech",
+        "children": []
+      },
+      {
+        "word": "シャワー",
+        "readings": [
+          "シャワー"
+        ],
+        "meaning": "shower",
+        "usage": "A shower rather than a soak",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ふろ",
+    "meaning": "bath",
+    "readings": [
+      "ふろ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ふろ",
+    "meaning": "bath",
+    "readings": [
+      "ふろ"
+    ],
+    "children": [
+      {
+        "word": "ふろに入る",
+        "readings": [
+          "ふろにはいる"
+        ],
+        "meaning": "to take a bath",
+        "children": []
+      },
+      {
+        "word": "ふろ場",
+        "readings": [
+          "ふろば"
+        ],
+        "meaning": "bathroom (where the tub is)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:44:01.873Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

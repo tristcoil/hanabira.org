@@ -1,0 +1,113 @@
+{
+  "word": "青",
+  "reading": "あお",
+  "english": "blue",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_青.mp3",
+  "jmdict": {
+    "original": "青",
+    "hiragana": "あお",
+    "englishTranslations": [
+      "blue",
+      "green (traffic light, vegetables)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "青",
+      "meanings": [
+        "blue",
+        "green"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "あお",
+        "あお-",
+        "あお.い"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "信号が青になりました。",
+      "romaji": "Shingou ga ao ni narimashita.",
+      "english": "The light turned green."
+    }
+  ],
+  "synonyms": {
+    "word": "青",
+    "meaning": "blue",
+    "readings": [
+      "あお"
+    ],
+    "children": [
+      {
+        "word": "緑",
+        "readings": [
+          "みどり"
+        ],
+        "meaning": "green",
+        "usage": "The color green itself",
+        "children": []
+      },
+      {
+        "word": "青い",
+        "readings": [
+          "あおい"
+        ],
+        "meaning": "blue",
+        "usage": "The adjective form",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "青",
+    "meaning": "blue",
+    "readings": [
+      "あお"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "青",
+    "meaning": "blue",
+    "readings": [
+      "あお"
+    ],
+    "children": [
+      {
+        "word": "青信号",
+        "readings": [
+          "あおしんごう"
+        ],
+        "meaning": "green light",
+        "children": []
+      },
+      {
+        "word": "青空",
+        "readings": [
+          "あおぞら"
+        ],
+        "meaning": "blue sky",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:47:04.510Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

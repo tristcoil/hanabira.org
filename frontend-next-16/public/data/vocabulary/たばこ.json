@@ -1,0 +1,91 @@
+{
+  "word": "たばこ",
+  "reading": "たばこ",
+  "english": "tobacco, cigarettes",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_たばこ.mp3",
+  "jmdict": {
+    "original": "煙草",
+    "hiragana": "たばこ",
+    "englishTranslations": [
+      "tobacco, cigarettes"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "たばこの煙が嫌いなので、外で吸ってください。",
+      "romaji": "tabako no kemuri ga kirai na node, soto de sutte kudasai.",
+      "english": "I dislike cigarette smoke, so please smoke outside."
+    }
+  ],
+  "synonyms": {
+    "word": "たばこ",
+    "meaning": "tobacco, cigarettes",
+    "readings": [
+      "たばこ"
+    ],
+    "children": [
+      {
+        "word": "タバコ",
+        "readings": [
+          "タバコ"
+        ],
+        "meaning": "cigarette",
+        "usage": "The same word in katakana, the most common spelling",
+        "children": []
+      },
+      {
+        "word": "葉巻",
+        "readings": [
+          "はまき"
+        ],
+        "meaning": "cigar",
+        "usage": "Rolled tobacco leaf",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "たばこ",
+    "meaning": "tobacco, cigarettes",
+    "readings": [
+      "たばこ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "たばこ",
+    "meaning": "tobacco, cigarettes",
+    "readings": [
+      "たばこ"
+    ],
+    "children": [
+      {
+        "word": "たばこを吸う",
+        "readings": [
+          "たばこをすう"
+        ],
+        "meaning": "to smoke",
+        "children": []
+      },
+      {
+        "word": "たばこをやめる",
+        "readings": [
+          "たばこをやめる"
+        ],
+        "meaning": "to quit smoking",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:46:10.785Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

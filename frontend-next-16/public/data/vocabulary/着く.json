@@ -1,0 +1,216 @@
+{
+  "word": "着く",
+  "reading": "つく",
+  "english": "to arrive",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_着く.mp3",
+  "jmdict": {
+    "original": "着く",
+    "hiragana": "つく",
+    "englishTranslations": [
+      "to arrive"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "着",
+      "meanings": [
+        "don",
+        "arrive",
+        "wear",
+        "counter for suits of clothing"
+      ],
+      "onReadings": [
+        "チャク",
+        "ジャク"
+      ],
+      "kunReadings": [
+        "き.る",
+        "き.せる",
+        "つ.く",
+        "つ.ける"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日、東京に午後三時に着く予定です。",
+      "romaji": "Ashita, Tōkyō ni gogo san-ji ni tsuku yotei desu.",
+      "english": "I plan to arrive in Tokyo at three o'clock tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "着く",
+    "meaning": "to arrive",
+    "readings": [
+      "つく"
+    ],
+    "children": [
+      {
+        "word": "到着する",
+        "readings": [
+          "とうちゃくする"
+        ],
+        "meaning": "to arrive",
+        "usage": "Formal, for trains and planes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "着く",
+    "meaning": "to arrive",
+    "readings": [
+      "つく"
+    ],
+    "children": [
+      {
+        "word": "出発する",
+        "readings": [
+          "しゅっぱつする"
+        ],
+        "meaning": "to depart",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "着く",
+    "readings": [
+      "つく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "着きます",
+        "readings": [
+          "つきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "着きました",
+            "readings": [
+              "つきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "着きません",
+            "readings": [
+              "つきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "着きませんでした",
+            "readings": [
+              "つきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "着く",
+        "readings": [
+          "つく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "着いた",
+            "readings": [
+              "ついた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "着かない",
+            "readings": [
+              "つかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "着かなかった",
+            "readings": [
+              "つかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "着いて",
+        "readings": [
+          "ついて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "着いている",
+            "readings": [
+              "ついている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "着けば",
+        "readings": [
+          "つけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "着く",
+    "meaning": "to arrive",
+    "readings": [
+      "つく"
+    ],
+    "children": [
+      {
+        "word": "駅に着く",
+        "readings": [
+          "えきにつく"
+        ],
+        "meaning": "to arrive at the station",
+        "children": []
+      },
+      {
+        "word": "家に着く",
+        "readings": [
+          "いえにつく"
+        ],
+        "meaning": "to get home",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:01:10.199Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

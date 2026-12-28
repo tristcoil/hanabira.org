@@ -1,0 +1,101 @@
+{
+  "word": "そこ",
+  "reading": "そこ",
+  "english": "there (near the listener)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_そこ.mp3",
+  "jmdict": {
+    "original": "そこ",
+    "hiragana": "そこ",
+    "englishTranslations": [
+      "there (near the listener)",
+      "that place"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "そこに私の鍵がありますか？",
+      "romaji": "Soko ni watashi no kagi ga arimasu ka?",
+      "english": "Is my key over there?"
+    }
+  ],
+  "synonyms": {
+    "word": "そこ",
+    "meaning": "there (near the listener)",
+    "readings": [
+      "そこ"
+    ],
+    "children": [
+      {
+        "word": "そちら",
+        "readings": [
+          "そちら"
+        ],
+        "meaning": "there, that way (polite)",
+        "usage": "Politer, and can point a direction",
+        "children": []
+      },
+      {
+        "word": "そっち",
+        "readings": [
+          "そっち"
+        ],
+        "meaning": "there (casual)",
+        "usage": "Casual form of そちら",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "そこ",
+    "meaning": "there (near the listener)",
+    "readings": [
+      "そこ"
+    ],
+    "children": [
+      {
+        "word": "ここ",
+        "readings": [
+          "ここ"
+        ],
+        "meaning": "here",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "そこ",
+    "meaning": "there (near the listener)",
+    "readings": [
+      "そこ"
+    ],
+    "children": [
+      {
+        "word": "そこに置く",
+        "readings": [
+          "そこにおく"
+        ],
+        "meaning": "to put it there",
+        "children": []
+      },
+      {
+        "word": "そこまで",
+        "readings": [
+          "そこまで"
+        ],
+        "meaning": "that far, to that extent",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:05:03.693Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

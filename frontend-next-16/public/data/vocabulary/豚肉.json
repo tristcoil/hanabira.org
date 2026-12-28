@@ -1,0 +1,116 @@
+{
+  "word": "豚肉",
+  "reading": "ぶたにく",
+  "english": "pork",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_豚肉.mp3",
+  "jmdict": {
+    "original": "豚肉",
+    "hiragana": "ぶたにく",
+    "englishTranslations": [
+      "pork"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "豚",
+      "meanings": [
+        "pork",
+        "pig"
+      ],
+      "onReadings": [
+        "トン"
+      ],
+      "kunReadings": [
+        "ぶた"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "1",
+      "grade": "8"
+    },
+    {
+      "character": "肉",
+      "meanings": [
+        "meat"
+      ],
+      "onReadings": [
+        "ニク"
+      ],
+      "kunReadings": [
+        "しし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "夕食に豚肉を使った料理を作りました。",
+      "romaji": "Yūshoku ni butaniku o tsukatta ryōri o tsukurimashita.",
+      "english": "I made a dish using pork for dinner."
+    }
+  ],
+  "synonyms": {
+    "word": "豚肉",
+    "meaning": "pork",
+    "readings": [
+      "ぶたにく"
+    ],
+    "children": [
+      {
+        "word": "牛肉",
+        "readings": [
+          "ぎゅうにく"
+        ],
+        "meaning": "beef",
+        "usage": "Another kind of meat",
+        "children": []
+      },
+      {
+        "word": "鶏肉",
+        "readings": [
+          "とりにく"
+        ],
+        "meaning": "chicken",
+        "usage": "Another kind of meat",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "豚肉",
+    "meaning": "pork",
+    "readings": [
+      "ぶたにく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "豚肉",
+    "meaning": "pork",
+    "readings": [
+      "ぶたにく"
+    ],
+    "children": [
+      {
+        "word": "豚肉を焼く",
+        "readings": [
+          "ぶたにくをやく"
+        ],
+        "meaning": "to grill pork",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:39:52.491Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

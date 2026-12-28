@@ -1,0 +1,133 @@
+{
+  "word": "勉強",
+  "reading": "べんきょう",
+  "english": "study, studying",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_勉強.mp3",
+  "jmdict": {
+    "original": "勉強",
+    "hiragana": "べんきょう",
+    "englishTranslations": [
+      "study, studying"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "勉",
+      "meanings": [
+        "exertion",
+        "endeavour",
+        "encourage",
+        "strive",
+        "make effort",
+        "diligent"
+      ],
+      "onReadings": [
+        "ベン"
+      ],
+      "kunReadings": [
+        "つと.める"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "強",
+      "meanings": [
+        "strong"
+      ],
+      "onReadings": [
+        "キョウ",
+        "ゴウ"
+      ],
+      "kunReadings": [
+        "つよ.い",
+        "つよ.まる",
+        "つよ.める",
+        "し.いる",
+        "こわ.い"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日、日本語を勉強することが大切です。",
+      "romaji": "Mainichi, Nihongo o benkyou suru koto ga taisetsu desu.",
+      "english": "It is important to study Japanese every day."
+    }
+  ],
+  "synonyms": {
+    "word": "勉強",
+    "meaning": "study, studying",
+    "readings": [
+      "べんきょう"
+    ],
+    "children": [
+      {
+        "word": "学習",
+        "readings": [
+          "がくしゅう"
+        ],
+        "meaning": "learning",
+        "usage": "Formal",
+        "children": []
+      },
+      {
+        "word": "練習",
+        "readings": [
+          "れんしゅう"
+        ],
+        "meaning": "practice",
+        "usage": "Practicing a skill",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "勉強",
+    "meaning": "study, studying",
+    "readings": [
+      "べんきょう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "勉強",
+    "meaning": "study, studying",
+    "readings": [
+      "べんきょう"
+    ],
+    "children": [
+      {
+        "word": "勉強する",
+        "readings": [
+          "べんきょうする"
+        ],
+        "meaning": "to study",
+        "children": []
+      },
+      {
+        "word": "日本語の勉強",
+        "readings": [
+          "にほんごのべんきょう"
+        ],
+        "meaning": "Japanese study",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:50:00.510Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

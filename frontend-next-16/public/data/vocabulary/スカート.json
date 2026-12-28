@@ -1,0 +1,91 @@
+{
+  "word": "スカート",
+  "reading": "スカート",
+  "english": "skirt",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_スカート.mp3",
+  "jmdict": {
+    "original": "スカート",
+    "hiragana": "スカート",
+    "englishTranslations": [
+      "skirt"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼女は新しいスカートをはいて学校に行きました。",
+      "romaji": "Kanojo wa atarashii sukaato o haite gakkou ni ikimashita.",
+      "english": "She went to school wearing a new skirt."
+    }
+  ],
+  "synonyms": {
+    "word": "スカート",
+    "meaning": "skirt",
+    "readings": [
+      "スカート"
+    ],
+    "children": [
+      {
+        "word": "ワンピース",
+        "readings": [
+          "ワンピース"
+        ],
+        "meaning": "dress",
+        "usage": "A one-piece dress",
+        "children": []
+      },
+      {
+        "word": "ズボン",
+        "readings": [
+          "ズボン"
+        ],
+        "meaning": "trousers",
+        "usage": "Trousers rather than a skirt",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "スカート",
+    "meaning": "skirt",
+    "readings": [
+      "スカート"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "スカート",
+    "meaning": "skirt",
+    "readings": [
+      "スカート"
+    ],
+    "children": [
+      {
+        "word": "スカートをはく",
+        "readings": [
+          "スカートをはく"
+        ],
+        "meaning": "to wear a skirt",
+        "children": []
+      },
+      {
+        "word": "短いスカート",
+        "readings": [
+          "みじかいスカート"
+        ],
+        "meaning": "a short skirt",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:10:29.850Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

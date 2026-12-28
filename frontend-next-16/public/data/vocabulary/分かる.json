@@ -1,0 +1,241 @@
+{
+  "word": "分かる",
+  "reading": "わかる",
+  "english": "to understand",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_分かる.mp3",
+  "jmdict": {
+    "original": "分かる",
+    "hiragana": "わかる",
+    "englishTranslations": [
+      "to understand",
+      "to know, to find out"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "分",
+      "meanings": [
+        "part",
+        "minute of time",
+        "segment",
+        "share",
+        "degree",
+        "one's lot",
+        "duty",
+        "understand",
+        "know",
+        "rate",
+        "1%",
+        "chances",
+        "shaku/100"
+      ],
+      "onReadings": [
+        "ブン",
+        "フン",
+        "ブ"
+      ],
+      "kunReadings": [
+        "わ.ける",
+        "わ.け",
+        "わ.かれる",
+        "わ.かる",
+        "わ.かつ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の気持ちが分かるから、手伝います。",
+      "romaji": "Kare no kimochi ga wakaru kara, tetsudaimasu.",
+      "english": "I understand his feelings, so I will help him."
+    },
+    {
+      "japanese": "彼の言っていることがよく分かります。",
+      "romaji": "Kare no itte iru koto ga yoku wakarimasu.",
+      "english": "I understand well what he is saying."
+    }
+  ],
+  "synonyms": {
+    "word": "分かる",
+    "meaning": "to understand",
+    "readings": [
+      "わかる"
+    ],
+    "children": [
+      {
+        "word": "知る",
+        "readings": [
+          "しる"
+        ],
+        "meaning": "to know, to learn",
+        "usage": "Knowing a fact; 分かる is understanding",
+        "children": []
+      },
+      {
+        "word": "理解する",
+        "readings": [
+          "りかいする"
+        ],
+        "meaning": "to comprehend",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "分かる",
+    "meaning": "to understand",
+    "readings": [
+      "わかる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "分かる",
+    "readings": [
+      "わかる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "分かります",
+        "readings": [
+          "わかります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "分かりました",
+            "readings": [
+              "わかりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "分かりません",
+            "readings": [
+              "わかりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "分かりませんでした",
+            "readings": [
+              "わかりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "分かる",
+        "readings": [
+          "わかる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "分かった",
+            "readings": [
+              "わかった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "分からない",
+            "readings": [
+              "わからない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "分からなかった",
+            "readings": [
+              "わからなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "分かって",
+        "readings": [
+          "わかって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "分かっている",
+            "readings": [
+              "わかっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "分かれば",
+        "readings": [
+          "わかれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "分かる",
+    "meaning": "to understand",
+    "readings": [
+      "わかる"
+    ],
+    "children": [
+      {
+        "word": "日本語が分かる",
+        "readings": [
+          "にほんごがわかる"
+        ],
+        "meaning": "to understand Japanese",
+        "children": []
+      },
+      {
+        "word": "よく分かる",
+        "readings": [
+          "よくわかる"
+        ],
+        "meaning": "to understand well",
+        "children": []
+      },
+      {
+        "word": "分かりました",
+        "readings": [
+          "わかりました"
+        ],
+        "meaning": "understood, got it",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:52:44.764Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

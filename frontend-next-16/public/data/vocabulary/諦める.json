@@ -1,0 +1,240 @@
+{
+  "word": "諦める",
+  "reading": "あきらめる",
+  "english": "to give up",
+  "wordType": "Verb",
+  "jlptLevel": "N3",
+  "subTag": "verbs-1",
+  "audioUrl": "/d-api/v1/audio/v_%E8%AB%A6%E3%82%81%E3%82%8B.mp3",
+  "jmdict": {
+    "original": "諦める",
+    "hiragana": "あきらめる",
+    "englishTranslations": [
+      "to give up"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "諦",
+      "meanings": [
+        "truth",
+        "clarity",
+        "abandon",
+        "give up"
+      ],
+      "onReadings": [
+        "テイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "あきら.める",
+        "つまびらか",
+        "まこと"
+      ],
+      "strokeCount": "16",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "どんな困難でも諦めずにチャレンジし続けることが大切だ。",
+      "romaji": "Donna konnan demo akiramezu ni charenji shi tsuzukeru koto ga taisetsu da.",
+      "english": "It is important to keep challenging yourself without giving up."
+    },
+    {
+      "japanese": "彼は途中で諦めず、最後まで努力し続けた。",
+      "romaji": "Kare wa tochu de akiramezu, saigo made doryoku shi tsuzuketa.",
+      "english": "He didn't give up halfway and continued to make an effort until the end."
+    },
+    {
+      "japanese": "彼女は試験に合格できないと諦めていた。",
+      "romaji": "Kanojo wa shiken ni goukaku dekinai to akiramete ita.",
+      "english": "She had given up on passing the exam."
+    }
+  ],
+  "synonyms": {
+    "word": "諦める",
+    "meaning": "to give up",
+    "readings": [
+      "あきらめる"
+    ],
+    "children": [
+      {
+        "word": "やめる",
+        "readings": [
+          "やめる"
+        ],
+        "meaning": "to stop, to quit",
+        "usage": "Stopping an activity",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "諦める",
+    "readings": [
+      "あきらめる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "諦めます",
+        "readings": [
+          "あきらめます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "諦めました",
+            "readings": [
+              "あきらめました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "諦めません",
+            "readings": [
+              "あきらめません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "諦めませんでした",
+            "readings": [
+              "あきらめませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "諦める",
+        "readings": [
+          "あきらめる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "諦めた",
+            "readings": [
+              "あきらめた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "諦めない",
+            "readings": [
+              "あきらめない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "諦めなかった",
+            "readings": [
+              "あきらめなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "諦めて",
+        "readings": [
+          "あきらめて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "諦めている",
+            "readings": [
+              "あきらめている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "諦められる",
+        "readings": [
+          "あきらめられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "諦めよう",
+        "readings": [
+          "あきらめよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "諦めれば",
+        "readings": [
+          "あきらめれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:06:51.482Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  },
+  "collocations": {
+    "word": "諦める",
+    "meaning": "to give up",
+    "readings": [
+      "あきらめる"
+    ],
+    "children": [
+      {
+        "word": "夢を諦める",
+        "readings": [
+          "ゆめをあきらめる"
+        ],
+        "meaning": "to give up on a dream",
+        "children": []
+      },
+      {
+        "word": "諦めない",
+        "readings": [
+          "あきらめない"
+        ],
+        "meaning": "to not give up",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "諦める",
+    "meaning": "to give up",
+    "readings": [
+      "あきらめる"
+    ],
+    "children": [
+      {
+        "word": "頑張る",
+        "readings": [
+          "がんばる"
+        ],
+        "meaning": "to do one's best, to hang in there",
+        "children": []
+      }
+    ]
+  }
+}

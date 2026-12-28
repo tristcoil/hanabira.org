@@ -1,0 +1,130 @@
+{
+  "word": "名前",
+  "reading": "なまえ",
+  "english": "name",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_名前.mp3",
+  "jmdict": {
+    "original": "名前",
+    "hiragana": "なまえ",
+    "englishTranslations": [
+      "name"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "名",
+      "meanings": [
+        "name",
+        "noted",
+        "distinguished",
+        "reputation"
+      ],
+      "onReadings": [
+        "メイ",
+        "ミョウ"
+      ],
+      "kunReadings": [
+        "な",
+        "-な"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "前",
+      "meanings": [
+        "in front",
+        "before"
+      ],
+      "onReadings": [
+        "ゼン"
+      ],
+      "kunReadings": [
+        "まえ",
+        "-まえ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の名前は田中です。とても覚えやすいです。",
+      "romaji": "Kare no namae wa Tanaka desu. Totemo oboe yasui desu.",
+      "english": "His name is Tanaka. It's very easy to remember."
+    }
+  ],
+  "synonyms": {
+    "word": "名前",
+    "meaning": "name",
+    "readings": [
+      "なまえ"
+    ],
+    "children": [
+      {
+        "word": "氏名",
+        "readings": [
+          "しめい"
+        ],
+        "meaning": "full name",
+        "usage": "Formal, on forms",
+        "children": []
+      },
+      {
+        "word": "名字",
+        "readings": [
+          "みょうじ"
+        ],
+        "meaning": "family name",
+        "usage": "Surname only",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "名前",
+    "meaning": "name",
+    "readings": [
+      "なまえ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "名前",
+    "meaning": "name",
+    "readings": [
+      "なまえ"
+    ],
+    "children": [
+      {
+        "word": "名前を書く",
+        "readings": [
+          "なまえをかく"
+        ],
+        "meaning": "to write your name",
+        "children": []
+      },
+      {
+        "word": "お名前は",
+        "readings": [
+          "おなまえは"
+        ],
+        "meaning": "what is your name?",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:44:20.066Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

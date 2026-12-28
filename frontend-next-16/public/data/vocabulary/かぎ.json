@@ -1,0 +1,91 @@
+{
+  "word": "かぎ",
+  "reading": "かぎ",
+  "english": "key",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_かぎ.mp3",
+  "jmdict": {
+    "original": "鍵",
+    "hiragana": "かぎ",
+    "englishTranslations": [
+      "key",
+      "lock"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私は家のかぎを机の上に置きました。",
+      "romaji": "Watashi wa ie no kagi o tsukue no ue ni okimashita.",
+      "english": "I placed the house key on the desk."
+    }
+  ],
+  "synonyms": {
+    "word": "かぎ",
+    "meaning": "key",
+    "readings": [
+      "かぎ"
+    ],
+    "children": [
+      {
+        "word": "錠",
+        "readings": [
+          "じょう"
+        ],
+        "meaning": "lock",
+        "usage": "Formal word for the lock itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "かぎ",
+    "meaning": "key",
+    "readings": [
+      "かぎ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "かぎ",
+    "meaning": "key",
+    "readings": [
+      "かぎ"
+    ],
+    "children": [
+      {
+        "word": "かぎをかける",
+        "readings": [
+          "かぎをかける"
+        ],
+        "meaning": "to lock",
+        "children": []
+      },
+      {
+        "word": "かぎを開ける",
+        "readings": [
+          "かぎをあける"
+        ],
+        "meaning": "to unlock",
+        "children": []
+      },
+      {
+        "word": "家のかぎ",
+        "readings": [
+          "いえのかぎ"
+        ],
+        "meaning": "house key",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:18:19.195Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

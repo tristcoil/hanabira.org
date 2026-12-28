@@ -1,0 +1,91 @@
+{
+  "word": "セーター",
+  "reading": "セーター",
+  "english": "sweater, jumper",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_セーター.mp3",
+  "jmdict": {
+    "original": "セーター",
+    "hiragana": "セーター",
+    "englishTranslations": [
+      "sweater, jumper"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "寒いので、セーターを着て出かけます。",
+      "romaji": "samui node, seetaa o kite dekakemasu.",
+      "english": "It's cold, so I'm putting on a sweater to go out."
+    }
+  ],
+  "synonyms": {
+    "word": "セーター",
+    "meaning": "sweater, jumper",
+    "readings": [
+      "セーター"
+    ],
+    "children": [
+      {
+        "word": "カーディガン",
+        "readings": [
+          "カーディガン"
+        ],
+        "meaning": "cardigan",
+        "usage": "Opens at the front",
+        "children": []
+      },
+      {
+        "word": "トレーナー",
+        "readings": [
+          "トレーナー"
+        ],
+        "meaning": "sweatshirt",
+        "usage": "Casual cotton top",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "セーター",
+    "meaning": "sweater, jumper",
+    "readings": [
+      "セーター"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "セーター",
+    "meaning": "sweater, jumper",
+    "readings": [
+      "セーター"
+    ],
+    "children": [
+      {
+        "word": "セーターを着る",
+        "readings": [
+          "セーターをきる"
+        ],
+        "meaning": "to put on a sweater",
+        "children": []
+      },
+      {
+        "word": "厚いセーター",
+        "readings": [
+          "あついセーター"
+        ],
+        "meaning": "a thick sweater",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:21:22.630Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

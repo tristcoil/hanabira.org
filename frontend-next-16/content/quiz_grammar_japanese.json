@@ -1,0 +1,2662 @@
+[
+  {
+    "title": "Verb ようになる (〜you ni naru)",
+    "quiz": [
+      {
+        "question": "Which sentence correctly says \"I became able to read kanji\"?",
+        "choices": [
+          "漢字が読めるようになった。",
+          "漢字を読むようにする。",
+          "漢字を読むことになった。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ようになった marks a change that happened - here, becoming able to (potential form 読める + ようになった)."
+      },
+      {
+        "question": "What is the difference between ようになる and ようにする?",
+        "choices": [
+          "ようになる is a change that happens to you; ようにする is a deliberate effort",
+          "They mean exactly the same thing",
+          "ようになる is just the polite form of ようにする"
+        ],
+        "answerIndex": 0,
+        "explanation": "なる = an unintentional change; する = a deliberate effort or habit you make."
+      },
+      {
+        "question": "What is the most natural way to say \"I came to no longer eat natto\"?",
+        "choices": [
+          "納豆を食べなくなった。",
+          "納豆を食べないようになった。",
+          "納豆を食べるようになった。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なくなる is the natural negative counterpart of ようになる."
+      }
+    ]
+  },
+  {
+    "title": "～わけではない (〜wake dewa nai)",
+    "quiz": [
+      {
+        "question": "Fill in: 嫌いな＿＿＿ (\"It's not that I dislike it\").",
+        "choices": [
+          "わけではない",
+          "わけがない",
+          "わけにはいかない"
+        ],
+        "answerIndex": 0,
+        "explanation": "わけではない is a partial negation: 'it's not (necessarily) the case that...'."
+      },
+      {
+        "question": "How does わけではない differ from わけがない?",
+        "choices": [
+          "わけではない is mild ('not necessarily'); わけがない is strong ('no way')",
+          "They are identical",
+          "わけがない is the polite form"
+        ],
+        "answerIndex": 0,
+        "explanation": "Don't confuse the gentle partial negation with the emphatic denial."
+      },
+      {
+        "question": "Which sentence expresses 'It's not as if money is everything'?",
+        "choices": [
+          "お金が全てというわけではない。",
+          "お金が全てだ。",
+          "お金が全てなわけがない。"
+        ],
+        "answerIndex": 0,
+        "explanation": "というわけではない softly denies the conclusion that money is everything."
+      }
+    ]
+  },
+  {
+    "title": "～どう しますか。 (～dou shimasu ka.)",
+    "quiz": [
+      {
+        "question": "A waiter asks what you'd like to drink. Which fits: 飲み物は＿＿＿",
+        "choices": [
+          "どうしますか。",
+          "どこですか。",
+          "いくらですか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "どうしますか asks what the person will decide/do - here, about their drink."
+      },
+      {
+        "question": "What is the plain/casual form of どうしますか?",
+        "choices": [
+          "どうする",
+          "どうですか",
+          "どうでしょう"
+        ],
+        "answerIndex": 0,
+        "explanation": "どうする is the plain form; どうしますか is the polite -masu form."
+      },
+      {
+        "question": "どうしますか asks about ___.",
+        "choices": [
+          "an action or decision",
+          "an opinion or impression",
+          "a location"
+        ],
+        "answerIndex": 0,
+        "explanation": "Use どうですか for an opinion; どうしますか asks what someone will do."
+      }
+    ]
+  },
+  {
+    "title": "～どうですか。 (〜dou desu ka.)",
+    "quiz": [
+      {
+        "question": "Offering someone coffee, which fits: コーヒーは＿＿＿",
+        "choices": [
+          "どうですか。",
+          "どうしますか。",
+          "どこですか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "どうですか offers or suggests something - 'How about some coffee?'."
+      },
+      {
+        "question": "What is the more polite version of どうですか?",
+        "choices": [
+          "いかがですか",
+          "どうする",
+          "どうだ"
+        ],
+        "answerIndex": 0,
+        "explanation": "いかがですか is the formal, polite equivalent, common in service and business."
+      },
+      {
+        "question": "どうですか is used to ___.",
+        "choices": [
+          "ask an opinion or make an offer",
+          "ask what someone will do",
+          "ask the time"
+        ],
+        "answerIndex": 0,
+        "explanation": "It asks for an impression ('How is it?') or suggests something ('How about ~?')."
+      }
+    ]
+  },
+  {
+    "title": "Verb てしまう (〜te shimau)",
+    "quiz": [
+      {
+        "question": "Which sentence says \"I accidentally forgot my wallet\"?",
+        "choices": [
+          "財布を忘れてしまった。",
+          "財布を忘れておいた。",
+          "財布を忘れるようになった。"
+        ],
+        "answerIndex": 0,
+        "explanation": "てしまう with a mistake expresses regret/unexpectedness."
+      },
+      {
+        "question": "What is the casual contraction of 食べてしまった?",
+        "choices": [
+          "食べちゃった",
+          "食べとく",
+          "食べておいた"
+        ],
+        "answerIndex": 0,
+        "explanation": "てしまった → ちゃった in casual speech."
+      },
+      {
+        "question": "飲んでしまった contracts in casual speech to ___.",
+        "choices": [
+          "飲んじゃった",
+          "飲んちゃった",
+          "飲んどいた"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbs whose て-form ends in で become じゃう/じゃった."
+      }
+    ]
+  },
+  {
+    "title": "～について (〜ni tsuite)",
+    "quiz": [
+      {
+        "question": "Which is correct for \"a book about Japan\"?",
+        "choices": [
+          "日本についての本",
+          "日本について本",
+          "日本にとっての本"
+        ],
+        "answerIndex": 0,
+        "explanation": "Use についての before a noun (の is required); にとって means 'for', not 'about'."
+      },
+      {
+        "question": "～について attaches directly to ___.",
+        "choices": [
+          "a noun",
+          "a verb",
+          "an い-adjective"
+        ],
+        "answerIndex": 0,
+        "explanation": "It follows a noun; to use it with a verb you must nominalize first (e.g. with こと)."
+      },
+      {
+        "question": "Which is more formal than について?",
+        "choices": [
+          "に関して",
+          "にとって",
+          "について"
+        ],
+        "answerIndex": 0,
+        "explanation": "に関して is a touch more formal and common in writing."
+      }
+    ]
+  },
+  {
+    "title": "～ちゃった (〜chatta)",
+    "quiz": [
+      {
+        "question": "ちゃった is the casual form of ___.",
+        "choices": [
+          "てしまった",
+          "ておいた",
+          "ている"
+        ],
+        "answerIndex": 0,
+        "explanation": "ちゃった = casual contraction of てしまった."
+      },
+      {
+        "question": "Casual: \"I ended up missing the train\" - 電車を＿＿＿",
+        "choices": [
+          "逃しちゃった",
+          "逃しておいた",
+          "逃すようになった"
+        ],
+        "answerIndex": 0,
+        "explanation": "逃して → 逃しちゃった (て-form + ちゃった)."
+      },
+      {
+        "question": "Is ちゃった appropriate in formal speech?",
+        "choices": [
+          "No - it's casual; use てしまいました instead",
+          "Yes, it's very formal",
+          "It is written-language only"
+        ],
+        "answerIndex": 0,
+        "explanation": "ちゃった is conversational/casual."
+      }
+    ]
+  },
+  {
+    "title": "～とく (〜toku)",
+    "quiz": [
+      {
+        "question": "とく is the casual form of ___.",
+        "choices": [
+          "ておく",
+          "てしまう",
+          "ている"
+        ],
+        "answerIndex": 0,
+        "explanation": "とく = casual contraction of ておく (do in advance / leave in a state)."
+      },
+      {
+        "question": "Casual: \"I'll buy beer in advance\" - ビールを＿＿＿",
+        "choices": [
+          "買っとく",
+          "買っちゃう",
+          "買っとる"
+        ],
+        "answerIndex": 0,
+        "explanation": "買っておく → 買っとく."
+      },
+      {
+        "question": "読んでおく contracts to ___.",
+        "choices": [
+          "読んどく",
+          "読んとく",
+          "読んじゃう"
+        ],
+        "answerIndex": 0,
+        "explanation": "Verbs whose て-form ends in で become どく."
+      }
+    ]
+  },
+  {
+    "title": "どこか～ (dokoka～)",
+    "quiz": [
+      {
+        "question": "Which says \"I want to go somewhere\"?",
+        "choices": [
+          "どこか行きたい。",
+          "どこも行きたい。",
+          "どこへも行きたい。"
+        ],
+        "answerIndex": 0,
+        "explanation": "どこか = 'somewhere'."
+      },
+      {
+        "question": "どこも with a negative verb means ___.",
+        "choices": [
+          "nowhere",
+          "somewhere",
+          "everywhere (positive)"
+        ],
+        "answerIndex": 0,
+        "explanation": "どこも + negative = 'nowhere'; どこか = 'somewhere'."
+      },
+      {
+        "question": "彼はどこか寂しそうだ means ___.",
+        "choices": [
+          "He seems somewhat lonely",
+          "He is lonely nowhere",
+          "Everyone is lonely"
+        ],
+        "answerIndex": 0,
+        "explanation": "どこか before an adjective means 'somehow / somewhat'."
+      }
+    ]
+  },
+  {
+    "title": "～かしら (〜kashira)",
+    "quiz": [
+      {
+        "question": "かしら expresses ___.",
+        "choices": [
+          "'I wonder...'",
+          "a command",
+          "completed past action"
+        ],
+        "answerIndex": 0,
+        "explanation": "It is a sentence-ending particle expressing doubt or wondering."
+      },
+      {
+        "question": "Which is the gender-neutral equivalent of かしら?",
+        "choices": [
+          "かな",
+          "かい",
+          "ぞ"
+        ],
+        "answerIndex": 0,
+        "explanation": "かな is gender-neutral; かしら traditionally has a soft, feminine tone."
+      },
+      {
+        "question": "かしら traditionally sounds ___.",
+        "choices": [
+          "soft / feminine",
+          "rough / masculine",
+          "formal / business-like"
+        ],
+        "answerIndex": 0,
+        "explanation": "It is associated with a gentle, traditionally feminine register."
+      }
+    ]
+  },
+  {
+    "title": "～わけだ (〜wake da)",
+    "quiz": [
+      {
+        "question": "Fill in: 窓が開いている。寒い＿＿＿ (\"The window's open. No wonder it's cold.\")",
+        "choices": [
+          "わけだ",
+          "わけがない",
+          "わけではない"
+        ],
+        "answerIndex": 0,
+        "explanation": "わけだ draws a logical conclusion - 'that's why / no wonder'."
+      },
+      {
+        "question": "How does わけだ differ from はずだ?",
+        "choices": [
+          "わけだ = conclusion from known facts; はずだ = expectation",
+          "They are identical",
+          "わけだ is a question form"
+        ],
+        "answerIndex": 0,
+        "explanation": "わけだ = 'so that's why' after learning facts; はずだ = 'it should be' (expectation)."
+      },
+      {
+        "question": "わけだ expresses ___.",
+        "choices": [
+          "a logical conclusion ('that's why')",
+          "a partial negation",
+          "a prohibition"
+        ],
+        "answerIndex": 0,
+        "explanation": "It signals the speaker has connected the dots from known information."
+      }
+    ]
+  },
+  {
+    "title": "～ということだ (〜to iu koto da)",
+    "quiz": [
+      {
+        "question": "Which sentence says \"I hear the meeting was cancelled\"?",
+        "choices": [
+          "会議は中止になったということだ。",
+          "会議を中止するところだ。",
+          "会議は中止になるわけがない。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ということだ here relays reported information ('I hear that...')."
+      },
+      {
+        "question": "ということだ can express ___.",
+        "choices": [
+          "reported information or a conclusion",
+          "a command",
+          "ability"
+        ],
+        "answerIndex": 0,
+        "explanation": "It reports hearsay or restates/concludes ('that is to say')."
+      },
+      {
+        "question": "Which best reports hearsay?",
+        "choices": [
+          "来週は休みだということだ。",
+          "来週は休みだろう。",
+          "来週は休んでばかりだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "だ + ということだ relays information you heard."
+      }
+    ]
+  },
+  {
+    "title": "～からといって (〜kara to itte)",
+    "quiz": [
+      {
+        "question": "\"Just because you're rich doesn't mean you're happy.\"",
+        "choices": [
+          "お金持ちだからといって幸せとは限らない。",
+          "お金持ちだから幸せだ。",
+          "お金持ちなら幸せになる。"
+        ],
+        "answerIndex": 0,
+        "explanation": "からといって rejects the over-generalization; pairs with とは限らない."
+      },
+      {
+        "question": "からといって is typically followed by ___.",
+        "choices": [
+          "a negative or partial negation",
+          "a command",
+          "past tense only"
+        ],
+        "answerIndex": 0,
+        "explanation": "e.g. わけではない / とは限らない / a plain negative."
+      },
+      {
+        "question": "からといって means ___.",
+        "choices": [
+          "just because ~ (not necessarily)",
+          "as soon as ~",
+          "in order to ~"
+        ],
+        "answerIndex": 0,
+        "explanation": "It denies that one fact automatically leads to another."
+      }
+    ]
+  },
+  {
+    "title": "～いかがですか。 (〜ikaga desu ka.)",
+    "quiz": [
+      {
+        "question": "Politely offering tea, which fits: お茶は＿＿＿",
+        "choices": [
+          "いかがですか。",
+          "どこですか。",
+          "いくらですか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "いかがですか politely offers ('Would you like some tea?')."
+      },
+      {
+        "question": "Compared to どうですか, いかがですか is ___.",
+        "choices": [
+          "more polite",
+          "more casual",
+          "identical in register"
+        ],
+        "answerIndex": 0,
+        "explanation": "いかがですか is the formal, polite version."
+      },
+      {
+        "question": "いかがですか is used to ___.",
+        "choices": [
+          "politely ask or offer",
+          "ask what someone will do",
+          "ask the price only"
+        ],
+        "answerIndex": 0,
+        "explanation": "It politely asks an impression or makes an offer."
+      }
+    ]
+  },
+  {
+    "title": "～ところ (〜tokoro)",
+    "quiz": [
+      {
+        "question": "\"I just arrived.\"",
+        "choices": [
+          "今、着いたところです。",
+          "今、着くところです。",
+          "今、着いているところです。"
+        ],
+        "answerIndex": 0,
+        "explanation": "た + ところ = 'just (finished)'."
+      },
+      {
+        "question": "食べるところ means ___.",
+        "choices": [
+          "about to eat",
+          "just ate",
+          "eating right now"
+        ],
+        "answerIndex": 0,
+        "explanation": "Dictionary form + ところ = 'about to'."
+      },
+      {
+        "question": "ているところ means ___.",
+        "choices": [
+          "in the middle of doing",
+          "about to do",
+          "just did"
+        ],
+        "answerIndex": 0,
+        "explanation": "ているところ = the action is in progress."
+      }
+    ]
+  },
+  {
+    "title": "～にとって (〜ni totte)",
+    "quiz": [
+      {
+        "question": "\"For me, this is important.\"",
+        "choices": [
+          "私にとって、これは大切です。",
+          "私について、これは大切です。",
+          "私によって、これは大切です。"
+        ],
+        "answerIndex": 0,
+        "explanation": "にとって = 'for / from the viewpoint of'."
+      },
+      {
+        "question": "にとって differs from について how?",
+        "choices": [
+          "にとって = 'for/viewpoint'; について = 'about'",
+          "they are identical",
+          "にとって is the polite form of について"
+        ],
+        "answerIndex": 0,
+        "explanation": "Don't confuse 'for me' with 'about me'."
+      },
+      {
+        "question": "にとって expresses ___.",
+        "choices": [
+          "a standpoint ('for someone')",
+          "a topic ('about')",
+          "a cause ('because')"
+        ],
+        "answerIndex": 0,
+        "explanation": "It frames something from a person's perspective."
+      }
+    ]
+  },
+  {
+    "title": "～からこそ (〜kara koso)",
+    "quiz": [
+      {
+        "question": "\"It's precisely because I worked hard that I succeeded.\"",
+        "choices": [
+          "努力したからこそ成功した。",
+          "努力したから成功するだろう。",
+          "努力するからには成功する。"
+        ],
+        "answerIndex": 0,
+        "explanation": "からこそ emphasizes the reason: 'precisely because'."
+      },
+      {
+        "question": "からこそ adds ___ to the reason.",
+        "choices": [
+          "emphasis",
+          "a condition",
+          "hearsay"
+        ],
+        "answerIndex": 0,
+        "explanation": "It stresses that this is the real, decisive reason."
+      },
+      {
+        "question": "からこそ differs from から how?",
+        "choices": [
+          "からこそ is emphatic 'precisely because'",
+          "からこそ means 'although'",
+          "からこそ marks a topic"
+        ],
+        "answerIndex": 0,
+        "explanation": "から = plain reason; からこそ = emphasized reason."
+      }
+    ]
+  },
+  {
+    "title": "～せいで (〜sei de)",
+    "quiz": [
+      {
+        "question": "\"Because of the rain, the event was cancelled.\"",
+        "choices": [
+          "雨のせいでイベントが中止になった。",
+          "雨のおかげでイベントが中止になった。",
+          "雨によってイベントを楽しんだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "せいで marks a negative cause (blame)."
+      },
+      {
+        "question": "せいで vs おかげで:",
+        "choices": [
+          "せいで = negative cause; おかげで = positive cause",
+          "they are identical",
+          "せいで is the polite form"
+        ],
+        "answerIndex": 0,
+        "explanation": "せいで blames a bad result; おかげで thanks for a good one."
+      },
+      {
+        "question": "せいで implies ___.",
+        "choices": [
+          "a bad / unwanted result",
+          "a welcome result",
+          "no result"
+        ],
+        "answerIndex": 0,
+        "explanation": "It assigns blame for something negative."
+      }
+    ]
+  },
+  {
+    "title": "～ばかり (〜bakari)",
+    "quiz": [
+      {
+        "question": "\"I just ate.\"",
+        "choices": [
+          "食べたばかりです。",
+          "食べるばかりです。",
+          "食べているばかりです。"
+        ],
+        "answerIndex": 0,
+        "explanation": "た-form + ばかり = 'just did'."
+      },
+      {
+        "question": "Noun + ばかり means ___.",
+        "choices": [
+          "only / nothing but",
+          "before doing",
+          "in order to"
+        ],
+        "answerIndex": 0,
+        "explanation": "e.g. ゲームばかりしている ('does nothing but play games')."
+      },
+      {
+        "question": "た + ばかり means ___.",
+        "choices": [
+          "just did (a moment ago)",
+          "about to do",
+          "used to do"
+        ],
+        "answerIndex": 0,
+        "explanation": "It marks an action finished very recently."
+      }
+    ]
+  },
+  {
+    "title": "～うちに (〜uchi ni)",
+    "quiz": [
+      {
+        "question": "\"Let's go home before it gets dark.\"",
+        "choices": [
+          "暗くならないうちに帰ろう。",
+          "暗くなるうちに帰ろう。",
+          "暗くなってから帰ろう。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ないうちに = 'before (it) happens'."
+      },
+      {
+        "question": "若いうちに means ___.",
+        "choices": [
+          "while (still) young",
+          "after getting old",
+          "because young"
+        ],
+        "answerIndex": 0,
+        "explanation": "うちに = 'while (a state lasts)'."
+      },
+      {
+        "question": "ないうちに means ___.",
+        "choices": [
+          "before (something) happens",
+          "while doing",
+          "after finishing"
+        ],
+        "answerIndex": 0,
+        "explanation": "Do it before the state changes."
+      }
+    ]
+  },
+  {
+    "title": "～によって (〜ni yotte)",
+    "quiz": [
+      {
+        "question": "\"It differs depending on the person.\"",
+        "choices": [
+          "人によって違う。",
+          "人について違う。",
+          "人にとって違う。"
+        ],
+        "answerIndex": 0,
+        "explanation": "によって here means 'depending on'."
+      },
+      {
+        "question": "In a passive sentence, によって marks ___.",
+        "choices": [
+          "the agent (doer)",
+          "the location",
+          "the time"
+        ],
+        "answerIndex": 0,
+        "explanation": "e.g. ～によって書かれた ('written by ~')."
+      },
+      {
+        "question": "Which is a valid meaning of によって?",
+        "choices": [
+          "depending on / by means of / by (agent)",
+          "only 'about'",
+          "only 'before'"
+        ],
+        "answerIndex": 0,
+        "explanation": "によって is multi-purpose: depending on, by means of, due to, by (agent)."
+      }
+    ]
+  },
+  {
+    "title": "～とおり (〜toori)",
+    "quiz": [
+      {
+        "question": "\"Just as I expected.\"",
+        "choices": [
+          "思ったとおりだ。",
+          "思うばかりだ。",
+          "思ったからこそだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "とおり = 'just as'."
+      },
+      {
+        "question": "予定どおり means ___.",
+        "choices": [
+          "as scheduled / as planned",
+          "against the plan",
+          "without a plan"
+        ],
+        "answerIndex": 0,
+        "explanation": "As a noun suffix, とおり voices to どおり."
+      },
+      {
+        "question": "とおり means ___.",
+        "choices": [
+          "as / just as",
+          "because",
+          "in order to"
+        ],
+        "answerIndex": 0,
+        "explanation": "It expresses doing something in the way described."
+      }
+    ]
+  },
+  {
+    "title": "～ないといけない (〜nai to ikenai)",
+    "quiz": [
+      {
+        "question": "\"I have to study.\"",
+        "choices": [
+          "勉強しないといけない。",
+          "勉強しなくてもいい。",
+          "勉強してはいけない。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ないといけない = 'must / have to'."
+      },
+      {
+        "question": "ないといけない means ___.",
+        "choices": [
+          "must / have to",
+          "don't have to",
+          "must not"
+        ],
+        "answerIndex": 0,
+        "explanation": "Literally 'if you don't, it won't do'."
+      },
+      {
+        "question": "Which is the casual contraction?",
+        "choices": [
+          "なきゃ(いけない)",
+          "なければ(だ)",
+          "ないで(ください)"
+        ],
+        "answerIndex": 0,
+        "explanation": "ないと → なきゃ in casual speech."
+      }
+    ]
+  },
+  {
+    "title": "～わけにはいかない (〜wake ni wa ikanai)",
+    "quiz": [
+      {
+        "question": "\"I can't quit my job (for social reasons).\"",
+        "choices": [
+          "仕事を辞めるわけにはいかない。",
+          "仕事を辞めることができない。",
+          "仕事を辞めるしかない。"
+        ],
+        "answerIndex": 0,
+        "explanation": "わけにはいかない = can't for social/moral reasons."
+      },
+      {
+        "question": "わけにはいかない expresses inability due to ___.",
+        "choices": [
+          "social or moral reasons",
+          "lack of skill",
+          "lack of time only"
+        ],
+        "answerIndex": 0,
+        "explanation": "Not ability - it's circumstantial/psychological."
+      },
+      {
+        "question": "ないわけにはいかない means ___.",
+        "choices": [
+          "must (can't not do)",
+          "may not do",
+          "don't have to do"
+        ],
+        "answerIndex": 0,
+        "explanation": "Double negative = obligation."
+      }
+    ]
+  },
+  {
+    "title": "～など (〜nado)",
+    "quiz": [
+      {
+        "question": "\"I bought things like apples and oranges.\"",
+        "choices": [
+          "りんごやみかんなどを買った。",
+          "りんごやみかんだけを買った。",
+          "りんごやみかんしか買わなかった。"
+        ],
+        "answerIndex": 0,
+        "explanation": "など lists examples non-exhaustively ('and so on')."
+      },
+      {
+        "question": "など means ___.",
+        "choices": [
+          "and so on / etc.",
+          "only",
+          "must"
+        ],
+        "answerIndex": 0,
+        "explanation": "It marks a non-exhaustive list."
+      },
+      {
+        "question": "など can also add a nuance of ___.",
+        "choices": [
+          "downplaying / belittling",
+          "strong obligation",
+          "politeness only"
+        ],
+        "answerIndex": 0,
+        "explanation": "e.g. お金などいらない ('I don't need money or the like')."
+      }
+    ]
+  },
+  {
+    "title": "～まま (〜mama)",
+    "quiz": [
+      {
+        "question": "\"He fell asleep with the TV on.\"",
+        "choices": [
+          "テレビをつけたまま寝た。",
+          "テレビをつけてまま寝た。",
+          "テレビをつけるまま寝た。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Past form + まま = 'while (the state) remains'."
+      },
+      {
+        "question": "立ったまま means ___.",
+        "choices": [
+          "while (remaining) standing",
+          "after standing",
+          "in order to stand"
+        ],
+        "answerIndex": 0,
+        "explanation": "まま = an unchanged state."
+      },
+      {
+        "question": "まま expresses ___.",
+        "choices": [
+          "a state left unchanged",
+          "a frequency",
+          "a comparison"
+        ],
+        "answerIndex": 0,
+        "explanation": "A second action happens without resetting the first state."
+      }
+    ]
+  },
+  {
+    "title": "たいてい～ (taitei～)",
+    "quiz": [
+      {
+        "question": "\"I usually eat bread in the morning.\"",
+        "choices": [
+          "朝はたいていパンを食べる。",
+          "朝はぜんぜんパンを食べる。",
+          "朝はけっしてパンを食べる。"
+        ],
+        "answerIndex": 0,
+        "explanation": "たいてい = 'usually'."
+      },
+      {
+        "question": "たいてい means ___.",
+        "choices": [
+          "usually / mostly",
+          "never",
+          "rarely"
+        ],
+        "answerIndex": 0,
+        "explanation": "High frequency, but with exceptions."
+      },
+      {
+        "question": "たいてい is ___.",
+        "choices": [
+          "a frequency adverb",
+          "a conjunction",
+          "a particle"
+        ],
+        "answerIndex": 0,
+        "explanation": "It modifies how often something happens."
+      }
+    ]
+  },
+  {
+    "title": "～かけ (〜kake)",
+    "quiz": [
+      {
+        "question": "\"a half-eaten apple\"",
+        "choices": [
+          "食べかけのりんご",
+          "食べたりんご",
+          "食べるりんご"
+        ],
+        "answerIndex": 0,
+        "explanation": "stem + かけ(の) = 'half-done'."
+      },
+      {
+        "question": "読みかけの本 means ___.",
+        "choices": [
+          "a book I've started but not finished",
+          "a book I finished",
+          "a book I'll read"
+        ],
+        "answerIndex": 0,
+        "explanation": "かけ = an unfinished action."
+      },
+      {
+        "question": "かけ expresses ___.",
+        "choices": [
+          "a half-done / unfinished action",
+          "a completed action",
+          "a habitual action"
+        ],
+        "answerIndex": 0,
+        "explanation": "Begun but not finished."
+      }
+    ]
+  },
+  {
+    "title": "Noun が できます (Noun ga dekimasu)",
+    "quiz": [
+      {
+        "question": "\"I can speak Japanese.\"",
+        "choices": [
+          "日本語ができます。",
+          "日本語をできます。",
+          "日本語にできます。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Ability takes が, not を."
+      },
+      {
+        "question": "With ability, the noun is marked by ___.",
+        "choices": [
+          "が",
+          "を",
+          "に"
+        ],
+        "answerIndex": 0,
+        "explanation": "Noun + が + できます."
+      },
+      {
+        "question": "料理ができる means ___.",
+        "choices": [
+          "can cook",
+          "must cook",
+          "will cook"
+        ],
+        "answerIndex": 0,
+        "explanation": "できる = 'be able to'."
+      }
+    ]
+  },
+  {
+    "title": "さっき～ (sakki～)",
+    "quiz": [
+      {
+        "question": "\"I saw him a little while ago.\"",
+        "choices": [
+          "さっき彼を見た。",
+          "これから彼を見る。",
+          "もうすぐ彼を見る。"
+        ],
+        "answerIndex": 0,
+        "explanation": "さっき = 'a little while ago'."
+      },
+      {
+        "question": "The polite equivalent of さっき is ___.",
+        "choices": [
+          "先ほど",
+          "これから",
+          "もうすぐ"
+        ],
+        "answerIndex": 0,
+        "explanation": "先ほど is the formal version."
+      },
+      {
+        "question": "さっき refers to ___.",
+        "choices": [
+          "a little while ago (past)",
+          "the near future",
+          "right now"
+        ],
+        "answerIndex": 0,
+        "explanation": "It points to the recent past."
+      }
+    ]
+  },
+  {
+    "title": "Verb た あとで (ta ato de)",
+    "quiz": [
+      {
+        "question": "\"I'll do homework after eating.\"",
+        "choices": [
+          "食べたあとで宿題をする。",
+          "食べるあとで宿題をする。",
+          "食べてあとで宿題をする。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Plain past (た) + あとで = 'after'."
+      },
+      {
+        "question": "た + あとで means ___.",
+        "choices": [
+          "after doing",
+          "before doing",
+          "while doing"
+        ],
+        "answerIndex": 0,
+        "explanation": "It marks a later point in time."
+      },
+      {
+        "question": "\"after the meal\" =",
+        "choices": [
+          "食事のあとで",
+          "食事たあとで",
+          "食事であとで"
+        ],
+        "answerIndex": 0,
+        "explanation": "Noun + のあとで."
+      }
+    ]
+  },
+  {
+    "title": "Verb ように (〜you ni)",
+    "quiz": [
+      {
+        "question": "\"I sit in front so I can see well.\"",
+        "choices": [
+          "よく見えるように前に座る。",
+          "よく見えるために前に座る。",
+          "よく見えるからに前に座る。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ように for a potential/non-volitional purpose."
+      },
+      {
+        "question": "ように (purpose) is used with ___.",
+        "choices": [
+          "potential / non-volitional verbs",
+          "only volitional verbs",
+          "only nouns"
+        ],
+        "answerIndex": 0,
+        "explanation": "e.g. 見える, わかる, negatives."
+      },
+      {
+        "question": "ように vs ために:",
+        "choices": [
+          "ように = non-volitional/potential purpose; ために = volitional purpose",
+          "they are identical",
+          "ように means 'because'"
+        ],
+        "answerIndex": 0,
+        "explanation": "Choose by verb type and subject."
+      }
+    ]
+  },
+  {
+    "title": "もっと〜 (motto〜)",
+    "quiz": [
+      {
+        "question": "\"I want to study Japanese more.\"",
+        "choices": [
+          "もっと日本語を勉強したい。",
+          "あまり日本語を勉強したい。",
+          "ぜんぜん日本語を勉強したい。"
+        ],
+        "answerIndex": 0,
+        "explanation": "もっと = 'more'."
+      },
+      {
+        "question": "もっと means ___.",
+        "choices": [
+          "more",
+          "less",
+          "already"
+        ],
+        "answerIndex": 0,
+        "explanation": "It increases degree or amount."
+      },
+      {
+        "question": "もっと is ___.",
+        "choices": [
+          "an adverb of degree",
+          "a particle",
+          "a conjunction"
+        ],
+        "answerIndex": 0,
+        "explanation": "It modifies verbs/adjectives."
+      }
+    ]
+  },
+  {
+    "title": "～において (〜ni oite)",
+    "quiz": [
+      {
+        "question": "Formal: \"at the meeting\" =",
+        "choices": [
+          "会議において",
+          "会議にとって",
+          "会議について"
+        ],
+        "answerIndex": 0,
+        "explanation": "において = formal 'at/in'."
+      },
+      {
+        "question": "において is the formal equivalent of ___.",
+        "choices": [
+          "で (place/situation)",
+          "を",
+          "が"
+        ],
+        "answerIndex": 0,
+        "explanation": "It marks a place, time, or situation formally."
+      },
+      {
+        "question": "において is used mainly in ___.",
+        "choices": [
+          "formal contexts",
+          "casual conversation",
+          "commands"
+        ],
+        "answerIndex": 0,
+        "explanation": "Common in writing and formal speech."
+      }
+    ]
+  },
+  {
+    "title": "～ずに (〜zu ni)",
+    "quiz": [
+      {
+        "question": "\"I went out without eating breakfast.\"",
+        "choices": [
+          "朝ご飯を食べずに出かけた。",
+          "朝ご飯を食べないで出かけた。",
+          "朝ご飯を食べなくて出かけた。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ずに = 'without doing' (formal/written); ないで is the casual equivalent."
+      },
+      {
+        "question": "する becomes ___ in this pattern.",
+        "choices": [
+          "せずに",
+          "しずに",
+          "さずに"
+        ],
+        "answerIndex": 0,
+        "explanation": "する → せずに (irregular)."
+      },
+      {
+        "question": "ずに means ___.",
+        "choices": [
+          "without doing",
+          "after doing",
+          "in order to do"
+        ],
+        "answerIndex": 0,
+        "explanation": "An action not performed."
+      }
+    ]
+  },
+  {
+    "title": "～そうだ (〜sou da)",
+    "quiz": [
+      {
+        "question": "\"It looks like it's going to rain.\" (appearance)",
+        "choices": [
+          "雨が降りそうだ。",
+          "雨が降るそうだ。",
+          "雨が降ったそうだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Stem (降り) + そうだ = 'looks like'. 降るそうだ would be hearsay."
+      },
+      {
+        "question": "おいしそう vs おいしいそう:",
+        "choices": [
+          "stem + そう = 'looks'; plain form + そう = 'I hear'",
+          "they are identical",
+          "both mean hearsay"
+        ],
+        "answerIndex": 0,
+        "explanation": "Form distinguishes appearance from hearsay."
+      },
+      {
+        "question": "Hearsay そうだ attaches to ___.",
+        "choices": [
+          "the plain form",
+          "the verb stem",
+          "the て-form"
+        ],
+        "answerIndex": 0,
+        "explanation": "降るそうだ ('I hear it'll rain')."
+      }
+    ]
+  },
+  {
+    "title": "～べきだ (〜beki da)",
+    "quiz": [
+      {
+        "question": "\"You should apologize.\"",
+        "choices": [
+          "謝るべきだ。",
+          "謝ってもいい。",
+          "謝ってはいけない。"
+        ],
+        "answerIndex": 0,
+        "explanation": "べきだ = 'should / ought to'."
+      },
+      {
+        "question": "する + べき becomes ___.",
+        "choices": [
+          "すべき (also するべき)",
+          "しべき",
+          "さべき"
+        ],
+        "answerIndex": 0,
+        "explanation": "The classical form すべき is standard."
+      },
+      {
+        "question": "べきだ vs ほうがいい:",
+        "choices": [
+          "べきだ is stronger (moral obligation)",
+          "ほうがいい is stronger",
+          "they are identical"
+        ],
+        "answerIndex": 0,
+        "explanation": "べきだ expresses what is right; ほうがいい is softer advice."
+      }
+    ]
+  },
+  {
+    "title": "～ないこともない (〜nai koto mo nai)",
+    "quiz": [
+      {
+        "question": "\"I could eat it (it's not that I can't).\"",
+        "choices": [
+          "食べないこともない。",
+          "食べられない。",
+          "食べるしかない。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Double negative = a reluctant 'I could'."
+      },
+      {
+        "question": "ないこともない is a ___.",
+        "choices": [
+          "double negative (mild, reluctant 'yes')",
+          "strong refusal",
+          "question form"
+        ],
+        "answerIndex": 0,
+        "explanation": "Two negatives soften into a hesitant affirmation."
+      },
+      {
+        "question": "What nuance does it carry?",
+        "choices": [
+          "reluctant / non-committal agreement",
+          "enthusiastic agreement",
+          "firm prohibition"
+        ],
+        "answerIndex": 0,
+        "explanation": "'I could, I suppose…'"
+      }
+    ]
+  },
+  {
+    "title": "～なきゃいけない (〜nakya ikenai)",
+    "quiz": [
+      {
+        "question": "Casual: \"I have to go now.\"",
+        "choices": [
+          "もう行かなきゃいけない。",
+          "もう行ってはいけない。",
+          "もう行かなくてもいい。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なきゃいけない = casual 'must'."
+      },
+      {
+        "question": "なきゃ is a contraction of ___.",
+        "choices": [
+          "なければ",
+          "なくて",
+          "ないで"
+        ],
+        "answerIndex": 0,
+        "explanation": "なければ → なきゃ."
+      },
+      {
+        "question": "Its register is ___.",
+        "choices": [
+          "casual / spoken",
+          "formal / written",
+          "honorific"
+        ],
+        "answerIndex": 0,
+        "explanation": "Use なければならない in formal contexts."
+      }
+    ]
+  },
+  {
+    "title": "～ように言う (〜you ni iu)",
+    "quiz": [
+      {
+        "question": "\"I told him to come early.\"",
+        "choices": [
+          "早く来るように言った。",
+          "早く来るようになった。",
+          "早く来ると言った。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ように言う = an indirect request/command."
+      },
+      {
+        "question": "ように言う conveys ___.",
+        "choices": [
+          "an indirect request or command",
+          "a direct quotation",
+          "a personal wish"
+        ],
+        "answerIndex": 0,
+        "explanation": "Reported, not quoted."
+      },
+      {
+        "question": "ように here attaches to ___.",
+        "choices": [
+          "a dictionary or ない form verb",
+          "a noun only",
+          "an い-adjective"
+        ],
+        "answerIndex": 0,
+        "explanation": "e.g. 来る / 来ない + ように言う."
+      }
+    ]
+  },
+  {
+    "title": "～ますように (〜masu you ni)",
+    "quiz": [
+      {
+        "question": "\"I hope I pass the exam.\"",
+        "choices": [
+          "試験に合格しますように。",
+          "試験に合格しなさい。",
+          "試験に合格できない。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ますように expresses a wish/prayer."
+      },
+      {
+        "question": "ますように expresses ___.",
+        "choices": [
+          "a wish or prayer",
+          "an obligation",
+          "a prohibition"
+        ],
+        "answerIndex": 0,
+        "explanation": "'I hope / may ~'."
+      },
+      {
+        "question": "It is commonly used in ___.",
+        "choices": [
+          "prayers and wishes",
+          "business reports",
+          "legal documents"
+        ],
+        "answerIndex": 0,
+        "explanation": "Shrines, tanzaku, well-wishes."
+      }
+    ]
+  },
+  {
+    "title": "～んだもん (〜nda mon)",
+    "quiz": [
+      {
+        "question": "\"But I didn't know! (it's not my fault)\"",
+        "choices": [
+          "だって、知らなかったんだもん。",
+          "知りませんでした。",
+          "知るはずだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "んだもん gives an emotional excuse."
+      },
+      {
+        "question": "What nuance does んだもん carry?",
+        "choices": [
+          "an emotional / childish excuse",
+          "a formal explanation",
+          "a polite request"
+        ],
+        "answerIndex": 0,
+        "explanation": "Defensive, colloquial justification."
+      },
+      {
+        "question": "Its register is ___.",
+        "choices": [
+          "very casual",
+          "formal",
+          "written-only"
+        ],
+        "answerIndex": 0,
+        "explanation": "Conversational, often pouty."
+      }
+    ]
+  },
+  {
+    "title": "～に限り (〜ni kagiri)",
+    "quiz": [
+      {
+        "question": "\"Today only, 20% off.\"",
+        "choices": [
+          "本日に限り、20%引き。",
+          "本日について、20%引き。",
+          "本日にとって、20%引き。"
+        ],
+        "answerIndex": 0,
+        "explanation": "に限り = 'limited to / only'."
+      },
+      {
+        "question": "に限り means ___.",
+        "choices": [
+          "limited to / only",
+          "about / concerning",
+          "thanks to"
+        ],
+        "answerIndex": 0,
+        "explanation": "Marks a special, limited condition."
+      },
+      {
+        "question": "Its register is ___.",
+        "choices": [
+          "formal / written (notices)",
+          "very casual",
+          "childish"
+        ],
+        "answerIndex": 0,
+        "explanation": "Common in announcements and signs."
+      }
+    ]
+  },
+  {
+    "title": "Verb ていただく (〜te itadaku)",
+    "quiz": [
+      {
+        "question": "Polite: \"Could you teach me?\"",
+        "choices": [
+          "教えていただけますか。",
+          "教えてあげますか。",
+          "教えてもらうか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ていただける = humble/polite potential of てもらう."
+      },
+      {
+        "question": "ていただく is the ___ form of てもらう.",
+        "choices": [
+          "humble / polite",
+          "casual",
+          "imperative"
+        ],
+        "answerIndex": 0,
+        "explanation": "It raises the favour-doer respectfully."
+      },
+      {
+        "question": "ていただく raises ___.",
+        "choices": [
+          "the person doing the favour",
+          "the speaker",
+          "the listener's family"
+        ],
+        "answerIndex": 0,
+        "explanation": "Humble toward the doer."
+      }
+    ]
+  },
+  {
+    "title": "～を～として (〜wo〜toshite)",
+    "quiz": [
+      {
+        "question": "\"He came to Japan as an exchange student.\"",
+        "choices": [
+          "留学生として日本に来た。",
+          "留学生について日本に来た。",
+          "留学生にとって日本に来た。"
+        ],
+        "answerIndex": 0,
+        "explanation": "として = 'as / in the capacity of'."
+      },
+      {
+        "question": "AをBとして means ___.",
+        "choices": [
+          "treating / regarding A as B",
+          "A is about B",
+          "A is for B"
+        ],
+        "answerIndex": 0,
+        "explanation": "Assigns a role/capacity."
+      },
+      {
+        "question": "として attaches to ___.",
+        "choices": [
+          "a noun",
+          "a verb stem",
+          "an い-adjective"
+        ],
+        "answerIndex": 0,
+        "explanation": "Noun + として."
+      }
+    ]
+  },
+  {
+    "title": "～からです (〜kara desu)",
+    "quiz": [
+      {
+        "question": "\"Why? - Because it's cheap.\"",
+        "choices": [
+          "安いからです。",
+          "安いそうです。",
+          "安いはずです。"
+        ],
+        "answerIndex": 0,
+        "explanation": "からです states the reason."
+      },
+      {
+        "question": "からです gives ___.",
+        "choices": [
+          "a reason",
+          "a hearsay report",
+          "an expectation"
+        ],
+        "answerIndex": 0,
+        "explanation": "'It is because ~'."
+      },
+      {
+        "question": "It typically answers ___.",
+        "choices": [
+          "なぜ / どうして (why?)",
+          "いつ (when?)",
+          "どこ (where?)"
+        ],
+        "answerIndex": 0,
+        "explanation": "It's an explicit reason."
+      }
+    ]
+  },
+  {
+    "title": "～とのことだ (〜to no koto da)",
+    "quiz": [
+      {
+        "question": "\"I'm told he will be late.\"",
+        "choices": [
+          "彼は遅れるとのことだ。",
+          "彼は遅れるべきだ。",
+          "彼は遅れたい。"
+        ],
+        "answerIndex": 0,
+        "explanation": "とのことだ = formal reported information."
+      },
+      {
+        "question": "とのことだ is ___.",
+        "choices": [
+          "formal reported speech (hearsay)",
+          "a personal opinion",
+          "a command"
+        ],
+        "answerIndex": 0,
+        "explanation": "Relays a specific message you received."
+      },
+      {
+        "question": "Its register is ___.",
+        "choices": [
+          "formal (business/messages)",
+          "childish",
+          "vulgar"
+        ],
+        "answerIndex": 0,
+        "explanation": "Common in workplace communication."
+      }
+    ]
+  },
+  {
+    "title": "～に対して (〜ni taishite)",
+    "quiz": [
+      {
+        "question": "\"He is kind toward everyone.\"",
+        "choices": [
+          "誰に対しても優しい。",
+          "誰について優しい。",
+          "誰にとって優しい。"
+        ],
+        "answerIndex": 0,
+        "explanation": "に対して = 'toward (a target)'."
+      },
+      {
+        "question": "に対して indicates ___.",
+        "choices": [
+          "a target/direction of action or feeling",
+          "a topic ('about')",
+          "a cause"
+        ],
+        "answerIndex": 0,
+        "explanation": "Directed at someone/something."
+      },
+      {
+        "question": "に対して vs について:",
+        "choices": [
+          "に対して = 'toward'; について = 'about'",
+          "they are identical",
+          "について = 'against'"
+        ],
+        "answerIndex": 0,
+        "explanation": "Target vs topic."
+      }
+    ]
+  },
+  {
+    "title": "～らしい (〜rashii)",
+    "quiz": [
+      {
+        "question": "\"Apparently he quit the company.\"",
+        "choices": [
+          "彼は会社を辞めたらしい。",
+          "彼は会社を辞めるべきだ。",
+          "彼は会社を辞めたい。"
+        ],
+        "answerIndex": 0,
+        "explanation": "らしい = 'apparently' (heard)."
+      },
+      {
+        "question": "Hearsay らしい is based on ___.",
+        "choices": [
+          "outside information",
+          "your own guess",
+          "a dictionary rule"
+        ],
+        "answerIndex": 0,
+        "explanation": "Second-hand info, vs ようだ (own observation)."
+      },
+      {
+        "question": "男らしい means ___.",
+        "choices": [
+          "manly / typical of a man",
+          "not a man",
+          "becoming a man"
+        ],
+        "answerIndex": 0,
+        "explanation": "Noun + らしい = 'typical of / -like'."
+      }
+    ]
+  },
+  {
+    "title": "～みたいだ (〜mitai da)",
+    "quiz": [
+      {
+        "question": "Casual: \"It seems he isn't coming.\"",
+        "choices": [
+          "彼は来ないみたいだ。",
+          "彼は来ないべきだ。",
+          "彼は来ないため。"
+        ],
+        "answerIndex": 0,
+        "explanation": "みたいだ = casual 'seems'."
+      },
+      {
+        "question": "みたいだ is the ___ version of ようだ.",
+        "choices": [
+          "casual / colloquial",
+          "formal",
+          "honorific"
+        ],
+        "answerIndex": 0,
+        "explanation": "Same meaning, casual register."
+      },
+      {
+        "question": "夢みたい means ___.",
+        "choices": [
+          "like a dream",
+          "a bad dream",
+          "without dreams"
+        ],
+        "answerIndex": 0,
+        "explanation": "Noun + みたい = 'like ~'."
+      }
+    ]
+  },
+  {
+    "title": "～たびに (〜tabi ni)",
+    "quiz": [
+      {
+        "question": "\"Every time I see this photo, I remember her.\"",
+        "choices": [
+          "この写真を見るたびに彼女を思い出す。",
+          "この写真を見るために彼女を思い出す。",
+          "この写真を見るので彼女を思い出す。"
+        ],
+        "answerIndex": 0,
+        "explanation": "たびに = 'every time / whenever'."
+      },
+      {
+        "question": "たびに means ___.",
+        "choices": [
+          "every time / whenever",
+          "in order to",
+          "instead of"
+        ],
+        "answerIndex": 0,
+        "explanation": "A recurring correlation."
+      },
+      {
+        "question": "It attaches to ___.",
+        "choices": [
+          "a dictionary verb or Noun + の",
+          "a て-form",
+          "an い-adjective stem"
+        ],
+        "answerIndex": 0,
+        "explanation": "見るたびに / 旅行のたびに."
+      }
+    ]
+  },
+  {
+    "title": "～かわりに (〜kawari ni)",
+    "quiz": [
+      {
+        "question": "\"Instead of coffee, I drank tea.\"",
+        "choices": [
+          "コーヒーのかわりにお茶を飲んだ。",
+          "コーヒーのたびにお茶を飲んだ。",
+          "コーヒーについてお茶を飲んだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "のかわりに = 'instead of'."
+      },
+      {
+        "question": "かわりに means ___.",
+        "choices": [
+          "instead of / in exchange for",
+          "every time",
+          "even though"
+        ],
+        "answerIndex": 0,
+        "explanation": "Substitution or trade-off."
+      },
+      {
+        "question": "With a noun it becomes ___.",
+        "choices": [
+          "Noun + のかわりに",
+          "Noun + かわりに",
+          "Noun + にかわりに"
+        ],
+        "answerIndex": 0,
+        "explanation": "The の is required after a noun."
+      }
+    ]
+  },
+  {
+    "title": "～ばよかった (〜ba yokatta)",
+    "quiz": [
+      {
+        "question": "\"I should have studied more.\"",
+        "choices": [
+          "もっと勉強すればよかった。",
+          "もっと勉強するばよかった。",
+          "もっと勉強してよかった。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Conditional ば + よかった = regret."
+      },
+      {
+        "question": "ばよかった expresses ___.",
+        "choices": [
+          "regret ('should have')",
+          "a strong wish for the future",
+          "obligation"
+        ],
+        "answerIndex": 0,
+        "explanation": "Looking back with regret."
+      },
+      {
+        "question": "\"I shouldn't have said that\" =",
+        "choices": [
+          "言わなければよかった",
+          "言えばよかった",
+          "言うばよかった"
+        ],
+        "answerIndex": 0,
+        "explanation": "なければよかった = 'should not have'."
+      }
+    ]
+  },
+  {
+    "title": "～まい (〜mai)",
+    "quiz": [
+      {
+        "question": "\"I'll never do that again.\"",
+        "choices": [
+          "二度とするまい。",
+          "二度とするだろう。",
+          "二度としたい。"
+        ],
+        "answerIndex": 0,
+        "explanation": "まい = negative will ('won't ever')."
+      },
+      {
+        "question": "まい expresses ___.",
+        "choices": [
+          "negative will or negative conjecture",
+          "obligation",
+          "permission"
+        ],
+        "answerIndex": 0,
+        "explanation": "'won't / probably won't'."
+      },
+      {
+        "question": "Its register is ___.",
+        "choices": [
+          "formal / literary",
+          "casual / spoken",
+          "childish"
+        ],
+        "answerIndex": 0,
+        "explanation": "Mostly written."
+      }
+    ]
+  },
+  {
+    "title": "～くせに (〜kuse ni)",
+    "quiz": [
+      {
+        "question": "\"Even though he's a child, he talks like an adult.\"",
+        "choices": [
+          "子供のくせに、大人みたいな話し方をする。",
+          "子供のために、大人みたいな話し方をする。",
+          "子供について、大人みたいな話し方をする。"
+        ],
+        "answerIndex": 0,
+        "explanation": "くせに = 'even though', with criticism."
+      },
+      {
+        "question": "What nuance does くせに add?",
+        "choices": [
+          "criticism / contempt",
+          "gratitude",
+          "politeness"
+        ],
+        "answerIndex": 0,
+        "explanation": "Accusatory 'even though'."
+      },
+      {
+        "question": "くせに vs のに:",
+        "choices": [
+          "くせに is more critical/emotional",
+          "they are identical",
+          "のに is ruder"
+        ],
+        "answerIndex": 0,
+        "explanation": "くせに blames the subject."
+      }
+    ]
+  },
+  {
+    "title": "～といっても (〜to ittemo)",
+    "quiz": [
+      {
+        "question": "\"I can cook - although only simple things.\"",
+        "choices": [
+          "料理ができるといっても、簡単なものだけだ。",
+          "料理ができるために、簡単なものだけだ。",
+          "料理ができたら、簡単なものだけだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "といっても downplays the prior claim."
+      },
+      {
+        "question": "といっても is used to ___.",
+        "choices": [
+          "qualify / downplay a previous statement",
+          "give a reason",
+          "make a request"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Although I say ~, actually…'."
+      },
+      {
+        "question": "It attaches to ___.",
+        "choices": [
+          "a plain form or noun",
+          "only the て-form",
+          "only the past tense"
+        ],
+        "answerIndex": 0,
+        "explanation": "Plain form + といっても."
+      }
+    ]
+  },
+  {
+    "title": "～から～にかけて (〜kara 〜ni kakete)",
+    "quiz": [
+      {
+        "question": "\"It will rain from tonight through tomorrow morning.\"",
+        "choices": [
+          "今夜から明日の朝にかけて雨が降る。",
+          "今夜から明日の朝までも雨が降る。",
+          "今夜について明日の朝が雨だ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "から〜にかけて = a continuous span."
+      },
+      {
+        "question": "から〜にかけて vs から〜まで:",
+        "choices": [
+          "にかけて = a vaguer, continuous range",
+          "they are identical",
+          "にかけて gives exact endpoints"
+        ],
+        "answerIndex": 0,
+        "explanation": "まで marks a clear endpoint."
+      },
+      {
+        "question": "It connects ___.",
+        "choices": [
+          "two nouns (time or place)",
+          "two verbs",
+          "two adjectives"
+        ],
+        "answerIndex": 0,
+        "explanation": "Noun から Noun にかけて."
+      }
+    ]
+  },
+  {
+    "title": "～たとたん (〜ta totan)",
+    "quiz": [
+      {
+        "question": "\"The moment I opened the door, the cat ran out.\"",
+        "choices": [
+          "ドアを開けたとたん、猫が逃げ出した。",
+          "ドアを開けるとたん、猫が逃げ出した。",
+          "ドアを開けてとたん、猫が逃げ出した。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Past (た) + とたん = 'the moment ~'."
+      },
+      {
+        "question": "たとたん attaches to ___.",
+        "choices": [
+          "the past (た) form",
+          "the dictionary form",
+          "the て-form"
+        ],
+        "answerIndex": 0,
+        "explanation": "Always た + とたん."
+      },
+      {
+        "question": "What nuance does it carry?",
+        "choices": [
+          "a sudden, often unexpected result",
+          "a planned schedule",
+          "a gentle suggestion"
+        ],
+        "answerIndex": 0,
+        "explanation": "Instantaneous, surprising."
+      }
+    ]
+  },
+  {
+    "title": "～せてください (〜sete kudasai)",
+    "quiz": [
+      {
+        "question": "\"Please let me try.\"",
+        "choices": [
+          "やらせてください。",
+          "やってください。",
+          "やりたいです。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Causative + てください = 'let me ~'."
+      },
+      {
+        "question": "(さ)せてください is used to ___.",
+        "choices": [
+          "ask permission to do something",
+          "order someone to do something",
+          "offer to help"
+        ],
+        "answerIndex": 0,
+        "explanation": "Polite request for permission."
+      },
+      {
+        "question": "It is built from ___.",
+        "choices": [
+          "the causative + てください",
+          "the passive + てください",
+          "the potential + てください"
+        ],
+        "answerIndex": 0,
+        "explanation": "やらせて + ください."
+      }
+    ]
+  },
+  {
+    "title": "～かける (〜kakeru)",
+    "quiz": [
+      {
+        "question": "\"He started to say something, then stopped.\"",
+        "choices": [
+          "何か言いかけてやめた。",
+          "何か言ってしまった。",
+          "何か言うことにした。"
+        ],
+        "answerIndex": 0,
+        "explanation": "言いかける = 'start to say'."
+      },
+      {
+        "question": "Verb-stem + かける means ___.",
+        "choices": [
+          "to start to / half-do (not finish)",
+          "to finish completely",
+          "to do for someone"
+        ],
+        "answerIndex": 0,
+        "explanation": "An unfinished, begun action."
+      },
+      {
+        "question": "Its noun form is ___.",
+        "choices": [
+          "かけ (e.g. 食べかけ)",
+          "かかる",
+          "かけて"
+        ],
+        "answerIndex": 0,
+        "explanation": "かけ = 'half-done'."
+      }
+    ]
+  },
+  {
+    "title": "～つつある (〜tsutsu aru)",
+    "quiz": [
+      {
+        "question": "\"The economy is gradually recovering.\"",
+        "choices": [
+          "景気は回復しつつある。",
+          "景気は回復するべきだ。",
+          "景気は回復したばかりだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "つつある = gradual ongoing change."
+      },
+      {
+        "question": "つつある describes ___.",
+        "choices": [
+          "a gradual change in progress",
+          "a finished action",
+          "a habit"
+        ],
+        "answerIndex": 0,
+        "explanation": "Directional, ongoing."
+      },
+      {
+        "question": "Its register is ___.",
+        "choices": [
+          "formal / written",
+          "very casual",
+          "childish"
+        ],
+        "answerIndex": 0,
+        "explanation": "More formal than ている."
+      }
+    ]
+  },
+  {
+    "title": "～ことだ (〜koto da)",
+    "quiz": [
+      {
+        "question": "\"If you want to pass, you should study.\"",
+        "choices": [
+          "合格したいなら、勉強することだ。",
+          "合格したいなら、勉強したことだ。",
+          "合格したいなら、勉強するそうだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ことだ = direct advice ('you should')."
+      },
+      {
+        "question": "ことだ (advice) attaches to ___.",
+        "choices": [
+          "a dictionary or ない form",
+          "a past form",
+          "a noun + の"
+        ],
+        "answerIndex": 0,
+        "explanation": "するこ／しないことだ."
+      },
+      {
+        "question": "ことだ vs べきだ:",
+        "choices": [
+          "ことだ = direct advice for a specific case",
+          "they are identical",
+          "ことだ is more formal"
+        ],
+        "answerIndex": 0,
+        "explanation": "べきだ is a more general 'should'."
+      }
+    ]
+  },
+  {
+    "title": "～にしては (〜ni shite wa)",
+    "quiz": [
+      {
+        "question": "\"For a beginner, he's good.\"",
+        "choices": [
+          "初心者にしては上手だ。",
+          "初心者について上手だ。",
+          "初心者のために上手だ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "にしては = 'for / considering' (unexpected)."
+      },
+      {
+        "question": "にしては expresses ___.",
+        "choices": [
+          "a result contrary to expectation",
+          "a topic",
+          "a purpose"
+        ],
+        "answerIndex": 0,
+        "explanation": "'Considering ~, surprisingly…'."
+      },
+      {
+        "question": "にしては vs について:",
+        "choices": [
+          "にしては = 'considering'; について = 'about'",
+          "they are identical",
+          "について = 'against'"
+        ],
+        "answerIndex": 0,
+        "explanation": "Don't confuse them."
+      }
+    ]
+  },
+  {
+    "title": "ぜんぜん～ (zenzen～)",
+    "quiz": [
+      {
+        "question": "Which sentence says \"I do not understand at all\"?",
+        "choices": [
+          "ぜんぜん分かりません。",
+          "ぜんぜん分かります。",
+          "ぜんぜん分かりましたか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "In standard usage ぜんぜん pairs with a negative. It does not carry the negative itself; it intensifies the ない that follows."
+      },
+      {
+        "question": "Which one means \"I do not like it much\", rather than \"not at all\"?",
+        "choices": [
+          "あまり好きじゃない。",
+          "ぜんぜん好きじゃない。",
+          "ぜんぜん好きだ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "あまり～ない is partial: not very. ぜんぜん～ない is absolute: not at all. Both need a negative, but the degree differs."
+      },
+      {
+        "question": "How should you read ぜんぜん大丈夫です?",
+        "choices": [
+          "Casual affirmative use, common in speech but informal",
+          "A standard polite form, safe in any setting",
+          "Ungrammatical in every register"
+        ],
+        "answerIndex": 0,
+        "explanation": "Affirmative ぜんぜん is everywhere in conversation but still reads as informal. Keep ぜんぜん with a negative in writing, exams and formal speech."
+      }
+    ]
+  },
+  {
+    "title": "なんでも～ (nandemo～)",
+    "quiz": [
+      {
+        "question": "Which sentence means \"I eat anything\"?",
+        "choices": [
+          "なんでも食べます。",
+          "なにも食べます。",
+          "なにか食べます。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なんでも is 何 plus でも: anything at all, with a positive verb. なにか would be 'something' and なにも needs a negative."
+      },
+      {
+        "question": "Which sentence means \"I did not eat anything\"?",
+        "choices": [
+          "なにも食べませんでした。",
+          "なんでも食べませんでした。",
+          "なんでも食べました。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なにも plus a negative gives 'nothing'. The verb ending is what tells なにも and なんでも apart."
+      },
+      {
+        "question": "Someone asks 何が食べたい？ Which reply means \"anything is fine\"?",
+        "choices": [
+          "なんでもいいよ。",
+          "なにもいいよ。",
+          "なんかいいよ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なんでもいい is the fixed way to say you do not mind. Useful, though it can sound unhelpful if you reach for it every time."
+      }
+    ]
+  },
+  {
+    "title": "どうやって～ (douyatte～)",
+    "quiz": [
+      {
+        "question": "Which asks \"how do you get to the station?\"",
+        "choices": [
+          "駅までどうやって行きますか。",
+          "駅までどうして行きますか。",
+          "駅までどうですか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "どうやって asks about method or means. どうして would be asking why you go, which is a different question."
+      },
+      {
+        "question": "Which asks \"how was the film?\"",
+        "choices": [
+          "映画はどうでしたか。",
+          "映画はどうやってでしたか。",
+          "映画はどうしてでしたか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "For impressions and states use plain どう. どうやって is only for method, and does not attach to でした."
+      },
+      {
+        "question": "どうやって asks about which of these?",
+        "choices": [
+          "The method or means",
+          "The reason",
+          "The speaker's opinion"
+        ],
+        "answerIndex": 0,
+        "explanation": "Method. Keep the three apart: どうやって is how, どうして is why, どう is a general how or what is it like."
+      }
+    ]
+  },
+  {
+    "title": "なんで～ (nande～)",
+    "quiz": [
+      {
+        "question": "Which is the most formal way to ask why?",
+        "choices": [
+          "なぜ",
+          "どうして",
+          "なんで"
+        ],
+        "answerIndex": 0,
+        "explanation": "なぜ is formal and mostly written. どうして is neutral and safe almost anywhere. なんで is casual and spoken."
+      },
+      {
+        "question": "Which is a natural casual way to ask \"why didn't you come?\"",
+        "choices": [
+          "なんで来なかったの？",
+          "どうやって来なかったの？",
+          "なにか来なかったの？"
+        ],
+        "answerIndex": 0,
+        "explanation": "なんで is the casual 'why'. どうやって would be asking by what means, which makes no sense with a negative here."
+      },
+      {
+        "question": "You need to ask your manager why a meeting was moved. Which fits best?",
+        "choices": [
+          "どうしてですか。",
+          "なんで？",
+          "なんでよ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なんで is not rude in itself, but a bare なんで can land as accusatory with someone senior. どうして is the safer register."
+      }
+    ]
+  },
+  {
+    "title": "だれ～ (dare～)",
+    "quiz": [
+      {
+        "question": "Which sentence means \"nobody came\"?",
+        "choices": [
+          "だれも来ませんでした。",
+          "だれか来ませんでした。",
+          "だれでも来ませんでした。"
+        ],
+        "answerIndex": 0,
+        "explanation": "だれも plus a negative is 'nobody'. だれか would be 'someone' and だれでも is 'anyone at all'."
+      },
+      {
+        "question": "Which sentence means \"anyone can do it\"?",
+        "choices": [
+          "だれでもできます。",
+          "だれもできます。",
+          "だれかできます。"
+        ],
+        "answerIndex": 0,
+        "explanation": "だれでも is 'anyone, no restriction'. だれも with a positive verb does not work here; it needs a negative."
+      },
+      {
+        "question": "Which asks \"whose umbrella is this?\"",
+        "choices": [
+          "これはだれのかさですか。",
+          "これはだれかさですか。",
+          "これはだれにかさですか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Add の for possession: だれの. The same slot gives だれに (to whom) and だれと (with whom)."
+      }
+    ]
+  },
+  {
+    "title": "だから、～ (dakara、～)",
+    "quiz": [
+      {
+        "question": "Which is the polite equivalent of だから?",
+        "choices": [
+          "ですから",
+          "でしたから",
+          "だからです"
+        ],
+        "answerIndex": 0,
+        "explanation": "ですから is the polite form of the same connective. The logic is identical; only the register changes."
+      },
+      {
+        "question": "Which joins the reason and the result inside a single sentence?",
+        "choices": [
+          "雨だったから行きませんでした。",
+          "雨だった。だから行きませんでした。",
+          "雨だった。行きませんでしたから。"
+        ],
+        "answerIndex": 0,
+        "explanation": "から attaches to the end of the reason clause inside one sentence. だから begins a new sentence carrying the result."
+      },
+      {
+        "question": "What does the clause after だから express?",
+        "choices": [
+          "The result",
+          "The reason",
+          "A contrast"
+        ],
+        "answerIndex": 0,
+        "explanation": "だから introduces the consequence. The reason is what came before it."
+      }
+    ]
+  },
+  {
+    "title": "Verb ようにする (Verb ~you ni suru)",
+    "quiz": [
+      {
+        "question": "Which means \"I try to exercise every day\"?",
+        "choices": [
+          "毎日運動するようにしています。",
+          "毎日運動するようになりました。",
+          "毎日運動することにしました。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ようにする is the ongoing effort. ようになる would be a change that happened to you, and ことにする a one-time decision."
+      },
+      {
+        "question": "Which means \"I have become able to speak Japanese\"?",
+        "choices": [
+          "日本語が話せるようになりました。",
+          "日本語が話せるようにしました。",
+          "日本語を話すことにしました。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ようになる marks the change of state. する is the effort you make, なる is the result you reach."
+      },
+      {
+        "question": "Which means \"please try not to be late\"?",
+        "choices": [
+          "遅れないようにしてください。",
+          "遅れるようにしてください。",
+          "遅れないようになってください。"
+        ],
+        "answerIndex": 0,
+        "explanation": "The plain negative plus ようにする gives 'try not to'. It is a common and reasonably polite way to ask someone to avoid something."
+      }
+    ]
+  },
+  {
+    "title": "なにか～ (nanika～)",
+    "quiz": [
+      {
+        "question": "Which asks \"do you have any questions?\"",
+        "choices": [
+          "なにか質問はありますか。",
+          "なにが質問はありますか。",
+          "なにも質問はありますか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なにか leaves the thing open: any question at all. なにが would ask which specific thing, and なにも needs a negative."
+      },
+      {
+        "question": "Which means \"I did not eat anything\"?",
+        "choices": [
+          "なにも食べませんでした。",
+          "なにか食べませんでした。",
+          "なんでも食べませんでした。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なにも plus a negative is 'nothing'. なにか is positive or interrogative."
+      },
+      {
+        "question": "Which is more natural in everyday speech?",
+        "choices": [
+          "なにか食べる？",
+          "なにかを食べる？",
+          "なにかが食べる？"
+        ],
+        "answerIndex": 0,
+        "explanation": "The particle is routinely dropped after なにか and だれか. Including を is not wrong, just heavier."
+      }
+    ]
+  },
+  {
+    "title": "Verb たほうがいい (〜ta hou ga ii)",
+    "quiz": [
+      {
+        "question": "Which is the standard way to say \"you should rest\"?",
+        "choices": [
+          "休んだほうがいいですよ。",
+          "休んでほうがいいですよ。",
+          "休むだほうがいいですよ。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Advice takes the plain past た form even though nothing is in the past: 休んだほうがいい."
+      },
+      {
+        "question": "Which means \"you had better not drink that\"?",
+        "choices": [
+          "飲まないほうがいいです。",
+          "飲まなかったほうがいいです。",
+          "飲まないたほうがいいです。"
+        ],
+        "answerIndex": 0,
+        "explanation": "The negative flips back to plain ない, not なかった. Positive advice uses た, negative advice uses ない."
+      },
+      {
+        "question": "Why does this pattern use the past た form?",
+        "choices": [
+          "It is a fixed form for advice, not a past tense",
+          "Because the action already happened",
+          "Because it makes the sentence polite"
+        ],
+        "answerIndex": 0,
+        "explanation": "It is simply how the pattern is built. The dictionary form does occur, but it reads as a general comparison rather than advice to the listener."
+      }
+    ]
+  },
+  {
+    "title": "ですから～ (desu kara)",
+    "quiz": [
+      {
+        "question": "Which fits a polite announcement: \"It is raining, so we are cancelling\"?",
+        "choices": [
+          "雨です。ですから中止します。",
+          "雨です。だから中止します。",
+          "雨です。でも中止します。"
+        ],
+        "answerIndex": 0,
+        "explanation": "ですから keeps the register consistent with 雨です. だから is not wrong, but it drops into plain form mid-announcement."
+      },
+      {
+        "question": "Which is the softest choice for a business email?",
+        "choices": [
+          "ですので",
+          "ですから",
+          "だから"
+        ],
+        "answerIndex": 0,
+        "explanation": "ですので is softer and slightly more formal, which is why it is the default in business writing. ですから can sound assertive."
+      },
+      {
+        "question": "What does the clause after ですから express?",
+        "choices": [
+          "The result",
+          "The reason",
+          "A condition"
+        ],
+        "answerIndex": 0,
+        "explanation": "Like だから, ですから introduces the consequence of a reason already stated."
+      }
+    ]
+  },
+  {
+    "title": "～しかない (〜shika nai)",
+    "quiz": [
+      {
+        "question": "Which means \"I only have a thousand yen\"?",
+        "choices": [
+          "千円しかありません。",
+          "千円しかあります。",
+          "千円だけありません。"
+        ],
+        "answerIndex": 0,
+        "explanation": "しか is grammatically negative and always needs a negative predicate. There is no ～しかある."
+      },
+      {
+        "question": "Which means \"we have no choice but to wait\"?",
+        "choices": [
+          "待つしかない。",
+          "待ったしかない。",
+          "待つしかある。"
+        ],
+        "answerIndex": 0,
+        "explanation": "Dictionary form plus しかない gives 'no choice but to'. The verb stays in plain non-past."
+      },
+      {
+        "question": "How does しか～ない differ from だけ?",
+        "choices": [
+          "しか～ない adds a sense that it is not enough",
+          "They are interchangeable",
+          "だけ is the negative one"
+        ],
+        "answerIndex": 0,
+        "explanation": "だけ is neutral about the amount. しか～ない carries the speaker's feeling of shortage or regret."
+      }
+    ]
+  },
+  {
+    "title": "だけど (dakedo)",
+    "quiz": [
+      {
+        "question": "Which is the most formal way to say \"but\"?",
+        "choices": [
+          "しかし",
+          "だけど",
+          "でも"
+        ],
+        "answerIndex": 0,
+        "explanation": "しかし is formal and mostly written. でも and だけど are casual and spoken."
+      },
+      {
+        "question": "Which is correct for \"it is expensive, but I will buy it\"?",
+        "choices": [
+          "高いけど買う。",
+          "高いだが買う。",
+          "高いでも買う。"
+        ],
+        "answerIndex": 0,
+        "explanation": "けど attaches directly to a plain-form clause. でも normally starts a new sentence rather than joining one."
+      },
+      {
+        "question": "Which is the polite version of だけど?",
+        "choices": [
+          "ですけど",
+          "だけどです",
+          "だけども"
+        ],
+        "answerIndex": 0,
+        "explanation": "ですけど and ですが are the polite equivalents. だけど itself stays plain form."
+      }
+    ]
+  },
+  {
+    "title": "～なんと 言いますか。 (〜nan to iimasu ka.)",
+    "quiz": [
+      {
+        "question": "Which asks \"what is this called in Japanese?\"",
+        "choices": [
+          "これは日本語でなんと言いますか。",
+          "これは日本語でなにを言いますか。",
+          "これは日本語でだれと言いますか。"
+        ],
+        "answerIndex": 0,
+        "explanation": "なんと言いますか asks for the word itself. なにを言いますか would be asking what someone is going to say."
+      },
+      {
+        "question": "Which is the casual version of なんと言いますか?",
+        "choices": [
+          "なんて言うの？",
+          "なんと言いますのか？",
+          "なんとか言う？"
+        ],
+        "answerIndex": 0,
+        "explanation": "なんて言うの is the everyday spoken form. The ～と言う core stays the same across registers."
+      },
+      {
+        "question": "Dropped mid-sentence with a pause, what does なんと言いますか do?",
+        "choices": [
+          "Fills time while the speaker searches for the right wording",
+          "Asks the listener to repeat themselves",
+          "Apologises for an error"
+        ],
+        "answerIndex": 0,
+        "explanation": "It works like English 'how shall I put it'. Recognising it as a filler matters as much as using it as a question."
+      }
+    ]
+  }
+]

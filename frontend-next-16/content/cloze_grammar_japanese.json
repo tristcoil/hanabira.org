@@ -1,0 +1,333 @@
+[
+  {
+    "title": "～について (〜ni tsuite)",
+    "cloze": [
+      {
+        "sentence": "日本の歴史＿＿＿話しましょう。",
+        "answers": [
+          "について"
+        ],
+        "translation": "Let's talk about Japanese history."
+      },
+      {
+        "sentence": "その映画＿＿＿どう思う？",
+        "answers": [
+          "について"
+        ],
+        "translation": "What do you think about that movie?"
+      }
+    ]
+  },
+  {
+    "title": "Verb ようになる (〜you ni naru)",
+    "cloze": [
+      {
+        "sentence": "練習して、日本語が話せる＿＿＿。",
+        "answers": [
+          "ようになった",
+          "ようになりました"
+        ],
+        "translation": "After practising, I became able to speak Japanese."
+      },
+      {
+        "sentence": "最近、毎朝走る＿＿＿。",
+        "answers": [
+          "ようになった"
+        ],
+        "translation": "Lately I've started running every morning."
+      }
+    ]
+  },
+  {
+    "title": "Verb てしまう (〜te shimau)",
+    "cloze": [
+      {
+        "sentence": "財布を忘れ＿＿＿。",
+        "answers": [
+          "てしまった",
+          "ちゃった"
+        ],
+        "translation": "I went and forgot my wallet."
+      },
+      {
+        "sentence": "宿題を全部やっ＿＿＿。",
+        "answers": [
+          "てしまった",
+          "ちゃった"
+        ],
+        "translation": "I finished all my homework."
+      }
+    ]
+  },
+  {
+    "title": "～わけではない (〜wake dewa nai)",
+    "cloze": [
+      {
+        "sentence": "嫌いな＿＿＿が、あまり食べない。",
+        "answers": [
+          "わけではない"
+        ],
+        "translation": "It's not that I dislike it, but I don't eat much."
+      },
+      {
+        "sentence": "お金が全てという＿＿＿。",
+        "answers": [
+          "わけではない"
+        ],
+        "translation": "It's not as if money is everything."
+      }
+    ]
+  },
+  {
+    "title": "～せいで (〜sei de)",
+    "cloze": [
+      {
+        "sentence": "雨＿＿＿、試合が中止になった。",
+        "answers": [
+          "のせいで"
+        ],
+        "translation": "Because of the rain, the match was cancelled."
+      },
+      {
+        "sentence": "彼＿＿＿、計画が失敗した。",
+        "answers": [
+          "のせいで"
+        ],
+        "translation": "Because of him, the plan failed."
+      }
+    ]
+  },
+  {
+    "title": "～ばかり (〜bakari)",
+    "cloze": [
+      {
+        "sentence": "弟はゲーム＿＿＿している。",
+        "answers": [
+          "ばかり"
+        ],
+        "translation": "My brother does nothing but play games."
+      },
+      {
+        "sentence": "ご飯を食べた＿＿＿だ。",
+        "answers": [
+          "ばかり"
+        ],
+        "translation": "I just ate (a moment ago)."
+      }
+    ]
+  },
+  {
+    "title": "Verb た あとで (ta ato de)",
+    "cloze": [
+      {
+        "sentence": "宿題をし＿＿＿、テレビを見た。",
+        "answers": [
+          "たあとで",
+          "たあと"
+        ],
+        "translation": "After doing my homework, I watched TV."
+      },
+      {
+        "sentence": "食事＿＿＿、散歩しましょう。",
+        "answers": [
+          "のあとで",
+          "のあと"
+        ],
+        "translation": "After the meal, let's take a walk."
+      }
+    ]
+  },
+  {
+    "title": "～ないといけない (〜nai to ikenai)",
+    "cloze": [
+      {
+        "sentence": "もう行か＿＿＿。",
+        "answers": [
+          "ないといけない",
+          "なきゃ",
+          "なきゃいけない"
+        ],
+        "translation": "I have to go now."
+      },
+      {
+        "sentence": "明日は早く起き＿＿＿。",
+        "answers": [
+          "ないといけない",
+          "なきゃ"
+        ],
+        "translation": "I have to get up early tomorrow."
+      }
+    ]
+  },
+  {
+    "title": "～ないこともない (〜nai koto mo nai)",
+    "cloze": [
+      {
+        "sentence": "やろうと思えば、でき＿＿＿。",
+        "answers": [
+          "ないこともない"
+        ],
+        "translation": "If I set my mind to it, it's not impossible."
+      }
+    ]
+  },
+  {
+    "title": "～なきゃいけない (〜nakya ikenai)",
+    "cloze": [
+      {
+        "sentence": "もう寝＿＿＿。",
+        "answers": [
+          "なきゃ",
+          "なきゃいけない"
+        ],
+        "translation": "I have to sleep now."
+      }
+    ]
+  },
+  {
+    "title": "～ように言う (〜you ni iu)",
+    "cloze": [
+      {
+        "sentence": "医者は、お酒をやめる＿＿＿言った。",
+        "answers": [
+          "ように"
+        ],
+        "translation": "The doctor told me to stop drinking."
+      }
+    ]
+  },
+  {
+    "title": "～ますように (〜masu you ni)",
+    "cloze": [
+      {
+        "sentence": "試験に合格し＿＿＿。",
+        "answers": [
+          "ますように"
+        ],
+        "translation": "I hope I pass the exam."
+      }
+    ]
+  },
+  {
+    "title": "～からです (〜kara desu)",
+    "cloze": [
+      {
+        "sentence": "遅刻したのは、電車が遅れた＿＿＿。",
+        "answers": [
+          "からです",
+          "からだ"
+        ],
+        "translation": "The reason I was late is that the train was delayed."
+      }
+    ]
+  },
+  {
+    "title": "～に対して (〜ni taishite)",
+    "cloze": [
+      {
+        "sentence": "お客様＿＿＿、丁寧な言葉を使う。",
+        "answers": [
+          "に対して"
+        ],
+        "translation": "Toward customers, we use polite language."
+      }
+    ]
+  },
+  {
+    "title": "～たびに (〜tabi ni)",
+    "cloze": [
+      {
+        "sentence": "国に帰る＿＿＿、お土産を買う。",
+        "answers": [
+          "たびに"
+        ],
+        "translation": "Every time I go home, I buy souvenirs."
+      }
+    ]
+  },
+  {
+    "title": "～かわりに (〜kawari ni)",
+    "cloze": [
+      {
+        "sentence": "肉の＿＿＿、魚を食べた。",
+        "answers": [
+          "かわりに"
+        ],
+        "translation": "Instead of meat, I ate fish."
+      }
+    ]
+  },
+  {
+    "title": "～ばよかった (〜ba yokatta)",
+    "cloze": [
+      {
+        "sentence": "もっと早く家を出れ＿＿＿。",
+        "answers": [
+          "ばよかった"
+        ],
+        "translation": "I should have left home earlier."
+      }
+    ]
+  },
+  {
+    "title": "～くせに (〜kuse ni)",
+    "cloze": [
+      {
+        "sentence": "知っている＿＿＿、教えてくれない。",
+        "answers": [
+          "くせに"
+        ],
+        "translation": "Even though he knows, he won't tell me."
+      }
+    ]
+  },
+  {
+    "title": "～たとたん (〜ta totan)",
+    "cloze": [
+      {
+        "sentence": "立ち上がっ＿＿＿、めまいがした。",
+        "answers": [
+          "たとたん",
+          "たとたんに"
+        ],
+        "translation": "The moment I stood up, I felt dizzy."
+      }
+    ]
+  },
+  {
+    "title": "～せてください (〜sete kudasai)",
+    "cloze": [
+      {
+        "sentence": "少し休ま＿＿＿。",
+        "answers": [
+          "せてください"
+        ],
+        "translation": "Please let me rest a little."
+      }
+    ]
+  },
+  {
+    "title": "～つつある (〜tsutsu aru)",
+    "cloze": [
+      {
+        "sentence": "景気は回復し＿＿＿。",
+        "answers": [
+          "つつある"
+        ],
+        "translation": "The economy is gradually recovering."
+      }
+    ]
+  },
+  {
+    "title": "～にしては (〜ni shite wa)",
+    "cloze": [
+      {
+        "sentence": "冬＿＿＿、暖かい。",
+        "answers": [
+          "にしては"
+        ],
+        "translation": "For winter, it's warm."
+      }
+    ]
+  }
+]

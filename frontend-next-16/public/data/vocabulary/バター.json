@@ -1,0 +1,74 @@
+{
+  "word": "バター",
+  "reading": "バター",
+  "english": "butter",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_バター.mp3",
+  "jmdict": {
+    "original": "バター",
+    "hiragana": "バター",
+    "englishTranslations": [
+      "butter"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "パンにバターを塗って朝ごはんを食べました。",
+      "romaji": "Pan ni bataa o nutte asagohan o tabemashita.",
+      "english": "I spread butter on the bread and had breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "バター",
+    "meaning": "butter",
+    "readings": [
+      "バター"
+    ],
+    "children": [
+      {
+        "word": "ジャム",
+        "readings": [
+          "ジャム"
+        ],
+        "meaning": "jam",
+        "usage": "Another spread for bread",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "バター",
+    "meaning": "butter",
+    "readings": [
+      "バター"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "バター",
+    "meaning": "butter",
+    "readings": [
+      "バター"
+    ],
+    "children": [
+      {
+        "word": "パンにバターを塗る",
+        "readings": [
+          "パンにバターをぬる"
+        ],
+        "meaning": "to butter bread",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:09:53.279Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

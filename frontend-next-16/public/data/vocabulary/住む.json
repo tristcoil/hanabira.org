@@ -1,0 +1,232 @@
+{
+  "word": "住む",
+  "reading": "すむ",
+  "english": "to live, to reside",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_住む.mp3",
+  "jmdict": {
+    "original": "住む",
+    "hiragana": "すむ",
+    "englishTranslations": [
+      "to live, to reside"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "住",
+      "meanings": [
+        "dwell",
+        "reside",
+        "live",
+        "inhabit"
+      ],
+      "onReadings": [
+        "ジュウ",
+        "ヂュウ",
+        "チュウ"
+      ],
+      "kunReadings": [
+        "す.む",
+        "す.まう",
+        "-ず.まい"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は東京に住むことを決めました。",
+      "romaji": "Kare wa Tōkyō ni sumu koto o kimemashita.",
+      "english": "He decided to live in Tokyo."
+    }
+  ],
+  "synonyms": {
+    "word": "住む",
+    "meaning": "to live, to reside",
+    "readings": [
+      "すむ"
+    ],
+    "children": [
+      {
+        "word": "暮らす",
+        "readings": [
+          "くらす"
+        ],
+        "meaning": "to live, to get by",
+        "usage": "About daily life; 住む is about where you live",
+        "children": []
+      },
+      {
+        "word": "生きる",
+        "readings": [
+          "いきる"
+        ],
+        "meaning": "to be alive",
+        "usage": "Being alive, not residing",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "住む",
+    "meaning": "to live, to reside",
+    "readings": [
+      "すむ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "住む",
+    "readings": [
+      "すむ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "住みます",
+        "readings": [
+          "すみます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "住みました",
+            "readings": [
+              "すみました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "住みません",
+            "readings": [
+              "すみません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "住みませんでした",
+            "readings": [
+              "すみませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "住む",
+        "readings": [
+          "すむ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "住んだ",
+            "readings": [
+              "すんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "住まない",
+            "readings": [
+              "すまない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "住まなかった",
+            "readings": [
+              "すまなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "住んで",
+        "readings": [
+          "すんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "住んでいる",
+            "readings": [
+              "すんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "住める",
+        "readings": [
+          "すめる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "住もう",
+        "readings": [
+          "すもう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "住めば",
+        "readings": [
+          "すめば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "住む",
+    "meaning": "to live, to reside",
+    "readings": [
+      "すむ"
+    ],
+    "children": [
+      {
+        "word": "東京に住む",
+        "readings": [
+          "とうきょうにすむ"
+        ],
+        "meaning": "to live in Tokyo",
+        "children": []
+      },
+      {
+        "word": "住んでいる",
+        "readings": [
+          "すんでいる"
+        ],
+        "meaning": "to be living (somewhere)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:17:23.251Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

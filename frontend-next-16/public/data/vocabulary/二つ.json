@@ -1,0 +1,104 @@
+{
+  "word": "二つ",
+  "reading": "ふたつ",
+  "english": "two (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_二つ.mp3",
+  "jmdict": {
+    "original": "二つ",
+    "hiragana": "ふたつ",
+    "englishTranslations": [
+      "two (things)",
+      "two years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "二",
+      "meanings": [
+        "two",
+        "two radical (no. 7)"
+      ],
+      "onReadings": [
+        "ニ",
+        "ジ"
+      ],
+      "kunReadings": [
+        "ふた",
+        "ふた.つ",
+        "ふたたび"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は二つのリンゴを買いました。",
+      "romaji": "Watashi wa futatsu no ringo o kaimashita.",
+      "english": "I bought two apples."
+    }
+  ],
+  "synonyms": {
+    "word": "二つ",
+    "meaning": "two (things)",
+    "readings": [
+      "ふたつ"
+    ],
+    "children": [
+      {
+        "word": "二個",
+        "readings": [
+          "にこ"
+        ],
+        "meaning": "two (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "二つ",
+    "meaning": "two (things)",
+    "readings": [
+      "ふたつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "二つ",
+    "meaning": "two (things)",
+    "readings": [
+      "ふたつ"
+    ],
+    "children": [
+      {
+        "word": "二つください",
+        "readings": [
+          "ふたつください"
+        ],
+        "meaning": "two, please",
+        "children": []
+      },
+      {
+        "word": "二つ目",
+        "readings": [
+          "ふたつめ"
+        ],
+        "meaning": "the second",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:39:14.472Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

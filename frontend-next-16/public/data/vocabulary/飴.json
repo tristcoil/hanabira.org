@@ -1,0 +1,104 @@
+{
+  "word": "飴",
+  "reading": "あめ",
+  "english": "candy, hard sweets",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_飴.mp3",
+  "jmdict": {
+    "original": "飴",
+    "hiragana": "あめ",
+    "englishTranslations": [
+      "candy, hard sweets"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "飴",
+      "meanings": [
+        "rice jelly",
+        "candy"
+      ],
+      "onReadings": [
+        "イ",
+        "シ"
+      ],
+      "kunReadings": [
+        "あめ",
+        "やしな.う"
+      ],
+      "strokeCount": [
+        "13",
+        "14"
+      ]
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "子供が飴を手に持って笑っています。",
+      "romaji": "Kodomo ga ame o te ni motte waratteimasu.",
+      "english": "The child is holding candy in their hand and smiling."
+    }
+  ],
+  "synonyms": {
+    "word": "飴",
+    "meaning": "candy, hard sweets",
+    "readings": [
+      "あめ"
+    ],
+    "children": [
+      {
+        "word": "お菓子",
+        "readings": [
+          "おかし"
+        ],
+        "meaning": "sweets, snacks",
+        "usage": "Sweets in general",
+        "children": []
+      },
+      {
+        "word": "ガム",
+        "readings": [
+          "ガム"
+        ],
+        "meaning": "chewing gum",
+        "usage": "Chewed, not sucked",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "飴",
+    "meaning": "candy, hard sweets",
+    "readings": [
+      "あめ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "飴",
+    "meaning": "candy, hard sweets",
+    "readings": [
+      "あめ"
+    ],
+    "children": [
+      {
+        "word": "飴をなめる",
+        "readings": [
+          "あめをなめる"
+        ],
+        "meaning": "to suck on a candy",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:02:34.903Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,119 @@
+{
+  "word": "男",
+  "reading": "おとこ",
+  "english": "man, male",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_男.mp3",
+  "jmdict": {
+    "original": "男",
+    "hiragana": "おとこ",
+    "englishTranslations": [
+      "man, male"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "男",
+      "meanings": [
+        "male"
+      ],
+      "onReadings": [
+        "ダン",
+        "ナン"
+      ],
+      "kunReadings": [
+        "おとこ",
+        "お"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "部屋に男の人が三人います。",
+      "romaji": "Heya ni otoko no hito ga sannin imasu.",
+      "english": "There are three men in the room."
+    }
+  ],
+  "synonyms": {
+    "word": "男",
+    "meaning": "man, male",
+    "readings": [
+      "おとこ"
+    ],
+    "children": [
+      {
+        "word": "男の人",
+        "readings": [
+          "おとこのひと"
+        ],
+        "meaning": "man",
+        "usage": "The polite everyday way; 男 alone can sound blunt",
+        "children": []
+      },
+      {
+        "word": "男性",
+        "readings": [
+          "だんせい"
+        ],
+        "meaning": "man",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "男",
+    "meaning": "man, male",
+    "readings": [
+      "おとこ"
+    ],
+    "children": [
+      {
+        "word": "女",
+        "readings": [
+          "おんな"
+        ],
+        "meaning": "woman",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "男",
+    "meaning": "man, male",
+    "readings": [
+      "おとこ"
+    ],
+    "children": [
+      {
+        "word": "男の人",
+        "readings": [
+          "おとこのひと"
+        ],
+        "meaning": "a man",
+        "children": []
+      },
+      {
+        "word": "男の子",
+        "readings": [
+          "おとこのこ"
+        ],
+        "meaning": "a boy",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:54:53.716Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

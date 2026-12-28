@@ -1,0 +1,101 @@
+{
+  "word": "ほんとう",
+  "reading": "ほんとう",
+  "english": "truth, reality",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ほんとう.mp3",
+  "jmdict": {
+    "original": "本当",
+    "hiragana": "ほんとう",
+    "englishTranslations": [
+      "truth, reality",
+      "real, true"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼の話はほんとうに面白かったです。",
+      "romaji": "Kare no hanashi wa hontou ni omoshirokatta desu.",
+      "english": "His story was really interesting."
+    }
+  ],
+  "synonyms": {
+    "word": "ほんとう",
+    "meaning": "truth, reality",
+    "readings": [
+      "ほんとう"
+    ],
+    "children": [
+      {
+        "word": "ほんと",
+        "readings": [
+          "ほんと"
+        ],
+        "meaning": "really",
+        "usage": "Casual spoken form",
+        "children": []
+      },
+      {
+        "word": "事実",
+        "readings": [
+          "じじつ"
+        ],
+        "meaning": "fact",
+        "usage": "Formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ほんとう",
+    "meaning": "truth, reality",
+    "readings": [
+      "ほんとう"
+    ],
+    "children": [
+      {
+        "word": "うそ",
+        "readings": [
+          "うそ"
+        ],
+        "meaning": "lie",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "ほんとう",
+    "meaning": "truth, reality",
+    "readings": [
+      "ほんとう"
+    ],
+    "children": [
+      {
+        "word": "ほんとうに",
+        "readings": [
+          "ほんとうに"
+        ],
+        "meaning": "really, truly",
+        "children": []
+      },
+      {
+        "word": "ほんとうの話",
+        "readings": [
+          "ほんとうのはなし"
+        ],
+        "meaning": "a true story",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:57:47.466Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

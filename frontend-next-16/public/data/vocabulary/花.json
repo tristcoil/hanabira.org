@@ -1,0 +1,109 @@
+{
+  "word": "花",
+  "reading": "はな",
+  "english": "flower, blossom",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_花.mp3",
+  "jmdict": {
+    "original": "花",
+    "hiragana": "はな",
+    "englishTranslations": [
+      "flower, blossom"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "花",
+      "meanings": [
+        "flower"
+      ],
+      "onReadings": [
+        "カ",
+        "ケ"
+      ],
+      "kunReadings": [
+        "はな"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園で美しい花がたくさん咲いています。",
+      "romaji": "Kouen de utsukushii hana ga takusan saiteimasu.",
+      "english": "Many beautiful flowers are blooming in the park."
+    }
+  ],
+  "synonyms": {
+    "word": "花",
+    "meaning": "flower, blossom",
+    "readings": [
+      "はな"
+    ],
+    "children": [
+      {
+        "word": "桜",
+        "readings": [
+          "さくら"
+        ],
+        "meaning": "cherry blossom",
+        "usage": "Japan's best-loved flower",
+        "children": []
+      },
+      {
+        "word": "花見",
+        "readings": [
+          "はなみ"
+        ],
+        "meaning": "flower viewing",
+        "usage": "Picnicking under cherry blossoms",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "花",
+    "meaning": "flower, blossom",
+    "readings": [
+      "はな"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "花",
+    "meaning": "flower, blossom",
+    "readings": [
+      "はな"
+    ],
+    "children": [
+      {
+        "word": "花が咲く",
+        "readings": [
+          "はながさく"
+        ],
+        "meaning": "flowers bloom",
+        "children": []
+      },
+      {
+        "word": "花を買う",
+        "readings": [
+          "はなをかう"
+        ],
+        "meaning": "to buy flowers",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:13:17.452Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "word": "そっち",
+  "reading": "そっち",
+  "english": "that way, there (casual)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_そっち.mp3",
+  "jmdict": {
+    "original": "そっち",
+    "hiragana": "そっち",
+    "englishTranslations": [
+      "that way, there (casual)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "そっちに行くのは危ないですから、注意して。",
+      "romaji": "Sotchi ni iku no wa abunai desu kara, chūi shite.",
+      "english": "It's dangerous to go over there, so be careful."
+    }
+  ],
+  "synonyms": {
+    "word": "そっち",
+    "meaning": "that way, there (casual)",
+    "readings": [
+      "そっち"
+    ],
+    "children": [
+      {
+        "word": "そちら",
+        "readings": [
+          "そちら"
+        ],
+        "meaning": "that way",
+        "usage": "Polite form of そっち",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "そっち",
+    "meaning": "that way, there (casual)",
+    "readings": [
+      "そっち"
+    ],
+    "children": [
+      {
+        "word": "こっち",
+        "readings": [
+          "こっち"
+        ],
+        "meaning": "this way",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "そっち",
+    "meaning": "that way, there (casual)",
+    "readings": [
+      "そっち"
+    ],
+    "children": [
+      {
+        "word": "そっちに行く",
+        "readings": [
+          "そっちにいく"
+        ],
+        "meaning": "to go that way",
+        "children": []
+      },
+      {
+        "word": "そっちの方",
+        "readings": [
+          "そっちのほう"
+        ],
+        "meaning": "that one, that side",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:31:12.320Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

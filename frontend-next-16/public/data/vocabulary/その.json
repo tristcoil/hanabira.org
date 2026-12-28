@@ -1,0 +1,109 @@
+{
+  "word": "その",
+  "reading": "その",
+  "english": "that (near the listener)",
+  "wordType": "Pre-noun adjectival",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_その.mp3",
+  "jmdict": {
+    "original": "その",
+    "hiragana": "その",
+    "englishTranslations": [
+      "that (near the listener)",
+      "the ~ (just mentioned)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "その本はとても面白いので読みたいです。",
+      "romaji": "Sono hon wa totemo omoshiroi node naku no tai desu.",
+      "english": "That book is very interesting, so I want to read it."
+    }
+  ],
+  "synonyms": {
+    "word": "その",
+    "meaning": "that (near the listener)",
+    "readings": [
+      "その"
+    ],
+    "children": [
+      {
+        "word": "それ",
+        "readings": [
+          "それ"
+        ],
+        "meaning": "that one",
+        "usage": "Stands alone; その needs a noun after it",
+        "children": []
+      },
+      {
+        "word": "あの",
+        "readings": [
+          "あの"
+        ],
+        "meaning": "that ~ over there",
+        "usage": "Away from both speaker and listener",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "その",
+    "meaning": "that (near the listener)",
+    "readings": [
+      "その"
+    ],
+    "children": [
+      {
+        "word": "この",
+        "readings": [
+          "この"
+        ],
+        "meaning": "this",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "その",
+    "meaning": "that (near the listener)",
+    "readings": [
+      "その"
+    ],
+    "children": [
+      {
+        "word": "その後",
+        "readings": [
+          "そのあと"
+        ],
+        "meaning": "after that",
+        "children": []
+      },
+      {
+        "word": "その時",
+        "readings": [
+          "そのとき"
+        ],
+        "meaning": "at that time",
+        "children": []
+      },
+      {
+        "word": "その日",
+        "readings": [
+          "そのひ"
+        ],
+        "meaning": "that day",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:32:28.272Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

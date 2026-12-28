@@ -1,0 +1,122 @@
+{
+  "word": "小さい",
+  "reading": "ちいさい",
+  "english": "small, little",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_小さい.mp3",
+  "jmdict": {
+    "original": "小さい",
+    "hiragana": "ちいさい",
+    "englishTranslations": [
+      "small, little",
+      "young (children)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "小",
+      "meanings": [
+        "little",
+        "small"
+      ],
+      "onReadings": [
+        "ショウ"
+      ],
+      "kunReadings": [
+        "ちい.さい",
+        "こ-",
+        "お-",
+        "さ-"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この犬はとても小さいですが、とても元気です。",
+      "romaji": "Kono inu wa totemo chiisai desu ga, totemo genki desu.",
+      "english": "This dog is very small, but very energetic."
+    }
+  ],
+  "synonyms": {
+    "word": "小さい",
+    "meaning": "small, little",
+    "readings": [
+      "ちいさい"
+    ],
+    "children": [
+      {
+        "word": "小さな",
+        "readings": [
+          "ちいさな"
+        ],
+        "meaning": "small",
+        "usage": "Only before a noun",
+        "children": []
+      },
+      {
+        "word": "狭い",
+        "readings": [
+          "せまい"
+        ],
+        "meaning": "narrow, cramped",
+        "usage": "Area, not size",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "小さい",
+    "meaning": "small, little",
+    "readings": [
+      "ちいさい"
+    ],
+    "children": [
+      {
+        "word": "大きい",
+        "readings": [
+          "おおきい"
+        ],
+        "meaning": "big",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "小さい",
+    "meaning": "small, little",
+    "readings": [
+      "ちいさい"
+    ],
+    "children": [
+      {
+        "word": "小さい声",
+        "readings": [
+          "ちいさいこえ"
+        ],
+        "meaning": "a quiet voice",
+        "children": []
+      },
+      {
+        "word": "小さいころ",
+        "readings": [
+          "ちいさいころ"
+        ],
+        "meaning": "when I was little",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:51:30.806Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

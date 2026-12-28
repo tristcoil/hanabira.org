@@ -1,0 +1,101 @@
+{
+  "word": "おもしろい",
+  "reading": "おもしろい",
+  "english": "interesting",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_おもしろい.mp3",
+  "jmdict": {
+    "original": "面白い",
+    "hiragana": "おもしろい",
+    "englishTranslations": [
+      "interesting",
+      "funny, amusing"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この映画は本当におもしろいと思います。",
+      "romaji": "Kono eiga wa hontō ni omoshiroi to omoimasu.",
+      "english": "I think this movie is really interesting."
+    }
+  ],
+  "synonyms": {
+    "word": "おもしろい",
+    "meaning": "interesting",
+    "readings": [
+      "おもしろい"
+    ],
+    "children": [
+      {
+        "word": "楽しい",
+        "readings": [
+          "たのしい"
+        ],
+        "meaning": "fun, enjoyable",
+        "usage": "About your own enjoyment; おもしろい is about the thing itself",
+        "children": []
+      },
+      {
+        "word": "興味深い",
+        "readings": [
+          "きょうみぶかい"
+        ],
+        "meaning": "intriguing",
+        "usage": "Formal and intellectual, never 'funny'",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "おもしろい",
+    "meaning": "interesting",
+    "readings": [
+      "おもしろい"
+    ],
+    "children": [
+      {
+        "word": "つまらない",
+        "readings": [
+          "つまらない"
+        ],
+        "meaning": "boring",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "おもしろい",
+    "meaning": "interesting",
+    "readings": [
+      "おもしろい"
+    ],
+    "children": [
+      {
+        "word": "おもしろい本",
+        "readings": [
+          "おもしろいほん"
+        ],
+        "meaning": "an interesting book",
+        "children": []
+      },
+      {
+        "word": "おもしろい人",
+        "readings": [
+          "おもしろいひと"
+        ],
+        "meaning": "a funny person",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:05:51.073Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

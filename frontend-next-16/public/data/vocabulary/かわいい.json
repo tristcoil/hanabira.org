@@ -1,0 +1,82 @@
+{
+  "word": "かわいい",
+  "reading": "かわいい",
+  "english": "cute, adorable",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_かわいい.mp3",
+  "jmdict": {
+    "original": "可愛い",
+    "hiragana": "かわいい",
+    "englishTranslations": [
+      "cute, adorable"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この犬は本当にかわいいですね。",
+      "romaji": "Kono inu wa hontou ni kawaii desu ne.",
+      "english": "This dog is really cute, isn't it?"
+    }
+  ],
+  "synonyms": {
+    "word": "かわいい",
+    "meaning": "cute, adorable",
+    "readings": [
+      "かわいい"
+    ],
+    "children": [
+      {
+        "word": "きれい",
+        "readings": [
+          "きれい"
+        ],
+        "meaning": "pretty, beautiful",
+        "usage": "Beauty; かわいい is charm and sweetness",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "かわいい",
+    "meaning": "cute, adorable",
+    "readings": [
+      "かわいい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "かわいい",
+    "meaning": "cute, adorable",
+    "readings": [
+      "かわいい"
+    ],
+    "children": [
+      {
+        "word": "かわいい犬",
+        "readings": [
+          "かわいいいぬ"
+        ],
+        "meaning": "a cute dog",
+        "children": []
+      },
+      {
+        "word": "かわいい服",
+        "readings": [
+          "かわいいふく"
+        ],
+        "meaning": "cute clothes",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:35:46.787Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

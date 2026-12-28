@@ -1,0 +1,125 @@
+{
+  "word": "難しい",
+  "reading": "むずかしい",
+  "english": "difficult, hard",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_難しい.mp3",
+  "jmdict": {
+    "original": "難しい",
+    "hiragana": "むずかしい",
+    "englishTranslations": [
+      "difficult, hard"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "難",
+      "meanings": [
+        "difficult",
+        "impossible",
+        "trouble",
+        "accident",
+        "defect"
+      ],
+      "onReadings": [
+        "ナン"
+      ],
+      "kunReadings": [
+        "かた.い",
+        "-がた.い",
+        "むずか.しい",
+        "むづか.しい",
+        "むつか.しい",
+        "-にく.い"
+      ],
+      "strokeCount": "18",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この問題は本当に難しいと思います。",
+      "romaji": "Kono mondai wa hontou ni muzukashii to omoimasu.",
+      "english": "I think this problem is really difficult."
+    }
+  ],
+  "synonyms": {
+    "word": "難しい",
+    "meaning": "difficult, hard",
+    "readings": [
+      "むずかしい"
+    ],
+    "children": [
+      {
+        "word": "大変",
+        "readings": [
+          "たいへん"
+        ],
+        "meaning": "tough, a lot of work",
+        "usage": "Takes effort; 難しい is hard to do or understand",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "難しい",
+    "meaning": "difficult, hard",
+    "readings": [
+      "むずかしい"
+    ],
+    "children": [
+      {
+        "word": "易しい",
+        "readings": [
+          "やさしい"
+        ],
+        "meaning": "easy",
+        "children": []
+      },
+      {
+        "word": "簡単",
+        "readings": [
+          "かんたん"
+        ],
+        "meaning": "simple",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "難しい",
+    "meaning": "difficult, hard",
+    "readings": [
+      "むずかしい"
+    ],
+    "children": [
+      {
+        "word": "難しい問題",
+        "readings": [
+          "むずかしいもんだい"
+        ],
+        "meaning": "a difficult question",
+        "children": []
+      },
+      {
+        "word": "日本語は難しい",
+        "readings": [
+          "にほんごはむずかしい"
+        ],
+        "meaning": "Japanese is difficult",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:19:31.885Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

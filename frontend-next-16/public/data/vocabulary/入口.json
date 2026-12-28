@@ -1,0 +1,131 @@
+{
+  "word": "入口",
+  "reading": "いりぐち",
+  "english": "entrance",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_入口.mp3",
+  "jmdict": {
+    "original": "入口",
+    "hiragana": "いりぐち",
+    "englishTranslations": [
+      "entrance"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "入",
+      "meanings": [
+        "enter",
+        "insert"
+      ],
+      "onReadings": [
+        "ニュウ",
+        "ジュ"
+      ],
+      "kunReadings": [
+        "い.る",
+        "-い.る",
+        "-い.り",
+        "い.れる",
+        "-い.れ",
+        "はい.る"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "口",
+      "meanings": [
+        "mouth"
+      ],
+      "onReadings": [
+        "コウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "くち"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "入口はあちらのドアのところです。",
+      "romaji": "Irigu wa achira no doa no tokoro desu.",
+      "english": "The entrance is over there at that door."
+    }
+  ],
+  "synonyms": {
+    "word": "入口",
+    "meaning": "entrance",
+    "readings": [
+      "いりぐち"
+    ],
+    "children": [
+      {
+        "word": "玄関",
+        "readings": [
+          "げんかん"
+        ],
+        "meaning": "entrance hall (of a house)",
+        "usage": "The entryway of a home",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "入口",
+    "meaning": "entrance",
+    "readings": [
+      "いりぐち"
+    ],
+    "children": [
+      {
+        "word": "出口",
+        "readings": [
+          "でぐち"
+        ],
+        "meaning": "exit",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "入口",
+    "meaning": "entrance",
+    "readings": [
+      "いりぐち"
+    ],
+    "children": [
+      {
+        "word": "駅の入口",
+        "readings": [
+          "えきのいりぐち"
+        ],
+        "meaning": "station entrance",
+        "children": []
+      },
+      {
+        "word": "入口で待つ",
+        "readings": [
+          "いりぐちでまつ"
+        ],
+        "meaning": "to wait at the entrance",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:23:50.110Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

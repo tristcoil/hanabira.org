@@ -1,0 +1,146 @@
+{
+  "word": "大使館",
+  "reading": "たいしかん",
+  "english": "embassy",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大使館.mp3",
+  "jmdict": {
+    "original": "大使館",
+    "hiragana": "たいしかん",
+    "englishTranslations": [
+      "embassy"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "使",
+      "meanings": [
+        "use",
+        "send on a mission",
+        "order",
+        "messenger",
+        "envoy",
+        "ambassador",
+        "cause"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "つか.う",
+        "つか.い",
+        "-つか.い",
+        "-づか.い"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    },
+    {
+      "character": "館",
+      "meanings": [
+        "building",
+        "mansion",
+        "large building",
+        "palace"
+      ],
+      "onReadings": [
+        "カン"
+      ],
+      "kunReadings": [
+        "やかた",
+        "たて"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は大使館でビザを申請しました。",
+      "romaji": "Kare wa taishikan de biza o shinsei shimashita.",
+      "english": "He applied for a visa at the embassy."
+    }
+  ],
+  "synonyms": {
+    "word": "大使館",
+    "meaning": "embassy",
+    "readings": [
+      "たいしかん"
+    ],
+    "children": [
+      {
+        "word": "領事館",
+        "readings": [
+          "りょうじかん"
+        ],
+        "meaning": "consulate",
+        "usage": "A smaller office in another city",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大使館",
+    "meaning": "embassy",
+    "readings": [
+      "たいしかん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "大使館",
+    "meaning": "embassy",
+    "readings": [
+      "たいしかん"
+    ],
+    "children": [
+      {
+        "word": "日本大使館",
+        "readings": [
+          "にほんたいしかん"
+        ],
+        "meaning": "the Japanese embassy",
+        "children": []
+      },
+      {
+        "word": "大使館に行く",
+        "readings": [
+          "たいしかんにいく"
+        ],
+        "meaning": "to go to the embassy",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:36:42.054Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

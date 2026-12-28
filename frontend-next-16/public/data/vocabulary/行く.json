@@ -1,0 +1,258 @@
+{
+  "word": "行く",
+  "reading": "いく",
+  "english": "to go",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_行く.mp3",
+  "jmdict": {
+    "original": "行く",
+    "hiragana": "いく",
+    "englishTranslations": [
+      "to go"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "行",
+      "meanings": [
+        "going",
+        "journey",
+        "carry out",
+        "conduct",
+        "act",
+        "line",
+        "row",
+        "bank"
+      ],
+      "onReadings": [
+        "コウ",
+        "ギョウ",
+        "アン"
+      ],
+      "kunReadings": [
+        "い.く",
+        "ゆ.く",
+        "-ゆ.き",
+        "-ゆき",
+        "-い.き",
+        "-いき",
+        "おこな.う",
+        "おこ.なう"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日、友達と映画に行くつもりです。",
+      "romaji": "Ashita, tomodachi to eiga ni iku tsumori desu.",
+      "english": "I plan to go to the movies with my friend tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "行く",
+    "meaning": "to go",
+    "readings": [
+      "いく"
+    ],
+    "children": [
+      {
+        "word": "いらっしゃる",
+        "readings": [
+          "いらっしゃる"
+        ],
+        "meaning": "to go, come, be (honorific)",
+        "usage": "Respectful form",
+        "children": []
+      },
+      {
+        "word": "参る",
+        "readings": [
+          "まいる"
+        ],
+        "meaning": "to go (humble)",
+        "usage": "Humble form, in polite speech",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "行く",
+    "meaning": "to go",
+    "readings": [
+      "いく"
+    ],
+    "children": [
+      {
+        "word": "来る",
+        "readings": [
+          "くる"
+        ],
+        "meaning": "to come",
+        "children": []
+      },
+      {
+        "word": "帰る",
+        "readings": [
+          "かえる"
+        ],
+        "meaning": "to go home",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "行く",
+    "readings": [
+      "いく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "行きます",
+        "readings": [
+          "いきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "行きました",
+            "readings": [
+              "いきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "行きません",
+            "readings": [
+              "いきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "行きませんでした",
+            "readings": [
+              "いきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "行く",
+        "readings": [
+          "いく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "行った",
+            "readings": [
+              "いった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "行かない",
+            "readings": [
+              "いかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "行かなかった",
+            "readings": [
+              "いかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "行って",
+        "readings": [
+          "いって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "行っている",
+            "readings": [
+              "いっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "行ける",
+        "readings": [
+          "いける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "行こう",
+        "readings": [
+          "いこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "行けば",
+        "readings": [
+          "いけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "行く",
+    "meaning": "to go",
+    "readings": [
+      "いく"
+    ],
+    "children": [
+      {
+        "word": "学校に行く",
+        "readings": [
+          "がっこうにいく"
+        ],
+        "meaning": "to go to school",
+        "children": []
+      },
+      {
+        "word": "買い物に行く",
+        "readings": [
+          "かいものにいく"
+        ],
+        "meaning": "to go shopping",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:35:15.792Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

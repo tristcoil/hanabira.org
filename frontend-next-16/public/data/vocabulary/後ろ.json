@@ -1,0 +1,115 @@
+{
+  "word": "後ろ",
+  "reading": "うしろ",
+  "english": "behind, the back",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_後ろ.mp3",
+  "jmdict": {
+    "original": "後ろ",
+    "hiragana": "うしろ",
+    "englishTranslations": [
+      "behind, the back"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "後",
+      "meanings": [
+        "behind",
+        "back",
+        "later"
+      ],
+      "onReadings": [
+        "ゴ",
+        "コウ"
+      ],
+      "kunReadings": [
+        "のち",
+        "うし.ろ",
+        "うしろ",
+        "あと",
+        "おく.れる"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "後ろに私の友達が座っています。",
+      "romaji": "Ushiro ni watashi no tomodachi ga suwatteimasu.",
+      "english": "My friend is sitting behind me."
+    }
+  ],
+  "synonyms": {
+    "word": "後ろ",
+    "meaning": "behind, the back",
+    "readings": [
+      "うしろ"
+    ],
+    "children": [
+      {
+        "word": "裏",
+        "readings": [
+          "うら"
+        ],
+        "meaning": "the back side, reverse",
+        "usage": "The reverse side of a surface",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "後ろ",
+    "meaning": "behind, the back",
+    "readings": [
+      "うしろ"
+    ],
+    "children": [
+      {
+        "word": "前",
+        "readings": [
+          "まえ"
+        ],
+        "meaning": "front",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "後ろ",
+    "meaning": "behind, the back",
+    "readings": [
+      "うしろ"
+    ],
+    "children": [
+      {
+        "word": "後ろの席",
+        "readings": [
+          "うしろのせき"
+        ],
+        "meaning": "the seat behind",
+        "children": []
+      },
+      {
+        "word": "後ろを見る",
+        "readings": [
+          "うしろをみる"
+        ],
+        "meaning": "to look behind",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:28:45.912Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

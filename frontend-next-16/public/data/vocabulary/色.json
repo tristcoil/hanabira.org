@@ -1,0 +1,100 @@
+{
+  "word": "色",
+  "reading": "いろ",
+  "english": "color",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_色.mp3",
+  "jmdict": {
+    "original": "色",
+    "hiragana": "いろ",
+    "englishTranslations": [
+      "color"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "色",
+      "meanings": [
+        "color"
+      ],
+      "onReadings": [
+        "ショク",
+        "シキ"
+      ],
+      "kunReadings": [
+        "いろ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の好きな色は青です。",
+      "romaji": "Kare no suki na iro wa ao desu.",
+      "english": "His favorite color is blue."
+    }
+  ],
+  "synonyms": {
+    "word": "色",
+    "meaning": "color",
+    "readings": [
+      "いろ"
+    ],
+    "children": [
+      {
+        "word": "カラー",
+        "readings": [
+          "カラー"
+        ],
+        "meaning": "color",
+        "usage": "Loanword; also 'in color' (vs black and white)",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "色",
+    "meaning": "color",
+    "readings": [
+      "いろ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "色",
+    "meaning": "color",
+    "readings": [
+      "いろ"
+    ],
+    "children": [
+      {
+        "word": "好きな色",
+        "readings": [
+          "すきないろ"
+        ],
+        "meaning": "favorite color",
+        "children": []
+      },
+      {
+        "word": "何色",
+        "readings": [
+          "なにいろ"
+        ],
+        "meaning": "what color",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:26:46.799Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

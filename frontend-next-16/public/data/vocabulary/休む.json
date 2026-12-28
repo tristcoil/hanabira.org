@@ -1,0 +1,241 @@
+{
+  "word": "休む",
+  "reading": "やすむ",
+  "english": "to rest",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_休む.mp3",
+  "jmdict": {
+    "original": "休む",
+    "hiragana": "やすむ",
+    "englishTranslations": [
+      "to rest",
+      "to take a day off, to be absent",
+      "to go to bed"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "休",
+      "meanings": [
+        "rest",
+        "day off",
+        "retire",
+        "sleep"
+      ],
+      "onReadings": [
+        "キュウ"
+      ],
+      "kunReadings": [
+        "やす.む",
+        "やす.まる",
+        "やす.める"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は仕事が終わったら休むつもりです。",
+      "romaji": "Kyou wa shigoto ga owattara yasumu tsumori desu.",
+      "english": "I plan to rest after work today."
+    }
+  ],
+  "synonyms": {
+    "word": "休む",
+    "meaning": "to rest",
+    "readings": [
+      "やすむ"
+    ],
+    "children": [
+      {
+        "word": "寝る",
+        "readings": [
+          "ねる"
+        ],
+        "meaning": "to sleep",
+        "usage": "Sleeping, not just resting",
+        "children": []
+      },
+      {
+        "word": "欠席する",
+        "readings": [
+          "けっせきする"
+        ],
+        "meaning": "to be absent",
+        "usage": "Formal, from school or a meeting",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "休む",
+    "meaning": "to rest",
+    "readings": [
+      "やすむ"
+    ],
+    "children": [
+      {
+        "word": "働く",
+        "readings": [
+          "はたらく"
+        ],
+        "meaning": "to work",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "休む",
+    "readings": [
+      "やすむ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "休みます",
+        "readings": [
+          "やすみます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "休みました",
+            "readings": [
+              "やすみました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "休みません",
+            "readings": [
+              "やすみません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "休みませんでした",
+            "readings": [
+              "やすみませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "休む",
+        "readings": [
+          "やすむ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "休んだ",
+            "readings": [
+              "やすんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "休まない",
+            "readings": [
+              "やすまない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "休まなかった",
+            "readings": [
+              "やすまなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "休んで",
+        "readings": [
+          "やすんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "休んでいる",
+            "readings": [
+              "やすんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "休める",
+        "readings": [
+          "やすめる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "休もう",
+        "readings": [
+          "やすもう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "休めば",
+        "readings": [
+          "やすめば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "休む",
+    "meaning": "to rest",
+    "readings": [
+      "やすむ"
+    ],
+    "children": [
+      {
+        "word": "学校を休む",
+        "readings": [
+          "がっこうをやすむ"
+        ],
+        "meaning": "to miss school",
+        "children": []
+      },
+      {
+        "word": "ゆっくり休む",
+        "readings": [
+          "ゆっくりやすむ"
+        ],
+        "meaning": "to get a good rest",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:30:01.395Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

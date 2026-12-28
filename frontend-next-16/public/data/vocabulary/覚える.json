@@ -1,0 +1,238 @@
+{
+  "word": "覚える",
+  "reading": "おぼえる",
+  "english": "to memorize, to learn",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_覚える.mp3",
+  "jmdict": {
+    "original": "覚える",
+    "hiragana": "おぼえる",
+    "englishTranslations": [
+      "to memorize, to learn",
+      "to remember"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "覚",
+      "meanings": [
+        "memorize",
+        "learn",
+        "remember",
+        "awake",
+        "sober up"
+      ],
+      "onReadings": [
+        "カク"
+      ],
+      "kunReadings": [
+        "おぼ.える",
+        "さ.ます",
+        "さ.める",
+        "さと.る"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "新しい単語を覚えるのは楽しいです。",
+      "romaji": "Atarashii tango o oboeru no wa tanoshii desu.",
+      "english": "Learning new words is fun."
+    },
+    {
+      "japanese": "毎日新しい単語を覚えるようにしています。",
+      "romaji": "Mainichi atarashii tango o oboeru yō ni shiteimasu.",
+      "english": "I try to memorize new words every day."
+    }
+  ],
+  "synonyms": {
+    "word": "覚える",
+    "meaning": "to memorize, to learn",
+    "readings": [
+      "おぼえる"
+    ],
+    "children": [
+      {
+        "word": "思い出す",
+        "readings": [
+          "おもいだす"
+        ],
+        "meaning": "to recall",
+        "usage": "Bringing something back to mind",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "覚える",
+    "meaning": "to memorize, to learn",
+    "readings": [
+      "おぼえる"
+    ],
+    "children": [
+      {
+        "word": "忘れる",
+        "readings": [
+          "わすれる"
+        ],
+        "meaning": "to forget",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "覚える",
+    "readings": [
+      "おぼえる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "覚えます",
+        "readings": [
+          "おぼえます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "覚えました",
+            "readings": [
+              "おぼえました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "覚えません",
+            "readings": [
+              "おぼえません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "覚えませんでした",
+            "readings": [
+              "おぼえませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "覚える",
+        "readings": [
+          "おぼえる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "覚えた",
+            "readings": [
+              "おぼえた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "覚えない",
+            "readings": [
+              "おぼえない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "覚えなかった",
+            "readings": [
+              "おぼえなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "覚えて",
+        "readings": [
+          "おぼえて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "覚えている",
+            "readings": [
+              "おぼえている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "覚えられる",
+        "readings": [
+          "おぼえられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "覚えよう",
+        "readings": [
+          "おぼえよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "覚えれば",
+        "readings": [
+          "おぼえれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "覚える",
+    "meaning": "to memorize, to learn",
+    "readings": [
+      "おぼえる"
+    ],
+    "children": [
+      {
+        "word": "単語を覚える",
+        "readings": [
+          "たんごをおぼえる"
+        ],
+        "meaning": "to memorize words",
+        "children": []
+      },
+      {
+        "word": "名前を覚える",
+        "readings": [
+          "なまえをおぼえる"
+        ],
+        "meaning": "to remember a name",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:03:55.139Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

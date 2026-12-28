@@ -1,0 +1,101 @@
+{
+  "word": "七",
+  "reading": "しち / なな",
+  "english": "seven",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_七.mp3",
+  "jmdict": {
+    "original": "七",
+    "hiragana": "しち / なな",
+    "englishTranslations": [
+      "seven"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "七",
+      "meanings": [
+        "seven"
+      ],
+      "onReadings": [
+        "シチ"
+      ],
+      "kunReadings": [
+        "なな",
+        "なな.つ",
+        "なの"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝七時に起きます。",
+      "romaji": "Maiasa shichiji ni okimasu.",
+      "english": "I get up at seven every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "七",
+    "meaning": "seven",
+    "readings": [
+      "しち / なな"
+    ],
+    "children": [
+      {
+        "word": "七つ",
+        "readings": [
+          "ななつ"
+        ],
+        "meaning": "seven (things)",
+        "usage": "Native counting for objects",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "七",
+    "meaning": "seven",
+    "readings": [
+      "しち / なな"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "七",
+    "meaning": "seven",
+    "readings": [
+      "しち / なな"
+    ],
+    "children": [
+      {
+        "word": "七時",
+        "readings": [
+          "しちじ"
+        ],
+        "meaning": "seven o'clock",
+        "children": []
+      },
+      {
+        "word": "七人",
+        "readings": [
+          "しちにん"
+        ],
+        "meaning": "seven people",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:49:32.883Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

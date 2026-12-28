@@ -1,0 +1,236 @@
+{
+  "word": "弾く",
+  "reading": "ひく",
+  "english": "to play (a stringed instrument or piano)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_弾く.mp3",
+  "jmdict": {
+    "original": "弾く",
+    "hiragana": "ひく",
+    "englishTranslations": [
+      "to play (a stringed instrument or piano)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "弾",
+      "meanings": [
+        "bullet",
+        "twang",
+        "flip",
+        "snap"
+      ],
+      "onReadings": [
+        "ダン",
+        "タン"
+      ],
+      "kunReadings": [
+        "ひ.く",
+        "-ひ.き",
+        "はず.む",
+        "たま",
+        "はじ.く",
+        "はじ.ける",
+        "ただ.す",
+        "はじ.きゆみ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はギターを弾くのが上手です。",
+      "romaji": "Kare wa gitā o hiku no ga jōzu desu.",
+      "english": "He is good at playing the guitar."
+    }
+  ],
+  "synonyms": {
+    "word": "弾く",
+    "meaning": "to play (a stringed instrument or piano)",
+    "readings": [
+      "ひく"
+    ],
+    "children": [
+      {
+        "word": "演奏する",
+        "readings": [
+          "えんそうする"
+        ],
+        "meaning": "to perform (music)",
+        "usage": "Formal; any instrument",
+        "children": []
+      },
+      {
+        "word": "吹く",
+        "readings": [
+          "ふく"
+        ],
+        "meaning": "to play (a wind instrument)",
+        "usage": "For flutes and trumpets",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "弾く",
+    "meaning": "to play (a stringed instrument or piano)",
+    "readings": [
+      "ひく"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "弾く",
+    "readings": [
+      "ひく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "弾きます",
+        "readings": [
+          "ひきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "弾きました",
+            "readings": [
+              "ひきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "弾きません",
+            "readings": [
+              "ひきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "弾きませんでした",
+            "readings": [
+              "ひきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "弾く",
+        "readings": [
+          "ひく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "弾いた",
+            "readings": [
+              "ひいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "弾かない",
+            "readings": [
+              "ひかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "弾かなかった",
+            "readings": [
+              "ひかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "弾いて",
+        "readings": [
+          "ひいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "弾いている",
+            "readings": [
+              "ひいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "弾ける",
+        "readings": [
+          "ひける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "弾こう",
+        "readings": [
+          "ひこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "弾けば",
+        "readings": [
+          "ひけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "弾く",
+    "meaning": "to play (a stringed instrument or piano)",
+    "readings": [
+      "ひく"
+    ],
+    "children": [
+      {
+        "word": "ピアノを弾く",
+        "readings": [
+          "ピアノをひく"
+        ],
+        "meaning": "to play the piano",
+        "children": []
+      },
+      {
+        "word": "ギターを弾く",
+        "readings": [
+          "ギターをひく"
+        ],
+        "meaning": "to play the guitar",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:25:38.107Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

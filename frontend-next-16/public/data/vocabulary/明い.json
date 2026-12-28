@@ -1,0 +1,121 @@
+{
+  "word": "明い",
+  "reading": "あかるい",
+  "english": "bright, light",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_明い.mp3",
+  "jmdict": {
+    "original": "明るい",
+    "hiragana": "あかるい",
+    "englishTranslations": [
+      "bright, light",
+      "cheerful"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "明",
+      "meanings": [
+        "bright",
+        "light"
+      ],
+      "onReadings": [
+        "メイ",
+        "ミョウ",
+        "ミン"
+      ],
+      "kunReadings": [
+        "あ.かり",
+        "あか.るい",
+        "あか.るむ",
+        "あか.らむ",
+        "あき.らか",
+        "あ.ける",
+        "-あ.け",
+        "あ.く",
+        "あ.くる",
+        "あ.かす"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女の笑顔は部屋を明るくしました。",
+      "romaji": "Kanojo no egao wa heya o akarukushimashita.",
+      "english": "Her smile brightened up the room."
+    }
+  ],
+  "synonyms": {
+    "word": "明い",
+    "meaning": "bright, light",
+    "readings": [
+      "あかるい"
+    ],
+    "children": [
+      {
+        "word": "明るい",
+        "readings": [
+          "あかるい"
+        ],
+        "meaning": "bright",
+        "usage": "The standard spelling of this word",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "明い",
+    "meaning": "bright, light",
+    "readings": [
+      "あかるい"
+    ],
+    "children": [
+      {
+        "word": "暗い",
+        "readings": [
+          "くらい"
+        ],
+        "meaning": "dark",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "明い",
+    "meaning": "bright, light",
+    "readings": [
+      "あかるい"
+    ],
+    "children": [
+      {
+        "word": "明るい部屋",
+        "readings": [
+          "あかるいへや"
+        ],
+        "meaning": "a bright room",
+        "children": []
+      },
+      {
+        "word": "明るい人",
+        "readings": [
+          "あかるいひと"
+        ],
+        "meaning": "a cheerful person",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:47:54.683Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "word": "どの",
+  "reading": "どの",
+  "english": "which ~ (of three or more)",
+  "wordType": "Pre-noun adjectival",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どの.mp3",
+  "jmdict": {
+    "original": "どの",
+    "hiragana": "どの",
+    "englishTranslations": [
+      "which ~ (of three or more)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "どの本が一番面白いと思いますか？",
+      "romaji": "dono hon ga ichiban omoshiroi to omoimasu ka?",
+      "english": "Which book do you think is the most interesting?"
+    }
+  ],
+  "synonyms": {
+    "word": "どの",
+    "meaning": "which ~ (of three or more)",
+    "readings": [
+      "どの"
+    ],
+    "children": [
+      {
+        "word": "どれ",
+        "readings": [
+          "どれ"
+        ],
+        "meaning": "which one",
+        "usage": "Stands alone; どの needs a noun",
+        "children": []
+      },
+      {
+        "word": "どちらの",
+        "readings": [
+          "どちらの"
+        ],
+        "meaning": "which ~ (of two)",
+        "usage": "For two choices",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どの",
+    "meaning": "which ~ (of three or more)",
+    "readings": [
+      "どの"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どの",
+    "meaning": "which ~ (of three or more)",
+    "readings": [
+      "どの"
+    ],
+    "children": [
+      {
+        "word": "どの人",
+        "readings": [
+          "どのひと"
+        ],
+        "meaning": "which person",
+        "children": []
+      },
+      {
+        "word": "どのくらい",
+        "readings": [
+          "どのくらい"
+        ],
+        "meaning": "how much, how long",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:31:02.272Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

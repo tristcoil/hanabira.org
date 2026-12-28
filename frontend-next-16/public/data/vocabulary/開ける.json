@@ -1,0 +1,232 @@
+{
+  "word": "開ける",
+  "reading": "あける",
+  "english": "to open (something)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_開ける.mp3",
+  "jmdict": {
+    "original": "開ける",
+    "hiragana": "あける",
+    "englishTranslations": [
+      "to open (something)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "開",
+      "meanings": [
+        "open",
+        "unfold",
+        "unseal"
+      ],
+      "onReadings": [
+        "カイ"
+      ],
+      "kunReadings": [
+        "ひら.く",
+        "ひら.き",
+        "-びら.き",
+        "ひら.ける",
+        "あ.く",
+        "あ.ける"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "ドアを開けると、外の景色が見えた。",
+      "romaji": "Doa o akeru to, soto no keshiki ga mieta.",
+      "english": "When I opened the door, I could see the outside view."
+    }
+  ],
+  "synonyms": {
+    "word": "開ける",
+    "meaning": "to open (something)",
+    "readings": [
+      "あける"
+    ],
+    "children": [
+      {
+        "word": "開く",
+        "readings": [
+          "あく"
+        ],
+        "meaning": "to open",
+        "usage": "Intransitive: something opens",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "開ける",
+    "meaning": "to open (something)",
+    "readings": [
+      "あける"
+    ],
+    "children": [
+      {
+        "word": "閉める",
+        "readings": [
+          "しめる"
+        ],
+        "meaning": "to close",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "開ける",
+    "readings": [
+      "あける"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "開けます",
+        "readings": [
+          "あけます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "開けました",
+            "readings": [
+              "あけました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "開けません",
+            "readings": [
+              "あけません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "開けませんでした",
+            "readings": [
+              "あけませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "開ける",
+        "readings": [
+          "あける"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "開けた",
+            "readings": [
+              "あけた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "開けない",
+            "readings": [
+              "あけない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "開けなかった",
+            "readings": [
+              "あけなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "開けて",
+        "readings": [
+          "あけて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "開けている",
+            "readings": [
+              "あけている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "開けられる",
+        "readings": [
+          "あけられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "開けよう",
+        "readings": [
+          "あけよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "開ければ",
+        "readings": [
+          "あければ"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "開ける",
+    "meaning": "to open (something)",
+    "readings": [
+      "あける"
+    ],
+    "children": [
+      {
+        "word": "窓を開ける",
+        "readings": [
+          "まどをあける"
+        ],
+        "meaning": "to open the window",
+        "children": []
+      },
+      {
+        "word": "箱を開ける",
+        "readings": [
+          "はこをあける"
+        ],
+        "meaning": "to open a box",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:48:37.324Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

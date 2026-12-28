@@ -1,0 +1,16 @@
+/* YouTube URL Input Form Styles */
+
+/* Dark mode autofill styling */
+.youtubeInput:-webkit-autofill,
+.youtubeInput:-webkit-autofill:hover,
+.youtubeInput:-webkit-autofill:focus {
+  /* Match the dark input background exactly */
+  -webkit-box-shadow: inset 0 0 0 1000px #020617 !important; /* tailwind slate-950 */
+  -webkit-text-fill-color: #eceff4 !important; /* nord6 */
+  color: #eceff4 !important;
+  caret-color: #f1f5f9 !important; /* slate-100 */
+}
+
+.youtubeInput:-webkit-autofill::first-line {
+  color: #eceff4;
+}

@@ -1,0 +1,229 @@
+{
+  "word": "並ぶ",
+  "reading": "ならぶ",
+  "english": "to line up, to stand in a line",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_並ぶ.mp3",
+  "jmdict": {
+    "original": "並ぶ",
+    "hiragana": "ならぶ",
+    "englishTranslations": [
+      "to line up, to stand in a line",
+      "to be lined up"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "並",
+      "meanings": [
+        "row",
+        "and",
+        "besides",
+        "as well as",
+        "line up",
+        "rank with",
+        "rival",
+        "equal"
+      ],
+      "onReadings": [
+        "ヘイ",
+        "ホウ"
+      ],
+      "kunReadings": [
+        "な.み",
+        "なみ",
+        "なら.べる",
+        "なら.ぶ",
+        "なら.びに"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちはバスを待つために並んでいます。",
+      "romaji": "Watashitachi wa basu o matsu tame ni narandeimasu.",
+      "english": "We are lined up to wait for the bus."
+    }
+  ],
+  "synonyms": {
+    "word": "並ぶ",
+    "meaning": "to line up, to stand in a line",
+    "readings": [
+      "ならぶ"
+    ],
+    "children": [
+      {
+        "word": "並べる",
+        "readings": [
+          "ならべる"
+        ],
+        "meaning": "to line (things) up",
+        "usage": "Transitive: you arrange things",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "並ぶ",
+    "meaning": "to line up, to stand in a line",
+    "readings": [
+      "ならぶ"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "並ぶ",
+    "readings": [
+      "ならぶ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "並びます",
+        "readings": [
+          "ならびます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "並びました",
+            "readings": [
+              "ならびました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "並びません",
+            "readings": [
+              "ならびません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "並びませんでした",
+            "readings": [
+              "ならびませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "並ぶ",
+        "readings": [
+          "ならぶ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "並んだ",
+            "readings": [
+              "ならんだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "並ばない",
+            "readings": [
+              "ならばない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "並ばなかった",
+            "readings": [
+              "ならばなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "並んで",
+        "readings": [
+          "ならんで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "並んでいる",
+            "readings": [
+              "ならんでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "並べる",
+        "readings": [
+          "ならべる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "並ぼう",
+        "readings": [
+          "ならぼう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "並べば",
+        "readings": [
+          "ならべば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "並ぶ",
+    "meaning": "to line up, to stand in a line",
+    "readings": [
+      "ならぶ"
+    ],
+    "children": [
+      {
+        "word": "列に並ぶ",
+        "readings": [
+          "れつにならぶ"
+        ],
+        "meaning": "to stand in line",
+        "children": []
+      },
+      {
+        "word": "一列に並ぶ",
+        "readings": [
+          "いちれつにならぶ"
+        ],
+        "meaning": "to line up in a row",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:45:50.944Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,148 @@
+{
+  "word": "全部",
+  "reading": "ぜんぶ",
+  "english": "all, everything",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_全部.mp3",
+  "jmdict": {
+    "original": "全部",
+    "hiragana": "ぜんぶ",
+    "englishTranslations": [
+      "all, everything",
+      "altogether"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "全",
+      "meanings": [
+        "whole",
+        "entire",
+        "all",
+        "complete",
+        "fulfill"
+      ],
+      "onReadings": [
+        "ゼン"
+      ],
+      "kunReadings": [
+        "まった.く",
+        "すべ.て"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "部",
+      "meanings": [
+        "section",
+        "bureau",
+        "dept",
+        "class",
+        "copy",
+        "part",
+        "portion",
+        "counter for copies of a newspaper or magazine"
+      ],
+      "onReadings": [
+        "ブ"
+      ],
+      "kunReadings": [
+        "-べ"
+      ],
+      "strokeCount": [
+        "11",
+        "10"
+      ],
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "その問題は全部解決しましたか？",
+      "romaji": "Sono mondai wa zenbu kaiketsu shimashita ka?",
+      "english": "Have you solved all the problems?"
+    }
+  ],
+  "synonyms": {
+    "word": "全部",
+    "meaning": "all, everything",
+    "readings": [
+      "ぜんぶ"
+    ],
+    "children": [
+      {
+        "word": "みんな",
+        "readings": [
+          "みんな"
+        ],
+        "meaning": "everyone, all",
+        "usage": "Mostly about people",
+        "children": []
+      },
+      {
+        "word": "すべて",
+        "readings": [
+          "すべて"
+        ],
+        "meaning": "all",
+        "usage": "More formal",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "全部",
+    "meaning": "all, everything",
+    "readings": [
+      "ぜんぶ"
+    ],
+    "children": [
+      {
+        "word": "一部",
+        "readings": [
+          "いちぶ"
+        ],
+        "meaning": "a part",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "全部",
+    "meaning": "all, everything",
+    "readings": [
+      "ぜんぶ"
+    ],
+    "children": [
+      {
+        "word": "全部で",
+        "readings": [
+          "ぜんぶで"
+        ],
+        "meaning": "in total",
+        "children": []
+      },
+      {
+        "word": "全部食べる",
+        "readings": [
+          "ぜんぶたべる"
+        ],
+        "meaning": "to eat it all",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:27:50.346Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

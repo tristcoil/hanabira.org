@@ -1,0 +1,95 @@
+{
+  "word": "四つ",
+  "reading": "よっつ",
+  "english": "four (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_四つ.mp3",
+  "jmdict": {
+    "original": "四つ",
+    "hiragana": "よっつ",
+    "englishTranslations": [
+      "four (things)",
+      "four years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "四",
+      "meanings": [
+        "four"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "よ",
+        "よ.つ",
+        "よっ.つ",
+        "よん"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は四つのリンゴをテーブルに置いた。",
+      "romaji": "Kare wa yottsu no ringo o tēburu ni oita.",
+      "english": "He placed four apples on the table."
+    }
+  ],
+  "synonyms": {
+    "word": "四つ",
+    "meaning": "four (things)",
+    "readings": [
+      "よっつ"
+    ],
+    "children": [
+      {
+        "word": "四個",
+        "readings": [
+          "よんこ"
+        ],
+        "meaning": "four (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "四つ",
+    "meaning": "four (things)",
+    "readings": [
+      "よっつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "四つ",
+    "meaning": "four (things)",
+    "readings": [
+      "よっつ"
+    ],
+    "children": [
+      {
+        "word": "四つ角",
+        "readings": [
+          "よつかど"
+        ],
+        "meaning": "crossroads",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:38:49.576Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,100 @@
+{
+  "word": "机",
+  "reading": "つくえ",
+  "english": "desk",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_机.mp3",
+  "jmdict": {
+    "original": "机",
+    "hiragana": "つくえ",
+    "englishTranslations": [
+      "desk"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "机",
+      "meanings": [
+        "desk",
+        "table"
+      ],
+      "onReadings": [
+        "キ"
+      ],
+      "kunReadings": [
+        "つくえ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の机の上に本があります。",
+      "romaji": "Watashi no tsukue no ue ni hon ga arimasu.",
+      "english": "There is a book on my desk."
+    }
+  ],
+  "synonyms": {
+    "word": "机",
+    "meaning": "desk",
+    "readings": [
+      "つくえ"
+    ],
+    "children": [
+      {
+        "word": "テーブル",
+        "readings": [
+          "テーブル"
+        ],
+        "meaning": "table",
+        "usage": "For eating or sitting around; 机 is for working",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "机",
+    "meaning": "desk",
+    "readings": [
+      "つくえ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "机",
+    "meaning": "desk",
+    "readings": [
+      "つくえ"
+    ],
+    "children": [
+      {
+        "word": "机の上",
+        "readings": [
+          "つくえのうえ"
+        ],
+        "meaning": "on the desk",
+        "children": []
+      },
+      {
+        "word": "机に向かう",
+        "readings": [
+          "つくえにむかう"
+        ],
+        "meaning": "to sit down at one's desk (to study)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:01:48.380Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

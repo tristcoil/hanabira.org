@@ -1,0 +1,119 @@
+{
+  "word": "封筒",
+  "reading": "ふうとう",
+  "english": "envelope",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_封筒.mp3",
+  "jmdict": {
+    "original": "封筒",
+    "hiragana": "ふうとう",
+    "englishTranslations": [
+      "envelope"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "封",
+      "meanings": [
+        "seal",
+        "closing"
+      ],
+      "onReadings": [
+        "フウ",
+        "ホウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "筒",
+      "meanings": [
+        "cylinder",
+        "pipe",
+        "tube",
+        "gun barrel",
+        "sleeve"
+      ],
+      "onReadings": [
+        "トウ"
+      ],
+      "kunReadings": [
+        "つつ"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "手紙を封筒に入れてポストに投函しました。",
+      "romaji": "Tegami o fūtō ni irete posuto ni tōkan shimashita.",
+      "english": "I put the letter in an envelope and mailed it."
+    }
+  ],
+  "synonyms": {
+    "word": "封筒",
+    "meaning": "envelope",
+    "readings": [
+      "ふうとう"
+    ],
+    "children": [
+      {
+        "word": "切手",
+        "readings": [
+          "きって"
+        ],
+        "meaning": "stamp",
+        "usage": "Goes on the envelope",
+        "children": []
+      },
+      {
+        "word": "手紙",
+        "readings": [
+          "てがみ"
+        ],
+        "meaning": "letter",
+        "usage": "Goes in the envelope",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "封筒",
+    "meaning": "envelope",
+    "readings": [
+      "ふうとう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "封筒",
+    "meaning": "envelope",
+    "readings": [
+      "ふうとう"
+    ],
+    "children": [
+      {
+        "word": "封筒に入れる",
+        "readings": [
+          "ふうとうにいれる"
+        ],
+        "meaning": "to put in an envelope",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:35:49.785Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

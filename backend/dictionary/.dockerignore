@@ -1,6 +1,37 @@
-config.json
-.env
-radkfile/
+# Allowlist: the image gets only what main_server.js / seed_jmdict_data.js read.
+*
+!package.json
+!package-lock.json
+!main_server.js
+!seed_jmdict_data.js
+!server_modules/
+server_modules/*.test.js
+!jmdict_json_data_simplified/
+!kanjidic/kanjidic2.json
+!radicals/
+!kvg-index.json
+!kvg-kanji/
+!pitch/
 
-# we do not use jitendex for now, saves 600MB
-jitendex_json_data/
+# LLM-generated word-relation caches
+vocab_json/
+vocab_json_o1/
+
+# 2.6GB of audio - copied via the dedicated `jitendex_audio` build context
+# (see Dockerfile), NOT via `COPY . .`, so code changes don't rebuild/re-push it.
+jitendex_audio/
+
+# --- never send secrets or local runtime state into an image ---
+node_modules/
+**/.env
+**/.env.*
+**/config.json
+**/config.json.*
+**/*.pem
+**/*.key
+**/*.p12
+**/*secret*
+**/*password*
+**/*credential*
+**/callCount.json
+**/deeplCallCount.json

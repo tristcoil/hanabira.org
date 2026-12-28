@@ -1,0 +1,92 @@
+{
+  "word": "それでは",
+  "reading": "それでは",
+  "english": "well then",
+  "wordType": "Conjunction",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_それでは.mp3",
+  "jmdict": {
+    "original": "それでは",
+    "hiragana": "それでは",
+    "englishTranslations": [
+      "well then",
+      "in that case"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "それでは、明日また会いましょう。",
+      "romaji": "Sore dewa, ashita mata ai mashou.",
+      "english": "Well then, let's meet again tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "それでは",
+    "meaning": "well then",
+    "readings": [
+      "それでは"
+    ],
+    "children": [
+      {
+        "word": "では",
+        "readings": [
+          "では"
+        ],
+        "meaning": "well then",
+        "usage": "Shorter form",
+        "children": []
+      },
+      {
+        "word": "じゃあ",
+        "readings": [
+          "じゃあ"
+        ],
+        "meaning": "well then",
+        "usage": "Casual form",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "それでは",
+    "meaning": "well then",
+    "readings": [
+      "それでは"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "それでは",
+    "meaning": "well then",
+    "readings": [
+      "それでは"
+    ],
+    "children": [
+      {
+        "word": "それでは、また",
+        "readings": [
+          "それでは、また"
+        ],
+        "meaning": "well then, see you",
+        "children": []
+      },
+      {
+        "word": "それでは、始めましょう",
+        "readings": [
+          "それでは、はじめましょう"
+        ],
+        "meaning": "well then, let's begin",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:35:31.486Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,84 @@
+{
+  "word": "ちゃわん",
+  "reading": "ちゃわん",
+  "english": "rice bowl",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ちゃわん.mp3",
+  "jmdict": {
+    "original": "茶碗",
+    "hiragana": "ちゃわん",
+    "englishTranslations": [
+      "rice bowl",
+      "teacup"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝ちゃわんでご飯を食べます。",
+      "romaji": "Maiasa chawan de gohan o tabemasu.",
+      "english": "Every morning I eat rice from a rice bowl."
+    }
+  ],
+  "synonyms": {
+    "word": "ちゃわん",
+    "meaning": "rice bowl",
+    "readings": [
+      "ちゃわん"
+    ],
+    "children": [
+      {
+        "word": "お皿",
+        "readings": [
+          "おさら"
+        ],
+        "meaning": "plate",
+        "usage": "Flat, not a bowl",
+        "children": []
+      },
+      {
+        "word": "湯のみ",
+        "readings": [
+          "ゆのみ"
+        ],
+        "meaning": "teacup",
+        "usage": "A cup for tea",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ちゃわん",
+    "meaning": "rice bowl",
+    "readings": [
+      "ちゃわん"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ちゃわん",
+    "meaning": "rice bowl",
+    "readings": [
+      "ちゃわん"
+    ],
+    "children": [
+      {
+        "word": "ちゃわん一杯",
+        "readings": [
+          "ちゃわんいっぱい"
+        ],
+        "meaning": "a bowlful",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:56:40.799Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

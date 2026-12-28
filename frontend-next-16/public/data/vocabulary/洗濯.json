@@ -1,0 +1,128 @@
+{
+  "word": "洗濯",
+  "reading": "せんたく",
+  "english": "laundry, washing (clothes)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_洗濯.mp3",
+  "jmdict": {
+    "original": "洗濯",
+    "hiragana": "せんたく",
+    "englishTranslations": [
+      "laundry, washing (clothes)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "洗",
+      "meanings": [
+        "wash",
+        "inquire into",
+        "probe"
+      ],
+      "onReadings": [
+        "セン"
+      ],
+      "kunReadings": [
+        "あら.う"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "6"
+    },
+    {
+      "character": "濯",
+      "meanings": [
+        "laundry",
+        "wash",
+        "pour on",
+        "rinse"
+      ],
+      "onReadings": [
+        "タク"
+      ],
+      "kunReadings": [
+        "すす.ぐ",
+        "ゆす.ぐ"
+      ],
+      "strokeCount": "17",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "昨日、洗濯をしてとても疲れました。",
+      "romaji": "Kinou, sentaku o shite totemo tsukaremashita.",
+      "english": "Yesterday, I did laundry and it was very tiring."
+    }
+  ],
+  "synonyms": {
+    "word": "洗濯",
+    "meaning": "laundry, washing (clothes)",
+    "readings": [
+      "せんたく"
+    ],
+    "children": [
+      {
+        "word": "掃除",
+        "readings": [
+          "そうじ"
+        ],
+        "meaning": "cleaning",
+        "usage": "Cleaning the house",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "洗濯",
+    "meaning": "laundry, washing (clothes)",
+    "readings": [
+      "せんたく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "洗濯",
+    "meaning": "laundry, washing (clothes)",
+    "readings": [
+      "せんたく"
+    ],
+    "children": [
+      {
+        "word": "洗濯する",
+        "readings": [
+          "せんたくする"
+        ],
+        "meaning": "to do the laundry",
+        "children": []
+      },
+      {
+        "word": "洗濯機",
+        "readings": [
+          "せんたくき"
+        ],
+        "meaning": "washing machine",
+        "children": []
+      },
+      {
+        "word": "洗濯物",
+        "readings": [
+          "せんたくもの"
+        ],
+        "meaning": "the laundry (clothes)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:27:13.890Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

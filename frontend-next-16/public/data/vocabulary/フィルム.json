@@ -1,0 +1,82 @@
+{
+  "word": "フィルム",
+  "reading": "フィルム",
+  "english": "(camera) film",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_フィルム.mp3",
+  "jmdict": {
+    "original": "フィルム",
+    "hiragana": "フィルム",
+    "englishTranslations": [
+      "(camera) film"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "カメラに新しいフィルムを入れました。",
+      "romaji": "Kamera ni atarashii firumu o iremashita.",
+      "english": "I put new film in the camera."
+    }
+  ],
+  "synonyms": {
+    "word": "フィルム",
+    "meaning": "(camera) film",
+    "readings": [
+      "フィルム"
+    ],
+    "children": [
+      {
+        "word": "写真",
+        "readings": [
+          "しゃしん"
+        ],
+        "meaning": "photograph",
+        "usage": "The picture, not the film",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "フィルム",
+    "meaning": "(camera) film",
+    "readings": [
+      "フィルム"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "フィルム",
+    "meaning": "(camera) film",
+    "readings": [
+      "フィルム"
+    ],
+    "children": [
+      {
+        "word": "フィルムを入れる",
+        "readings": [
+          "フィルムをいれる"
+        ],
+        "meaning": "to load film",
+        "children": []
+      },
+      {
+        "word": "フィルムカメラ",
+        "readings": [
+          "フィルムカメラ"
+        ],
+        "meaning": "film camera",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:35:11.090Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

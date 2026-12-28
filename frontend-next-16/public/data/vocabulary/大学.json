@@ -1,0 +1,129 @@
+{
+  "word": "大学",
+  "reading": "だいがく",
+  "english": "university, college",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大学.mp3",
+  "jmdict": {
+    "original": "大学",
+    "hiragana": "だいがく",
+    "englishTranslations": [
+      "university, college"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "学",
+      "meanings": [
+        "study",
+        "learning",
+        "science"
+      ],
+      "onReadings": [
+        "ガク"
+      ],
+      "kunReadings": [
+        "まな.ぶ"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は大学で経済学を勉強しています。",
+      "romaji": "Kare wa daigaku de keizaigaku o benkyou shiteimasu.",
+      "english": "He is studying economics at university."
+    }
+  ],
+  "synonyms": {
+    "word": "大学",
+    "meaning": "university, college",
+    "readings": [
+      "だいがく"
+    ],
+    "children": [
+      {
+        "word": "大学院",
+        "readings": [
+          "だいがくいん"
+        ],
+        "meaning": "graduate school",
+        "usage": "After a bachelor's degree",
+        "children": []
+      },
+      {
+        "word": "専門学校",
+        "readings": [
+          "せんもんがっこう"
+        ],
+        "meaning": "vocational college",
+        "usage": "Practical job training",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大学",
+    "meaning": "university, college",
+    "readings": [
+      "だいがく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "大学",
+    "meaning": "university, college",
+    "readings": [
+      "だいがく"
+    ],
+    "children": [
+      {
+        "word": "大学に入る",
+        "readings": [
+          "だいがくにはいる"
+        ],
+        "meaning": "to enter university",
+        "children": []
+      },
+      {
+        "word": "大学生",
+        "readings": [
+          "だいがくせい"
+        ],
+        "meaning": "university student",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:36:05.994Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

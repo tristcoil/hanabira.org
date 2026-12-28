@@ -1,0 +1,91 @@
+{
+  "word": "どれ",
+  "reading": "どれ",
+  "english": "which one (of three or more)",
+  "wordType": "Pronoun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_どれ.mp3",
+  "jmdict": {
+    "original": "どれ",
+    "hiragana": "どれ",
+    "englishTranslations": [
+      "which one (of three or more)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "どれが一番美味しいか教えてください。",
+      "romaji": "Dore ga ichiban oishii ka oshiete kudasai.",
+      "english": "Please tell me which one is the most delicious."
+    }
+  ],
+  "synonyms": {
+    "word": "どれ",
+    "meaning": "which one (of three or more)",
+    "readings": [
+      "どれ"
+    ],
+    "children": [
+      {
+        "word": "どちら",
+        "readings": [
+          "どちら"
+        ],
+        "meaning": "which (of two)",
+        "usage": "For two choices",
+        "children": []
+      },
+      {
+        "word": "どの",
+        "readings": [
+          "どの"
+        ],
+        "meaning": "which ~",
+        "usage": "Needs a noun after it",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "どれ",
+    "meaning": "which one (of three or more)",
+    "readings": [
+      "どれ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "どれ",
+    "meaning": "which one (of three or more)",
+    "readings": [
+      "どれ"
+    ],
+    "children": [
+      {
+        "word": "どれですか",
+        "readings": [
+          "どれですか"
+        ],
+        "meaning": "which one is it?",
+        "children": []
+      },
+      {
+        "word": "どれでもいい",
+        "readings": [
+          "どれでもいい"
+        ],
+        "meaning": "any one is fine",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:06:24.121Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

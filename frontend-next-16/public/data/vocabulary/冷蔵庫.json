@@ -1,0 +1,147 @@
+{
+  "word": "冷蔵庫",
+  "reading": "れいぞうこ",
+  "english": "refrigerator, fridge",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_冷蔵庫.mp3",
+  "jmdict": {
+    "original": "冷蔵庫",
+    "hiragana": "れいぞうこ",
+    "englishTranslations": [
+      "refrigerator, fridge"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "冷",
+      "meanings": [
+        "cool",
+        "cold (beer, person)",
+        "chill"
+      ],
+      "onReadings": [
+        "レイ"
+      ],
+      "kunReadings": [
+        "つめ.たい",
+        "ひ.える",
+        "ひ.や",
+        "ひ.ややか",
+        "ひ.やす",
+        "ひ.やかす",
+        "さ.める",
+        "さ.ます"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "4"
+    },
+    {
+      "character": "蔵",
+      "meanings": [
+        "storehouse",
+        "hide",
+        "own",
+        "have",
+        "possess"
+      ],
+      "onReadings": [
+        "ゾウ",
+        "ソウ"
+      ],
+      "kunReadings": [
+        "くら",
+        "おさ.める",
+        "かく.れる"
+      ],
+      "strokeCount": "15",
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "庫",
+      "meanings": [
+        "warehouse",
+        "storehouse"
+      ],
+      "onReadings": [
+        "コ",
+        "ク"
+      ],
+      "kunReadings": [
+        "くら"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "冷蔵庫には新鮮な野菜がたくさんあります。",
+      "romaji": "Reizōko ni wa shinsen na yasai ga takusan arimasu.",
+      "english": "There are a lot of fresh vegetables in the refrigerator."
+    }
+  ],
+  "synonyms": {
+    "word": "冷蔵庫",
+    "meaning": "refrigerator, fridge",
+    "readings": [
+      "れいぞうこ"
+    ],
+    "children": [
+      {
+        "word": "冷凍庫",
+        "readings": [
+          "れいとうこ"
+        ],
+        "meaning": "freezer",
+        "usage": "Freezes rather than chills",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "冷蔵庫",
+    "meaning": "refrigerator, fridge",
+    "readings": [
+      "れいぞうこ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "冷蔵庫",
+    "meaning": "refrigerator, fridge",
+    "readings": [
+      "れいぞうこ"
+    ],
+    "children": [
+      {
+        "word": "冷蔵庫に入れる",
+        "readings": [
+          "れいぞうこにいれる"
+        ],
+        "meaning": "to put in the fridge",
+        "children": []
+      },
+      {
+        "word": "冷蔵庫から出す",
+        "readings": [
+          "れいぞうこからだす"
+        ],
+        "meaning": "to take out of the fridge",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:48:07.097Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,217 @@
+{
+  "word": "する",
+  "reading": "する",
+  "english": "to do",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_する.mp3",
+  "jmdict": {
+    "original": "する",
+    "hiragana": "する",
+    "englishTranslations": [
+      "to do",
+      "to make, to play (a sport)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎朝、運動をすることが大好きです。",
+      "romaji": "Mai asa, undou o suru koto ga daisuki desu.",
+      "english": "I love to exercise every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "する",
+    "meaning": "to do",
+    "readings": [
+      "する"
+    ],
+    "children": [
+      {
+        "word": "やる",
+        "readings": [
+          "やる"
+        ],
+        "meaning": "to do",
+        "usage": "Casual and more hands-on",
+        "children": []
+      },
+      {
+        "word": "行う",
+        "readings": [
+          "おこなう"
+        ],
+        "meaning": "to carry out",
+        "usage": "Formal, for events and procedures",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "する",
+    "meaning": "to do",
+    "readings": [
+      "する"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "する",
+    "readings": [
+      "する"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "します",
+        "readings": [
+          "します"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "しました",
+            "readings": [
+              "しました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "しません",
+            "readings": [
+              "しません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "しませんでした",
+            "readings": [
+              "しませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "する",
+        "readings": [
+          "する"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "した",
+            "readings": [
+              "した"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "しない",
+            "readings": [
+              "しない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "しなかった",
+            "readings": [
+              "しなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "して",
+        "readings": [
+          "して"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "している",
+            "readings": [
+              "している"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "できる",
+        "readings": [
+          "できる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "しよう",
+        "readings": [
+          "しよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "すれば",
+        "readings": [
+          "すれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "する",
+    "meaning": "to do",
+    "readings": [
+      "する"
+    ],
+    "children": [
+      {
+        "word": "勉強する",
+        "readings": [
+          "べんきょうする"
+        ],
+        "meaning": "to study",
+        "children": []
+      },
+      {
+        "word": "宿題をする",
+        "readings": [
+          "しゅくだいをする"
+        ],
+        "meaning": "to do homework",
+        "children": []
+      },
+      {
+        "word": "テニスをする",
+        "readings": [
+          "テニスをする"
+        ],
+        "meaning": "to play tennis",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:18:43.691Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

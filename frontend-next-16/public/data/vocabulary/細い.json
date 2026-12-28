@@ -1,0 +1,127 @@
+{
+  "word": "細い",
+  "reading": "ほそい",
+  "english": "thin, slender",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_細い.mp3",
+  "jmdict": {
+    "original": "細い",
+    "hiragana": "ほそい",
+    "englishTranslations": [
+      "thin, slender",
+      "narrow"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "細",
+      "meanings": [
+        "dainty",
+        "get thin",
+        "taper",
+        "slender",
+        "narrow",
+        "detailed",
+        "precise"
+      ],
+      "onReadings": [
+        "サイ"
+      ],
+      "kunReadings": [
+        "ほそ.い",
+        "ほそ.る",
+        "こま.か",
+        "こま.かい"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女は細い体型をしていますが、元気です。",
+      "romaji": "Kanojo wa hosoi taikei o shiteimasu ga, genki desu.",
+      "english": "She has a slim figure, but she is healthy."
+    }
+  ],
+  "synonyms": {
+    "word": "細い",
+    "meaning": "thin, slender",
+    "readings": [
+      "ほそい"
+    ],
+    "children": [
+      {
+        "word": "やせた",
+        "readings": [
+          "やせた"
+        ],
+        "meaning": "thin (person)",
+        "usage": "About a person's body",
+        "children": []
+      },
+      {
+        "word": "狭い",
+        "readings": [
+          "せまい"
+        ],
+        "meaning": "narrow (space)",
+        "usage": "For roads and rooms",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "細い",
+    "meaning": "thin, slender",
+    "readings": [
+      "ほそい"
+    ],
+    "children": [
+      {
+        "word": "太い",
+        "readings": [
+          "ふとい"
+        ],
+        "meaning": "thick",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "細い",
+    "meaning": "thin, slender",
+    "readings": [
+      "ほそい"
+    ],
+    "children": [
+      {
+        "word": "細い道",
+        "readings": [
+          "ほそいみち"
+        ],
+        "meaning": "a narrow road",
+        "children": []
+      },
+      {
+        "word": "細い線",
+        "readings": [
+          "ほそいせん"
+        ],
+        "meaning": "a thin line",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:54:46.379Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

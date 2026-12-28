@@ -1,0 +1,129 @@
+{
+  "word": "時計",
+  "reading": "とけい",
+  "english": "clock, watch",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_時計.mp3",
+  "jmdict": {
+    "original": "時計",
+    "hiragana": "とけい",
+    "englishTranslations": [
+      "clock, watch"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "時",
+      "meanings": [
+        "time",
+        "hour"
+      ],
+      "onReadings": [
+        "ジ"
+      ],
+      "kunReadings": [
+        "とき",
+        "-どき"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "計",
+      "meanings": [
+        "plot",
+        "plan",
+        "scheme",
+        "measure"
+      ],
+      "onReadings": [
+        "ケイ"
+      ],
+      "kunReadings": [
+        "はか.る",
+        "はか.らう"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は新しい時計を誕生日にプレゼントでもらった。",
+      "romaji": "Kare wa atarashii tokei o tanjoubi ni purezento de moratta.",
+      "english": "He received a new watch as a birthday gift."
+    }
+  ],
+  "synonyms": {
+    "word": "時計",
+    "meaning": "clock, watch",
+    "readings": [
+      "とけい"
+    ],
+    "children": [
+      {
+        "word": "腕時計",
+        "readings": [
+          "うでどけい"
+        ],
+        "meaning": "wristwatch",
+        "usage": "Worn on the wrist",
+        "children": []
+      },
+      {
+        "word": "目覚まし時計",
+        "readings": [
+          "めざましどけい"
+        ],
+        "meaning": "alarm clock",
+        "usage": "Wakes you up",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "時計",
+    "meaning": "clock, watch",
+    "readings": [
+      "とけい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "時計",
+    "meaning": "clock, watch",
+    "readings": [
+      "とけい"
+    ],
+    "children": [
+      {
+        "word": "時計を見る",
+        "readings": [
+          "とけいをみる"
+        ],
+        "meaning": "to check the time",
+        "children": []
+      },
+      {
+        "word": "時計が遅れる",
+        "readings": [
+          "とけいがおくれる"
+        ],
+        "meaning": "the clock is slow",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:25:30.445Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

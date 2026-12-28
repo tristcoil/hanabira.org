@@ -1,0 +1,108 @@
+{
+  "word": "毎年",
+  "reading": "まいねん/まいとし",
+  "english": "every year",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_毎年.mp3",
+  "jmdict": {
+    "original": "毎年",
+    "hiragana": "まいねん/まいとし",
+    "englishTranslations": [
+      "every year"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "毎",
+      "meanings": [
+        "every"
+      ],
+      "onReadings": [
+        "マイ"
+      ],
+      "kunReadings": [
+        "ごと",
+        "-ごと.に"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "年",
+      "meanings": [
+        "year",
+        "counter for years"
+      ],
+      "onReadings": [
+        "ネン"
+      ],
+      "kunReadings": [
+        "とし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎年家族と旅行に行くことが楽しみです。",
+      "romaji": "Mai nen kazoku to ryokou ni iku koto ga tanoshimi desu.",
+      "english": "I look forward to traveling with my family every year."
+    }
+  ],
+  "synonyms": {
+    "word": "毎年",
+    "meaning": "every year",
+    "readings": [
+      "まいねん/まいとし"
+    ],
+    "children": [
+      {
+        "word": "年々",
+        "readings": [
+          "ねんねん"
+        ],
+        "meaning": "year by year",
+        "usage": "Changing a little each year",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "毎年",
+    "meaning": "every year",
+    "readings": [
+      "まいねん/まいとし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "毎年",
+    "meaning": "every year",
+    "readings": [
+      "まいねん/まいとし"
+    ],
+    "children": [
+      {
+        "word": "毎年行く",
+        "readings": [
+          "まいとしいく"
+        ],
+        "meaning": "to go every year",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:00:25.854Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

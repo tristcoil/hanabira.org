@@ -1,0 +1,114 @@
+{
+  "word": "五日",
+  "reading": "いつか",
+  "english": "the fifth day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_五日.mp3",
+  "jmdict": {
+    "original": "五日",
+    "hiragana": "いつか",
+    "englishTranslations": [
+      "the fifth day of the month",
+      "five days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "五",
+      "meanings": [
+        "five"
+      ],
+      "onReadings": [
+        "ゴ"
+      ],
+      "kunReadings": [
+        "いつ",
+        "いつ.つ"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "五日後に友達の誕生日があります。",
+      "romaji": "Itsuka go ni tomodachi no tanjoubi ga arimasu.",
+      "english": "My friend's birthday is in five days."
+    }
+  ],
+  "synonyms": {
+    "word": "五日",
+    "meaning": "the fifth day of the month",
+    "readings": [
+      "いつか"
+    ],
+    "children": [
+      {
+        "word": "五日間",
+        "readings": [
+          "いつかかん"
+        ],
+        "meaning": "for five days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "五日",
+    "meaning": "the fifth day of the month",
+    "readings": [
+      "いつか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "五日",
+    "meaning": "the fifth day of the month",
+    "readings": [
+      "いつか"
+    ],
+    "children": [
+      {
+        "word": "五月五日",
+        "readings": [
+          "ごがついつか"
+        ],
+        "meaning": "May 5th (Children's Day)",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:17:58.421Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

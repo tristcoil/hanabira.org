@@ -1,0 +1,136 @@
+{
+  "word": "郵便局",
+  "reading": "ゆうびんきょく",
+  "english": "post office",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_郵便局.mp3",
+  "jmdict": {
+    "original": "郵便局",
+    "hiragana": "ゆうびんきょく",
+    "englishTranslations": [
+      "post office"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "郵",
+      "meanings": [
+        "mail",
+        "stagecoach stop"
+      ],
+      "onReadings": [
+        "ユウ"
+      ],
+      "kunReadings": [],
+      "strokeCount": [
+        "11",
+        "10"
+      ],
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "便",
+      "meanings": [
+        "convenience",
+        "facility",
+        "excrement",
+        "feces",
+        "letter",
+        "chance"
+      ],
+      "onReadings": [
+        "ベン",
+        "ビン"
+      ],
+      "kunReadings": [
+        "たよ.り"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "4"
+    },
+    {
+      "character": "局",
+      "meanings": [
+        "bureau",
+        "board",
+        "office",
+        "affair",
+        "conclusion",
+        "court lady",
+        "lady-in-waiting",
+        "her apartment"
+      ],
+      "onReadings": [
+        "キョク"
+      ],
+      "kunReadings": [
+        "つぼね"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎朝郵便局に手紙を出しに行きます。",
+      "romaji": "Watashi wa mai asa yuubinkyoku ni tegami o dashi ni ikimasu.",
+      "english": "I go to the post office every morning to mail letters."
+    }
+  ],
+  "synonyms": {
+    "word": "郵便局",
+    "meaning": "post office",
+    "readings": [
+      "ゆうびんきょく"
+    ],
+    "children": [
+      {
+        "word": "ポスト",
+        "readings": [
+          "ポスト"
+        ],
+        "meaning": "postbox",
+        "usage": "A mailbox on the street",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "郵便局",
+    "meaning": "post office",
+    "readings": [
+      "ゆうびんきょく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "郵便局",
+    "meaning": "post office",
+    "readings": [
+      "ゆうびんきょく"
+    ],
+    "children": [
+      {
+        "word": "郵便局に行く",
+        "readings": [
+          "ゆうびんきょくにいく"
+        ],
+        "meaning": "to go to the post office",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:33:25.439Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

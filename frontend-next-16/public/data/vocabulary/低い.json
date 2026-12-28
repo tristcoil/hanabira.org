@@ -1,0 +1,122 @@
+{
+  "word": "低い",
+  "reading": "ひくい",
+  "english": "low",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_低い.mp3",
+  "jmdict": {
+    "original": "低い",
+    "hiragana": "ひくい",
+    "englishTranslations": [
+      "low",
+      "short (height)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "低",
+      "meanings": [
+        "lower",
+        "short",
+        "humble"
+      ],
+      "onReadings": [
+        "テイ"
+      ],
+      "kunReadings": [
+        "ひく.い",
+        "ひく.める",
+        "ひく.まる"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "父は背が低いです。",
+      "romaji": "Chichi wa se ga hikui desu.",
+      "english": "My father is short."
+    }
+  ],
+  "synonyms": {
+    "word": "低い",
+    "meaning": "low",
+    "readings": [
+      "ひくい"
+    ],
+    "children": [
+      {
+        "word": "短い",
+        "readings": [
+          "みじかい"
+        ],
+        "meaning": "short (length)",
+        "usage": "Length; 低い is height or level",
+        "children": []
+      },
+      {
+        "word": "小さい",
+        "readings": [
+          "ちいさい"
+        ],
+        "meaning": "small",
+        "usage": "Overall size",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "低い",
+    "meaning": "low",
+    "readings": [
+      "ひくい"
+    ],
+    "children": [
+      {
+        "word": "背が低い",
+        "readings": [
+          "せがひくい"
+        ],
+        "meaning": "short (person)",
+        "children": []
+      },
+      {
+        "word": "低い声",
+        "readings": [
+          "ひくいこえ"
+        ],
+        "meaning": "a low voice",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:08:00.221Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "antonyms": {
+    "word": "低い",
+    "meaning": "low",
+    "readings": [
+      "ひくい"
+    ],
+    "children": [
+      {
+        "word": "高い",
+        "readings": [
+          "たかい"
+        ],
+        "meaning": "high, tall",
+        "children": []
+      }
+    ]
+  }
+}

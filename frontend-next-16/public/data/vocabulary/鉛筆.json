@@ -1,0 +1,118 @@
+{
+  "word": "鉛筆",
+  "reading": "えんぴつ",
+  "english": "pencil",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_鉛筆.mp3",
+  "jmdict": {
+    "original": "鉛筆",
+    "hiragana": "えんぴつ",
+    "englishTranslations": [
+      "pencil"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "鉛",
+      "meanings": [
+        "lead"
+      ],
+      "onReadings": [
+        "エン"
+      ],
+      "kunReadings": [
+        "なまり"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "1",
+      "grade": "8"
+    },
+    {
+      "character": "筆",
+      "meanings": [
+        "writing brush",
+        "writing",
+        "painting brush",
+        "handwriting"
+      ],
+      "onReadings": [
+        "ヒツ"
+      ],
+      "kunReadings": [
+        "ふで"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は鉛筆で絵を描くのが好きです。",
+      "romaji": "Watashi wa enpitsu de e o kaku no ga suki desu.",
+      "english": "I like drawing pictures with a pencil."
+    }
+  ],
+  "synonyms": {
+    "word": "鉛筆",
+    "meaning": "pencil",
+    "readings": [
+      "えんぴつ"
+    ],
+    "children": [
+      {
+        "word": "ボールペン",
+        "readings": [
+          "ボールペン"
+        ],
+        "meaning": "ballpoint pen",
+        "usage": "Ink, can't be erased",
+        "children": []
+      },
+      {
+        "word": "消しゴム",
+        "readings": [
+          "けしゴム"
+        ],
+        "meaning": "eraser",
+        "usage": "Rubs out pencil",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "鉛筆",
+    "meaning": "pencil",
+    "readings": [
+      "えんぴつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "鉛筆",
+    "meaning": "pencil",
+    "readings": [
+      "えんぴつ"
+    ],
+    "children": [
+      {
+        "word": "鉛筆で書く",
+        "readings": [
+          "えんぴつでかく"
+        ],
+        "meaning": "to write in pencil",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:40:22.860Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

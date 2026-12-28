@@ -1,0 +1,120 @@
+{
+  "word": "静か",
+  "reading": "しずか",
+  "english": "quiet, calm",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_静か.mp3",
+  "jmdict": {
+    "original": "静か",
+    "hiragana": "しずか",
+    "englishTranslations": [
+      "quiet, calm"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "静",
+      "meanings": [
+        "quiet"
+      ],
+      "onReadings": [
+        "セイ",
+        "ジョウ"
+      ],
+      "kunReadings": [
+        "しず-",
+        "しず.か",
+        "しず.まる",
+        "しず.める"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "公園は静かで、リラックスできました。",
+      "romaji": "Kōen wa shizuka de, rirakkusu dekimashita.",
+      "english": "The park was quiet, and I could relax."
+    }
+  ],
+  "synonyms": {
+    "word": "静か",
+    "meaning": "quiet, calm",
+    "readings": [
+      "しずか"
+    ],
+    "children": [
+      {
+        "word": "穏やか",
+        "readings": [
+          "おだやか"
+        ],
+        "meaning": "calm, gentle",
+        "usage": "About mood or weather",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "静か",
+    "meaning": "quiet, calm",
+    "readings": [
+      "しずか"
+    ],
+    "children": [
+      {
+        "word": "うるさい",
+        "readings": [
+          "うるさい"
+        ],
+        "meaning": "noisy",
+        "children": []
+      },
+      {
+        "word": "にぎやか",
+        "readings": [
+          "にぎやか"
+        ],
+        "meaning": "lively",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "静か",
+    "meaning": "quiet, calm",
+    "readings": [
+      "しずか"
+    ],
+    "children": [
+      {
+        "word": "静かな所",
+        "readings": [
+          "しずかなところ"
+        ],
+        "meaning": "a quiet place",
+        "children": []
+      },
+      {
+        "word": "静かにしてください",
+        "readings": [
+          "しずかにしてください"
+        ],
+        "meaning": "please be quiet",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:48:18.321Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

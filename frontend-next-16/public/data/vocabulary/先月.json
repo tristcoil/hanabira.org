@@ -1,0 +1,122 @@
+{
+  "word": "先月",
+  "reading": "せんげつ",
+  "english": "last month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_先月.mp3",
+  "jmdict": {
+    "original": "先月",
+    "hiragana": "せんげつ",
+    "englishTranslations": [
+      "last month"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "先",
+      "meanings": [
+        "before",
+        "ahead",
+        "previous",
+        "future",
+        "precedence"
+      ],
+      "onReadings": [
+        "セン"
+      ],
+      "kunReadings": [
+        "さき",
+        "ま.ず"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "月",
+      "meanings": [
+        "month",
+        "moon"
+      ],
+      "onReadings": [
+        "ゲツ",
+        "ガツ"
+      ],
+      "kunReadings": [
+        "つき"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "先月、友達と旅行に行きました。",
+      "romaji": "Sengetsuu, tomodachi to ryokou ni ikimashita.",
+      "english": "Last month, I went on a trip with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "先月",
+    "meaning": "last month",
+    "readings": [
+      "せんげつ"
+    ],
+    "children": [
+      {
+        "word": "今月",
+        "readings": [
+          "こんげつ"
+        ],
+        "meaning": "this month",
+        "usage": "The current month",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "先月",
+    "meaning": "last month",
+    "readings": [
+      "せんげつ"
+    ],
+    "children": [
+      {
+        "word": "来月",
+        "readings": [
+          "らいげつ"
+        ],
+        "meaning": "next month",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "先月",
+    "meaning": "last month",
+    "readings": [
+      "せんげつ"
+    ],
+    "children": [
+      {
+        "word": "先月の終わり",
+        "readings": [
+          "せんげつのおわり"
+        ],
+        "meaning": "the end of last month",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:25:17.860Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

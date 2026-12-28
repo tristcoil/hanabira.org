@@ -1,0 +1,101 @@
+{
+  "word": "よく",
+  "reading": "よく",
+  "english": "often",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_よく.mp3",
+  "jmdict": {
+    "original": "良く",
+    "hiragana": "よく",
+    "englishTranslations": [
+      "often",
+      "well, skillfully",
+      "carefully"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼はよく映画を見に行きます。",
+      "romaji": "Kare wa yoku eiga o mi ni ikimasu.",
+      "english": "He often goes to watch movies."
+    }
+  ],
+  "synonyms": {
+    "word": "よく",
+    "meaning": "often",
+    "readings": [
+      "よく"
+    ],
+    "children": [
+      {
+        "word": "いつも",
+        "readings": [
+          "いつも"
+        ],
+        "meaning": "always",
+        "usage": "Every time; よく is just often",
+        "children": []
+      },
+      {
+        "word": "ときどき",
+        "readings": [
+          "ときどき"
+        ],
+        "meaning": "sometimes",
+        "usage": "Less often than よく",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "よく",
+    "meaning": "often",
+    "readings": [
+      "よく"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "よく",
+    "meaning": "often",
+    "readings": [
+      "よく"
+    ],
+    "children": [
+      {
+        "word": "よく行く",
+        "readings": [
+          "よくいく"
+        ],
+        "meaning": "to go often",
+        "children": []
+      },
+      {
+        "word": "よく分かる",
+        "readings": [
+          "よくわかる"
+        ],
+        "meaning": "to understand well",
+        "children": []
+      },
+      {
+        "word": "よく見る",
+        "readings": [
+          "よくみる"
+        ],
+        "meaning": "to look carefully",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:37:08.767Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

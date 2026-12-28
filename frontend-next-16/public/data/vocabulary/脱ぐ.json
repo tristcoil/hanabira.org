@@ -1,0 +1,239 @@
+{
+  "word": "脱ぐ",
+  "reading": "ぬぐ",
+  "english": "to take off (clothes, shoes)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_脱ぐ.mp3",
+  "jmdict": {
+    "original": "脱ぐ",
+    "hiragana": "ぬぐ",
+    "englishTranslations": [
+      "to take off (clothes, shoes)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "脱",
+      "meanings": [
+        "undress",
+        "removing",
+        "escape from",
+        "get rid of",
+        "be left out",
+        "take off"
+      ],
+      "onReadings": [
+        "ダツ"
+      ],
+      "kunReadings": [
+        "ぬ.ぐ",
+        "ぬ.げる"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "家に帰ったら、靴を脱ぎます。",
+      "romaji": "Ie ni kaettara, kutsu o nugimasu.",
+      "english": "When I get home, I will take off my shoes."
+    }
+  ],
+  "synonyms": {
+    "word": "脱ぐ",
+    "meaning": "to take off (clothes, shoes)",
+    "readings": [
+      "ぬぐ"
+    ],
+    "children": [
+      {
+        "word": "外す",
+        "readings": [
+          "はずす"
+        ],
+        "meaning": "to take off (glasses, a watch)",
+        "usage": "For accessories, not clothes",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "脱ぐ",
+    "meaning": "to take off (clothes, shoes)",
+    "readings": [
+      "ぬぐ"
+    ],
+    "children": [
+      {
+        "word": "着る",
+        "readings": [
+          "きる"
+        ],
+        "meaning": "to put on",
+        "children": []
+      },
+      {
+        "word": "はく",
+        "readings": [
+          "はく"
+        ],
+        "meaning": "to put on (shoes, trousers)",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "脱ぐ",
+    "readings": [
+      "ぬぐ"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "脱ぎます",
+        "readings": [
+          "ぬぎます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "脱ぎました",
+            "readings": [
+              "ぬぎました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "脱ぎません",
+            "readings": [
+              "ぬぎません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "脱ぎませんでした",
+            "readings": [
+              "ぬぎませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "脱ぐ",
+        "readings": [
+          "ぬぐ"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "脱いだ",
+            "readings": [
+              "ぬいだ"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "脱がない",
+            "readings": [
+              "ぬがない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "脱がなかった",
+            "readings": [
+              "ぬがなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "脱いで",
+        "readings": [
+          "ぬいで"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "脱いでいる",
+            "readings": [
+              "ぬいでいる"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "脱げる",
+        "readings": [
+          "ぬげる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "脱ごう",
+        "readings": [
+          "ぬごう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "脱げば",
+        "readings": [
+          "ぬげば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "脱ぐ",
+    "meaning": "to take off (clothes, shoes)",
+    "readings": [
+      "ぬぐ"
+    ],
+    "children": [
+      {
+        "word": "靴を脱ぐ",
+        "readings": [
+          "くつをぬぐ"
+        ],
+        "meaning": "to take off shoes",
+        "children": []
+      },
+      {
+        "word": "服を脱ぐ",
+        "readings": [
+          "ふくをぬぐ"
+        ],
+        "meaning": "to undress",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:53:20.602Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

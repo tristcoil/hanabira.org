@@ -1,0 +1,235 @@
+{
+  "word": "寝る",
+  "reading": "ねる",
+  "english": "to sleep",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_寝る.mp3",
+  "jmdict": {
+    "original": "寝る",
+    "hiragana": "ねる",
+    "englishTranslations": [
+      "to sleep",
+      "to go to bed",
+      "to lie down"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "寝",
+      "meanings": [
+        "lie down",
+        "sleep",
+        "rest",
+        "bed",
+        "remain unsold"
+      ],
+      "onReadings": [
+        "シン"
+      ],
+      "kunReadings": [
+        "ね.る",
+        "ね.かす",
+        "い.ぬ",
+        "みたまや",
+        "や.める"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎晩十時に寝ます。",
+      "romaji": "Watashi wa maiban jūji ni nemasu.",
+      "english": "I go to bed at ten o'clock every night."
+    }
+  ],
+  "synonyms": {
+    "word": "寝る",
+    "meaning": "to sleep",
+    "readings": [
+      "ねる"
+    ],
+    "children": [
+      {
+        "word": "眠る",
+        "readings": [
+          "ねむる"
+        ],
+        "meaning": "to sleep",
+        "usage": "Actually being asleep; 寝る is also going to bed",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "寝る",
+    "meaning": "to sleep",
+    "readings": [
+      "ねる"
+    ],
+    "children": [
+      {
+        "word": "起きる",
+        "readings": [
+          "おきる"
+        ],
+        "meaning": "to get up, to wake up",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "寝る",
+    "readings": [
+      "ねる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "寝ます",
+        "readings": [
+          "ねます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "寝ました",
+            "readings": [
+              "ねました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "寝ません",
+            "readings": [
+              "ねません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "寝ませんでした",
+            "readings": [
+              "ねませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "寝る",
+        "readings": [
+          "ねる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "寝た",
+            "readings": [
+              "ねた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "寝ない",
+            "readings": [
+              "ねない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "寝なかった",
+            "readings": [
+              "ねなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "寝て",
+        "readings": [
+          "ねて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "寝ている",
+            "readings": [
+              "ねている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "寝られる",
+        "readings": [
+          "ねられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "寝よう",
+        "readings": [
+          "ねよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "寝れば",
+        "readings": [
+          "ねれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "寝る",
+    "meaning": "to sleep",
+    "readings": [
+      "ねる"
+    ],
+    "children": [
+      {
+        "word": "早く寝る",
+        "readings": [
+          "はやくねる"
+        ],
+        "meaning": "to go to bed early",
+        "children": []
+      },
+      {
+        "word": "寝ている",
+        "readings": [
+          "ねている"
+        ],
+        "meaning": "to be asleep",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:55:45.905Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,137 @@
+{
+  "word": "部屋",
+  "reading": "へや",
+  "english": "room",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_部屋.mp3",
+  "jmdict": {
+    "original": "部屋",
+    "hiragana": "へや",
+    "englishTranslations": [
+      "room"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "部",
+      "meanings": [
+        "section",
+        "bureau",
+        "dept",
+        "class",
+        "copy",
+        "part",
+        "portion",
+        "counter for copies of a newspaper or magazine"
+      ],
+      "onReadings": [
+        "ブ"
+      ],
+      "kunReadings": [
+        "-べ"
+      ],
+      "strokeCount": [
+        "11",
+        "10"
+      ],
+      "jlptLevel": "2",
+      "grade": "3"
+    },
+    {
+      "character": "屋",
+      "meanings": [
+        "roof",
+        "house",
+        "shop",
+        "dealer",
+        "seller"
+      ],
+      "onReadings": [
+        "オク"
+      ],
+      "kunReadings": [
+        "や"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の部屋には本がたくさんあります。",
+      "romaji": "Watashi no heya ni wa hon ga takusan arimasu.",
+      "english": "There are a lot of books in my room."
+    }
+  ],
+  "synonyms": {
+    "word": "部屋",
+    "meaning": "room",
+    "readings": [
+      "へや"
+    ],
+    "children": [
+      {
+        "word": "和室",
+        "readings": [
+          "わしつ"
+        ],
+        "meaning": "Japanese-style room",
+        "usage": "A tatami room",
+        "children": []
+      },
+      {
+        "word": "教室",
+        "readings": [
+          "きょうしつ"
+        ],
+        "meaning": "classroom",
+        "usage": "A room for lessons",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "部屋",
+    "meaning": "room",
+    "readings": [
+      "へや"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "部屋",
+    "meaning": "room",
+    "readings": [
+      "へや"
+    ],
+    "children": [
+      {
+        "word": "部屋を掃除する",
+        "readings": [
+          "へやをそうじする"
+        ],
+        "meaning": "to clean one's room",
+        "children": []
+      },
+      {
+        "word": "自分の部屋",
+        "readings": [
+          "じぶんのへや"
+        ],
+        "meaning": "one's own room",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:47:57.566Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

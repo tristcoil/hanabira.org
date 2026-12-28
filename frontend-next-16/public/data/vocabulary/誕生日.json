@@ -1,0 +1,162 @@
+{
+  "word": "誕生日",
+  "reading": "たんじょうび",
+  "english": "birthday",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_誕生日.mp3",
+  "jmdict": {
+    "original": "誕生日",
+    "hiragana": "たんじょうび",
+    "englishTranslations": [
+      "birthday"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "誕",
+      "meanings": [
+        "nativity",
+        "be born",
+        "declension",
+        "lie",
+        "be arbitrary"
+      ],
+      "onReadings": [
+        "タン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "15",
+      "jlptLevel": "1",
+      "grade": "6"
+    },
+    {
+      "character": "生",
+      "meanings": [
+        "life",
+        "genuine",
+        "birth"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "い.きる",
+        "い.かす",
+        "い.ける",
+        "う.まれる",
+        "うま.れる",
+        "う.まれ",
+        "うまれ",
+        "う.む",
+        "お.う",
+        "は.える",
+        "は.やす",
+        "き",
+        "なま",
+        "なま-",
+        "な.る",
+        "な.す",
+        "む.す",
+        "-う"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の誕生日パーティーは来週の土曜日です。",
+      "romaji": "Kare no tanjōbi pātī wa raishū no doyoubi desu.",
+      "english": "His birthday party is next Saturday."
+    },
+    {
+      "japanese": "私は友達の誕生日にプレゼントを買いました。",
+      "romaji": "Watashi wa tomodachi no tanjoubi ni purezento o kaimashita.",
+      "english": "I bought a gift for my friend's birthday."
+    }
+  ],
+  "synonyms": {
+    "word": "誕生日",
+    "meaning": "birthday",
+    "readings": [
+      "たんじょうび"
+    ],
+    "children": [
+      {
+        "word": "記念日",
+        "readings": [
+          "きねんび"
+        ],
+        "meaning": "anniversary",
+        "usage": "A memorial day",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "誕生日",
+    "meaning": "birthday",
+    "readings": [
+      "たんじょうび"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "誕生日",
+    "meaning": "birthday",
+    "readings": [
+      "たんじょうび"
+    ],
+    "children": [
+      {
+        "word": "誕生日おめでとう",
+        "readings": [
+          "たんじょうびおめでとう"
+        ],
+        "meaning": "happy birthday",
+        "children": []
+      },
+      {
+        "word": "誕生日のプレゼント",
+        "readings": [
+          "たんじょうびのプレゼント"
+        ],
+        "meaning": "birthday present",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:50:10.311Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

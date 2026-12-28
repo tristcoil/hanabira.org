@@ -1,0 +1,125 @@
+{
+  "word": "近く",
+  "reading": "ちかく",
+  "english": "nearby, neighborhood",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_近く.mp3",
+  "jmdict": {
+    "original": "近く",
+    "hiragana": "ちかく",
+    "englishTranslations": [
+      "nearby, neighborhood",
+      "nearly, almost (with numbers)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "近",
+      "meanings": [
+        "near",
+        "early",
+        "akin",
+        "tantamount"
+      ],
+      "onReadings": [
+        "キン",
+        "コン"
+      ],
+      "kunReadings": [
+        "ちか.い"
+      ],
+      "strokeCount": [
+        "7",
+        "6"
+      ],
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の家は駅の近くにあります。",
+      "romaji": "Watashi no ie wa eki no chikaku ni arimasu.",
+      "english": "My house is near the station."
+    }
+  ],
+  "synonyms": {
+    "word": "近く",
+    "meaning": "nearby, neighborhood",
+    "readings": [
+      "ちかく"
+    ],
+    "children": [
+      {
+        "word": "そば",
+        "readings": [
+          "そば"
+        ],
+        "meaning": "right beside",
+        "usage": "Very close",
+        "children": []
+      },
+      {
+        "word": "辺",
+        "readings": [
+          "へん"
+        ],
+        "meaning": "area, vicinity",
+        "usage": "The area around",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "近く",
+    "meaning": "nearby, neighborhood",
+    "readings": [
+      "ちかく"
+    ],
+    "children": [
+      {
+        "word": "遠く",
+        "readings": [
+          "とおく"
+        ],
+        "meaning": "far away",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "近く",
+    "meaning": "nearby, neighborhood",
+    "readings": [
+      "ちかく"
+    ],
+    "children": [
+      {
+        "word": "駅の近く",
+        "readings": [
+          "えきのちかく"
+        ],
+        "meaning": "near the station",
+        "children": []
+      },
+      {
+        "word": "近くの店",
+        "readings": [
+          "ちかくのみせ"
+        ],
+        "meaning": "a nearby shop",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:54:06.852Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

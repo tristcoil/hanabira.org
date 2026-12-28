@@ -1,0 +1,239 @@
+{
+  "word": "聞く",
+  "reading": "きく",
+  "english": "to hear, to listen",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_聞く.mp3",
+  "jmdict": {
+    "original": "聞く",
+    "hiragana": "きく",
+    "englishTranslations": [
+      "to hear, to listen",
+      "to ask"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "聞",
+      "meanings": [
+        "hear",
+        "ask",
+        "listen"
+      ],
+      "onReadings": [
+        "ブン",
+        "モン"
+      ],
+      "kunReadings": [
+        "き.く",
+        "き.こえる"
+      ],
+      "strokeCount": "14",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は音楽を聞くのが大好きです。",
+      "romaji": "Watashi wa ongaku o kiku no ga daisuki desu.",
+      "english": "I love listening to music."
+    }
+  ],
+  "synonyms": {
+    "word": "聞く",
+    "meaning": "to hear, to listen",
+    "readings": [
+      "きく"
+    ],
+    "children": [
+      {
+        "word": "聴く",
+        "readings": [
+          "きく"
+        ],
+        "meaning": "to listen (carefully)",
+        "usage": "Listening attentively, e.g. to music",
+        "children": []
+      },
+      {
+        "word": "質問する",
+        "readings": [
+          "しつもんする"
+        ],
+        "meaning": "to ask a question",
+        "usage": "Formal 'ask'",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "聞く",
+    "meaning": "to hear, to listen",
+    "readings": [
+      "きく"
+    ],
+    "children": [
+      {
+        "word": "答える",
+        "readings": [
+          "こたえる"
+        ],
+        "meaning": "to answer",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "聞く",
+    "readings": [
+      "きく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "聞きます",
+        "readings": [
+          "ききます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "聞きました",
+            "readings": [
+              "ききました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "聞きません",
+            "readings": [
+              "ききません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "聞きませんでした",
+            "readings": [
+              "ききませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "聞く",
+        "readings": [
+          "きく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "聞いた",
+            "readings": [
+              "きいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "聞かない",
+            "readings": [
+              "きかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "聞かなかった",
+            "readings": [
+              "きかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "聞いて",
+        "readings": [
+          "きいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "聞いている",
+            "readings": [
+              "きいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "聞ける",
+        "readings": [
+          "きける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "聞こう",
+        "readings": [
+          "きこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "聞けば",
+        "readings": [
+          "きけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "聞く",
+    "meaning": "to hear, to listen",
+    "readings": [
+      "きく"
+    ],
+    "children": [
+      {
+        "word": "音楽を聞く",
+        "readings": [
+          "おんがくをきく"
+        ],
+        "meaning": "to listen to music",
+        "children": []
+      },
+      {
+        "word": "道を聞く",
+        "readings": [
+          "みちをきく"
+        ],
+        "meaning": "to ask the way",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:40:12.639Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

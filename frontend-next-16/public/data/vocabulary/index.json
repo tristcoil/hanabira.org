@@ -1,0 +1,5290 @@
+[
+  {
+    "word": "あさって",
+    "reading": "あさって",
+    "english": "the day after tomorrow",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あそこ",
+    "reading": "あそこ",
+    "english": "over there",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あちら",
+    "reading": "あちら",
+    "english": "that way, over there",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あっち",
+    "reading": "あっち",
+    "english": "over there, that way (casual)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あなた",
+    "reading": "あなた",
+    "english": "you",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あの",
+    "reading": "あの",
+    "english": "that, those (over there)",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あびる",
+    "reading": "あびる",
+    "english": "to take (a shower)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あまり",
+    "reading": "あまり",
+    "english": "not very, not much (with a negative)",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ある",
+    "reading": "ある",
+    "english": "to be, to exist (of things)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "あれ",
+    "reading": "あれ",
+    "english": "that (thing over there)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いいえ",
+    "reading": "いいえ",
+    "english": "no",
+    "wordType": "Interjection",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いかが",
+    "reading": "いかが",
+    "english": "how (polite)",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いくつ",
+    "reading": "いくつ",
+    "english": "how many",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いくら",
+    "reading": "いくら",
+    "english": "how much (price)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いす",
+    "reading": "いす",
+    "english": "chair",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いちばん",
+    "reading": "いちばん",
+    "english": "most, best",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いつ",
+    "reading": "いつ",
+    "english": "when",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いつも",
+    "reading": "いつも",
+    "english": "always",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "いろいろ",
+    "reading": "いろいろ",
+    "english": "various, all sorts of",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ええ",
+    "reading": "ええ",
+    "english": "yes (soft, conversational)",
+    "wordType": "Interjection",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "おいしい",
+    "reading": "おいしい",
+    "english": "delicious, tasty",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "おなか",
+    "reading": "おなか",
+    "english": "stomach, belly",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "おばあさん",
+    "reading": "おばあさん",
+    "english": "grandmother",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "おまわりさん",
+    "reading": "おまわりさん",
+    "english": "police officer (friendly term)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "おもしろい",
+    "reading": "おもしろい",
+    "english": "interesting",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お兄さん",
+    "reading": "おにいさん",
+    "english": "older brother",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お姉さん",
+    "reading": "おねえさん",
+    "english": "older sister",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お弁当",
+    "reading": "おべんとう",
+    "english": "boxed lunch, bento",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お手洗い",
+    "reading": "おてあらい",
+    "english": "restroom, toilet",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お母さん",
+    "reading": "おかあさん",
+    "english": "mother, mom",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お父さん",
+    "reading": "おとうさん",
+    "english": "father, dad",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お皿",
+    "reading": "おさら",
+    "english": "plate, dish",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お茶",
+    "reading": "おちゃ",
+    "english": "tea, green tea",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お菓子",
+    "reading": "おかし",
+    "english": "sweets, snacks, confectionery",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お酒",
+    "reading": "おさけ",
+    "english": "alcohol, alcoholic drinks",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お金",
+    "reading": "おかね",
+    "english": "money",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "お風呂",
+    "reading": "おふろ",
+    "english": "bath",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "かかる",
+    "reading": "かかる",
+    "english": "to take (time)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "かぎ",
+    "reading": "かぎ",
+    "english": "key",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "かける",
+    "reading": "かける",
+    "english": "to make (a phone call)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "かばん",
+    "reading": "かばん",
+    "english": "bag, briefcase",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "かわいい",
+    "reading": "かわいい",
+    "english": "cute, adorable",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "きれい",
+    "reading": "きれい",
+    "english": "pretty, beautiful",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ください",
+    "reading": "ください",
+    "english": "please give me",
+    "wordType": "Expression",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ここ",
+    "reading": "ここ",
+    "english": "here, this place",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "こちら",
+    "reading": "こちら",
+    "english": "this way, this direction",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "こっち",
+    "reading": "こっち",
+    "english": "this way, here (casual)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "この",
+    "reading": "この",
+    "english": "this (before a noun)",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "これ",
+    "reading": "これ",
+    "english": "this, this one",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "こんな",
+    "reading": "こんな",
+    "english": "this kind of, such",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "さあ",
+    "reading": "さあ",
+    "english": "come on, let's",
+    "wordType": "Interjection",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "さ来年",
+    "reading": "さらいねん",
+    "english": "the year after next",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "しかし",
+    "reading": "しかし",
+    "english": "however, but",
+    "wordType": "Conjunction",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "しょうゆ",
+    "reading": "しょうゆ",
+    "english": "soy sauce",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "すぐに",
+    "reading": "すぐに",
+    "english": "right away, immediately",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "する",
+    "reading": "する",
+    "english": "to do",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "せっけん",
+    "reading": "せっけん",
+    "english": "soap",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "そこ",
+    "reading": "そこ",
+    "english": "there (near the listener)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "そちら",
+    "reading": "そちら",
+    "english": "that way (near the listener)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "そっち",
+    "reading": "そっち",
+    "english": "that way, there (casual)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "その",
+    "reading": "その",
+    "english": "that (near the listener)",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "そば",
+    "reading": "そば",
+    "english": "near, beside",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "それ",
+    "reading": "それ",
+    "english": "that, that one (near the listener)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "それから",
+    "reading": "それから",
+    "english": "and then, after that",
+    "wordType": "Conjunction",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "それでは",
+    "reading": "それでは",
+    "english": "well then",
+    "wordType": "Conjunction",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "たいへん",
+    "reading": "たいへん",
+    "english": "hard, tough, terrible",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "たくさん",
+    "reading": "たくさん",
+    "english": "a lot, many, much",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "たて",
+    "reading": "たて",
+    "english": "length, height (the vertical dimension)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "たばこ",
+    "reading": "たばこ",
+    "english": "tobacco, cigarettes",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "たぶん",
+    "reading": "たぶん",
+    "english": "probably, maybe",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "だんだん",
+    "reading": "だんだん",
+    "english": "gradually, little by little",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ちゃわん",
+    "reading": "ちゃわん",
+    "english": "rice bowl",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ちょうど",
+    "reading": "ちょうど",
+    "english": "exactly, just",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ちょっと",
+    "reading": "ちょっと",
+    "english": "a little, a bit",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "つける",
+    "reading": "つける",
+    "english": "to turn on (a light or device)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "つまらない",
+    "reading": "つまらない",
+    "english": "boring, dull",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "できる",
+    "reading": "できる",
+    "english": "can, to be able to",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "では",
+    "reading": "では",
+    "english": "well then, so",
+    "wordType": "Conjunction",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "でも",
+    "reading": "でも",
+    "english": "but, however",
+    "wordType": "Conjunction",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "とても",
+    "reading": "とても",
+    "english": "very",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "とり肉",
+    "reading": "とりにく",
+    "english": "chicken (meat)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どう",
+    "reading": "どう",
+    "english": "how",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どうして",
+    "reading": "どうして",
+    "english": "why",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どうぞ",
+    "reading": "どうぞ",
+    "english": "please (go ahead)",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どうも",
+    "reading": "どうも",
+    "english": "thanks",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どこ",
+    "reading": "どこ",
+    "english": "where",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どちら",
+    "reading": "どちら",
+    "english": "which (of two)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どっち",
+    "reading": "どっち",
+    "english": "which (of two, casual)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どなた",
+    "reading": "どなた",
+    "english": "who (polite)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どの",
+    "reading": "どの",
+    "english": "which ~ (of three or more)",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "どれ",
+    "reading": "どれ",
+    "english": "which one (of three or more)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "なぜ",
+    "reading": "なぜ",
+    "english": "why",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "など",
+    "reading": "など",
+    "english": "and so on, etc.",
+    "wordType": "Particle",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "なる",
+    "reading": "なる",
+    "english": "to become",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "はい",
+    "reading": "はい",
+    "english": "yes",
+    "wordType": "Interjection",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "はく",
+    "reading": "はく",
+    "english": "to put on, to wear (shoes, trousers, skirts, socks)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "はし",
+    "reading": "はし",
+    "english": "chopsticks",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ふろ",
+    "reading": "ふろ",
+    "english": "bath",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ほか",
+    "reading": "ほか",
+    "english": "other, another",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ほんとう",
+    "reading": "ほんとう",
+    "english": "truth, reality",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "まずい",
+    "reading": "まずい",
+    "english": "bad-tasting",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "また",
+    "reading": "また",
+    "english": "again",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "まだ",
+    "reading": "まだ",
+    "english": "still",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "まっすぐ",
+    "reading": "まっすぐ",
+    "english": "straight, straight ahead",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "みんな",
+    "reading": "みんな",
+    "english": "everyone, all",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "もう",
+    "reading": "もう",
+    "english": "already",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "もう一度",
+    "reading": "もういちど",
+    "english": "once more, again",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "もったいない",
+    "reading": "もったいない",
+    "english": "wasteful, a waste",
+    "wordType": "Adjective",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "もっと",
+    "reading": "もっと",
+    "english": "more",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "やる",
+    "reading": "やる",
+    "english": "to do (casual)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ゆっくりと",
+    "reading": "ゆっくりと",
+    "english": "slowly, without hurrying",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "よく",
+    "reading": "よく",
+    "english": "often",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "より、ほう",
+    "reading": "より、ほう",
+    "english": "A より B のほうが: B is more ~ than A",
+    "wordType": "Expression",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "りっぱ",
+    "reading": "りっぱ",
+    "english": "splendid, fine, impressive",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "アパート",
+    "reading": "アパート",
+    "english": "apartment, apartment building",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "エレベーター",
+    "reading": "エレベーター",
+    "english": "elevator, lift",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "カップ",
+    "reading": "カップ",
+    "english": "cup",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "カメラ",
+    "reading": "カメラ",
+    "english": "camera",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "カレンダー",
+    "reading": "カレンダー",
+    "english": "calendar",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "カレー",
+    "reading": "カレー",
+    "english": "curry",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ギター",
+    "reading": "ギター",
+    "english": "guitar",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "クラス",
+    "reading": "クラス",
+    "english": "class (group of students)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "グラム",
+    "reading": "グラム",
+    "english": "gram",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "コップ",
+    "reading": "コップ",
+    "english": "glass, tumbler",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "コピーする",
+    "reading": "コピーする",
+    "english": "to copy, to photocopy",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "コート",
+    "reading": "コート",
+    "english": "coat",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "コーヒー",
+    "reading": "コーヒー",
+    "english": "coffee",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "シャツ",
+    "reading": "シャツ",
+    "english": "shirt",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "シャワー",
+    "reading": "シャワー",
+    "english": "shower",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "スカート",
+    "reading": "スカート",
+    "english": "skirt",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ストーブ",
+    "reading": "ストーブ",
+    "english": "(room) heater, stove",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "スプーン",
+    "reading": "スプーン",
+    "english": "spoon",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "スポーツ",
+    "reading": "スポーツ",
+    "english": "sport, sports",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "スリッパ",
+    "reading": "スリッパ",
+    "english": "slippers",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ズボン",
+    "reading": "ズボン",
+    "english": "trousers, pants",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "セーター",
+    "reading": "セーター",
+    "english": "sweater, jumper",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ゼロ",
+    "reading": "ゼロ",
+    "english": "zero",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "タクシー",
+    "reading": "タクシー",
+    "english": "taxi",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "テスト",
+    "reading": "テスト",
+    "english": "test, exam, quiz",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "テレビ",
+    "reading": "テレビ",
+    "english": "television, TV",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "テーブル",
+    "reading": "テーブル",
+    "english": "table",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "テープ",
+    "reading": "テープ",
+    "english": "tape (adhesive)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "テープレコーダー",
+    "reading": "テープレコーダー",
+    "english": "tape recorder",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "デパート",
+    "reading": "デパート",
+    "english": "department store",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "トイレ",
+    "reading": "トイレ",
+    "english": "toilet, restroom, bathroom",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ドア",
+    "reading": "ドア",
+    "english": "door (Western-style, car, etc.)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ナイフ",
+    "reading": "ナイフ",
+    "english": "knife",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ニュース",
+    "reading": "ニュース",
+    "english": "news",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ネクタイ",
+    "reading": "ネクタイ",
+    "english": "tie, necktie",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ノート",
+    "reading": "ノート",
+    "english": "notebook",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ハンカチ",
+    "reading": "ハンカチ",
+    "english": "handkerchief",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "バス",
+    "reading": "バス",
+    "english": "bus",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "バター",
+    "reading": "バター",
+    "english": "butter",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "パン",
+    "reading": "パン",
+    "english": "bread",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "パーティー",
+    "reading": "パーティー",
+    "english": "party",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "フィルム",
+    "reading": "フィルム",
+    "english": "(camera) film",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "フォーク",
+    "reading": "フォーク",
+    "english": "fork",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "プール",
+    "reading": "プール",
+    "english": "swimming pool",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ベッド",
+    "reading": "ベッド",
+    "english": "bed",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ペット",
+    "reading": "ペット",
+    "english": "pet",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ペン",
+    "reading": "ペン",
+    "english": "pen",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ページ",
+    "reading": "ページ",
+    "english": "page",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ホテル",
+    "reading": "ホテル",
+    "english": "hotel",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ボタン",
+    "reading": "ボタン",
+    "english": "button (on clothes)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ボールペン",
+    "reading": "ボールペン",
+    "english": "ballpoint pen",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ポケット",
+    "reading": "ポケット",
+    "english": "pocket",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ポスト",
+    "reading": "ポスト",
+    "english": "postbox, mailbox",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "マッチ",
+    "reading": "マッチ",
+    "english": "match (for lighting a fire)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "メートル",
+    "reading": "メートル",
+    "english": "meter (unit of length)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ラジオ",
+    "reading": "ラジオ",
+    "english": "radio",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "レコード",
+    "reading": "レコード",
+    "english": "record (vinyl)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "レストラン",
+    "reading": "レストラン",
+    "english": "restaurant",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "ワイシャツ",
+    "reading": "ワイシャツ",
+    "english": "dress shirt, business shirt",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一",
+    "reading": "いち",
+    "english": "one",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一つ",
+    "reading": "ひとつ",
+    "english": "one (thing)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一人",
+    "reading": "ひとり",
+    "english": "one person",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一日",
+    "reading": "ついたち",
+    "english": "the first day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一昨年",
+    "reading": "おととし",
+    "english": "the year before last",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一昨日",
+    "reading": "おととい",
+    "english": "the day before yesterday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一月",
+    "reading": "ひとつき",
+    "english": "one month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "一緒",
+    "reading": "いっしょ",
+    "english": "together",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "七",
+    "reading": "しち / なな",
+    "english": "seven",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "七つ",
+    "reading": "ななつ",
+    "english": "seven (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "七日",
+    "reading": "なのか",
+    "english": "the seventh day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "万",
+    "reading": "まん",
+    "english": "ten thousand",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "万年筆",
+    "reading": "まんねんひつ",
+    "english": "fountain pen",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "丈夫",
+    "reading": "じょうぶ",
+    "english": "strong, sturdy, durable",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "三",
+    "reading": "さん",
+    "english": "three",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "三つ",
+    "reading": "みっつ",
+    "english": "three (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "三日",
+    "reading": "みっか",
+    "english": "the third day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "上",
+    "reading": "うえ",
+    "english": "on, on top of, above",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "上げる",
+    "reading": "あげる",
+    "english": "to give",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "上手",
+    "reading": "じょうず",
+    "english": "skillful, good at",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "上着",
+    "reading": "うわぎ",
+    "english": "jacket, outer garment",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "下",
+    "reading": "した",
+    "english": "under, below",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "下手",
+    "reading": "へた",
+    "english": "unskillful, bad at",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "不幸",
+    "reading": "ふこう",
+    "english": "unhappiness, misfortune",
+    "wordType": "Noun",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "両親",
+    "reading": "りょうしん",
+    "english": "parents, both parents",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "並ぶ",
+    "reading": "ならぶ",
+    "english": "to line up, to stand in a line",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "並べる",
+    "reading": "ならべる",
+    "english": "to line up, to arrange",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "中",
+    "reading": "なか",
+    "english": "inside, in",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "乗る",
+    "reading": "のる",
+    "english": "to ride, to get on (a vehicle)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "九",
+    "reading": "きゅう / く",
+    "english": "nine",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "九つ",
+    "reading": "ここのつ",
+    "english": "nine (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "九日",
+    "reading": "ここのか",
+    "english": "the ninth day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "二",
+    "reading": "に",
+    "english": "two",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "二つ",
+    "reading": "ふたつ",
+    "english": "two (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "二人",
+    "reading": "ふたり",
+    "english": "two people, a pair, a couple",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "二十日",
+    "reading": "はつか",
+    "english": "the twentieth day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "二十歳",
+    "reading": "はたち",
+    "english": "20 years old",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "二日",
+    "reading": "ふつか",
+    "english": "the second day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "五",
+    "reading": "ご",
+    "english": "five",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "五つ",
+    "reading": "いつつ",
+    "english": "five (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "五日",
+    "reading": "いつか",
+    "english": "the fifth day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "交差点",
+    "reading": "こうさてん",
+    "english": "intersection, crossing",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "交番",
+    "reading": "こうばん",
+    "english": "police box",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "人",
+    "reading": "ひと",
+    "english": "person, people",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "今",
+    "reading": "いま",
+    "english": "now",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "今年",
+    "reading": "ことし",
+    "english": "this year",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "今日",
+    "reading": "きょう",
+    "english": "today",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "今晩",
+    "reading": "こんばん",
+    "english": "this evening, tonight",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "今月",
+    "reading": "こんげつ",
+    "english": "this month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "今朝",
+    "reading": "けさ",
+    "english": "this morning",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "今週",
+    "reading": "こんしゅう",
+    "english": "this week",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "仕事",
+    "reading": "しごと",
+    "english": "work, job",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "休み",
+    "reading": "やすみ",
+    "english": "rest, break",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "休む",
+    "reading": "やすむ",
+    "english": "to rest",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "会う",
+    "reading": "あう",
+    "english": "to meet, to see (someone)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "会社",
+    "reading": "かいしゃ",
+    "english": "company, firm",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "低い",
+    "reading": "ひくい",
+    "english": "low",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "住む",
+    "reading": "すむ",
+    "english": "to live, to reside",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "体",
+    "reading": "からだ",
+    "english": "body",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "何",
+    "reading": "なん/なに",
+    "english": "what",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "作る",
+    "reading": "つくる",
+    "english": "to make, to create",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "作文",
+    "reading": "さくぶん",
+    "english": "composition, essay (school writing)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "使う",
+    "reading": "つかう",
+    "english": "to use",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "便利",
+    "reading": "べんり",
+    "english": "convenient, handy, useful",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "借りる",
+    "reading": "かりる",
+    "english": "to borrow",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "偉い",
+    "reading": "えらい",
+    "english": "great, eminent",
+    "wordType": "Adjective",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "傘",
+    "reading": "かさ",
+    "english": "umbrella",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "働く",
+    "reading": "はたらく",
+    "english": "to work",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "元気",
+    "reading": "げんき",
+    "english": "healthy, well",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "兄",
+    "reading": "あに",
+    "english": "(my) older brother",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "兄弟",
+    "reading": "きょうだい",
+    "english": "siblings",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "先",
+    "reading": "さき",
+    "english": "ahead, first (before others)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "先月",
+    "reading": "せんげつ",
+    "english": "last month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "先生",
+    "reading": "せんせい",
+    "english": "teacher",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "先週",
+    "reading": "せんしゅう",
+    "english": "last week",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "入る",
+    "reading": "はいる",
+    "english": "to enter, to go in",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "入れる",
+    "reading": "いれる",
+    "english": "to put in",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "入口",
+    "reading": "いりぐち",
+    "english": "entrance",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "全部",
+    "reading": "ぜんぶ",
+    "english": "all, everything",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "八",
+    "reading": "はち",
+    "english": "eight",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "八つ",
+    "reading": "やっつ",
+    "english": "eight (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "八日",
+    "reading": "ようか",
+    "english": "the eighth day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "八百屋",
+    "reading": "やおや",
+    "english": "greengrocer, fruit and vegetable shop",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "公園",
+    "reading": "こうえん",
+    "english": "park",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "六",
+    "reading": "ろく",
+    "english": "six",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "六つ",
+    "reading": "むっつ",
+    "english": "six (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "六日",
+    "reading": "むいか",
+    "english": "the sixth day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "写真",
+    "reading": "しゃしん",
+    "english": "photograph, photo",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "冬",
+    "reading": "ふゆ",
+    "english": "winter",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "冷たい",
+    "reading": "つめたい",
+    "english": "cold (to the touch)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "冷蔵庫",
+    "reading": "れいぞうこ",
+    "english": "refrigerator, fridge",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "出かける",
+    "reading": "でかける",
+    "english": "to go out, to set out",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "出す",
+    "reading": "だす",
+    "english": "to take out, to put out",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "出る",
+    "reading": "でる",
+    "english": "to go out, to leave",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "出口",
+    "reading": "でぐち",
+    "english": "exit, way out",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "分かる",
+    "reading": "わかる",
+    "english": "to understand",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "切る",
+    "reading": "きる",
+    "english": "to cut",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "切手",
+    "reading": "きって",
+    "english": "postage stamp",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "切符",
+    "reading": "きっぷ",
+    "english": "ticket",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "初めて",
+    "reading": "はじめて",
+    "english": "for the first time",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "前",
+    "reading": "まえ",
+    "english": "in front of",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "勉強",
+    "reading": "べんきょう",
+    "english": "study, studying",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "動物",
+    "reading": "どうぶつ",
+    "english": "animal",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "勤める",
+    "reading": "つとめる",
+    "english": "to work for, to be employed at",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "北",
+    "reading": "きた",
+    "english": "north",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "医者",
+    "reading": "いしゃ",
+    "english": "doctor, physician",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "十",
+    "reading": "じゅう とお",
+    "english": "ten",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "十日",
+    "reading": "とおか",
+    "english": "the tenth day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "千",
+    "reading": "せん",
+    "english": "thousand",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "午前",
+    "reading": "ごぜん",
+    "english": "morning, a.m.",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "午後",
+    "reading": "ごご",
+    "english": "afternoon, p.m.",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "半",
+    "reading": "はん",
+    "english": "half",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "半分",
+    "reading": "はんぶん",
+    "english": "half",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "南",
+    "reading": "みなみ",
+    "english": "south",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "危ない",
+    "reading": "あぶない",
+    "english": "dangerous",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "卵",
+    "reading": "たまご",
+    "english": "egg",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "厚い",
+    "reading": "あつい",
+    "english": "thick",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "去年",
+    "reading": "きょねん",
+    "english": "last year",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "友達",
+    "reading": "ともだち",
+    "english": "friend",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "取る",
+    "reading": "とる",
+    "english": "to take, to pick up",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "口",
+    "reading": "くち",
+    "english": "mouth",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "古い",
+    "reading": "ふるい",
+    "english": "old (things, not people)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "台所",
+    "reading": "だいどころ",
+    "english": "kitchen",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "右",
+    "reading": "みぎ",
+    "english": "right (side, direction)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "同じ",
+    "reading": "おなじ",
+    "english": "the same",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "名前",
+    "reading": "なまえ",
+    "english": "name",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "向こう",
+    "reading": "むこう",
+    "english": "over there, the other side",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "吸う",
+    "reading": "すう",
+    "english": "to smoke",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "吹く",
+    "reading": "ふく",
+    "english": "to blow (wind)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "呼ぶ",
+    "reading": "よぶ",
+    "english": "to call (out to)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "咲く",
+    "reading": "さく",
+    "english": "to bloom",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "問題",
+    "reading": "もんだい",
+    "english": "problem, issue",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "喫茶店",
+    "reading": "きっさてん",
+    "english": "coffee shop, café (traditional)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "四",
+    "reading": "し / よん",
+    "english": "four",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "四つ",
+    "reading": "よっつ",
+    "english": "four (things)",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "四日",
+    "reading": "よっか",
+    "english": "the fourth day of the month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "困る",
+    "reading": "こまる",
+    "english": "to be in trouble, to be at a loss",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "図書館",
+    "reading": "としょかん",
+    "english": "library",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "国",
+    "reading": "くに",
+    "english": "country, nation",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "土曜日",
+    "reading": "どようび",
+    "english": "Saturday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "地下鉄",
+    "reading": "ちかてつ",
+    "english": "subway, metro",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "地味",
+    "reading": "じみ",
+    "english": "plain, sober, subdued",
+    "wordType": "Adjective",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "地図",
+    "reading": "ちず",
+    "english": "map",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "塩",
+    "reading": "しお",
+    "english": "salt",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "声",
+    "reading": "こえ",
+    "english": "voice",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "売る",
+    "reading": "うる",
+    "english": "to sell",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "夏",
+    "reading": "なつ",
+    "english": "summer",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "夏休み",
+    "reading": "なつやすみ",
+    "english": "summer vacation",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "夕方",
+    "reading": "ゆうがた",
+    "english": "early evening, dusk",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "夕飯",
+    "reading": "ゆうはん",
+    "english": "dinner, evening meal",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "外",
+    "reading": "そと",
+    "english": "outside",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "外国",
+    "reading": "がいこく",
+    "english": "foreign country, abroad",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "外国人",
+    "reading": "がいこくじん",
+    "english": "foreigner",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "多い",
+    "reading": "おおい",
+    "english": "many, numerous, a lot",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "夜",
+    "reading": "よる",
+    "english": "night, evening",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大きい",
+    "reading": "おおきい",
+    "english": "big, large",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大きな",
+    "reading": "おおきな",
+    "english": "big, large, great",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大丈夫",
+    "reading": "だいじょうぶ",
+    "english": "all right, OK",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大人",
+    "reading": "おとな",
+    "english": "adult, grown-up",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大使館",
+    "reading": "たいしかん",
+    "english": "embassy",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大切",
+    "reading": "たいせつ",
+    "english": "important, precious",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大勢",
+    "reading": "おおぜい",
+    "english": "a large number of people, a crowd",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大好き",
+    "reading": "だいすき",
+    "english": "to love, to like very much",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "大学",
+    "reading": "だいがく",
+    "english": "university, college",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "天気",
+    "reading": "てんき",
+    "english": "weather",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "太い",
+    "reading": "ふとい",
+    "english": "thick (round things)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "奥さん",
+    "reading": "おくさん",
+    "english": "(someone else's) wife",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "女",
+    "reading": "おんな",
+    "english": "woman, female",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "女の子",
+    "reading": "おんなのこ",
+    "english": "girl",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "好き",
+    "reading": "すき",
+    "english": "to like, liked",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "妹",
+    "reading": "いもうと",
+    "english": "(my) younger sister",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "姉",
+    "reading": "あね",
+    "english": "(my) older sister",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "始まる",
+    "reading": "はじまる",
+    "english": "to begin, to start",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "嫌",
+    "reading": "いや",
+    "english": "unpleasant, disagreeable",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "嫌い",
+    "reading": "きらい",
+    "english": "to dislike, disliked",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "子供",
+    "reading": "こども",
+    "english": "child, children",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "字引",
+    "reading": "じびき",
+    "english": "dictionary (old-fashioned)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "学校",
+    "reading": "がっこう",
+    "english": "school",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "学生",
+    "reading": "がくせい",
+    "english": "student",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "安い",
+    "reading": "やすい",
+    "english": "cheap, inexpensive",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "家",
+    "reading": "いえ",
+    "english": "house, home",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "家庭",
+    "reading": "かてい",
+    "english": "home, household, family",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "家族",
+    "reading": "かぞく",
+    "english": "family",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "宿題",
+    "reading": "しゅくだい",
+    "english": "homework, assignment",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "寒い",
+    "reading": "さむい",
+    "english": "cold (weather, air)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "寝る",
+    "reading": "ねる",
+    "english": "to sleep",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "封筒",
+    "reading": "ふうとう",
+    "english": "envelope",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "小さい",
+    "reading": "ちいさい",
+    "english": "small, little",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "小さな",
+    "reading": "ちいさな",
+    "english": "small, little",
+    "wordType": "Pre-noun adjectival",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "少し",
+    "reading": "すこし",
+    "english": "a little, a few",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "少ない",
+    "reading": "すくない",
+    "english": "few, little, scarce",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "居る",
+    "reading": "いる",
+    "english": "to be, to exist (people and animals)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "山",
+    "reading": "やま",
+    "english": "mountain",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "左",
+    "reading": "ひだり",
+    "english": "left (side, direction)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "差す",
+    "reading": "さす",
+    "english": "to put up (an umbrella)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "帰る",
+    "reading": "かえる",
+    "english": "to go home, to return",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "帽子",
+    "reading": "ぼうし",
+    "english": "hat, cap",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "年",
+    "reading": "とし",
+    "english": "year",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "広い",
+    "reading": "ひろい",
+    "english": "spacious, wide, broad",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "店",
+    "reading": "みせ",
+    "english": "shop, store",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "座る",
+    "reading": "すわる",
+    "english": "to sit (down)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "庭",
+    "reading": "にわ",
+    "english": "garden, yard",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "廊下",
+    "reading": "ろうか",
+    "english": "corridor, hallway",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "建物",
+    "reading": "たてもの",
+    "english": "building",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "引く",
+    "reading": "ひく",
+    "english": "to pull",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "弟",
+    "reading": "おとうと",
+    "english": "(my) younger brother",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "弱い",
+    "reading": "よわい",
+    "english": "weak",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "強い",
+    "reading": "つよい",
+    "english": "strong, powerful",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "弾く",
+    "reading": "ひく",
+    "english": "to play (a stringed instrument or piano)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "待つ",
+    "reading": "まつ",
+    "english": "to wait",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "後",
+    "reading": "あと",
+    "english": "after, later",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "後ろ",
+    "reading": "うしろ",
+    "english": "behind, the back",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "御飯",
+    "reading": "ごはん",
+    "english": "cooked rice",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "忘れる",
+    "reading": "わすれる",
+    "english": "to forget",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "忙しい",
+    "reading": "いそがしい",
+    "english": "busy",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "悪い",
+    "reading": "わるい",
+    "english": "bad",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "意味",
+    "reading": "いみ",
+    "english": "meaning, sense",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "戸",
+    "reading": "と",
+    "english": "door (Japanese-style, often sliding)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "所",
+    "reading": "ところ",
+    "english": "place",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "手",
+    "reading": "て",
+    "english": "hand",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "手紙",
+    "reading": "てがみ",
+    "english": "letter",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "押す",
+    "reading": "おす",
+    "english": "to push",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "持つ",
+    "reading": "もつ",
+    "english": "to hold, to carry",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "掃除",
+    "reading": "そうじ",
+    "english": "cleaning",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "授業",
+    "reading": "じゅぎょう",
+    "english": "class, lesson",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "撮る",
+    "reading": "とる",
+    "english": "to take (a photo)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "教える",
+    "reading": "おしえる",
+    "english": "to teach",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "教室",
+    "reading": "きょうしつ",
+    "english": "classroom",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "散歩",
+    "reading": "さんぽ",
+    "english": "walk, stroll",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "文章",
+    "reading": "ぶんしょう",
+    "english": "writing, text, piece of prose",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "料理",
+    "reading": "りょうり",
+    "english": "cooking",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "新しい",
+    "reading": "あたらしい",
+    "english": "new",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "新聞",
+    "reading": "しんぶん",
+    "english": "newspaper",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "方",
+    "reading": "かた",
+    "english": "person (polite)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "旅行",
+    "reading": "りょこう",
+    "english": "travel, trip",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "日曜日",
+    "reading": "にちようび",
+    "english": "Sunday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "早い",
+    "reading": "はやい",
+    "english": "early",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "明い",
+    "reading": "あかるい",
+    "english": "bright, light",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "明日",
+    "reading": "あした",
+    "english": "tomorrow",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "易しい",
+    "reading": "やさしい",
+    "english": "easy, simple",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "映画",
+    "reading": "えいが",
+    "english": "movie, film",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "映画館",
+    "reading": "えいがかん",
+    "english": "movie theater, cinema",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "春",
+    "reading": "はる",
+    "english": "spring",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "昨夜",
+    "reading": "ゆうべ",
+    "english": "last night",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "昨日",
+    "reading": "きのう",
+    "english": "yesterday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "昼",
+    "reading": "ひる",
+    "english": "noon, midday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "昼御飯",
+    "reading": "ひるごはん",
+    "english": "lunch",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "時々",
+    "reading": "ときどき",
+    "english": "sometimes",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "時計",
+    "reading": "とけい",
+    "english": "clock, watch",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "時間",
+    "reading": "じかん",
+    "english": "time",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "晩",
+    "reading": "ばん",
+    "english": "evening, night",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "晩御飯",
+    "reading": "ばんごはん",
+    "english": "dinner, evening meal",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "晴れ",
+    "reading": "はれ",
+    "english": "clear weather, sunny",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "晴れる",
+    "reading": "はれる",
+    "english": "to clear up, to be sunny",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "暇",
+    "reading": "ひま",
+    "english": "free, not busy",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "暑い",
+    "reading": "あつい",
+    "english": "hot (weather)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "暖かい",
+    "reading": "あたたかい",
+    "english": "warm (weather, air)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "暗い",
+    "reading": "くらい",
+    "english": "dark",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "曇り",
+    "reading": "くもり",
+    "english": "cloudy weather",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "曇る",
+    "reading": "くもる",
+    "english": "to cloud over",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "曲る",
+    "reading": "まがる",
+    "english": "to turn (a corner)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "書く",
+    "reading": "かく",
+    "english": "to write",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "月曜日",
+    "reading": "げつようび",
+    "english": "Monday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "有名",
+    "reading": "ゆうめい",
+    "english": "famous, well-known",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "服",
+    "reading": "ふく",
+    "english": "clothes",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "朝",
+    "reading": "あさ",
+    "english": "morning",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "朝御飯",
+    "reading": "あさごはん",
+    "english": "breakfast",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "木",
+    "reading": "き",
+    "english": "tree",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "木曜日",
+    "reading": "もくようび",
+    "english": "Thursday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "本",
+    "reading": "ほん",
+    "english": "book",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "本棚",
+    "reading": "ほんだな",
+    "english": "bookshelf, bookcase",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "机",
+    "reading": "つくえ",
+    "english": "desk",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "村",
+    "reading": "むら",
+    "english": "village",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "来る",
+    "reading": "くる",
+    "english": "to come",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "来年",
+    "reading": "らいねん",
+    "english": "next year",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "来月",
+    "reading": "らいげつ",
+    "english": "next month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "来週",
+    "reading": "らいしゅう",
+    "english": "next week",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "東",
+    "reading": "ひがし",
+    "english": "east",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "果物",
+    "reading": "くだもの",
+    "english": "fruit",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "楽しい",
+    "reading": "たのしい",
+    "english": "fun, enjoyable",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "横",
+    "reading": "よこ",
+    "english": "side, beside",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "橋",
+    "reading": "はし",
+    "english": "bridge",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "次",
+    "reading": "つぎ",
+    "english": "next",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "欲しい",
+    "reading": "ほしい",
+    "english": "to want (a thing)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "歌",
+    "reading": "うた",
+    "english": "song",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "歌う",
+    "reading": "うたう",
+    "english": "to sing",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "止まる",
+    "reading": "とまる",
+    "english": "to stop, to come to a halt",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "歩く",
+    "reading": "あるく",
+    "english": "to walk",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "歯",
+    "reading": "は",
+    "english": "tooth, teeth",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "死ぬ",
+    "reading": "しぬ",
+    "english": "to die",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "毎年",
+    "reading": "まいねん/まいとし",
+    "english": "every year",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "毎日",
+    "reading": "まいにち",
+    "english": "every day",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "毎晩",
+    "reading": "まいばん",
+    "english": "every evening, every night",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "毎月",
+    "reading": "まいげつ/まいつき",
+    "english": "every month",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "毎朝",
+    "reading": "まいあさ",
+    "english": "every morning",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "毎週",
+    "reading": "まいしゅう",
+    "english": "every week",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "水",
+    "reading": "みず",
+    "english": "water (cold)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "水曜日",
+    "reading": "すいようび",
+    "english": "Wednesday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "汚い",
+    "reading": "きたない",
+    "english": "dirty",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "池",
+    "reading": "いけ",
+    "english": "pond",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "泳ぐ",
+    "reading": "およぐ",
+    "english": "to swim",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "洋服",
+    "reading": "ようふく",
+    "english": "(Western-style) clothes",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "洗う",
+    "reading": "あらう",
+    "english": "to wash",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "洗濯",
+    "reading": "せんたく",
+    "english": "laundry, washing (clothes)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "海",
+    "reading": "うみ",
+    "english": "sea, ocean",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "消える",
+    "reading": "きえる",
+    "english": "to go out (light, fire)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "消す",
+    "reading": "けす",
+    "english": "to turn off",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "涼しい",
+    "reading": "すずしい",
+    "english": "cool (pleasantly)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "渡す",
+    "reading": "わたす",
+    "english": "to hand over, to give",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "渡る",
+    "reading": "わたる",
+    "english": "to cross (over)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "温い",
+    "reading": "ぬるい",
+    "english": "lukewarm, tepid",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "漢字",
+    "reading": "かんじ",
+    "english": "kanji, Chinese characters",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "火曜日",
+    "reading": "かようび",
+    "english": "Tuesday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "灰皿",
+    "reading": "はいざら",
+    "english": "ashtray",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "無くす",
+    "reading": "なくす",
+    "english": "to lose (something)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "煩い",
+    "reading": "うるさい",
+    "english": "noisy, loud",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "熱い",
+    "reading": "あつい",
+    "english": "hot (to the touch)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "牛乳",
+    "reading": "ぎゅうにゅう",
+    "english": "(cow's) milk",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "牛肉",
+    "reading": "ぎゅうにく",
+    "english": "beef",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "物",
+    "reading": "もの",
+    "english": "thing, object",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "犬",
+    "reading": "いぬ",
+    "english": "dog",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "狭い",
+    "reading": "せまい",
+    "english": "narrow, small (space), cramped",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "猫",
+    "reading": "ねこ",
+    "english": "cat",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "玄関",
+    "reading": "げんかん",
+    "english": "entrance hall, front door (of a house)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "甘い",
+    "reading": "あまい",
+    "english": "sweet",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "生まれる",
+    "reading": "うまれる",
+    "english": "to be born",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "生徒",
+    "reading": "せいと",
+    "english": "pupil, student (school)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "男",
+    "reading": "おとこ",
+    "english": "man, male",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "男の子",
+    "reading": "おとこのこ",
+    "english": "boy",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "町",
+    "reading": "まち",
+    "english": "town",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "留学生",
+    "reading": "りゅうがくせい",
+    "english": "international student, exchange student",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "番号",
+    "reading": "ばんごう",
+    "english": "number (in a series)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "疲れる",
+    "reading": "つかれる",
+    "english": "to get tired",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "病気",
+    "reading": "びょうき",
+    "english": "illness, disease",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "病院",
+    "reading": "びょういん",
+    "english": "hospital, clinic",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "痛い",
+    "reading": "いたい",
+    "english": "painful, sore",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "登る",
+    "reading": "のぼる",
+    "english": "to climb, to go up",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "白",
+    "reading": "しろ",
+    "english": "white (the color)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "白い",
+    "reading": "しろい",
+    "english": "white",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "百",
+    "reading": "ひゃく",
+    "english": "hundred",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "皆さん",
+    "reading": "みなさん",
+    "english": "everyone (polite)",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "目",
+    "reading": "め",
+    "english": "eye",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "眼鏡",
+    "reading": "めがね",
+    "english": "glasses, spectacles",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "着く",
+    "reading": "つく",
+    "english": "to arrive",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "着る",
+    "reading": "きる",
+    "english": "to put on, to wear (on the upper body)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "知る",
+    "reading": "しる",
+    "english": "to know",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "短い",
+    "reading": "みじかい",
+    "english": "short",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "砂糖",
+    "reading": "さとう",
+    "english": "sugar",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "磨く",
+    "reading": "みがく",
+    "english": "to brush (teeth)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "祈る",
+    "reading": "いのる",
+    "english": "to pray",
+    "wordType": "Verb",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "私",
+    "reading": "わたし",
+    "english": "I, me",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "秋",
+    "reading": "あき",
+    "english": "autumn, fall",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "空",
+    "reading": "そら",
+    "english": "sky",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "窓",
+    "reading": "まど",
+    "english": "window",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "立つ",
+    "reading": "たつ",
+    "english": "to stand, to stand up",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "答える",
+    "reading": "こたえる",
+    "english": "to answer, to reply",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "箱",
+    "reading": "はこ",
+    "english": "box, case",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "紅茶",
+    "reading": "こうちゃ",
+    "english": "black tea",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "紙",
+    "reading": "かみ",
+    "english": "paper",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "素敵",
+    "reading": "すてき",
+    "english": "lovely, wonderful, nice",
+    "wordType": "Adjective",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "細い",
+    "reading": "ほそい",
+    "english": "thin, slender",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "終る",
+    "reading": "おわる",
+    "english": "to end, to finish",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "結婚",
+    "reading": "けっこん",
+    "english": "marriage",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "結構",
+    "reading": "けっこう",
+    "english": "quite, fairly",
+    "wordType": "Adverb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "絵",
+    "reading": "え",
+    "english": "picture, painting, drawing",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "緑",
+    "reading": "みどり",
+    "english": "green",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "締める",
+    "reading": "しめる",
+    "english": "to tie, to fasten",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "練習",
+    "reading": "れんしゅう",
+    "english": "practice, training",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "置く",
+    "reading": "おく",
+    "english": "to put, to place",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "習う",
+    "reading": "ならう",
+    "english": "to learn (from a teacher), to take lessons",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "耳",
+    "reading": "みみ",
+    "english": "ear",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "聞く",
+    "reading": "きく",
+    "english": "to hear, to listen",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "肉",
+    "reading": "にく",
+    "english": "meat",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "背",
+    "reading": "せ",
+    "english": "height (of a person)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "背広",
+    "reading": "せびろ",
+    "english": "business suit",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "脱ぐ",
+    "reading": "ぬぐ",
+    "english": "to take off (clothes, shoes)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "自分",
+    "reading": "じぶん",
+    "english": "oneself",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "自動車",
+    "reading": "じどうしゃ",
+    "english": "car, automobile",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "自転車",
+    "reading": "じてんしゃ",
+    "english": "bicycle",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "色",
+    "reading": "いろ",
+    "english": "color",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "花",
+    "reading": "はな",
+    "english": "flower, blossom",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "花瓶",
+    "reading": "かびん",
+    "english": "vase",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "若い",
+    "reading": "わかい",
+    "english": "young",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "英語",
+    "reading": "えいご",
+    "english": "English (language)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "茶色",
+    "reading": "ちゃいろ",
+    "english": "brown",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "荷物",
+    "reading": "にもつ",
+    "english": "luggage, baggage",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "葉書",
+    "reading": "はがき",
+    "english": "postcard",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "蒸し暑い",
+    "reading": "むしあつい",
+    "english": "hot and humid, muggy",
+    "wordType": "Adjective",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "薄い",
+    "reading": "うすい",
+    "english": "thin",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "薬",
+    "reading": "くすり",
+    "english": "medicine, drug",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "行く",
+    "reading": "いく",
+    "english": "to go",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "西",
+    "reading": "にし",
+    "english": "west",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "要る",
+    "reading": "いる",
+    "english": "to need",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "見せる",
+    "reading": "みせる",
+    "english": "to show",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "見る 観る",
+    "reading": "みる",
+    "english": "to see, to look, to watch",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "覚える",
+    "reading": "おぼえる",
+    "english": "to memorize, to learn",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "角",
+    "reading": "かど",
+    "english": "corner (of a street, room)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "言う",
+    "reading": "いう",
+    "english": "to say, to tell",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "言葉",
+    "reading": "ことば",
+    "english": "word",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "話",
+    "reading": "はなし",
+    "english": "talk, conversation",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "話す",
+    "reading": "はなす",
+    "english": "to speak, to talk",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "誕生日",
+    "reading": "たんじょうび",
+    "english": "birthday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "読む",
+    "reading": "よむ",
+    "english": "to read",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "誰",
+    "reading": "だれ",
+    "english": "who",
+    "wordType": "Pronoun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "諦める",
+    "reading": "あきらめる",
+    "english": "to give up",
+    "wordType": "Verb",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "警官",
+    "reading": "けいかん",
+    "english": "police officer",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "豚肉",
+    "reading": "ぶたにく",
+    "english": "pork",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "財布",
+    "reading": "さいふ",
+    "english": "wallet, purse",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "買い物",
+    "reading": "かいもの",
+    "english": "shopping",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "買う",
+    "reading": "かう",
+    "english": "to buy",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "貸す",
+    "reading": "かす",
+    "english": "to lend",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "貼る",
+    "reading": "はる",
+    "english": "to stick, to paste",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "賑やか",
+    "reading": "にぎやか",
+    "english": "lively, bustling",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "質問",
+    "reading": "しつもん",
+    "english": "question",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "赤",
+    "reading": "あか",
+    "english": "red (the color)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "赤い",
+    "reading": "あかい",
+    "english": "red",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "走る",
+    "reading": "はしる",
+    "english": "to run",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "起きる",
+    "reading": "おきる",
+    "english": "to get up, to wake up",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "足",
+    "reading": "あし",
+    "english": "foot, leg",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "車",
+    "reading": "くるま",
+    "english": "car",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "軽い",
+    "reading": "かるい",
+    "english": "light (not heavy)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "辛い",
+    "reading": "からい",
+    "english": "spicy, hot",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "辞書",
+    "reading": "じしょ",
+    "english": "dictionary",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "辺",
+    "reading": "へん",
+    "english": "area, vicinity (around here)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "近い",
+    "reading": "ちかい",
+    "english": "near, close",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "近く",
+    "reading": "ちかく",
+    "english": "nearby, neighborhood",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "返す",
+    "reading": "かえす",
+    "english": "to return, to give back",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "速い",
+    "reading": "はやい",
+    "english": "fast, quick (speed)",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "遅い",
+    "reading": "おそい",
+    "english": "slow",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "遊ぶ",
+    "reading": "あそぶ",
+    "english": "to play",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "道",
+    "reading": "みち",
+    "english": "road, street, way",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "違う",
+    "reading": "ちがう",
+    "english": "to be different",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "遠い",
+    "reading": "とおい",
+    "english": "far, distant",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "部屋",
+    "reading": "へや",
+    "english": "room",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "郵便局",
+    "reading": "ゆうびんきょく",
+    "english": "post office",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "重い",
+    "reading": "おもい",
+    "english": "heavy",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "野菜",
+    "reading": "やさい",
+    "english": "vegetables",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "金曜日",
+    "reading": "きんようび",
+    "english": "Friday",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "鉛筆",
+    "reading": "えんぴつ",
+    "english": "pencil",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "銀行",
+    "reading": "ぎんこう",
+    "english": "bank",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "長い",
+    "reading": "ながい",
+    "english": "long",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "門",
+    "reading": "もん",
+    "english": "gate",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "閉まる",
+    "reading": "しまる",
+    "english": "to close, to be closed",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "閉める",
+    "reading": "しめる",
+    "english": "to close, to shut (something)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "開く",
+    "reading": "あく",
+    "english": "to open, to be opened",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "開ける",
+    "reading": "あける",
+    "english": "to open (something)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "降りる",
+    "reading": "おりる",
+    "english": "to get off (a vehicle)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "降る",
+    "reading": "ふる",
+    "english": "to fall (rain, snow)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "階段",
+    "reading": "かいだん",
+    "english": "stairs, staircase",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "隣",
+    "reading": "となり",
+    "english": "next to, next door",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "雑誌",
+    "reading": "ざっし",
+    "english": "magazine",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "難しい",
+    "reading": "むずかしい",
+    "english": "difficult, hard",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "雨",
+    "reading": "あめ",
+    "english": "rain",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "雪",
+    "reading": "ゆき",
+    "english": "snow",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "零",
+    "reading": "れい",
+    "english": "zero",
+    "wordType": "Numeral",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "電気",
+    "reading": "でんき",
+    "english": "electricity",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "電話",
+    "reading": "でんわ",
+    "english": "telephone",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "電車",
+    "reading": "でんしゃ",
+    "english": "train",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "青",
+    "reading": "あお",
+    "english": "blue",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "青い",
+    "reading": "あおい",
+    "english": "blue",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "静か",
+    "reading": "しずか",
+    "english": "quiet, calm",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "靴",
+    "reading": "くつ",
+    "english": "shoes",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "靴下",
+    "reading": "くつした",
+    "english": "socks",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "音楽",
+    "reading": "おんがく",
+    "english": "music",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "預かる",
+    "reading": "あずかる",
+    "english": "to look after, to keep (for someone)",
+    "wordType": "Verb",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "頭",
+    "reading": "あたま",
+    "english": "head",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "頼む",
+    "reading": "たのむ",
+    "english": "to ask (for a favor), to request",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "風",
+    "reading": "かぜ",
+    "english": "wind, breeze",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "風邪",
+    "reading": "かぜ",
+    "english": "a cold",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "飛ぶ",
+    "reading": "とぶ",
+    "english": "to fly",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "飛行機",
+    "reading": "ひこうき",
+    "english": "airplane",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "食べる",
+    "reading": "たべる",
+    "english": "to eat",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "食べ物",
+    "reading": "たべもの",
+    "english": "food",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "食堂",
+    "reading": "しょくどう",
+    "english": "cafeteria, dining hall",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "飲み物",
+    "reading": "のみもの",
+    "english": "drink, beverage",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "飲む",
+    "reading": "のむ",
+    "english": "to drink",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "飴",
+    "reading": "あめ",
+    "english": "candy, hard sweets",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "飽きる",
+    "reading": "あきる",
+    "english": "to get tired of, to lose interest in",
+    "wordType": "Verb",
+    "jlptLevel": "N3",
+    "hasLLMData": true
+  },
+  {
+    "word": "駅",
+    "reading": "えき",
+    "english": "station",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "高い",
+    "reading": "たかい",
+    "english": "tall, high",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "魚",
+    "reading": "さかな",
+    "english": "fish",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "鳥",
+    "reading": "とり",
+    "english": "bird",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "鳴く",
+    "reading": "なく",
+    "english": "to make an animal sound (sing, chirp, bark, meow)",
+    "wordType": "Verb",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "黄色",
+    "reading": "きいろ",
+    "english": "yellow",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "黄色い",
+    "reading": "きいろい",
+    "english": "yellow",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "黒",
+    "reading": "くろ",
+    "english": "black (the color)",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "黒い",
+    "reading": "くろい",
+    "english": "black",
+    "wordType": "Adjective",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  },
+  {
+    "word": "鼻",
+    "reading": "はな",
+    "english": "nose",
+    "wordType": "Noun",
+    "jlptLevel": "N5",
+    "hasLLMData": true
+  }
+]

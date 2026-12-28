@@ -1,0 +1,91 @@
+{
+  "word": "ください",
+  "reading": "ください",
+  "english": "please give me",
+  "wordType": "Expression",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ください.mp3",
+  "jmdict": {
+    "original": "下さい",
+    "hiragana": "ください",
+    "englishTranslations": [
+      "please give me",
+      "please (do ~), after a te-form"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "すみません、水をください。",
+      "romaji": "Sumimasen, mizu o kudasai.",
+      "english": "Excuse me, some water please."
+    }
+  ],
+  "synonyms": {
+    "word": "ください",
+    "meaning": "please give me",
+    "readings": [
+      "ください"
+    ],
+    "children": [
+      {
+        "word": "お願いします",
+        "readings": [
+          "おねがいします"
+        ],
+        "meaning": "please",
+        "usage": "Politer request; also works for services",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ください",
+    "meaning": "please give me",
+    "readings": [
+      "ください"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ください",
+    "meaning": "please give me",
+    "readings": [
+      "ください"
+    ],
+    "children": [
+      {
+        "word": "水をください",
+        "readings": [
+          "みずをください"
+        ],
+        "meaning": "water, please",
+        "children": []
+      },
+      {
+        "word": "見てください",
+        "readings": [
+          "みてください"
+        ],
+        "meaning": "please look",
+        "children": []
+      },
+      {
+        "word": "待ってください",
+        "readings": [
+          "まってください"
+        ],
+        "meaning": "please wait",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:57:28.951Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

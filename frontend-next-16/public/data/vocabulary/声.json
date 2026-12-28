@@ -1,0 +1,101 @@
+{
+  "word": "声",
+  "reading": "こえ",
+  "english": "voice",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_声.mp3",
+  "jmdict": {
+    "original": "声",
+    "hiragana": "こえ",
+    "englishTranslations": [
+      "voice"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "声",
+      "meanings": [
+        "voice"
+      ],
+      "onReadings": [
+        "セイ",
+        "ショウ"
+      ],
+      "kunReadings": [
+        "こえ",
+        "こわ-"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼女の声はとても美しくて魅力的です。",
+      "romaji": "Kanojo no koe wa totemo utsukushikute miryokuteki desu.",
+      "english": "Her voice is very beautiful and charming."
+    }
+  ],
+  "synonyms": {
+    "word": "声",
+    "meaning": "voice",
+    "readings": [
+      "こえ"
+    ],
+    "children": [
+      {
+        "word": "音",
+        "readings": [
+          "おと"
+        ],
+        "meaning": "sound",
+        "usage": "A noise, not a voice",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "声",
+    "meaning": "voice",
+    "readings": [
+      "こえ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "声",
+    "meaning": "voice",
+    "readings": [
+      "こえ"
+    ],
+    "children": [
+      {
+        "word": "大きい声",
+        "readings": [
+          "おおきいこえ"
+        ],
+        "meaning": "a loud voice",
+        "children": []
+      },
+      {
+        "word": "声を出す",
+        "readings": [
+          "こえをだす"
+        ],
+        "meaning": "to speak up, to make a sound",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:17:27.994Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,83 @@
+{
+  "word": "まっすぐ",
+  "reading": "まっすぐ",
+  "english": "straight, straight ahead",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_まっすぐ.mp3",
+  "jmdict": {
+    "original": "真っ直ぐ",
+    "hiragana": "まっすぐ",
+    "englishTranslations": [
+      "straight, straight ahead",
+      "direct, honest"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "この道をまっすぐ行ってください。",
+      "romaji": "Kono michi o massugu itte kudasai.",
+      "english": "Please go straight down this road."
+    }
+  ],
+  "synonyms": {
+    "word": "まっすぐ",
+    "meaning": "straight, straight ahead",
+    "readings": [
+      "まっすぐ"
+    ],
+    "children": [
+      {
+        "word": "直接",
+        "readings": [
+          "ちょくせつ"
+        ],
+        "meaning": "directly",
+        "usage": "Without going through others",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "まっすぐ",
+    "meaning": "straight, straight ahead",
+    "readings": [
+      "まっすぐ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "まっすぐ",
+    "meaning": "straight, straight ahead",
+    "readings": [
+      "まっすぐ"
+    ],
+    "children": [
+      {
+        "word": "まっすぐ行く",
+        "readings": [
+          "まっすぐいく"
+        ],
+        "meaning": "to go straight",
+        "children": []
+      },
+      {
+        "word": "まっすぐ帰る",
+        "readings": [
+          "まっすぐかえる"
+        ],
+        "meaning": "to go straight home",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:05:56.408Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

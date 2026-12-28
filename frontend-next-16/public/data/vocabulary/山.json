@@ -1,0 +1,110 @@
+{
+  "word": "山",
+  "reading": "やま",
+  "english": "mountain",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_山.mp3",
+  "jmdict": {
+    "original": "山",
+    "hiragana": "やま",
+    "englishTranslations": [
+      "mountain",
+      "a pile"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "山",
+      "meanings": [
+        "mountain"
+      ],
+      "onReadings": [
+        "サン",
+        "セン"
+      ],
+      "kunReadings": [
+        "やま"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちは山に登るために早く出発しました。",
+      "romaji": "Watashitachi wa yama ni noboru tame ni hayaku shuppatsu shimashita.",
+      "english": "We left early to climb the mountain."
+    }
+  ],
+  "synonyms": {
+    "word": "山",
+    "meaning": "mountain",
+    "readings": [
+      "やま"
+    ],
+    "children": [
+      {
+        "word": "丘",
+        "readings": [
+          "おか"
+        ],
+        "meaning": "hill",
+        "usage": "Smaller than a mountain",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "山",
+    "meaning": "mountain",
+    "readings": [
+      "やま"
+    ],
+    "children": [
+      {
+        "word": "海",
+        "readings": [
+          "うみ"
+        ],
+        "meaning": "sea",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "山",
+    "meaning": "mountain",
+    "readings": [
+      "やま"
+    ],
+    "children": [
+      {
+        "word": "山に登る",
+        "readings": [
+          "やまにのぼる"
+        ],
+        "meaning": "to climb a mountain",
+        "children": []
+      },
+      {
+        "word": "富士山",
+        "readings": [
+          "ふじさん"
+        ],
+        "meaning": "Mt. Fuji",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:31:14.666Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

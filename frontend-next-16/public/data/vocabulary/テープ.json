@@ -1,0 +1,83 @@
+{
+  "word": "テープ",
+  "reading": "テープ",
+  "english": "tape (adhesive)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_テープ.mp3",
+  "jmdict": {
+    "original": "テープ",
+    "hiragana": "テープ",
+    "englishTranslations": [
+      "tape (adhesive)",
+      "(recording) tape"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "このテープは、プレゼントを包むのに使います。",
+      "romaji": "Kono teepu wa, purezento o tsutsumu no ni tsukaimasu.",
+      "english": "This tape is used to wrap presents."
+    }
+  ],
+  "synonyms": {
+    "word": "テープ",
+    "meaning": "tape (adhesive)",
+    "readings": [
+      "テープ"
+    ],
+    "children": [
+      {
+        "word": "のり",
+        "readings": [
+          "のり"
+        ],
+        "meaning": "glue",
+        "usage": "Glue rather than tape",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "テープ",
+    "meaning": "tape (adhesive)",
+    "readings": [
+      "テープ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "テープ",
+    "meaning": "tape (adhesive)",
+    "readings": [
+      "テープ"
+    ],
+    "children": [
+      {
+        "word": "テープで止める",
+        "readings": [
+          "テープでとめる"
+        ],
+        "meaning": "to fasten with tape",
+        "children": []
+      },
+      {
+        "word": "テープをはる",
+        "readings": [
+          "テープをはる"
+        ],
+        "meaning": "to stick tape on",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:07:36.354Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

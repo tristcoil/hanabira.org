@@ -1,0 +1,126 @@
+{
+  "word": "紅茶",
+  "reading": "こうちゃ",
+  "english": "black tea",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_紅茶.mp3",
+  "jmdict": {
+    "original": "紅茶",
+    "hiragana": "こうちゃ",
+    "englishTranslations": [
+      "black tea"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "紅",
+      "meanings": [
+        "crimson",
+        "deep red"
+      ],
+      "onReadings": [
+        "コウ",
+        "ク"
+      ],
+      "kunReadings": [
+        "べに",
+        "くれない",
+        "あか.い"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "茶",
+      "meanings": [
+        "tea"
+      ],
+      "onReadings": [
+        "チャ",
+        "サ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "朝食の後に紅茶を飲むのが好きです。",
+      "romaji": "Choushoku no ato ni koucha o nomu no ga suki desu.",
+      "english": "I like to drink black tea after breakfast."
+    }
+  ],
+  "synonyms": {
+    "word": "紅茶",
+    "meaning": "black tea",
+    "readings": [
+      "こうちゃ"
+    ],
+    "children": [
+      {
+        "word": "お茶",
+        "readings": [
+          "おちゃ"
+        ],
+        "meaning": "(green) tea",
+        "usage": "Usually Japanese green tea",
+        "children": []
+      },
+      {
+        "word": "コーヒー",
+        "readings": [
+          "コーヒー"
+        ],
+        "meaning": "coffee",
+        "usage": "Another hot drink",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "紅茶",
+    "meaning": "black tea",
+    "readings": [
+      "こうちゃ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "紅茶",
+    "meaning": "black tea",
+    "readings": [
+      "こうちゃ"
+    ],
+    "children": [
+      {
+        "word": "紅茶を飲む",
+        "readings": [
+          "こうちゃをのむ"
+        ],
+        "meaning": "to drink black tea",
+        "children": []
+      },
+      {
+        "word": "レモンティー",
+        "readings": [
+          "レモンティー"
+        ],
+        "meaning": "lemon tea",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:16:10.229Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

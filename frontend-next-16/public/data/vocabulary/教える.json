@@ -1,0 +1,229 @@
+{
+  "word": "教える",
+  "reading": "おしえる",
+  "english": "to teach",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_教える.mp3",
+  "jmdict": {
+    "original": "教える",
+    "hiragana": "おしえる",
+    "englishTranslations": [
+      "to teach",
+      "to tell, to show (how)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "教",
+      "meanings": [
+        "teach",
+        "faith",
+        "doctrine"
+      ],
+      "onReadings": [
+        "キョウ"
+      ],
+      "kunReadings": [
+        "おし.える",
+        "おそ.わる"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "先生は新しい単語を私たちに教えています。",
+      "romaji": "Sensei wa atarashii tango o watashitachi ni oshieteimasu.",
+      "english": "The teacher is teaching us new vocabulary words."
+    }
+  ],
+  "synonyms": {
+    "word": "教える",
+    "meaning": "to teach",
+    "readings": [
+      "おしえる"
+    ],
+    "children": [
+      {
+        "word": "説明する",
+        "readings": [
+          "せつめいする"
+        ],
+        "meaning": "to explain",
+        "usage": "Explaining something in detail",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "教える",
+    "meaning": "to teach",
+    "readings": [
+      "おしえる"
+    ],
+    "children": [
+      {
+        "word": "習う",
+        "readings": [
+          "ならう"
+        ],
+        "meaning": "to learn (from someone)",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "教える",
+    "readings": [
+      "おしえる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "教えます",
+        "readings": [
+          "おしえます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "教えました",
+            "readings": [
+              "おしえました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "教えません",
+            "readings": [
+              "おしえません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "教えませんでした",
+            "readings": [
+              "おしえませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "教える",
+        "readings": [
+          "おしえる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "教えた",
+            "readings": [
+              "おしえた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "教えない",
+            "readings": [
+              "おしえない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "教えなかった",
+            "readings": [
+              "おしえなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "教えて",
+        "readings": [
+          "おしえて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "教えている",
+            "readings": [
+              "おしえている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "教えられる",
+        "readings": [
+          "おしえられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "教えよう",
+        "readings": [
+          "おしえよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "教えれば",
+        "readings": [
+          "おしえれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "教える",
+    "meaning": "to teach",
+    "readings": [
+      "おしえる"
+    ],
+    "children": [
+      {
+        "word": "日本語を教える",
+        "readings": [
+          "にほんごをおしえる"
+        ],
+        "meaning": "to teach Japanese",
+        "children": []
+      },
+      {
+        "word": "道を教える",
+        "readings": [
+          "みちをおしえる"
+        ],
+        "meaning": "to tell someone the way",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:50:25.807Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

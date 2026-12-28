@@ -1,0 +1,147 @@
+{
+  "word": "上着",
+  "reading": "うわぎ",
+  "english": "jacket, outer garment",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_上着.mp3",
+  "jmdict": {
+    "original": "上着",
+    "hiragana": "うわぎ",
+    "englishTranslations": [
+      "jacket, outer garment"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "上",
+      "meanings": [
+        "above",
+        "up"
+      ],
+      "onReadings": [
+        "ジョウ",
+        "ショウ",
+        "シャン"
+      ],
+      "kunReadings": [
+        "うえ",
+        "-うえ",
+        "うわ-",
+        "かみ",
+        "あ.げる",
+        "-あ.げる",
+        "あ.がる",
+        "-あ.がる",
+        "あ.がり",
+        "-あ.がり",
+        "のぼ.る",
+        "のぼ.り",
+        "のぼ.せる",
+        "のぼ.す",
+        "たてまつ.る"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "着",
+      "meanings": [
+        "don",
+        "arrive",
+        "wear",
+        "counter for suits of clothing"
+      ],
+      "onReadings": [
+        "チャク",
+        "ジャク"
+      ],
+      "kunReadings": [
+        "き.る",
+        "き.せる",
+        "つ.く",
+        "つ.ける"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "寒いので、上着を着て出かけます。",
+      "romaji": "Samui node, uwagi o kite dekakemasu.",
+      "english": "It's cold, so I'm putting on a jacket to go out."
+    }
+  ],
+  "synonyms": {
+    "word": "上着",
+    "meaning": "jacket, outer garment",
+    "readings": [
+      "うわぎ"
+    ],
+    "children": [
+      {
+        "word": "コート",
+        "readings": [
+          "コート"
+        ],
+        "meaning": "coat",
+        "usage": "Longer and warmer",
+        "children": []
+      },
+      {
+        "word": "ジャケット",
+        "readings": [
+          "ジャケット"
+        ],
+        "meaning": "jacket",
+        "usage": "Loanword for a short jacket",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "上着",
+    "meaning": "jacket, outer garment",
+    "readings": [
+      "うわぎ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "上着",
+    "meaning": "jacket, outer garment",
+    "readings": [
+      "うわぎ"
+    ],
+    "children": [
+      {
+        "word": "上着を着る",
+        "readings": [
+          "うわぎをきる"
+        ],
+        "meaning": "to put on a jacket",
+        "children": []
+      },
+      {
+        "word": "上着を脱ぐ",
+        "readings": [
+          "うわぎをぬぐ"
+        ],
+        "meaning": "to take off a jacket",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:34:45.655Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

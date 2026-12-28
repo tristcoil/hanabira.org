@@ -1,0 +1,106 @@
+{
+  "word": "茶色",
+  "reading": "ちゃいろ",
+  "english": "brown",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_茶色.mp3",
+  "jmdict": {
+    "original": "茶色",
+    "hiragana": "ちゃいろ",
+    "englishTranslations": [
+      "brown"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "茶",
+      "meanings": [
+        "tea"
+      ],
+      "onReadings": [
+        "チャ",
+        "サ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "色",
+      "meanings": [
+        "color"
+      ],
+      "onReadings": [
+        "ショク",
+        "シキ"
+      ],
+      "kunReadings": [
+        "いろ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の新しいカバンは茶色でとても素敵です。",
+      "romaji": "Kare no atarashii kaban wa chairo de totemo suteki desu.",
+      "english": "His new bag is brown and very nice."
+    }
+  ],
+  "synonyms": {
+    "word": "茶色",
+    "meaning": "brown",
+    "readings": [
+      "ちゃいろ"
+    ],
+    "children": [
+      {
+        "word": "茶色い",
+        "readings": [
+          "ちゃいろい"
+        ],
+        "meaning": "brown",
+        "usage": "The adjective form",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "茶色",
+    "meaning": "brown",
+    "readings": [
+      "ちゃいろ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "茶色",
+    "meaning": "brown",
+    "readings": [
+      "ちゃいろ"
+    ],
+    "children": [
+      {
+        "word": "茶色のかばん",
+        "readings": [
+          "ちゃいろのかばん"
+        ],
+        "meaning": "a brown bag",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:55:55.311Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

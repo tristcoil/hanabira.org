@@ -1,0 +1,91 @@
+{
+  "word": "ナイフ",
+  "reading": "ナイフ",
+  "english": "knife",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ナイフ.mp3",
+  "jmdict": {
+    "original": "ナイフ",
+    "hiragana": "ナイフ",
+    "englishTranslations": [
+      "knife"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼は料理のために新しいナイフを買った。",
+      "romaji": "Kare wa ryouri no tame ni atarashii naifu o katta.",
+      "english": "He bought a new knife for cooking."
+    }
+  ],
+  "synonyms": {
+    "word": "ナイフ",
+    "meaning": "knife",
+    "readings": [
+      "ナイフ"
+    ],
+    "children": [
+      {
+        "word": "包丁",
+        "readings": [
+          "ほうちょう"
+        ],
+        "meaning": "kitchen knife",
+        "usage": "A cook's knife, not a table knife",
+        "children": []
+      },
+      {
+        "word": "フォーク",
+        "readings": [
+          "フォーク"
+        ],
+        "meaning": "fork",
+        "usage": "Used together with a knife",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ナイフ",
+    "meaning": "knife",
+    "readings": [
+      "ナイフ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ナイフ",
+    "meaning": "knife",
+    "readings": [
+      "ナイフ"
+    ],
+    "children": [
+      {
+        "word": "ナイフで切る",
+        "readings": [
+          "ナイフできる"
+        ],
+        "meaning": "to cut with a knife",
+        "children": []
+      },
+      {
+        "word": "ナイフとフォーク",
+        "readings": [
+          "ナイフとフォーク"
+        ],
+        "meaning": "knife and fork",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:37:36.933Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

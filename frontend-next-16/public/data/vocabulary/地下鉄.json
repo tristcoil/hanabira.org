@@ -1,0 +1,146 @@
+{
+  "word": "地下鉄",
+  "reading": "ちかてつ",
+  "english": "subway, metro",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_地下鉄.mp3",
+  "jmdict": {
+    "original": "地下鉄",
+    "hiragana": "ちかてつ",
+    "englishTranslations": [
+      "subway, metro"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "地",
+      "meanings": [
+        "ground",
+        "earth"
+      ],
+      "onReadings": [
+        "チ",
+        "ジ"
+      ],
+      "kunReadings": [],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    },
+    {
+      "character": "下",
+      "meanings": [
+        "below",
+        "down",
+        "descend",
+        "give",
+        "low",
+        "inferior"
+      ],
+      "onReadings": [
+        "カ",
+        "ゲ"
+      ],
+      "kunReadings": [
+        "した",
+        "しも",
+        "もと",
+        "さ.げる",
+        "さ.がる",
+        "くだ.る",
+        "くだ.り",
+        "くだ.す",
+        "-くだ.す",
+        "くだ.さる",
+        "お.ろす",
+        "お.りる"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "鉄",
+      "meanings": [
+        "iron"
+      ],
+      "onReadings": [
+        "テツ"
+      ],
+      "kunReadings": [
+        "くろがね"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎朝、地下鉄で仕事に行きます。",
+      "romaji": "Maiasa, chikatetsu de shigoto ni ikimasu.",
+      "english": "Every morning, I take the subway to work."
+    }
+  ],
+  "synonyms": {
+    "word": "地下鉄",
+    "meaning": "subway, metro",
+    "readings": [
+      "ちかてつ"
+    ],
+    "children": [
+      {
+        "word": "電車",
+        "readings": [
+          "でんしゃ"
+        ],
+        "meaning": "train",
+        "usage": "Any electric train",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "地下鉄",
+    "meaning": "subway, metro",
+    "readings": [
+      "ちかてつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "地下鉄",
+    "meaning": "subway, metro",
+    "readings": [
+      "ちかてつ"
+    ],
+    "children": [
+      {
+        "word": "地下鉄に乗る",
+        "readings": [
+          "ちかてつにのる"
+        ],
+        "meaning": "to take the subway",
+        "children": []
+      },
+      {
+        "word": "地下鉄の駅",
+        "readings": [
+          "ちかてつのえき"
+        ],
+        "meaning": "subway station",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:54:48.214Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

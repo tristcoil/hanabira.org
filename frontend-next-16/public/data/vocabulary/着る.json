@@ -1,0 +1,241 @@
+{
+  "word": "着る",
+  "reading": "きる",
+  "english": "to put on, to wear (on the upper body)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_着る.mp3",
+  "jmdict": {
+    "original": "着る",
+    "hiragana": "きる",
+    "englishTranslations": [
+      "to put on, to wear (on the upper body)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "着",
+      "meanings": [
+        "don",
+        "arrive",
+        "wear",
+        "counter for suits of clothing"
+      ],
+      "onReadings": [
+        "チャク",
+        "ジャク"
+      ],
+      "kunReadings": [
+        "き.る",
+        "き.せる",
+        "つ.く",
+        "つ.ける"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は新しいドレスを着る予定です。",
+      "romaji": "Kyou wa atarashii doresu o kiru yotei desu.",
+      "english": "I plan to wear a new dress today."
+    }
+  ],
+  "synonyms": {
+    "word": "着る",
+    "meaning": "to put on, to wear (on the upper body)",
+    "readings": [
+      "きる"
+    ],
+    "children": [
+      {
+        "word": "はく",
+        "readings": [
+          "はく"
+        ],
+        "meaning": "to put on (below the waist)",
+        "usage": "Trousers, skirts, shoes",
+        "children": []
+      },
+      {
+        "word": "かぶる",
+        "readings": [
+          "かぶる"
+        ],
+        "meaning": "to put on (a hat)",
+        "usage": "For the head",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "着る",
+    "meaning": "to put on, to wear (on the upper body)",
+    "readings": [
+      "きる"
+    ],
+    "children": [
+      {
+        "word": "脱ぐ",
+        "readings": [
+          "ぬぐ"
+        ],
+        "meaning": "to take off",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "着る",
+    "readings": [
+      "きる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "着ます",
+        "readings": [
+          "きます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "着ました",
+            "readings": [
+              "きました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "着ません",
+            "readings": [
+              "きません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "着ませんでした",
+            "readings": [
+              "きませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "着る",
+        "readings": [
+          "きる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "着た",
+            "readings": [
+              "きた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "着ない",
+            "readings": [
+              "きない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "着なかった",
+            "readings": [
+              "きなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "着て",
+        "readings": [
+          "きて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "着ている",
+            "readings": [
+              "きている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "着られる",
+        "readings": [
+          "きられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "着よう",
+        "readings": [
+          "きよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "着れば",
+        "readings": [
+          "きれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "着る",
+    "meaning": "to put on, to wear (on the upper body)",
+    "readings": [
+      "きる"
+    ],
+    "children": [
+      {
+        "word": "服を着る",
+        "readings": [
+          "ふくをきる"
+        ],
+        "meaning": "to get dressed",
+        "children": []
+      },
+      {
+        "word": "コートを着る",
+        "readings": [
+          "コートをきる"
+        ],
+        "meaning": "to put on a coat",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:52:05.474Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

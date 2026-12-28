@@ -1,0 +1,103 @@
+{
+  "word": "歯",
+  "reading": "は",
+  "english": "tooth, teeth",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_歯.mp3",
+  "jmdict": {
+    "original": "歯",
+    "hiragana": "は",
+    "englishTranslations": [
+      "tooth, teeth"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "歯",
+      "meanings": [
+        "tooth",
+        "cog"
+      ],
+      "onReadings": [
+        "シ"
+      ],
+      "kunReadings": [
+        "よわい",
+        "は",
+        "よわ.い",
+        "よわい.する"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は歯が痛いので、歯医者に行きました。",
+      "romaji": "Kare wa ha ga itai node, haisha ni ikimashita.",
+      "english": "He went to the dentist because his tooth hurt."
+    }
+  ],
+  "synonyms": {
+    "word": "歯",
+    "meaning": "tooth, teeth",
+    "readings": [
+      "は"
+    ],
+    "children": [
+      {
+        "word": "歯医者",
+        "readings": [
+          "はいしゃ"
+        ],
+        "meaning": "dentist",
+        "usage": "The doctor for teeth",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "歯",
+    "meaning": "tooth, teeth",
+    "readings": [
+      "は"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "歯",
+    "meaning": "tooth, teeth",
+    "readings": [
+      "は"
+    ],
+    "children": [
+      {
+        "word": "歯を磨く",
+        "readings": [
+          "はをみがく"
+        ],
+        "meaning": "to brush your teeth",
+        "children": []
+      },
+      {
+        "word": "歯が痛い",
+        "readings": [
+          "はがいたい"
+        ],
+        "meaning": "to have a toothache",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:59:46.565Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

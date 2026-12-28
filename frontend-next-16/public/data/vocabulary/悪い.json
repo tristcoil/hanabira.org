@@ -1,0 +1,132 @@
+{
+  "word": "悪い",
+  "reading": "わるい",
+  "english": "bad",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "700",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_悪い.mp3",
+  "jmdict": {
+    "original": "悪い",
+    "hiragana": "わるい",
+    "englishTranslations": [
+      "bad",
+      "wrong, at fault",
+      "sorry (casual apology)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "悪",
+      "meanings": [
+        "bad",
+        "vice",
+        "rascal",
+        "false",
+        "evil",
+        "wrong"
+      ],
+      "onReadings": [
+        "アク",
+        "オ"
+      ],
+      "kunReadings": [
+        "わる.い",
+        "わる-",
+        "あ.し",
+        "にく.い",
+        "-にく.い",
+        "ああ",
+        "いずくに",
+        "いずくんぞ",
+        "にく.む"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は悪いことをして謝った。",
+      "romaji": "Kare wa warui koto o shite ayamatta.",
+      "english": "He apologized for doing something bad."
+    }
+  ],
+  "synonyms": {
+    "word": "悪い",
+    "meaning": "bad",
+    "readings": [
+      "わるい"
+    ],
+    "children": [
+      {
+        "word": "ひどい",
+        "readings": [
+          "ひどい"
+        ],
+        "meaning": "terrible, cruel",
+        "usage": "Stronger and more emotional",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "悪い",
+    "meaning": "bad",
+    "readings": [
+      "わるい"
+    ],
+    "children": [
+      {
+        "word": "いい",
+        "readings": [
+          "いい"
+        ],
+        "meaning": "good",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "悪い",
+    "meaning": "bad",
+    "readings": [
+      "わるい"
+    ],
+    "children": [
+      {
+        "word": "天気が悪い",
+        "readings": [
+          "てんきがわるい"
+        ],
+        "meaning": "bad weather",
+        "children": []
+      },
+      {
+        "word": "体に悪い",
+        "readings": [
+          "からだにわるい"
+        ],
+        "meaning": "bad for your health",
+        "children": []
+      },
+      {
+        "word": "頭が悪い",
+        "readings": [
+          "あたまがわるい"
+        ],
+        "meaning": "not smart",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:56:00.484Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

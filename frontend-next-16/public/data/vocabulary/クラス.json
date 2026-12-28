@@ -1,0 +1,92 @@
+{
+  "word": "クラス",
+  "reading": "クラス",
+  "english": "class (group of students)",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_クラス.mp3",
+  "jmdict": {
+    "original": "クラス",
+    "hiragana": "クラス",
+    "englishTranslations": [
+      "class (group of students)",
+      "class, grade (level)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "私のクラスには学生が二十人います。",
+      "romaji": "Watashi no kurasu ni wa gakusei ga nijuunin imasu.",
+      "english": "There are twenty students in my class."
+    }
+  ],
+  "synonyms": {
+    "word": "クラス",
+    "meaning": "class (group of students)",
+    "readings": [
+      "クラス"
+    ],
+    "children": [
+      {
+        "word": "授業",
+        "readings": [
+          "じゅぎょう"
+        ],
+        "meaning": "class, lesson",
+        "usage": "A lesson period, not the group of students",
+        "children": []
+      },
+      {
+        "word": "組",
+        "readings": [
+          "くみ"
+        ],
+        "meaning": "class (homeroom)",
+        "usage": "Used in schools: 一年二組",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "クラス",
+    "meaning": "class (group of students)",
+    "readings": [
+      "クラス"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "クラス",
+    "meaning": "class (group of students)",
+    "readings": [
+      "クラス"
+    ],
+    "children": [
+      {
+        "word": "同じクラス",
+        "readings": [
+          "おなじクラス"
+        ],
+        "meaning": "the same class",
+        "children": []
+      },
+      {
+        "word": "クラスメート",
+        "readings": [
+          "クラスメート"
+        ],
+        "meaning": "classmate",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:04:19.038Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

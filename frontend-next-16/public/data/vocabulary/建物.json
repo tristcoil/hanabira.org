@@ -1,0 +1,122 @@
+{
+  "word": "建物",
+  "reading": "たてもの",
+  "english": "building",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_建物.mp3",
+  "jmdict": {
+    "original": "建物",
+    "hiragana": "たてもの",
+    "englishTranslations": [
+      "building"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "建",
+      "meanings": [
+        "build"
+      ],
+      "onReadings": [
+        "ケン",
+        "コン"
+      ],
+      "kunReadings": [
+        "た.てる",
+        "た.て",
+        "-だ.て",
+        "た.つ"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "3",
+      "grade": "4"
+    },
+    {
+      "character": "物",
+      "meanings": [
+        "thing",
+        "object",
+        "matter"
+      ],
+      "onReadings": [
+        "ブツ",
+        "モツ"
+      ],
+      "kunReadings": [
+        "もの",
+        "もの-"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "3",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この建物はとても歴史的な意味があります。",
+      "romaji": "Kono tatemono wa totemo rekishiteki na imi ga arimasu.",
+      "english": "This building has a very historical significance."
+    }
+  ],
+  "synonyms": {
+    "word": "建物",
+    "meaning": "building",
+    "readings": [
+      "たてもの"
+    ],
+    "children": [
+      {
+        "word": "ビル",
+        "readings": [
+          "ビル"
+        ],
+        "meaning": "(tall) building",
+        "usage": "A multi-story building",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "建物",
+    "meaning": "building",
+    "readings": [
+      "たてもの"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "建物",
+    "meaning": "building",
+    "readings": [
+      "たてもの"
+    ],
+    "children": [
+      {
+        "word": "古い建物",
+        "readings": [
+          "ふるいたてもの"
+        ],
+        "meaning": "an old building",
+        "children": []
+      },
+      {
+        "word": "高い建物",
+        "readings": [
+          "たかいたてもの"
+        ],
+        "meaning": "a tall building",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:44:22.332Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

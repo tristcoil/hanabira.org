@@ -1,0 +1,115 @@
+{
+  "word": "初めて",
+  "reading": "はじめて",
+  "english": "for the first time",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_初めて.mp3",
+  "jmdict": {
+    "original": "初めて",
+    "hiragana": "はじめて",
+    "englishTranslations": [
+      "for the first time"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "初",
+      "meanings": [
+        "first time",
+        "beginning"
+      ],
+      "onReadings": [
+        "ショ"
+      ],
+      "kunReadings": [
+        "はじ.め",
+        "はじ.めて",
+        "はつ",
+        "はつ-",
+        "うい-",
+        "-そ.める",
+        "-ぞ.め"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "初めて日本に来ました。",
+      "romaji": "Hajimete Nihon ni kimashita.",
+      "english": "I came to Japan for the first time."
+    }
+  ],
+  "synonyms": {
+    "word": "初めて",
+    "meaning": "for the first time",
+    "readings": [
+      "はじめて"
+    ],
+    "children": [
+      {
+        "word": "最初",
+        "readings": [
+          "さいしょ"
+        ],
+        "meaning": "the first, the beginning",
+        "usage": "A noun: the first one",
+        "children": []
+      },
+      {
+        "word": "はじめまして",
+        "readings": [
+          "はじめまして"
+        ],
+        "meaning": "nice to meet you",
+        "usage": "Greeting for a first meeting",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "初めて",
+    "meaning": "for the first time",
+    "readings": [
+      "はじめて"
+    ],
+    "children": [
+      {
+        "word": "初めて会う",
+        "readings": [
+          "はじめてあう"
+        ],
+        "meaning": "to meet for the first time",
+        "children": []
+      },
+      {
+        "word": "初めての旅行",
+        "readings": [
+          "はじめてのりょこう"
+        ],
+        "meaning": "one's first trip",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-28T00:07:40.104Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  },
+  "antonyms": {
+    "word": "初めて",
+    "meaning": "for the first time",
+    "readings": [
+      "はじめて"
+    ],
+    "children": []
+  }
+}

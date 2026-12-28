@@ -1,0 +1,109 @@
+{
+  "word": "黄色い",
+  "reading": "きいろい",
+  "english": "yellow",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_黄色い.mp3",
+  "jmdict": {
+    "original": "黄色い",
+    "hiragana": "きいろい",
+    "englishTranslations": [
+      "yellow"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "黄",
+      "meanings": [
+        "yellow"
+      ],
+      "onReadings": [
+        "コウ",
+        "オウ"
+      ],
+      "kunReadings": [
+        "き",
+        "こ-"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "2",
+      "grade": "2"
+    },
+    {
+      "character": "色",
+      "meanings": [
+        "color"
+      ],
+      "onReadings": [
+        "ショク",
+        "シキ"
+      ],
+      "kunReadings": [
+        "いろ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の車は黄色いスポーツカーです。",
+      "romaji": "Kare no kuruma wa kiiroi supōtsu kā desu.",
+      "english": "His car is a yellow sports car."
+    }
+  ],
+  "synonyms": {
+    "word": "黄色い",
+    "meaning": "yellow",
+    "readings": [
+      "きいろい"
+    ],
+    "children": [
+      {
+        "word": "黄色",
+        "readings": [
+          "きいろ"
+        ],
+        "meaning": "yellow",
+        "usage": "The noun: the color itself",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "黄色い",
+    "meaning": "yellow",
+    "readings": [
+      "きいろい"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "黄色い",
+    "meaning": "yellow",
+    "readings": [
+      "きいろい"
+    ],
+    "children": [
+      {
+        "word": "黄色い花",
+        "readings": [
+          "きいろいはな"
+        ],
+        "meaning": "a yellow flower",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:38:33.948Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,133 @@
+{
+  "word": "大好き",
+  "reading": "だいすき",
+  "english": "to love, to like very much",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_大好き.mp3",
+  "jmdict": {
+    "original": "大好き",
+    "hiragana": "だいすき",
+    "englishTranslations": [
+      "to love, to like very much"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "大",
+      "meanings": [
+        "large",
+        "big"
+      ],
+      "onReadings": [
+        "ダイ",
+        "タイ"
+      ],
+      "kunReadings": [
+        "おお-",
+        "おお.きい",
+        "-おお.いに"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "好",
+      "meanings": [
+        "fond",
+        "pleasing",
+        "like something"
+      ],
+      "onReadings": [
+        "コウ"
+      ],
+      "kunReadings": [
+        "この.む",
+        "す.く",
+        "よ.い",
+        "い.い"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "3",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私はあなたのことが大好きです。",
+      "romaji": "Watashi wa anata no koto ga daisuki desu.",
+      "english": "I really love you."
+    }
+  ],
+  "synonyms": {
+    "word": "大好き",
+    "meaning": "to love, to like very much",
+    "readings": [
+      "だいすき"
+    ],
+    "children": [
+      {
+        "word": "好き",
+        "readings": [
+          "すき"
+        ],
+        "meaning": "to like",
+        "usage": "Milder",
+        "children": []
+      },
+      {
+        "word": "愛する",
+        "readings": [
+          "あいする"
+        ],
+        "meaning": "to love",
+        "usage": "Deep love; rarely said out loud",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "大好き",
+    "meaning": "to love, to like very much",
+    "readings": [
+      "だいすき"
+    ],
+    "children": [
+      {
+        "word": "大嫌い",
+        "readings": [
+          "だいきらい"
+        ],
+        "meaning": "to hate",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "大好き",
+    "meaning": "to love, to like very much",
+    "readings": [
+      "だいすき"
+    ],
+    "children": [
+      {
+        "word": "～が大好き",
+        "readings": [
+          "～がだいすき"
+        ],
+        "meaning": "to love ~",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:38:05.854Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

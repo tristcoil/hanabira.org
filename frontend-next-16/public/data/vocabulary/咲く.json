@@ -1,0 +1,211 @@
+{
+  "word": "咲く",
+  "reading": "さく",
+  "english": "to bloom",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_咲く.mp3",
+  "jmdict": {
+    "original": "咲く",
+    "hiragana": "さく",
+    "englishTranslations": [
+      "to bloom"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "咲",
+      "meanings": [
+        "blossom",
+        "bloom"
+      ],
+      "onReadings": [
+        "ショウ"
+      ],
+      "kunReadings": [
+        "さ.く",
+        "-ざき"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "春になると、桜の花が咲きます。",
+      "romaji": "Haru ni naru to, sakura no hana ga sakimasu.",
+      "english": "In spring, cherry blossoms bloom."
+    }
+  ],
+  "synonyms": {
+    "word": "咲く",
+    "meaning": "to bloom",
+    "readings": [
+      "さく"
+    ],
+    "children": [
+      {
+        "word": "開く",
+        "readings": [
+          "ひらく"
+        ],
+        "meaning": "to open",
+        "usage": "Also used for flowers opening",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "咲く",
+    "meaning": "to bloom",
+    "readings": [
+      "さく"
+    ],
+    "children": [
+      {
+        "word": "散る",
+        "readings": [
+          "ちる"
+        ],
+        "meaning": "to fall (petals), to scatter",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "咲く",
+    "readings": [
+      "さく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "咲きます",
+        "readings": [
+          "さきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "咲きました",
+            "readings": [
+              "さきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "咲きません",
+            "readings": [
+              "さきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "咲きませんでした",
+            "readings": [
+              "さきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "咲く",
+        "readings": [
+          "さく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "咲いた",
+            "readings": [
+              "さいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "咲かない",
+            "readings": [
+              "さかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "咲かなかった",
+            "readings": [
+              "さかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "咲いて",
+        "readings": [
+          "さいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "咲いている",
+            "readings": [
+              "さいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "咲けば",
+        "readings": [
+          "さけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "咲く",
+    "meaning": "to bloom",
+    "readings": [
+      "さく"
+    ],
+    "children": [
+      {
+        "word": "花が咲く",
+        "readings": [
+          "はながさく"
+        ],
+        "meaning": "flowers bloom",
+        "children": []
+      },
+      {
+        "word": "桜が咲く",
+        "readings": [
+          "さくらがさく"
+        ],
+        "meaning": "cherry blossoms bloom",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:37:45.241Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

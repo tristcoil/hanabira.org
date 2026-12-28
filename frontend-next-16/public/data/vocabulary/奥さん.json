@@ -1,0 +1,112 @@
+{
+  "word": "奥さん",
+  "reading": "おくさん",
+  "english": "(someone else's) wife",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_奥さん.mp3",
+  "jmdict": {
+    "original": "奥さん",
+    "hiragana": "おくさん",
+    "englishTranslations": [
+      "(someone else's) wife"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "奥",
+      "meanings": [
+        "heart",
+        "interior"
+      ],
+      "onReadings": [
+        "オウ"
+      ],
+      "kunReadings": [
+        "おく",
+        "おく.まる",
+        "くま"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼の奥さんはとても優しい人です。",
+      "romaji": "Kare no okusan wa totemo yasashii hito desu.",
+      "english": "His wife is a very kind person."
+    }
+  ],
+  "synonyms": {
+    "word": "奥さん",
+    "meaning": "(someone else's) wife",
+    "readings": [
+      "おくさん"
+    ],
+    "children": [
+      {
+        "word": "妻",
+        "readings": [
+          "つま"
+        ],
+        "meaning": "(my) wife",
+        "usage": "For your own wife, when talking to others",
+        "children": []
+      },
+      {
+        "word": "家内",
+        "readings": [
+          "かない"
+        ],
+        "meaning": "(my) wife",
+        "usage": "Humble, old-fashioned",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "奥さん",
+    "meaning": "(someone else's) wife",
+    "readings": [
+      "おくさん"
+    ],
+    "children": [
+      {
+        "word": "ご主人",
+        "readings": [
+          "ごしゅじん"
+        ],
+        "meaning": "(someone else's) husband",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "奥さん",
+    "meaning": "(someone else's) wife",
+    "readings": [
+      "おくさん"
+    ],
+    "children": [
+      {
+        "word": "田中さんの奥さん",
+        "readings": [
+          "たなかさんのおくさん"
+        ],
+        "meaning": "Mr. Tanaka's wife",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:47:33.283Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

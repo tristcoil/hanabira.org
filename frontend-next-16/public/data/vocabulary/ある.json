@@ -1,0 +1,192 @@
+{
+  "word": "ある",
+  "reading": "ある",
+  "english": "to be, to exist (of things)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ある.mp3",
+  "jmdict": {
+    "original": "有る",
+    "hiragana": "ある",
+    "englishTranslations": [
+      "to be, to exist (of things)",
+      "to have"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "机の上に本があります。",
+      "romaji": "Tsukue no ue ni hon ga arimasu.",
+      "english": "There is a book on the desk."
+    }
+  ],
+  "synonyms": {
+    "word": "ある",
+    "meaning": "to be, to exist (of things)",
+    "readings": [
+      "ある"
+    ],
+    "children": [
+      {
+        "word": "いる",
+        "readings": [
+          "いる"
+        ],
+        "meaning": "to be (of people and animals)",
+        "usage": "いる for living things; ある for objects and events",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ある",
+    "meaning": "to be, to exist (of things)",
+    "readings": [
+      "ある"
+    ],
+    "children": [
+      {
+        "word": "ない",
+        "readings": [
+          "ない"
+        ],
+        "meaning": "to not be, to not have",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "ある",
+    "readings": [
+      "ある"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "あります",
+        "readings": [
+          "あります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "ありました",
+            "readings": [
+              "ありました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "ありません",
+            "readings": [
+              "ありません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "ありませんでした",
+            "readings": [
+              "ありませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "ある",
+        "readings": [
+          "ある"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "あった",
+            "readings": [
+              "あった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "ない",
+            "readings": [
+              "ない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "なかった",
+            "readings": [
+              "なかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "あって",
+        "readings": [
+          "あって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": []
+      },
+      {
+        "word": "あれば",
+        "readings": [
+          "あれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "ある",
+    "meaning": "to be, to exist (of things)",
+    "readings": [
+      "ある"
+    ],
+    "children": [
+      {
+        "word": "時間がある",
+        "readings": [
+          "じかんがある"
+        ],
+        "meaning": "to have time",
+        "children": []
+      },
+      {
+        "word": "用事がある",
+        "readings": [
+          "ようじがある"
+        ],
+        "meaning": "to have something to do",
+        "children": []
+      },
+      {
+        "word": "机の上にある",
+        "readings": [
+          "つくえのうえにある"
+        ],
+        "meaning": "to be on the desk",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:04:13.891Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

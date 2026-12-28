@@ -1,0 +1,110 @@
+{
+  "word": "灰皿",
+  "reading": "はいざら",
+  "english": "ashtray",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_灰皿.mp3",
+  "jmdict": {
+    "original": "灰皿",
+    "hiragana": "はいざら",
+    "englishTranslations": [
+      "ashtray"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "灰",
+      "meanings": [
+        "ashes",
+        "puckery juice",
+        "cremate"
+      ],
+      "onReadings": [
+        "カイ"
+      ],
+      "kunReadings": [
+        "はい"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "6"
+    },
+    {
+      "character": "皿",
+      "meanings": [
+        "dish",
+        "a helping",
+        "plate"
+      ],
+      "onReadings": [
+        "ベイ"
+      ],
+      "kunReadings": [
+        "さら"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "テーブルの上に灰皿があります。",
+      "romaji": "Tēburu no ue ni aizara ga arimasu.",
+      "english": "There is an ashtray on the table."
+    }
+  ],
+  "synonyms": {
+    "word": "灰皿",
+    "meaning": "ashtray",
+    "readings": [
+      "はいざら"
+    ],
+    "children": [
+      {
+        "word": "たばこ",
+        "readings": [
+          "たばこ"
+        ],
+        "meaning": "cigarette",
+        "usage": "What the ashtray is for",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "灰皿",
+    "meaning": "ashtray",
+    "readings": [
+      "はいざら"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "灰皿",
+    "meaning": "ashtray",
+    "readings": [
+      "はいざら"
+    ],
+    "children": [
+      {
+        "word": "灰皿を使う",
+        "readings": [
+          "はいざらをつかう"
+        ],
+        "meaning": "to use an ashtray",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:01:41.247Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,242 @@
+{
+  "word": "引く",
+  "reading": "ひく",
+  "english": "to pull",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_引く.mp3",
+  "jmdict": {
+    "original": "引く",
+    "hiragana": "ひく",
+    "englishTranslations": [
+      "to pull",
+      "to look up (in a dictionary)",
+      "to catch (a cold)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "引",
+      "meanings": [
+        "pull",
+        "tug",
+        "jerk",
+        "admit",
+        "install",
+        "quote",
+        "refer to"
+      ],
+      "onReadings": [
+        "イン"
+      ],
+      "kunReadings": [
+        "ひ.く",
+        "ひ.ける"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼はドアを引いて部屋に入った。",
+      "romaji": "Kare wa doa o hiite heya ni haitta.",
+      "english": "He pulled the door and entered the room."
+    }
+  ],
+  "synonyms": {
+    "word": "引く",
+    "meaning": "to pull",
+    "readings": [
+      "ひく"
+    ],
+    "children": [
+      {
+        "word": "引っ張る",
+        "readings": [
+          "ひっぱる"
+        ],
+        "meaning": "to pull hard, to tug",
+        "usage": "Stronger pulling",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "引く",
+    "meaning": "to pull",
+    "readings": [
+      "ひく"
+    ],
+    "children": [
+      {
+        "word": "押す",
+        "readings": [
+          "おす"
+        ],
+        "meaning": "to push",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "引く",
+    "readings": [
+      "ひく"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "引きます",
+        "readings": [
+          "ひきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "引きました",
+            "readings": [
+              "ひきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "引きません",
+            "readings": [
+              "ひきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "引きませんでした",
+            "readings": [
+              "ひきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "引く",
+        "readings": [
+          "ひく"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "引いた",
+            "readings": [
+              "ひいた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "引かない",
+            "readings": [
+              "ひかない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "引かなかった",
+            "readings": [
+              "ひかなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "引いて",
+        "readings": [
+          "ひいて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "引いている",
+            "readings": [
+              "ひいている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "引ける",
+        "readings": [
+          "ひける"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "引こう",
+        "readings": [
+          "ひこう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "引けば",
+        "readings": [
+          "ひけば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "引く",
+    "meaning": "to pull",
+    "readings": [
+      "ひく"
+    ],
+    "children": [
+      {
+        "word": "ドアを引く",
+        "readings": [
+          "ドアをひく"
+        ],
+        "meaning": "to pull the door",
+        "children": []
+      },
+      {
+        "word": "辞書を引く",
+        "readings": [
+          "じしょをひく"
+        ],
+        "meaning": "to look up in a dictionary",
+        "children": []
+      },
+      {
+        "word": "風邪を引く",
+        "readings": [
+          "かぜをひく"
+        ],
+        "meaning": "to catch a cold",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:24:53.075Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

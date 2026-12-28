@@ -1,0 +1,209 @@
+{
+  "word": "つける",
+  "reading": "つける",
+  "english": "to turn on (a light or device)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_つける.mp3",
+  "jmdict": {
+    "original": "点ける",
+    "hiragana": "つける",
+    "englishTranslations": [
+      "to turn on (a light or device)",
+      "to put on, to attach"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "部屋の電気をつけました。",
+      "romaji": "Heya no denki o tsukemashita.",
+      "english": "I turned on the light in the room."
+    }
+  ],
+  "synonyms": {
+    "word": "つける",
+    "meaning": "to turn on (a light or device)",
+    "readings": [
+      "つける"
+    ],
+    "children": [
+      {
+        "word": "入れる",
+        "readings": [
+          "いれる"
+        ],
+        "meaning": "to switch on",
+        "usage": "Used for switches: スイッチを入れる",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "つける",
+    "meaning": "to turn on (a light or device)",
+    "readings": [
+      "つける"
+    ],
+    "children": [
+      {
+        "word": "消す",
+        "readings": [
+          "けす"
+        ],
+        "meaning": "to turn off",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "つける",
+    "readings": [
+      "つける"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "つけます",
+        "readings": [
+          "つけます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "つけました",
+            "readings": [
+              "つけました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "つけません",
+            "readings": [
+              "つけません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "つけませんでした",
+            "readings": [
+              "つけませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "つける",
+        "readings": [
+          "つける"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "つけた",
+            "readings": [
+              "つけた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "つけない",
+            "readings": [
+              "つけない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "つけなかった",
+            "readings": [
+              "つけなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "つけて",
+        "readings": [
+          "つけて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "つけている",
+            "readings": [
+              "つけている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "つけられる",
+        "readings": [
+          "つけられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "つけよう",
+        "readings": [
+          "つけよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "つければ",
+        "readings": [
+          "つければ"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "つける",
+    "meaning": "to turn on (a light or device)",
+    "readings": [
+      "つける"
+    ],
+    "children": [
+      {
+        "word": "電気をつける",
+        "readings": [
+          "でんきをつける"
+        ],
+        "meaning": "to turn on the light",
+        "children": []
+      },
+      {
+        "word": "テレビをつける",
+        "readings": [
+          "テレビをつける"
+        ],
+        "meaning": "to turn on the TV",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:03:26.388Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

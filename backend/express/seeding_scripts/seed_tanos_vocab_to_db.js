@@ -61,20 +61,24 @@ const Word = mongoose.model("tanosWord", wordSchema);
   try {
     await connectToDb();
 
+    // Clear existing data before seeding to prevent duplicates
+    const deleteResult = await Word.deleteMany({});
+    console.log(`Cleared ${deleteResult.deletedCount} existing tanos vocabulary entries`);
+
     // improved seeding with error handling
     await Word.insertMany(words_data)
       .then(() => console.log("Data insertion successful"))
       .catch((err) => {
         console.error("Error during insertion: ", err);
-        mongoose.connection.close();
-        console.log("error caught, closed db connection");
+        console.log("error caught, will close connection in finally block");
       });
   } catch (err) {
     console.log(err);
-    // mongoose.connection.close();      // do not close connection to db on error, we have mess in some relationships, we will skip them for now
-    console.log("error caught, closed db connection");
+    console.log("error in main try block");
   } finally {
-    mongoose.connection.close();
-    console.log("finally block - closing db conn");
+    if (mongoose.connection.readyState !== 0) {
+      await mongoose.connection.close();
+      console.log("finally block - closing db conn");
+    }
   }
 })();

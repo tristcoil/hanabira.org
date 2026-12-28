@@ -1,0 +1,117 @@
+{
+  "word": "十日",
+  "reading": "とおか",
+  "english": "the tenth day of the month",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_十日.mp3",
+  "jmdict": {
+    "original": "十日",
+    "hiragana": "とおか",
+    "englishTranslations": [
+      "the tenth day of the month",
+      "ten days"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "十",
+      "meanings": [
+        "ten"
+      ],
+      "onReadings": [
+        "ジュウ",
+        "ジッ",
+        "ジュッ"
+      ],
+      "kunReadings": [
+        "とお",
+        "と",
+        "そ"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    },
+    {
+      "character": "日",
+      "meanings": [
+        "day",
+        "sun",
+        "Japan",
+        "counter for days"
+      ],
+      "onReadings": [
+        "ニチ",
+        "ジツ"
+      ],
+      "kunReadings": [
+        "ひ",
+        "-び",
+        "-か"
+      ],
+      "strokeCount": "4",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちは十日後に旅行に出発します。",
+      "romaji": "Watashitachi wa tooka go ni ryokou ni shuppatsu shimasu.",
+      "english": "We will depart for our trip ten days from now."
+    }
+  ],
+  "synonyms": {
+    "word": "十日",
+    "meaning": "the tenth day of the month",
+    "readings": [
+      "とおか"
+    ],
+    "children": [
+      {
+        "word": "十日間",
+        "readings": [
+          "とおかかん"
+        ],
+        "meaning": "for ten days",
+        "usage": "Stresses the length of time",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "十日",
+    "meaning": "the tenth day of the month",
+    "readings": [
+      "とおか"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "十日",
+    "meaning": "the tenth day of the month",
+    "readings": [
+      "とおか"
+    ],
+    "children": [
+      {
+        "word": "十日後",
+        "readings": [
+          "とおかご"
+        ],
+        "meaning": "ten days later",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:24:26.026Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

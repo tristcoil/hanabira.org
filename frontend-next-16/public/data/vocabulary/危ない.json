@@ -1,0 +1,113 @@
+{
+  "word": "危ない",
+  "reading": "あぶない",
+  "english": "dangerous",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_危ない.mp3",
+  "jmdict": {
+    "original": "危ない",
+    "hiragana": "あぶない",
+    "englishTranslations": [
+      "dangerous",
+      "watch out! (as an exclamation)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "危",
+      "meanings": [
+        "dangerous",
+        "fear",
+        "uneasy"
+      ],
+      "onReadings": [
+        "キ"
+      ],
+      "kunReadings": [
+        "あぶ.ない",
+        "あや.うい",
+        "あや.ぶむ"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "6"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "その場所はとても危ないから行かないでください。",
+      "romaji": "Sono basho wa totemo abunai kara ikanaide kudasai.",
+      "english": "That place is very dangerous, so please don't go."
+    }
+  ],
+  "synonyms": {
+    "word": "危ない",
+    "meaning": "dangerous",
+    "readings": [
+      "あぶない"
+    ],
+    "children": [
+      {
+        "word": "危険",
+        "readings": [
+          "きけん"
+        ],
+        "meaning": "danger, dangerous",
+        "usage": "Formal, on signs and warnings",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "危ない",
+    "meaning": "dangerous",
+    "readings": [
+      "あぶない"
+    ],
+    "children": [
+      {
+        "word": "安全",
+        "readings": [
+          "あんぜん"
+        ],
+        "meaning": "safe",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "危ない",
+    "meaning": "dangerous",
+    "readings": [
+      "あぶない"
+    ],
+    "children": [
+      {
+        "word": "危ない所",
+        "readings": [
+          "あぶないところ"
+        ],
+        "meaning": "a dangerous place",
+        "children": []
+      },
+      {
+        "word": "危ない!",
+        "readings": [
+          "あぶない!"
+        ],
+        "meaning": "look out!",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:59:50.471Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

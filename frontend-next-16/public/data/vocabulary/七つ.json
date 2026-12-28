@@ -1,0 +1,94 @@
+{
+  "word": "七つ",
+  "reading": "ななつ",
+  "english": "seven (things)",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_七つ.mp3",
+  "jmdict": {
+    "original": "七つ",
+    "hiragana": "ななつ",
+    "englishTranslations": [
+      "seven (things)",
+      "seven years old"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "七",
+      "meanings": [
+        "seven"
+      ],
+      "onReadings": [
+        "シチ"
+      ],
+      "kunReadings": [
+        "なな",
+        "なな.つ",
+        "なの"
+      ],
+      "strokeCount": "2",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "彼は七つの星を見上げていました。",
+      "romaji": "Kare wa nanatsu no hoshi o miageteimashita.",
+      "english": "He was looking up at the seven stars."
+    }
+  ],
+  "synonyms": {
+    "word": "七つ",
+    "meaning": "seven (things)",
+    "readings": [
+      "ななつ"
+    ],
+    "children": [
+      {
+        "word": "七個",
+        "readings": [
+          "ななこ"
+        ],
+        "meaning": "seven (small items)",
+        "usage": "Uses the counter 個",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "七つ",
+    "meaning": "seven (things)",
+    "readings": [
+      "ななつ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "七つ",
+    "meaning": "seven (things)",
+    "readings": [
+      "ななつ"
+    ],
+    "children": [
+      {
+        "word": "七つの海",
+        "readings": [
+          "ななつのうみ"
+        ],
+        "meaning": "the seven seas",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:43:10.941Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

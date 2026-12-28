@@ -1,0 +1,112 @@
+{
+  "word": "町",
+  "reading": "まち",
+  "english": "town",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_町.mp3",
+  "jmdict": {
+    "original": "町",
+    "hiragana": "まち",
+    "englishTranslations": [
+      "town",
+      "neighborhood, downtown"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "町",
+      "meanings": [
+        "town",
+        "village",
+        "block",
+        "street"
+      ],
+      "onReadings": [
+        "チョウ"
+      ],
+      "kunReadings": [
+        "まち"
+      ],
+      "strokeCount": "7",
+      "jlptLevel": "3",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日、友達と町を散歩します。",
+      "romaji": "Ashita, tomodachi to machi o sanpo shimasu.",
+      "english": "Tomorrow, I will take a walk in the town with my friend."
+    }
+  ],
+  "synonyms": {
+    "word": "町",
+    "meaning": "town",
+    "readings": [
+      "まち"
+    ],
+    "children": [
+      {
+        "word": "市",
+        "readings": [
+          "し"
+        ],
+        "meaning": "city",
+        "usage": "An official city",
+        "children": []
+      },
+      {
+        "word": "村",
+        "readings": [
+          "むら"
+        ],
+        "meaning": "village",
+        "usage": "Smaller than a town",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "町",
+    "meaning": "town",
+    "readings": [
+      "まち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "町",
+    "meaning": "town",
+    "readings": [
+      "まち"
+    ],
+    "children": [
+      {
+        "word": "町を歩く",
+        "readings": [
+          "まちをあるく"
+        ],
+        "meaning": "to walk around town",
+        "children": []
+      },
+      {
+        "word": "町の中",
+        "readings": [
+          "まちのなか"
+        ],
+        "meaning": "in town",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:04:36.101Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

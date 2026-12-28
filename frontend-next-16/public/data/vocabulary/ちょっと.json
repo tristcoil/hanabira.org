@@ -1,0 +1,93 @@
+{
+  "word": "ちょっと",
+  "reading": "ちょっと",
+  "english": "a little, a bit",
+  "wordType": "Adverb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ちょっと.mp3",
+  "jmdict": {
+    "original": "ちょっと",
+    "hiragana": "ちょっと",
+    "englishTranslations": [
+      "a little, a bit",
+      "a moment",
+      "(softens a refusal)"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "ちょっと待ってください、すぐ戻ります。",
+      "romaji": "Chotto matte kudasai, sugu modorimasu.",
+      "english": "Please wait a moment, I will be right back."
+    }
+  ],
+  "synonyms": {
+    "word": "ちょっと",
+    "meaning": "a little, a bit",
+    "readings": [
+      "ちょっと"
+    ],
+    "children": [
+      {
+        "word": "少し",
+        "readings": [
+          "すこし"
+        ],
+        "meaning": "a little",
+        "usage": "Neutral; ちょっと is more casual",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ちょっと",
+    "meaning": "a little, a bit",
+    "readings": [
+      "ちょっと"
+    ],
+    "children": [
+      {
+        "word": "たくさん",
+        "readings": [
+          "たくさん"
+        ],
+        "meaning": "a lot",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "ちょっと",
+    "meaning": "a little, a bit",
+    "readings": [
+      "ちょっと"
+    ],
+    "children": [
+      {
+        "word": "ちょっと待って",
+        "readings": [
+          "ちょっとまって"
+        ],
+        "meaning": "wait a moment",
+        "children": []
+      },
+      {
+        "word": "ちょっと高い",
+        "readings": [
+          "ちょっとたかい"
+        ],
+        "meaning": "a bit expensive",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:57:47.389Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

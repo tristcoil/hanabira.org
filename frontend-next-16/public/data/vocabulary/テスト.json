@@ -1,0 +1,82 @@
+{
+  "word": "テスト",
+  "reading": "テスト",
+  "english": "test, exam, quiz",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_テスト.mp3",
+  "jmdict": {
+    "original": "テスト",
+    "hiragana": "テスト",
+    "englishTranslations": [
+      "test, exam, quiz"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "明日は大切なテストがありますから、頑張ります。",
+      "romaji": "Ashita wa taisetsu na tesuto ga arimasu kara, ganbarimasu.",
+      "english": "I have an important test tomorrow, so I'll do my best."
+    }
+  ],
+  "synonyms": {
+    "word": "テスト",
+    "meaning": "test, exam, quiz",
+    "readings": [
+      "テスト"
+    ],
+    "children": [
+      {
+        "word": "試験",
+        "readings": [
+          "しけん"
+        ],
+        "meaning": "examination",
+        "usage": "Formal; for big or official exams",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "テスト",
+    "meaning": "test, exam, quiz",
+    "readings": [
+      "テスト"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "テスト",
+    "meaning": "test, exam, quiz",
+    "readings": [
+      "テスト"
+    ],
+    "children": [
+      {
+        "word": "テストを受ける",
+        "readings": [
+          "テストをうける"
+        ],
+        "meaning": "to take a test",
+        "children": []
+      },
+      {
+        "word": "テストがある",
+        "readings": [
+          "テストがある"
+        ],
+        "meaning": "there is a test",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:12:12.523Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

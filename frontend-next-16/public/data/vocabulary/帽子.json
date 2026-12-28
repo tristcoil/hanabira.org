@@ -1,0 +1,124 @@
+{
+  "word": "帽子",
+  "reading": "ぼうし",
+  "english": "hat, cap",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_帽子.mp3",
+  "jmdict": {
+    "original": "帽子",
+    "hiragana": "ぼうし",
+    "englishTranslations": [
+      "hat, cap"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "帽",
+      "meanings": [
+        "cap",
+        "headgear"
+      ],
+      "onReadings": [
+        "ボウ",
+        "モウ"
+      ],
+      "kunReadings": [
+        "ずきん",
+        "おお.う"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "8"
+    },
+    {
+      "character": "子",
+      "meanings": [
+        "child",
+        "sign of the rat",
+        "11PM-1AM",
+        "first sign of Chinese zodiac"
+      ],
+      "onReadings": [
+        "シ",
+        "ス",
+        "ツ"
+      ],
+      "kunReadings": [
+        "こ",
+        "-こ",
+        "ね"
+      ],
+      "strokeCount": "3",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "外に出るときは帽子をかぶるのが好きです。",
+      "romaji": "Soto ni deru toki wa boushi o kaburu no ga suki desu.",
+      "english": "I like to wear a hat when I go outside."
+    }
+  ],
+  "synonyms": {
+    "word": "帽子",
+    "meaning": "hat, cap",
+    "readings": [
+      "ぼうし"
+    ],
+    "children": [
+      {
+        "word": "キャップ",
+        "readings": [
+          "キャップ"
+        ],
+        "meaning": "cap",
+        "usage": "A baseball-style cap",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "帽子",
+    "meaning": "hat, cap",
+    "readings": [
+      "ぼうし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "帽子",
+    "meaning": "hat, cap",
+    "readings": [
+      "ぼうし"
+    ],
+    "children": [
+      {
+        "word": "帽子をかぶる",
+        "readings": [
+          "ぼうしをかぶる"
+        ],
+        "meaning": "to put on a hat",
+        "children": []
+      },
+      {
+        "word": "帽子を取る",
+        "readings": [
+          "ぼうしをとる"
+        ],
+        "meaning": "to take off a hat",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:51:14.037Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

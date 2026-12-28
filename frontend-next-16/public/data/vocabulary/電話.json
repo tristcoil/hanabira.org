@@ -1,0 +1,132 @@
+{
+  "word": "電話",
+  "reading": "でんわ",
+  "english": "telephone",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_電話.mp3",
+  "jmdict": {
+    "original": "電話",
+    "hiragana": "でんわ",
+    "englishTranslations": [
+      "telephone",
+      "phone call"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "電",
+      "meanings": [
+        "electricity"
+      ],
+      "onReadings": [
+        "デン"
+      ],
+      "kunReadings": [],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    },
+    {
+      "character": "話",
+      "meanings": [
+        "tale",
+        "talk"
+      ],
+      "onReadings": [
+        "ワ"
+      ],
+      "kunReadings": [
+        "はな.す",
+        "はなし"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "明日、友達に電話をかける予定です。",
+      "romaji": "Ashita, tomodachi ni denwa o kakeru yotei desu.",
+      "english": "I plan to make a phone call to my friend tomorrow."
+    }
+  ],
+  "synonyms": {
+    "word": "電話",
+    "meaning": "telephone",
+    "readings": [
+      "でんわ"
+    ],
+    "children": [
+      {
+        "word": "携帯",
+        "readings": [
+          "けいたい"
+        ],
+        "meaning": "mobile phone",
+        "usage": "Short for 携帯電話",
+        "children": []
+      },
+      {
+        "word": "スマホ",
+        "readings": [
+          "スマホ"
+        ],
+        "meaning": "smartphone",
+        "usage": "Casual, very common",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "電話",
+    "meaning": "telephone",
+    "readings": [
+      "でんわ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "電話",
+    "meaning": "telephone",
+    "readings": [
+      "でんわ"
+    ],
+    "children": [
+      {
+        "word": "電話をかける",
+        "readings": [
+          "でんわをかける"
+        ],
+        "meaning": "to make a phone call",
+        "children": []
+      },
+      {
+        "word": "電話に出る",
+        "readings": [
+          "でんわにでる"
+        ],
+        "meaning": "to answer the phone",
+        "children": []
+      },
+      {
+        "word": "電話番号",
+        "readings": [
+          "でんわばんごう"
+        ],
+        "meaning": "phone number",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:17:54.846Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

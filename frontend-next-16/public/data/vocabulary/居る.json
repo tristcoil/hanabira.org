@@ -1,0 +1,215 @@
+{
+  "word": "居る",
+  "reading": "いる",
+  "english": "to be, to exist (people and animals)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_居る.mp3",
+  "jmdict": {
+    "original": "居る",
+    "hiragana": "いる",
+    "englishTranslations": [
+      "to be, to exist (people and animals)",
+      "to stay"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "居",
+      "meanings": [
+        "reside",
+        "to be",
+        "exist",
+        "live with"
+      ],
+      "onReadings": [
+        "キョ",
+        "コ"
+      ],
+      "kunReadings": [
+        "い.る",
+        "-い",
+        "お.る"
+      ],
+      "strokeCount": "8",
+      "jlptLevel": "2",
+      "grade": "5"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "庭に猫がいます。",
+      "romaji": "Niwa ni neko ga imasu.",
+      "english": "There is a cat in the garden."
+    }
+  ],
+  "synonyms": {
+    "word": "居る",
+    "meaning": "to be, to exist (people and animals)",
+    "readings": [
+      "いる"
+    ],
+    "children": [
+      {
+        "word": "ある",
+        "readings": [
+          "ある"
+        ],
+        "meaning": "to be (things)",
+        "usage": "ある for objects; いる for living things",
+        "children": []
+      },
+      {
+        "word": "いらっしゃる",
+        "readings": [
+          "いらっしゃる"
+        ],
+        "meaning": "to be (honorific)",
+        "usage": "Respectful form of いる",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "居る",
+    "meaning": "to be, to exist (people and animals)",
+    "readings": [
+      "いる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "居る",
+    "readings": [
+      "いる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "居ます",
+        "readings": [
+          "います"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "居ました",
+            "readings": [
+              "いました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "居ません",
+            "readings": [
+              "いません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "居ませんでした",
+            "readings": [
+              "いませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "居る",
+        "readings": [
+          "いる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "居た",
+            "readings": [
+              "いた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "居ない",
+            "readings": [
+              "いない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "居なかった",
+            "readings": [
+              "いなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "居て",
+        "readings": [
+          "いて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": []
+      },
+      {
+        "word": "居られる",
+        "readings": [
+          "いられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "居れば",
+        "readings": [
+          "いれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "居る",
+    "meaning": "to be, to exist (people and animals)",
+    "readings": [
+      "いる"
+    ],
+    "children": [
+      {
+        "word": "家にいる",
+        "readings": [
+          "いえにいる"
+        ],
+        "meaning": "to be at home",
+        "children": []
+      },
+      {
+        "word": "兄弟がいる",
+        "readings": [
+          "きょうだいがいる"
+        ],
+        "meaning": "to have siblings",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:24:39.334Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

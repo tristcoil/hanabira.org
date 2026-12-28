@@ -1,0 +1,238 @@
+{
+  "word": "曲る",
+  "reading": "まがる",
+  "english": "to turn (a corner)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_曲る.mp3",
+  "jmdict": {
+    "original": "曲がる",
+    "hiragana": "まがる",
+    "englishTranslations": [
+      "to turn (a corner)",
+      "to bend, to curve"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "曲",
+      "meanings": [
+        "bend",
+        "music",
+        "melody",
+        "composition",
+        "pleasure",
+        "injustice",
+        "fault",
+        "curve",
+        "crooked",
+        "perverse",
+        "lean"
+      ],
+      "onReadings": [
+        "キョク"
+      ],
+      "kunReadings": [
+        "ま.がる",
+        "ま.げる",
+        "くま"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この道を曲がると、駅があります。",
+      "romaji": "Kono michi o magaru to, eki ga arimasu.",
+      "english": "If you turn on this road, there is a station."
+    }
+  ],
+  "synonyms": {
+    "word": "曲る",
+    "meaning": "to turn (a corner)",
+    "readings": [
+      "まがる"
+    ],
+    "children": [
+      {
+        "word": "曲がる",
+        "readings": [
+          "まがる"
+        ],
+        "meaning": "to turn",
+        "usage": "The standard spelling of this word",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "曲る",
+    "meaning": "to turn (a corner)",
+    "readings": [
+      "まがる"
+    ],
+    "children": [
+      {
+        "word": "まっすぐ行く",
+        "readings": [
+          "まっすぐいく"
+        ],
+        "meaning": "to go straight",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "曲がる",
+    "readings": [
+      "まがる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "曲がります",
+        "readings": [
+          "まがります"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "曲がりました",
+            "readings": [
+              "まがりました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "曲がりません",
+            "readings": [
+              "まがりません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "曲がりませんでした",
+            "readings": [
+              "まがりませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "曲がる",
+        "readings": [
+          "まがる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "曲がった",
+            "readings": [
+              "まがった"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "曲がらない",
+            "readings": [
+              "まがらない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "曲がらなかった",
+            "readings": [
+              "まがらなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "曲がって",
+        "readings": [
+          "まがって"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "曲がっている",
+            "readings": [
+              "まがっている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "曲がれる",
+        "readings": [
+          "まがれる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "曲がろう",
+        "readings": [
+          "まがろう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "曲がれば",
+        "readings": [
+          "まがれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "曲る",
+    "meaning": "to turn (a corner)",
+    "readings": [
+      "まがる"
+    ],
+    "children": [
+      {
+        "word": "右に曲がる",
+        "readings": [
+          "みぎにまがる"
+        ],
+        "meaning": "to turn right",
+        "children": []
+      },
+      {
+        "word": "角を曲がる",
+        "readings": [
+          "かどをまがる"
+        ],
+        "meaning": "to turn the corner",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T23:02:16.102Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,144 @@
+{
+  "word": "お弁当",
+  "reading": "おべんとう",
+  "english": "boxed lunch, bento",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お弁当.mp3",
+  "jmdict": {
+    "original": "お弁当",
+    "hiragana": "おべんとう",
+    "englishTranslations": [
+      "boxed lunch, bento"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "弁",
+      "meanings": [
+        "valve",
+        "petal",
+        "braid",
+        "speech",
+        "dialect",
+        "discrimination",
+        "dispose of",
+        "distinguish",
+        "conical cap"
+      ],
+      "onReadings": [
+        "ベン",
+        "ヘン"
+      ],
+      "kunReadings": [
+        "かんむり",
+        "わきま.える",
+        "わ.ける",
+        "はなびら",
+        "あらそ.う"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "1",
+      "grade": "5"
+    },
+    {
+      "character": "当",
+      "meanings": [
+        "hit",
+        "right",
+        "appropriate",
+        "himself"
+      ],
+      "onReadings": [
+        "トウ"
+      ],
+      "kunReadings": [
+        "あ.たる",
+        "あ.たり",
+        "あ.てる",
+        "あ.て",
+        "まさ.に",
+        "まさ.にべし"
+      ],
+      "strokeCount": "6",
+      "jlptLevel": "2",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "毎日、学校にお弁当を持って行きます。",
+      "romaji": "Mainichi, gakkou ni obentou o motte ikimasu.",
+      "english": "Every day, I bring a lunchbox to school."
+    }
+  ],
+  "synonyms": {
+    "word": "お弁当",
+    "meaning": "boxed lunch, bento",
+    "readings": [
+      "おべんとう"
+    ],
+    "children": [
+      {
+        "word": "弁当",
+        "readings": [
+          "べんとう"
+        ],
+        "meaning": "boxed lunch",
+        "usage": "Plain form without お",
+        "children": []
+      },
+      {
+        "word": "駅弁",
+        "readings": [
+          "えきべん"
+        ],
+        "meaning": "station bento",
+        "usage": "Boxed lunch sold at train stations",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お弁当",
+    "meaning": "boxed lunch, bento",
+    "readings": [
+      "おべんとう"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "お弁当",
+    "meaning": "boxed lunch, bento",
+    "readings": [
+      "おべんとう"
+    ],
+    "children": [
+      {
+        "word": "お弁当を作る",
+        "readings": [
+          "おべんとうをつくる"
+        ],
+        "meaning": "to make a boxed lunch",
+        "children": []
+      },
+      {
+        "word": "お弁当を食べる",
+        "readings": [
+          "おべんとうをたべる"
+        ],
+        "meaning": "to eat a boxed lunch",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T18:02:50.608Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

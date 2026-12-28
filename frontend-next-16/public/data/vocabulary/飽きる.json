@@ -1,0 +1,215 @@
+{
+  "word": "飽きる",
+  "reading": "あきる",
+  "english": "to get tired of, to lose interest in",
+  "wordType": "Verb",
+  "jlptLevel": "N3",
+  "subTag": "verbs-1",
+  "audioUrl": "/d-api/v1/audio/v_%E9%A3%BD%E3%81%8D%E3%82%8B.mp3",
+  "jmdict": {
+    "original": "飽きる",
+    "hiragana": "あきる",
+    "englishTranslations": [
+      "to get tired of, to lose interest in"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "飽",
+      "meanings": [
+        "sated",
+        "tired of",
+        "bored",
+        "satiate"
+      ],
+      "onReadings": [
+        "ホウ"
+      ],
+      "kunReadings": [
+        "あ.きる",
+        "あ.かす",
+        "あ.く"
+      ],
+      "strokeCount": "13",
+      "jlptLevel": "1",
+      "grade": "8"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "あの映画は何度も見ても飽きることがない。",
+      "romaji": "Ano eiga wa nando mo mitemo akiru koto ga nai",
+      "english": "I never get tired of watching that movie."
+    },
+    {
+      "japanese": "彼はすぐに新しいものに飽きてしまう。",
+      "romaji": "Kare wa sugu ni atarashii mono ni akite shimau",
+      "english": "He quickly gets tired of new things."
+    },
+    {
+      "japanese": "料理を毎日食べると、だんだん飽きてくる。",
+      "romaji": "Ryouri o mainichi taberu to, dandan akite kuru",
+      "english": "Eating the same dish every day eventually becomes tiresome."
+    }
+  ],
+  "synonyms": {
+    "word": "飽きる",
+    "meaning": "to get tired of, to lose interest in",
+    "readings": [
+      "あきる"
+    ],
+    "children": [
+      {
+        "word": "疲れる",
+        "readings": [
+          "つかれる"
+        ],
+        "meaning": "to get tired",
+        "usage": "Physical tiredness, not boredom",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "飽きる",
+    "readings": [
+      "あきる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "飽きます",
+        "readings": [
+          "あきます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "飽きました",
+            "readings": [
+              "あきました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "飽きません",
+            "readings": [
+              "あきません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "飽きませんでした",
+            "readings": [
+              "あきませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飽きる",
+        "readings": [
+          "あきる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "飽きた",
+            "readings": [
+              "あきた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "飽きない",
+            "readings": [
+              "あきない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "飽きなかった",
+            "readings": [
+              "あきなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飽きて",
+        "readings": [
+          "あきて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "飽きている",
+            "readings": [
+              "あきている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "飽きれば",
+        "readings": [
+          "あきれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "飽きる",
+    "meaning": "to get tired of, to lose interest in",
+    "readings": [
+      "あきる"
+    ],
+    "children": [
+      {
+        "word": "～に飽きる",
+        "readings": [
+          "～にあきる"
+        ],
+        "meaning": "to get tired of ~",
+        "children": []
+      },
+      {
+        "word": "すぐ飽きる",
+        "readings": [
+          "すぐあきる"
+        ],
+        "meaning": "to get bored quickly",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T16:07:00.349Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  },
+  "antonyms": {
+    "word": "飽きる",
+    "meaning": "to get tired of, to lose interest in",
+    "readings": [
+      "あきる"
+    ],
+    "children": []
+  }
+}

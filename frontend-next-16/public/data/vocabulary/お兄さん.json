@@ -1,0 +1,102 @@
+{
+  "word": "お兄さん",
+  "reading": "おにいさん",
+  "english": "older brother",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "200",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_お兄さん.mp3",
+  "jmdict": {
+    "original": "お兄さん",
+    "hiragana": "おにいさん",
+    "englishTranslations": [
+      "older brother"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "兄",
+      "meanings": [
+        "elder brother",
+        "big brother"
+      ],
+      "onReadings": [
+        "ケイ",
+        "キョウ"
+      ],
+      "kunReadings": [
+        "あに"
+      ],
+      "strokeCount": "5",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "お兄さんは毎朝ランニングをしています。",
+      "romaji": "Oniisan wa maiasa ranningu o shiteimasu.",
+      "english": "My older brother goes running every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "お兄さん",
+    "meaning": "older brother",
+    "readings": [
+      "おにいさん"
+    ],
+    "children": [
+      {
+        "word": "兄",
+        "readings": [
+          "あに"
+        ],
+        "meaning": "(my) older brother",
+        "usage": "For your own brother, when talking to others",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "お兄さん",
+    "meaning": "older brother",
+    "readings": [
+      "おにいさん"
+    ],
+    "children": [
+      {
+        "word": "弟",
+        "readings": [
+          "おとうと"
+        ],
+        "meaning": "younger brother",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "お兄さん",
+    "meaning": "older brother",
+    "readings": [
+      "おにいさん"
+    ],
+    "children": [
+      {
+        "word": "お兄さんがいる",
+        "readings": [
+          "おにいさんがいる"
+        ],
+        "meaning": "to have an older brother",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:59:07.325Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,91 @@
+{
+  "word": "橋",
+  "reading": "はし",
+  "english": "bridge",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_橋.mp3",
+  "jmdict": {
+    "original": "橋",
+    "hiragana": "はし",
+    "englishTranslations": [
+      "bridge"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "橋",
+      "meanings": [
+        "bridge"
+      ],
+      "onReadings": [
+        "キョウ"
+      ],
+      "kunReadings": [
+        "はし"
+      ],
+      "strokeCount": "16",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私たちは橋を渡って公園に行きました。",
+      "romaji": "Watashitachi wa hashi o watatte kōen ni ikimashita.",
+      "english": "We crossed the bridge and went to the park."
+    }
+  ],
+  "synonyms": {
+    "word": "橋",
+    "meaning": "bridge",
+    "readings": [
+      "はし"
+    ],
+    "children": [
+      {
+        "word": "歩道橋",
+        "readings": [
+          "ほどうきょう"
+        ],
+        "meaning": "pedestrian bridge",
+        "usage": "A footbridge over a road",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "橋",
+    "meaning": "bridge",
+    "readings": [
+      "はし"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "橋",
+    "meaning": "bridge",
+    "readings": [
+      "はし"
+    ],
+    "children": [
+      {
+        "word": "橋を渡る",
+        "readings": [
+          "はしをわたる"
+        ],
+        "meaning": "to cross a bridge",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:05:22.306Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

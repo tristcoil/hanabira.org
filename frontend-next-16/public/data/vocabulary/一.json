@@ -1,0 +1,116 @@
+{
+  "word": "一",
+  "reading": "いち",
+  "english": "one",
+  "wordType": "Numeral",
+  "jlptLevel": "N5",
+  "subTag": "100",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_一.mp3",
+  "jmdict": {
+    "original": "一",
+    "hiragana": "いち",
+    "englishTranslations": [
+      "one"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "一",
+      "meanings": [
+        "one",
+        "one radical (no.1)"
+      ],
+      "onReadings": [
+        "イチ",
+        "イツ"
+      ],
+      "kunReadings": [
+        "ひと-",
+        "ひと.つ"
+      ],
+      "strokeCount": "1",
+      "jlptLevel": "4",
+      "grade": "1"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "テーブルの上に一冊の本があります。",
+      "romaji": "Tēburu no ue ni issatsu no hon ga arimasu.",
+      "english": "There is one book on the table."
+    },
+    {
+      "japanese": "彼は一度だけその映画を見ました。",
+      "romaji": "Kare wa ichido dake sono eiga o mimashita.",
+      "english": "He watched that movie only once."
+    }
+  ],
+  "synonyms": {
+    "word": "一",
+    "meaning": "one",
+    "readings": [
+      "いち"
+    ],
+    "children": [
+      {
+        "word": "一つ",
+        "readings": [
+          "ひとつ"
+        ],
+        "meaning": "one (thing)",
+        "usage": "Native counting for objects",
+        "children": []
+      },
+      {
+        "word": "一人",
+        "readings": [
+          "ひとり"
+        ],
+        "meaning": "one person",
+        "usage": "Counting people",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "一",
+    "meaning": "one",
+    "readings": [
+      "いち"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "一",
+    "meaning": "one",
+    "readings": [
+      "いち"
+    ],
+    "children": [
+      {
+        "word": "一番",
+        "readings": [
+          "いちばん"
+        ],
+        "meaning": "number one, most",
+        "children": []
+      },
+      {
+        "word": "一度",
+        "readings": [
+          "いちど"
+        ],
+        "meaning": "once",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T17:15:29.771Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

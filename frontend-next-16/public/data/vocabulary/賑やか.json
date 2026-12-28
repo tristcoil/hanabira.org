@@ -1,0 +1,117 @@
+{
+  "word": "賑やか",
+  "reading": "にぎやか",
+  "english": "lively, bustling",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_賑やか.mp3",
+  "jmdict": {
+    "original": "賑やか",
+    "hiragana": "にぎやか",
+    "englishTranslations": [
+      "lively, bustling"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "賑",
+      "meanings": [
+        "flourish",
+        "be bustling",
+        "prosperity"
+      ],
+      "onReadings": [
+        "シン"
+      ],
+      "kunReadings": [
+        "にぎ.わい",
+        "にぎ.やか",
+        "にぎ.わす",
+        "にぎ.わう"
+      ],
+      "strokeCount": "14",
+      "grade": "9"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "この町はいつも賑やかで楽しいです。",
+      "romaji": "Kono machi wa itsumo nigiyaka de tanoshii desu.",
+      "english": "This town is always lively and fun."
+    },
+    {
+      "japanese": "この祭りはとても賑やかで楽しいです。",
+      "romaji": "Kono matsuri wa totemo nigiyaka de tanoshii desu.",
+      "english": "This festival is very lively and fun."
+    }
+  ],
+  "synonyms": {
+    "word": "賑やか",
+    "meaning": "lively, bustling",
+    "readings": [
+      "にぎやか"
+    ],
+    "children": [
+      {
+        "word": "うるさい",
+        "readings": [
+          "うるさい"
+        ],
+        "meaning": "noisy",
+        "usage": "Negative: annoyingly loud",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "賑やか",
+    "meaning": "lively, bustling",
+    "readings": [
+      "にぎやか"
+    ],
+    "children": [
+      {
+        "word": "静か",
+        "readings": [
+          "しずか"
+        ],
+        "meaning": "quiet",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "賑やか",
+    "meaning": "lively, bustling",
+    "readings": [
+      "にぎやか"
+    ],
+    "children": [
+      {
+        "word": "にぎやかな町",
+        "readings": [
+          "にぎやかなまち"
+        ],
+        "meaning": "a lively town",
+        "children": []
+      },
+      {
+        "word": "にぎやかな声",
+        "readings": [
+          "にぎやかなこえ"
+        ],
+        "meaning": "lively voices",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:49:03.614Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

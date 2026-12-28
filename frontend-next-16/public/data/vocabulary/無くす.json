@@ -1,0 +1,224 @@
+{
+  "word": "無くす",
+  "reading": "なくす",
+  "english": "to lose (something)",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_無くす.mp3",
+  "jmdict": {
+    "original": "無くす",
+    "hiragana": "なくす",
+    "englishTranslations": [
+      "to lose (something)"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "無",
+      "meanings": [
+        "nothingness",
+        "none",
+        "ain't",
+        "nothing",
+        "nil",
+        "not"
+      ],
+      "onReadings": [
+        "ム",
+        "ブ"
+      ],
+      "kunReadings": [
+        "な.い"
+      ],
+      "strokeCount": "12",
+      "jlptLevel": "2",
+      "grade": "4"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "駅でかぎを無くしました。",
+      "romaji": "Eki de kagi o nakushimashita.",
+      "english": "I lost my key at the station."
+    }
+  ],
+  "synonyms": {
+    "word": "無くす",
+    "meaning": "to lose (something)",
+    "readings": [
+      "なくす"
+    ],
+    "children": [
+      {
+        "word": "落とす",
+        "readings": [
+          "おとす"
+        ],
+        "meaning": "to drop, to lose",
+        "usage": "Dropping something somewhere",
+        "children": []
+      },
+      {
+        "word": "忘れる",
+        "readings": [
+          "わすれる"
+        ],
+        "meaning": "to leave behind",
+        "usage": "Forgetting something somewhere",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "無くす",
+    "meaning": "to lose (something)",
+    "readings": [
+      "なくす"
+    ],
+    "children": [
+      {
+        "word": "見つける",
+        "readings": [
+          "みつける"
+        ],
+        "meaning": "to find",
+        "children": []
+      }
+    ]
+  },
+  "conjugation": {
+    "word": "無くす",
+    "readings": [
+      "なくす"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "無くします",
+        "readings": [
+          "なくします"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "無くしました",
+            "readings": [
+              "なくしました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "無くしません",
+            "readings": [
+              "なくしません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "無くしませんでした",
+            "readings": [
+              "なくしませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "無くす",
+        "readings": [
+          "なくす"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "無くした",
+            "readings": [
+              "なくした"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "無くさない",
+            "readings": [
+              "なくさない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "無くさなかった",
+            "readings": [
+              "なくさなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "無くして",
+        "readings": [
+          "なくして"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "無くしている",
+            "readings": [
+              "なくしている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "無くせば",
+        "readings": [
+          "なくせば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "無くす",
+    "meaning": "to lose (something)",
+    "readings": [
+      "なくす"
+    ],
+    "children": [
+      {
+        "word": "かぎを無くす",
+        "readings": [
+          "かぎをなくす"
+        ],
+        "meaning": "to lose one's keys",
+        "children": []
+      },
+      {
+        "word": "財布を無くす",
+        "readings": [
+          "さいふをなくす"
+        ],
+        "meaning": "to lose one's wallet",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:40:23.765Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}

@@ -1,0 +1,120 @@
+{
+  "word": "黒い",
+  "reading": "くろい",
+  "english": "black",
+  "wordType": "Adjective",
+  "jlptLevel": "N5",
+  "subTag": "300",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_黒い.mp3",
+  "jmdict": {
+    "original": "黒い",
+    "hiragana": "くろい",
+    "englishTranslations": [
+      "black",
+      "dark"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "黒",
+      "meanings": [
+        "black"
+      ],
+      "onReadings": [
+        "コク"
+      ],
+      "kunReadings": [
+        "くろ",
+        "くろ.ずむ",
+        "くろ.い"
+      ],
+      "strokeCount": "11",
+      "jlptLevel": "3",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "今日は黒い靴をはいています。",
+      "romaji": "Kyou wa kuroi kutsu o haite imasu.",
+      "english": "I'm wearing black shoes today."
+    }
+  ],
+  "synonyms": {
+    "word": "黒い",
+    "meaning": "black",
+    "readings": [
+      "くろい"
+    ],
+    "children": [
+      {
+        "word": "黒",
+        "readings": [
+          "くろ"
+        ],
+        "meaning": "black",
+        "usage": "The noun: the color itself",
+        "children": []
+      },
+      {
+        "word": "暗い",
+        "readings": [
+          "くらい"
+        ],
+        "meaning": "dark",
+        "usage": "Lacking light",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "黒い",
+    "meaning": "black",
+    "readings": [
+      "くろい"
+    ],
+    "children": [
+      {
+        "word": "白い",
+        "readings": [
+          "しろい"
+        ],
+        "meaning": "white",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "黒い",
+    "meaning": "black",
+    "readings": [
+      "くろい"
+    ],
+    "children": [
+      {
+        "word": "黒い靴",
+        "readings": [
+          "くろいくつ"
+        ],
+        "meaning": "black shoes",
+        "children": []
+      },
+      {
+        "word": "黒い髪",
+        "readings": [
+          "くろいかみ"
+        ],
+        "meaning": "black hair",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T19:07:38.963Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

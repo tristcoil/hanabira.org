@@ -1,0 +1,118 @@
+{
+  "word": "庭",
+  "reading": "にわ",
+  "english": "garden, yard",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "500",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_庭.mp3",
+  "jmdict": {
+    "original": "庭",
+    "hiragana": "にわ",
+    "englishTranslations": [
+      "garden, yard"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "庭",
+      "meanings": [
+        "courtyard",
+        "garden",
+        "yard"
+      ],
+      "onReadings": [
+        "テイ"
+      ],
+      "kunReadings": [
+        "にわ"
+      ],
+      "strokeCount": "10",
+      "jlptLevel": "2",
+      "grade": "3"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私の庭には美しい花がたくさんあります。",
+      "romaji": "Watashi no niwa ni wa utsukushii hana ga takusan arimasu.",
+      "english": "My garden has many beautiful flowers."
+    }
+  ],
+  "synonyms": {
+    "word": "庭",
+    "meaning": "garden, yard",
+    "readings": [
+      "にわ"
+    ],
+    "children": [
+      {
+        "word": "庭園",
+        "readings": [
+          "ていえん"
+        ],
+        "meaning": "(landscaped) garden",
+        "usage": "A large, formal garden",
+        "children": []
+      },
+      {
+        "word": "中庭",
+        "readings": [
+          "なかにわ"
+        ],
+        "meaning": "courtyard",
+        "usage": "Surrounded by buildings",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "庭",
+    "meaning": "garden, yard",
+    "readings": [
+      "にわ"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "庭",
+    "meaning": "garden, yard",
+    "readings": [
+      "にわ"
+    ],
+    "children": [
+      {
+        "word": "庭の手入れ",
+        "readings": [
+          "にわのていれ"
+        ],
+        "meaning": "taking care of the garden",
+        "children": []
+      },
+      {
+        "word": "広い庭",
+        "readings": [
+          "ひろいにわ"
+        ],
+        "meaning": "a big yard",
+        "children": []
+      },
+      {
+        "word": "庭で遊ぶ",
+        "readings": [
+          "にわであそぶ"
+        ],
+        "meaning": "to play in the yard",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T21:52:31.482Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

@@ -1,0 +1,82 @@
+{
+  "word": "ベッド",
+  "reading": "ベッド",
+  "english": "bed",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ベッド.mp3",
+  "jmdict": {
+    "original": "ベッド",
+    "hiragana": "ベッド",
+    "englishTranslations": [
+      "bed"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "毎晩、ベッドで本を読むのが楽しみです。",
+      "romaji": "Maiban, beddo de hon o yomu no ga tanoshimi desu.",
+      "english": "Every night, I look forward to reading a book in bed."
+    }
+  ],
+  "synonyms": {
+    "word": "ベッド",
+    "meaning": "bed",
+    "readings": [
+      "ベッド"
+    ],
+    "children": [
+      {
+        "word": "布団",
+        "readings": [
+          "ふとん"
+        ],
+        "meaning": "futon",
+        "usage": "Japanese bedding laid on the floor",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ベッド",
+    "meaning": "bed",
+    "readings": [
+      "ベッド"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ベッド",
+    "meaning": "bed",
+    "readings": [
+      "ベッド"
+    ],
+    "children": [
+      {
+        "word": "ベッドで寝る",
+        "readings": [
+          "ベッドでねる"
+        ],
+        "meaning": "to sleep in a bed",
+        "children": []
+      },
+      {
+        "word": "ベッドに入る",
+        "readings": [
+          "ベッドにはいる"
+        ],
+        "meaning": "to get into bed",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:46:37.250Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

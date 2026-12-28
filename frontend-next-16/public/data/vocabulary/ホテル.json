@@ -1,0 +1,91 @@
+{
+  "word": "ホテル",
+  "reading": "ホテル",
+  "english": "hotel",
+  "wordType": "Noun",
+  "jlptLevel": "N5",
+  "subTag": "600",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_ホテル.mp3",
+  "jmdict": {
+    "original": "ホテル",
+    "hiragana": "ホテル",
+    "englishTranslations": [
+      "hotel"
+    ],
+    "exactMatch": true
+  },
+  "sentences": [
+    {
+      "japanese": "彼らは新しいホテルに泊まる予定です。",
+      "romaji": "Karera wa atarashii hoteru ni tomaru yotei desu.",
+      "english": "They plan to stay at the new hotel."
+    }
+  ],
+  "synonyms": {
+    "word": "ホテル",
+    "meaning": "hotel",
+    "readings": [
+      "ホテル"
+    ],
+    "children": [
+      {
+        "word": "旅館",
+        "readings": [
+          "りょかん"
+        ],
+        "meaning": "Japanese-style inn",
+        "usage": "Traditional inn with tatami rooms",
+        "children": []
+      },
+      {
+        "word": "民宿",
+        "readings": [
+          "みんしゅく"
+        ],
+        "meaning": "guesthouse",
+        "usage": "Family-run lodging",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "ホテル",
+    "meaning": "hotel",
+    "readings": [
+      "ホテル"
+    ],
+    "children": []
+  },
+  "collocations": {
+    "word": "ホテル",
+    "meaning": "hotel",
+    "readings": [
+      "ホテル"
+    ],
+    "children": [
+      {
+        "word": "ホテルに泊まる",
+        "readings": [
+          "ホテルにとまる"
+        ],
+        "meaning": "to stay at a hotel",
+        "children": []
+      },
+      {
+        "word": "ホテルを予約する",
+        "readings": [
+          "ホテルをよやくする"
+        ],
+        "meaning": "to book a hotel",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T22:56:05.146Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran"
+  }
+}

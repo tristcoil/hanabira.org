@@ -1,0 +1,230 @@
+{
+  "word": "食べる",
+  "reading": "たべる",
+  "english": "to eat",
+  "wordType": "Verb",
+  "jlptLevel": "N5",
+  "subTag": "400",
+  "audioUrl": "/audio/tanos/JLPT_N5/v_食べる.mp3",
+  "jmdict": {
+    "original": "食べる",
+    "hiragana": "たべる",
+    "englishTranslations": [
+      "to eat"
+    ],
+    "exactMatch": true
+  },
+  "kanji": [
+    {
+      "character": "食",
+      "meanings": [
+        "eat",
+        "food"
+      ],
+      "onReadings": [
+        "ショク",
+        "ジキ"
+      ],
+      "kunReadings": [
+        "く.う",
+        "く.らう",
+        "た.べる",
+        "は.む"
+      ],
+      "strokeCount": "9",
+      "jlptLevel": "4",
+      "grade": "2"
+    }
+  ],
+  "sentences": [
+    {
+      "japanese": "私は毎朝おいしい朝ごはんを食べます。",
+      "romaji": "Watashi wa maiasa oishii asagohan o tabemasu.",
+      "english": "I eat a delicious breakfast every morning."
+    }
+  ],
+  "synonyms": {
+    "word": "食べる",
+    "meaning": "to eat",
+    "readings": [
+      "たべる"
+    ],
+    "children": [
+      {
+        "word": "召し上がる",
+        "readings": [
+          "めしあがる"
+        ],
+        "meaning": "to eat (honorific)",
+        "usage": "Respectful form",
+        "children": []
+      },
+      {
+        "word": "いただく",
+        "readings": [
+          "いただく"
+        ],
+        "meaning": "to eat (humble)",
+        "usage": "Humble form; いただきます before meals",
+        "children": []
+      }
+    ]
+  },
+  "antonyms": {
+    "word": "食べる",
+    "meaning": "to eat",
+    "readings": [
+      "たべる"
+    ],
+    "children": []
+  },
+  "conjugation": {
+    "word": "食べる",
+    "readings": [
+      "たべる"
+    ],
+    "meaning": "conjugation",
+    "children": [
+      {
+        "word": "食べます",
+        "readings": [
+          "たべます"
+        ],
+        "meaning": "polite (～ます)",
+        "children": [
+          {
+            "word": "食べました",
+            "readings": [
+              "たべました"
+            ],
+            "meaning": "polite past",
+            "children": []
+          },
+          {
+            "word": "食べません",
+            "readings": [
+              "たべません"
+            ],
+            "meaning": "polite negative",
+            "children": []
+          },
+          {
+            "word": "食べませんでした",
+            "readings": [
+              "たべませんでした"
+            ],
+            "meaning": "polite past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "食べる",
+        "readings": [
+          "たべる"
+        ],
+        "meaning": "plain / dictionary form",
+        "children": [
+          {
+            "word": "食べた",
+            "readings": [
+              "たべた"
+            ],
+            "meaning": "plain past (た-form)",
+            "children": []
+          },
+          {
+            "word": "食べない",
+            "readings": [
+              "たべない"
+            ],
+            "meaning": "plain negative (ない-form)",
+            "children": []
+          },
+          {
+            "word": "食べなかった",
+            "readings": [
+              "たべなかった"
+            ],
+            "meaning": "plain past negative",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "食べて",
+        "readings": [
+          "たべて"
+        ],
+        "meaning": "te-form (joins actions; ～てください = please ~)",
+        "children": [
+          {
+            "word": "食べている",
+            "readings": [
+              "たべている"
+            ],
+            "meaning": "～ている: is ~ing / ongoing state",
+            "children": []
+          }
+        ]
+      },
+      {
+        "word": "食べられる",
+        "readings": [
+          "たべられる"
+        ],
+        "meaning": "potential: can ~",
+        "children": []
+      },
+      {
+        "word": "食べよう",
+        "readings": [
+          "たべよう"
+        ],
+        "meaning": "volitional: let's ~ / I think I'll ~",
+        "children": []
+      },
+      {
+        "word": "食べれば",
+        "readings": [
+          "たべれば"
+        ],
+        "meaning": "conditional (～ば): if ~",
+        "children": []
+      }
+    ]
+  },
+  "collocations": {
+    "word": "食べる",
+    "meaning": "to eat",
+    "readings": [
+      "たべる"
+    ],
+    "children": [
+      {
+        "word": "ご飯を食べる",
+        "readings": [
+          "ごはんをたべる"
+        ],
+        "meaning": "to eat a meal",
+        "children": []
+      },
+      {
+        "word": "外で食べる",
+        "readings": [
+          "そとでたべる"
+        ],
+        "meaning": "to eat out",
+        "children": []
+      }
+    ]
+  },
+  "_meta": {
+    "lastUpdated": "2025-12-27T20:48:07.604Z",
+    "hasLLMData": true,
+    "version": "2.0",
+    "reviewed": "2026-09-27",
+    "relations": "hand-authored, flat; readings checked with ichiran",
+    "conjugation": "generated from verb class rules (godan/ichidan/irregular), 2026-09-27"
+  }
+}
